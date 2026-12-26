@@ -21,6 +21,8 @@ brew install unar
 
 `setup.sh` auto-selects CrossOver when `/Applications/CrossOver.app` is installed. It creates the `Kamadori` bottle (`win10_64`), installs UmeFont 670 with the 15 font mappings, applies the fullscreen display configuration, synchronizes saves from an existing local Wine prefix without touching the originals, and creates the **Kamidori Alchemy Meister** shortcut in CrossOver (Home screen icon + bottle Start Menu/Desktop). After setup, open CrossOver and double-click the game icon, or run `./start.sh`.
 
+**In-game HUD:** the CrossOver shortcut and `./start.sh` launch the game with a D3D9 performance overlay showing FPS, frame time, 1% low, 0.1% low, CPU %, RAM, and a frame-time graph. Press **F10** or **Ctrl+Shift+H** to toggle it. See [`crossover/README.md`](crossover/README.md).
+
 ### Fallback: locally built Wine 12 + WoW64 under Rosetta 2
 
 ```bash

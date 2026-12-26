@@ -84,11 +84,18 @@ export LC_MESSAGES=ja_JP.UTF-8
 export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree,mshtml=}"
 
 cd "$GAME_DIR"
+WIN_REPO="Z:${REPO_ROOT//\//\\}"
+GAME_CMD=("$CXWINE" --bottle "$BOTTLE_NAME")
+if [ -f "$REPO_ROOT/crossover/launch_hud.exe" ] && [ -f "$REPO_ROOT/crossover/kamihud.dll" ]; then
+	GAME_CMD+=("$WIN_REPO\\crossover\\launch_hud.exe")
+else
+	GAME_CMD+=(age.exe)
+fi
 
 if [ "$TIMEOUT" -gt 0 ]; then
 	MARKER="$(mktemp "${TMPDIR:-/tmp}/kamadori-cx-run.XXXXXX")"
 	rm -f "$MARKER"
-	"$CXWINE" --bottle "$BOTTLE_NAME" age.exe &
+	"${GAME_CMD[@]}" &
 	WINE_PID=$!
 	(
 		sleep "$TIMEOUT"
@@ -113,6 +120,6 @@ if [ "$TIMEOUT" -gt 0 ]; then
 fi
 
 RC=0
-"$CXWINE" --bottle "$BOTTLE_NAME" age.exe || RC=$?
+"${GAME_CMD[@]}" || RC=$?
 WINEPREFIX="$BOTTLE_DIR" "$CXWINESERVER" -w >/dev/null 2>&1 || true
 exit "$RC"

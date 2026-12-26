@@ -16,7 +16,7 @@ int wmain(int argc, wchar_t **argv)
     IShellLinkW_SetPath(sl, argv[1]);
     IShellLinkW_SetWorkingDirectory(sl, argv[2]);
     if (argc > 4) IShellLinkW_SetDescription(sl, argv[4]);
-    IShellLinkW_SetIconLocation(sl, argv[1], 0);
+    IShellLinkW_SetIconLocation(sl, argc > 5 ? argv[5] : argv[1], 0);
     IShellLinkW_SetShowCmd(sl, SW_SHOWNORMAL);
     hr = IShellLinkW_QueryInterface(sl, &IID_IPersistFile, (void **)&pf);
     if (SUCCEEDED(hr) && pf) {

@@ -8,6 +8,18 @@ CrossOver 26.3.0 (Homebrew cask, Wine 11-based with win32on64/MSync) is the fast
 |---|---|
 | `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), apply fullscreen display settings, sync saves from `.wine-kamadori` without overwriting originals, and create/sync the **Kamidori Alchemy Meister** shortcut via `mklnk.exe` + `cxmenu --sync` so it appears in CrossOver Home for double-click launching. |
 | `mklnk.exe` / `mklnk.c` | Tiny 32-bit Windows helper run under CrossOver to create the Start Menu and Desktop `.lnk` shortcuts (`IShellLinkW`); source included. |
+| `launch_hud.exe`, `kamihud.dll` / `hud/` | Launcher + injected D3D9 HUD hook. The shortcut launches `launch_hud.exe`, which starts `age.exe` and injects `kamihud.dll`. The HUD draws directly in the D3D9 backbuffer before Present (no external window needed). Source in `hud/kamihud.c` and `hud/launch_hud.c`; rebuild with `hud/build.sh`. |
+
+## Performance HUD (on-screen overlay)
+
+The CrossOver shortcut launches the game with the D3D9 Present hook HUD enabled:
+
+- **Toggle:** `F10` or `Ctrl+Shift+H` (both verified under CrossOver)
+- **Shows:** FPS, frame time (ms), 1% low, 0.1% low, game process CPU %, RAM MB, and a 100-frame frame-time graph (green ≤18 ms, yellow ≤25 ms, red above)
+- **HUD log:** `%TEMP%\kamihud.log` inside the bottle (`drive_c/users/crossover/AppData/Local/Temp/kamihud.log`), records attach/Present/toggle events
+- **Overhead:** negligible (text texture updated at most 5×/sec; D3D9 quad drawn per frame)
+
+Comparison with macOS-native options: Apple's Metal Performance HUD (`MTL_HUD_ENABLED=1`, toggle `Shift+F9`) does **not** attach to this game's wined3d/OpenGL path (verified: no overlay), and DXVK's `DXVK_HUD` requires DXVK which renders black for this game. The custom D3D9 hook works on CrossOver's default path.
 | `run-game.sh` | Launch `age.exe` from `game/Kamadori/` with `LC_ALL=ja_JP.UTF-8` via the `Kamadori` bottle. Supports `--timeout SECONDS`, `--game-dir DIR`, `--cleanup`. |
 
 Use them through the root entry points:

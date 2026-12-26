@@ -49,3 +49,4 @@ Scene notes:
 - `crossover/` added with `setup-bottle.sh` and `run-game.sh`.
 - Root `setup.sh`/`start.sh` auto-select CrossOver when installed/configured, with `--runtime wine` preserving the local Wine 12 fallback.
 - CrossOver bottle `Kamadori` created and configured; existing saves copied from `.wine-kamadori` (originals untouched).
+- On-screen HUD added (`crossover/kamihud.dll` + `launch_hud.exe`): D3D9 Present hook overlay with FPS, frame time, 1% low, 0.1% low, CPU %, RAM, frame-time graph; toggled with F10 or Ctrl+Shift+H (verified under CrossOver gameplay; screenshots showed overlay visible/hidden as expected). Apple Metal HUD tested with `MTL_HUD_ENABLED=1` did not attach to the wined3d/OpenGL path; DXVK HUD invalid because DXVK renders black for this game.

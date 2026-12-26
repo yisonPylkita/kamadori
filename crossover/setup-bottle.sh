@@ -51,12 +51,18 @@ if [ -n "$SRC_SAVE" ] && [ -d "$SRC_SAVE" ]; then
 	echo "Synchronized saves from local Wine 12 prefix (original saves left untouched)"
 fi
 
+if [ ! -f "$REPO_ROOT/crossover/launch_hud.exe" ] || [ ! -f "$REPO_ROOT/crossover/kamihud.dll" ] || [ ! -f "$REPO_ROOT/crossover/mklnk.exe" ]; then
+	echo "Missing CrossOver helper binaries. Run: ./crossover/hud/build.sh" >&2
+	exit 1
+fi
+
 export LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8 LC_MESSAGES=ja_JP.UTF-8
 WIN_REPO="Z:${REPO_ROOT//\//\\}"
 WIN_GAME="$WIN_REPO\\game\\Kamadori"
 WIN_EXE="$WIN_GAME\\age.exe"
+WIN_LAUNCHER="$WIN_REPO\\crossover\\launch_hud.exe"
 for lnk in 'C:\users\crossover\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Kamidori Alchemy Meister.lnk' 'C:\users\crossover\Desktop\Kamidori Alchemy Meister.lnk'; do
-	"$CXWINE" --bottle "$BOTTLE_NAME" "$WIN_REPO\\crossover\\mklnk.exe" "$WIN_EXE" "$WIN_GAME" "$lnk" "Kamidori Alchemy Meister" >/dev/null 2>&1 || true
+	"$CXWINE" --bottle "$BOTTLE_NAME" "$WIN_REPO\\crossover\\mklnk.exe" "$WIN_LAUNCHER" "$WIN_GAME" "$lnk" "Kamidori Alchemy Meister" "$WIN_EXE" >/dev/null 2>&1 || true
 done
 "$CO/bin/cxmenu" --bottle "$BOTTLE_NAME" --sync >/dev/null 2>&1 || true
 "$CXWINE" --bottle "$BOTTLE_NAME" cmd /c ver >/dev/null 2>&1
@@ -65,5 +71,6 @@ WINEPREFIX="$BOTTLE_DIR" "$CXWINESERVER" -k >/dev/null 2>&1 || true
 echo "CrossOver bottle configured: $BOTTLE_DIR"
 echo "  Display: native fullscreen via VirtualFullScreen=1, AspectMode=1, VirtualFullScreenType=2"
 echo "  Fonts: UmeFont 670 with 15 English/full-width/Meiryo replacements"
-echo "  CrossOver Home: 'Kamidori Alchemy Meister' shortcut created (double-click to launch)"
+echo "  CrossOver Home: 'Kamidori Alchemy Meister' shortcut created (double-click to launch with HUD)"
+echo "  HUD hotkeys: F10 or Ctrl+Shift+H toggles FPS / frame time / 1% low / CPU / RAM overlay"
 echo "  Launch from CLI with: ./start.sh --runtime crossover"
