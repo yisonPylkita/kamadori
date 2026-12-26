@@ -37,6 +37,7 @@ typedef struct {
     float hist[DISP_HIST];
     int hist_n;
     int visible;
+    HWND game_hwnd;
 } HudState;
 
 typedef struct {
@@ -113,6 +114,7 @@ static volatile LONG g_thread_started;
 static HWND g_overlay_hwnd;
 static HWND g_game_hwnd;
 static HWND g_last_hwnd;
+static HWND g_owner_hwnd;
 static int g_last_pos_x = INT_MIN;
 static int g_last_pos_y = INT_MIN;
 static int g_last_visible;
@@ -221,6 +223,7 @@ static void publish_state(void)
     }
     snap.hist_n = n;
     snap.visible = g_hud_visible;
+    snap.game_hwnd = g_game_hwnd;
     EnterCriticalSection(&g_state_lock);
     g_state = snap;
     LeaveCriticalSection(&g_state_lock);
@@ -495,8 +498,12 @@ static void refresh_overlay(HWND hwnd)
     int h = g_layout.height;
     int x = g_layout.pad;
     int y = g_layout.pad;
-    HWND game = g_game_hwnd;
+    HWND game = st.game_hwnd ? st.game_hwnd : g_game_hwnd;
     if (game && IsWindow(game)) {
+        if (game != g_owner_hwnd) {
+            SetWindowLongPtrW(hwnd, GWLP_HWNDPARENT, (LONG_PTR)game);
+            g_owner_hwnd = game;
+        }
         POINT pt = { 0, 0 };
         RECT rc;
         if (GetClientRect(game, &rc) && ClientToScreen(game, &pt)) {
@@ -568,7 +575,9 @@ static DWORD WINAPI overlay_thread(LPVOID param)
     g_grid_pen = CreatePen(PS_SOLID, 1, RGB(70, 72, 80));
 
     DWORD ex = WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TRANSPARENT | WS_EX_LAYERED;
-    HWND hwnd = CreateWindowExW(ex, HUD_CLASS, L"Kamidori HUD", WS_POPUP, 0, 0, g_layout.width, g_layout.height, NULL, NULL, g_inst, NULL);
+    HWND owner = g_game_hwnd;
+    HWND hwnd = CreateWindowExW(ex, HUD_CLASS, L"Kamidori HUD", WS_POPUP, 0, 0, g_layout.width, g_layout.height, owner, NULL, g_inst, NULL);
+    if (owner) g_owner_hwnd = owner;
     int layered = 0;
     if (hwnd) {
         if (SetLayeredWindowAttributes(hwnd, 0, HUD_ALPHA, LWA_ALPHA)) {

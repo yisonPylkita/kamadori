@@ -81,6 +81,7 @@ fi
 export LC_ALL=ja_JP.UTF-8
 export LANG=ja_JP.UTF-8
 export LC_MESSAGES=ja_JP.UTF-8
+export LC_CTYPE=ja_JP.UTF-8
 export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree,mshtml=}"
 
 cd "$GAME_DIR"

@@ -42,6 +42,7 @@ for f in ume-tgo4.ttf ume-pgo4.ttf ume-ugo4.ttf ume-tmo3.ttf ume-pmo3.ttf; do
 done
 
 python3 "$REPO_ROOT/wine-local/patch_prefix.py" "$BOTTLE_DIR"
+python3 "$REPO_ROOT/crossover/patch-bottle-env.py" "$BOTTLE_DIR/cxbottle.conf"
 
 SRC_SAVE="$(find "$REPO_ROOT/.wine-kamadori/drive_c/users" -type d -path "*/Eushully/$GAME_DIR_NAME/SAVE" 2>/dev/null | head -1 || true)"
 TARGET_SAVE="$BOTTLE_DIR/drive_c/users/crossover/AppData/Local/Eushully/$GAME_DIR_NAME/SAVE"

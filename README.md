@@ -19,7 +19,7 @@ brew install unar
 ./start.sh        # launches fullscreen in 60 fps using CrossOver
 ```
 
-`setup.sh` auto-selects CrossOver when `/Applications/CrossOver.app` is installed. It creates the `Kamadori` bottle (`win10_64`), installs UmeFont 670 with the 15 font mappings, applies the fullscreen display configuration, synchronizes saves from an existing local Wine prefix without touching the originals, and creates the **Kamidori Alchemy Meister** shortcut in CrossOver (Home screen icon + bottle Start Menu/Desktop). After setup, open CrossOver and double-click the game icon, or run `./start.sh`.
+`setup.sh` auto-selects CrossOver when `/Applications/CrossOver.app` is installed. It creates the `Kamadori` bottle (`win10_64`), installs UmeFont 670 with the 15 font mappings, sets the bottle's Japanese UTF-8 locale environment (so CrossOver Home launches resolve the Japanese settings/save folder correctly), applies the fullscreen display configuration, synchronizes saves from an existing local Wine prefix without touching the originals, and creates the **Kamidori Alchemy Meister** shortcut in CrossOver (Home screen icon + bottle Start Menu/Desktop). After setup, open CrossOver and double-click the game icon, or run `./start.sh`.
 
 **In-game HUD:** the CrossOver shortcut and `./start.sh` launch the game with a native-resolution performance overlay showing FPS, frame time, 1% low, 0.1% low, game CPU and system-wide combined CPU, per-core utilization bars, RAM, and a frame-time graph. The overlay is a separate topmost click-through window rendered at screen resolution, independent of the game's internal resolution. Press **F10** or **Ctrl+Shift+H** to toggle it. See [`crossover/README.md`](crossover/README.md).
 

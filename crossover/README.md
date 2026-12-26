@@ -6,9 +6,10 @@ CrossOver 26.3.0 (Homebrew cask, Wine 11-based with win32on64/MSync) is the fast
 
 | Script | Purpose |
 |---|---|
-| `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), apply fullscreen display settings, sync saves from `.wine-kamadori` without overwriting originals, and create/sync the **Kamidori Alchemy Meister** shortcut via `mklnk.exe` + `cxmenu --sync` so it appears in CrossOver Home for double-click launching. |
+| `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), set the bottle locale environment (`patch-bottle-env.py`), apply fullscreen display settings, sync saves from `.wine-kamadori` without overwriting originals, and create/sync the **Kamidori Alchemy Meister** shortcut via `mklnk.exe` + `cxmenu --sync` so it appears in CrossOver Home for double-click launching. |
+| `patch-bottle-env.py` | Adds `LC_ALL`, `LANG`, `LC_MESSAGES`, `LC_CTYPE` = `ja_JP.UTF-8` to `[EnvironmentVariables]` in `cxbottle.conf`. CrossOver Home launches do not inherit `run-game.sh`'s shell exports; without this, Wine falls back to CP1252, creates a mojibake settings folder instead of `神採りアルケミーマイスター`, and the game misses its config/saves. |
 | `mklnk.exe` / `mklnk.c` | Tiny 32-bit Windows helper run under CrossOver to create the Start Menu and Desktop `.lnk` shortcuts (`IShellLinkW`); source included. |
-| `launch_hud.exe`, `kamihud.dll` / `hud/` | Launcher + injected HUD hook. The shortcut launches `launch_hud.exe`, which starts `age.exe` and injects `kamihud.dll`. The DLL hooks D3D9 `Present` for stats/hotkeys and renders the HUD in a separate native-resolution topmost click-through window anchored to the game window. Source in `hud/kamihud.c` and `hud/launch_hud.c`; rebuild with `hud/build.sh`. |
+| `launch_hud.exe`, `kamihud.dll` / `hud/` | Launcher + injected HUD hook. The shortcut launches GUI-subsystem `launch_hud.exe` (no console window), which starts `age.exe` and injects `kamihud.dll`. The DLL hooks D3D9 `Present` for stats/hotkeys and renders the HUD in a separate native-resolution, topmost, click-through window owned by the game window (stays above the game when clicked). Source in `hud/kamihud.c` and `hud/launch_hud.c`; rebuild with `hud/build.sh`. |
 | `run-game.sh` | Launch the game (through `launch_hud.exe` when present) from `game/Kamadori/` with `LC_ALL=ja_JP.UTF-8` via the `Kamadori` bottle. Supports `--timeout SECONDS`, `--game-dir DIR`, `--cleanup`. |
 
 ## Performance HUD (on-screen overlay)
@@ -36,6 +37,8 @@ Once `setup-bottle.sh` has run, open CrossOver: the `Kamidori Alchemy Meister` i
 ## Configuration
 
 - Bottle: `~/Library/Application Support/CrossOver/Bottles/Kamadori` (`win10_64` template).
+- Bottle environment (`cxbottle.conf`): `LC_ALL`, `LANG`, `LC_MESSAGES`, `LC_CTYPE` set to `ja_JP.UTF-8`. Required for launches from CrossOver Home and `./start.sh` alike so Wine uses ACP/OEMCP 932 and resolves the Japanese `神採りアルケミーマイスター` settings/save folder correctly. (Verified: a launch from CrossOver Home without this created a mojibake folder containing only `SYS4REG.INI`, ran at 1024×640 with broken fonts, and crashed when loading; with the bottle env it boots correctly at 1440×900 and loads save 004.)
+- HUD window: owned by the game window (`GWLP_HWNDPARENT`) plus `WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TRANSPARENT | WS_EX_LAYERED`; `launch_hud.exe` is GUI subsystem (`-mwindows`) so no console window appears.
 - UmeFont 670 installed in `drive_c/windows/Fonts` with 15 font replacements via `Software\Wine\Fonts\Replacements`.
 - Game display config `SYS4REG.INI`: `ScreenMode=0`, `VirtualFullScreen=1`, `AspectMode=1` (stretch to display), `VirtualFullScreenType=2` (software scaling), matching the verified 1440×900 fullscreen layout.
 - No `wow64cpu` override is used; CrossOver's win32on64 runtime does not need the Rosetta WoW64 workaround used by local upstream Wine 12.
