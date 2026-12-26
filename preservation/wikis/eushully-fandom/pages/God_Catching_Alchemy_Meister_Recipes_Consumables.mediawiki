@@ -1,0 +1,613 @@
+{| class="wikitable collapsible collapsed floatright"
+![[Kamidori Alchemy Meister|Kamidori]]
+|-
+|{{God Catching Alchemy Meister nav}}
+|}
+==Consumable Items==
+{| border="1" class="article-table"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-style="white-space: nowrap;"
+! 001
+| Small Potion
+| Azure Fruit x2
+|
+|
+|
+|
+|
+|
+|-style="white-space: nowrap;"
+! 002
+| Large Potion
+| Azure Fruit x3
+| Blue Liquid x1
+|
+|
+| C
+| 4
+|
+|-style="white-space: nowrap;"
+! 003
+| Small Ether
+| Green Fruit x2
+|
+|
+|
+|
+|
+|
+|-style="white-space: nowrap;"
+! 004
+| Large Ether
+| Green Fruit x3
+| Green Liquid x1
+|
+|
+| C
+| 4
+|
+|-style="white-space: nowrap;"
+! 005
+| Small Stimulan
+| Yellow Fruit x2
+|
+|
+|
+|
+|
+|
+|-style="white-space: nowrap;"
+! 006
+| Large Stimulant
+| Yellow Fruit x3
+| Golden Liquid x1
+|
+|
+| C
+| 4
+|
+|-style="white-space: nowrap;"
+! 007
+| Clarity Powder
+| Green Grass x1
+| Aromatic Herbs x1
+|
+|
+| D
+|
+|
+|-style="white-space: nowrap;"
+! 008
+| Smelling Salts
+| Green Grass x1
+| Sacred Root x1
+|
+|
+| D
+|
+|
+|-style="white-space: nowrap;"
+! 009
+| Rousing Powder
+| Green Grass x1
+| Water Plant x1
+|
+|
+| D
+|
+|
+|-style="white-space: nowrap;"
+! 010
+| Antidote
+| Green Grass x1
+| Withered Grass x1
+|
+|
+|
+|
+| "Polluted Upstream" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 011
+| Bravery Powder
+| Green Grass x1
+| Rainbow Grass x1
+|
+|
+| D
+|
+|
+|-style="white-space: nowrap;"
+! 012
+| Plant Supplement
+| Ivy x1
+| Water Plant x1
+| Sacred Root x1
+|
+|
+|
+| "Crayl's Vitamins" Quest Started
+|-style="white-space: nowrap;"
+! 013
+| Twin's Supplement
+| Plant Supplement x1
+| Ebony Flower x1
+| Evening Primrose x2
+|
+|
+|
+| "Twin's Vitamins" Quest Started
+|-style="white-space: nowrap;"
+! 014
+| Supplement λ
+| Twin's Supplement x1
+| Suspicious Stem x1
+| Ripe Apple x5
+| Rainbow Grass x1
+|
+| 7
+| "Twin's Vitamins λ" Quest Started
+|-style="white-space: nowrap;"
+! 015
+| Supplement Ω
+| Plant Supplement x1
+| Supplement λ x1
+|
+|
+|
+| 7
+| "Twin's Vitamins Ω" Quest Started
+|-style="white-space: nowrap;"
+! 016
+| Eggplant Ramen
+| Dried Noodles x2
+| Acid x1
+| Rainbow Mushroom x2
+|
+|
+|
+| "Eggplant Ramen" Quest Started
+|-style="white-space: nowrap;"
+! 017
+| Egress Stone
+| Floating Stone x1
+| Soul Essence x1
+|
+|
+| D
+|
+|
+|-style="white-space: nowrap;"
+! 018
+| Teleport Stone
+| Floating Stone x1
+| Ghost Essence x1
+|
+|
+| A
+|
+|
+|-style="white-space: nowrap;"
+! 019
+| Portal Stone
+| Magic Stone x1
+| Darklight Flower x1
+|
+|
+| C
+|
+|
+|-style="white-space: nowrap;"
+! 020
+| Door Stone
+| Magic Stone x1
+| Sunflower x1
+|
+|
+| B
+|
+|
+|}
+
+==Sales Items==
+{| border="1" class="article-table"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-style="white-space: nowrap;"
+! 021
+| Light Pink Dye
+| Red Mushroom x1
+| White Grass x1
+|
+|
+|
+|
+| "Light Pink Dye" Quest Started
+|-style="white-space: nowrap;"
+! 022
+| Blue Orchid Dye
+| Blue Mushroom x1
+| White Grass x1
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 023
+| Lilac Dye
+| Purple Mushroom x1
+| White Grass x1
+|
+|
+|
+|
+| "River Polution" Quest Started
+|-style="white-space: nowrap;"
+! 024
+| Mint Dye
+| Green Grass x1
+| White Grass x1
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 025
+| Crimson Stone
+| Red Stone x1
+| Gallstones x1
+|
+|
+|
+|
+| Chapter 2
+|-style="white-space: nowrap;"
+! 026
+| Cobalt Stone
+| Blue Stone x1
+| Gallstones x1
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 027
+| Violet Stone
+| Purple Stone x1
+| Gallstones x1
+|
+|
+|
+|
+| "River Pollution" Quest Started
+|-style="white-space: nowrap;"
+! 028
+| Beryl Stone
+| Green Stone x1
+| Gallstones x1
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared<sup>1</sup>
+|-style="white-space: nowrap;"
+! 029
+| Ebony Stone
+| Black Stone x1
+| Gallstones x1
+|
+|
+|
+|
+| Chapter 3
+|-style="white-space: nowrap;"
+! 030
+| Brown Cloth
+| Brown String x3
+|
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 031
+| Blue Cloth
+| Blue String x3
+|
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 032
+| Red Cloth
+| Red String x3
+|
+|
+|
+|
+|
+| Chapter 2
+|-style="white-space: nowrap;"
+! 033
+| Green Cloth
+| Green String x3
+|
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 034
+| Fruit Spice
+| Ripe Apple x1
+| Aromatic Herbs x1
+|
+|
+|
+|
+| "Fruit Spice" Quest Started
+|-style="white-space: nowrap;"
+! 035
+| Alluring Perfume
+| Purple Mushroom x3
+| Purple Liquid x1
+| Aromatic Herbs x1
+|
+|
+|
+| "Demon Thief" Quest Started
+|-style="white-space: nowrap;"
+! 036
+| Plant Stimulant
+| Red Mushroom x3
+| Evening Primrose x1
+| Golden Liquid x1
+|
+|
+|
+| "Plant Stimulant" Quest Started
+|-style="white-space: nowrap;"
+! 037
+| Honey Barrel
+| Ripe Apple x1
+| Aromatic Herbs x1
+|
+|
+|
+|
+| "Training Ground" Dungeon Cleared
+|-style="white-space: nowrap;"
+! 038
+| Pumpkin Ornament
+| Ore x1
+| Pumpkin x1
+|
+|
+|
+|
+| "Shellfish" Quest Started
+|-style="white-space: nowrap;"
+! 039
+| Energy Vitamin
+| Ripe Apple x2
+| Large Stimulant x1
+| Red Mushroom x2
+|
+|
+|
+| "Prepare Substitutes" Quest Started
+|-style="white-space: nowrap;"
+! 040
+| Dazzling Ball
+| Mare Tail x1
+| Sacred Branch x1
+| Aromatic Herbs x1
+|
+|
+|
+| "Anti-Angel Measures" Quest Started
+|-style="white-space: nowrap;"
+! 041
+| Imp Tail
+| Insect Shell x1
+| Lizard Claw x1
+| Magic Sand x1
+|
+|
+|
+| "Anti-Angel Measures" Quest Started
+|-style="white-space: nowrap;"
+! 042
+| Heartmold Drug
+| Lizard Blood x3
+| Golden Liquid x2
+| Sacred Root x2
+|
+|
+|
+| "Heartmold Drug" Quest Started
+|-style="white-space: nowrap;"
+! 043
+| Fever Medicine
+| Purple Mushroom x3
+| Purple Liquid x3
+| Elven Herbs x1
+|
+|
+|
+| "Fever Medicine" Quest Started
+|-style="white-space: nowrap;"
+! 044
+| Wasting Medicine
+| Small Potion x3
+| Aromatic Herbs x1
+| White Grass x1
+|
+|
+|
+| "Withering Medicine" Quest Started
+|-style="white-space: nowrap;"
+! 045
+| Seal Stone
+| Spirit Stones x1
+| Magic Sand x1
+|
+|
+|
+| 4
+|Event square in "Blockaded Area" map of the Kania Wastelands triggered
+|-style="white-space: nowrap;"
+! 046
+| Pick-Me-Up
+| Red Mushroom x3
+| Red Liquid x1
+| Mare Tail x1
+|
+|
+|
+| "Pick-Me-Up" Quest Started
+|-style="white-space: nowrap;"
+! 047
+| Modesty Perfume
+| Blue Mushroom x3
+| Green Liquid x1
+| Darklight Flower x1
+|
+|
+|
+| "Modesty Perfume" Quest Started
+|-style="white-space: nowrap;"
+! 048
+| Waste Catalyst
+| Fresh Mud x2
+| Water Plant x2
+| Undine Tear x1
+|
+|
+|
+| "Waste Catalyst" Quest Started
+|-style="white-space: nowrap;"
+! 049
+| New Fever Drug
+| Purple Mushroom x3
+| Purple Liquid x3
+| Secret Herbs x3
+| Discolored Blood x1
+|
+|
+| "New Fever Drug" Quest Started
+|-style="white-space: nowrap;"
+! 050
+| Detergent Ω
+| Silky Powder x2
+| Acid x2
+| Harpy Blood x3
+| Sunflower x1
+|
+|
+| "Ultimate Cleaner" Quest Started
+|-style="white-space: nowrap;"
+! 051
+| Warm Straw
+| Fluffy Straw x2
+| Flame Stone x2
+| Dried Grass x2
+|
+|
+|
+| "Warm Straw" Quest Started
+|-style="white-space: nowrap;"
+! 052
+| Sword Kit
+| Golden Rod x2
+| Albunea Steel x2
+| Soft Fur x3
+|
+|
+|
+| "Blade Kit" Quest Started
+|}
+<sup>1</sup> Incorrectly listed as "Quest [River Pollution]" in the Info menu.
+
+==Fabric Treatments==
+{| border="1" class="article-table"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="2" style="white-space: nowrap; text-align: center;" |Reagents
+! colspan="2" style="white-space: nowrap; text-align: center;" |Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+|- style="white-space: nowrap;"
+! 053
+| Fabric Toughener
+| Worm Blood x1
+| Blue Liquid x1
+|
+| 2
+|- style="white-space: nowrap;"
+! 054
+| Fabric Bracer
+| Harpy Blood x1
+| Green Liquid x1
+|
+| 3
+|- style="white-space: nowrap;"
+! 055
+| Fabric Fortifier
+| Serpent Blood x1
+| Golden Liquid x1
+| D
+| 4
+|- style="white-space: nowrap;"
+! 056
+| Fabric Enhancer
+| Lava Blood x1
+| Red Liquid x1
+| D
+| 5
+|- style="white-space: nowrap;"
+! 057
+| Fabric Wonder
+| Werewolf Blood x1
+| Fire Claw x1
+| C
+| 6
+|-
+! 058
+| Fabric Miracle
+| Chamyl Blood x1
+| Packed Mud x1
+| B
+| 7
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Consumables)]]

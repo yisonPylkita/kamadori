@@ -1,0 +1,82 @@
+The gamepplay is fairly simple. Each unit of your party has their own stats that affects something.
+== Units ==
+=== Attributes ===
+(HP) Hit Points - a units life total<br>
+(MP) Mana Points - skill points used for skills and spells<br>
+(SP) Move Points - a pool of energy that is used for moving around during combat<br>
+
+(Str) Strength - affects physical attack power<br>
+(Con) Constitution - affects physical defense power<br>
+(Int) Intelligence - affects magical attack power<br>
+(Res) Resistance - affects magical defense power<br>
+(Spd) Speed - affects the number of attacks one can make<br>
+(Luk) Luck - affects how often you get and take critical hits<br>
+
+(Hit) Hit - affects how often you successfully hit your opponent<br>
+(Eva) Evade - affects how often you evade an attack<br>
+(Crit) Critical - affects how often you get a critical hit<br>
+(Mov) Move - affects how many spaces a unit may move
+
+=== Resistance ===
+Omni attacks consider the targets to have a B-grade defense.
+{|border="1" cellpadding="1" cellspacing="1" style="width: 50%;"  
+|- style="background-color:#eedd82;"
+!| Resist
+!| F-
+!| F
+!| E
+!| D
+!| C
+!| B
+!| A
+!| A+
+!| S
+!| S+
+!| x
+!| O
+|-
+!| Damage
+!| 150%
+!| 140%
+!| 130%
+!| 120%
+!| 110%
+!| 100%
+!| 90%
+!| 75%
+!| 50%
+!| 25%
+!| 1
+!| Absorb
+|}
+Generally, the following sources work as such:<br>
+Fire > Wind > Earth > Ice > Fire<br>
+Holy >< Dark
+
+=== Skills ===
+Skills have a CP cost. A units skills cannot surpass their total CP. Each unit can have 4 skills equipped. Additional skills can be acquired from accessories, armor, and a weapon.
+
+=== Combat ===
+Each unit has a Service cost which takes a chunk of your Leadership when you enter combat. If their combined service cost is higher than your Leadership score, the SP cost of moving from square to square increases drastically.<br>
+
+Roughly:<br>
+Physical Attack ~> (Str + Modifiers) * elemental multiplier<br>
+Physical Defense ~> (Con + Modifiers)<br>
+
+Magical Attack ~> (Int + Modifiers) * elemental multiplier<br>
+Magical Defense ~> (Res + Modifiers)<br>
+
+== Home ==
+=== Garden ===
+Your garden is an important thing near the end of the game. It's not only good for sense, and gather resources, but it also can be used to acquire stones that increase your HP, MP, SP, Str, Con, Int, Res, Spd, and Luk. These furniture are from late game in the NG+.
+
+=== Room ===
+Your room affects how much Knowledge you have and how many clerks you can have in your shop at once. The Knowledge stat is used to unlock recipes for alchemy.
+
+=== Shop ===
+Your shop manages the stats of Stock(sale stacks), Sales(helps clerks sell items), Attract(the stores ability to attract a customer), and prices(the % at which items sell for).<br>
+
+A unit's service stat is combined with the sales stat to determine whether they sell a item and units keep track of how many items they have sold, up to 999.
+
+=== Workshop ===
+The workshop manages the stats of Tools, Skill, and Mutate. The tools stat affects the number of each resource used for crafting an item. The minimum for any resource is always 1. The skill stat is used to unlock recipes as well. The mutate stat affects how often weapons and accessories turn into their mutated versions.

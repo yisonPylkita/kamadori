@@ -1,0 +1,1897 @@
+== Monsters 001-023 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 001
+|style="width: 13%"| Yuela
+|style="width: 20%"| Flying Sword Dance<br>Evasive I
+|style="width: 15%"| (Story Event)
+|style="width: 20%"| 
+|style="width: 30%"| Training Aht
+|- style="background-color:#dfffa5;" align="center"
+| 002
+| Copy Yuela
+| Evasive III<br>Flurry III<br>Suzaku Sword Dance<br>Tireless<br>Concentrate
+| (Story Event)
+| 
+| NG+ Yuidora Mine Event
+|- style="background-color:#e0ffff;" align="center"
+| 003
+| Emelita
+| Magic Missile
+| (Story Event)
+| 
+| Training Aht
+|- style="background-color:#dfffa5;" align="center"
+| 004
+| Copy Emelita
+| Prism Blast<br>Tireless<br>Concentrate
+| (Story Event)
+| 
+| NG+ Yuidora Mine Event
+|- style="background-color:#e0ffff;" align="center"
+| 005
+| Leguna
+| Battle Orders<br>Preemptive I<br>Wil's Guardian
+| Runic Forest Ruins
+| 
+| Green-flagged unit
+|- style="background-color:#dfffa5;" align="center"
+| 006
+| Leguna
+| Battle Orders<br>Flurry I<br>Homing Missile<br>Double Strike<br>Tireless<br>Concentrate
+| (Story Event)
+| 
+| Arena during Emelita Path
+|- style="background-color:#e0ffff;" align="center"
+| 007
+| Leguna
+| Flurry III<br>Forcefield<br>Prism Blast<br>Break Fist<br>Tireless<br>Concentrate
+| (Story Event)
+| Blood of Revival
+| Emelita Path
+|- style="background-color:#dfffa5;" align="center"
+| 008
+| Copy Leguna
+| Battle Orders<br>Flurry III<br>Prism Blast<br>Break Fist<br>Tireless<br>Concentrate
+| (Story Event)
+| Breath of Elyun
+| NG+ Yuidora Mine Event
+|- style="background-color:#e0ffff;" align="center"
+| 009
+| Yuidora Soldier
+| Pierce I<br>Triple Strike<br>Pervail I
+| (Story Event)
+| 
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 010
+| Disguised Soldier
+| Shield I<br>Lightning Thrust
+| (Story Event)
+| Knight's Lance
+| Emelita Path
+|- style="background-color:#e0ffff;" align="center"
+| 011
+| Mikelty Soldier
+| Shield I<br>Double Strike
+| (Story Event)
+| Small Potion<br>Small Ether<br>Small Stimulant<br>Knight's Shield
+| Emelita Path
+|- style="background-color:#dfffa5;" align="center"
+| 012
+| Mikelty General
+| Shield II<br>Battle Orders<br>Sword Flash II<br>Triple Strike
+| (Story Event)
+| Breath of Elyun
+| Emelita Path
+|- style="background-color:#e0ffff;" align="center"
+| 013
+| Guard
+| Shield II<br>Double Strike
+| 
+| Small Potion<br>Large Potion<br>Enchanted Knife
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 014
+| Archer
+| Anti-Air I<br>Targeted Shot
+| Amurent Forestland<br>Limestone Caverns
+| Small Potion<br>Large Potion<br>Reinforced Bow
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 015
+| Fighter
+| Flurry I<br>Double Strike<br>Prevail II
+| Limestone Caverns
+| Small Potion<br>Large Potion<br>Sui Iuris
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 016
+| Mercenary
+| Shield I<br>Preemptive I<br>Triple Strike
+| Amurent Forestland<br>Limestone Caverns
+| Small Potion<br>Diamond<br>Suzaku Sword
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 017
+| Crusader
+| Focus III<br>Flash Step I<br>Triple Strike
+| Shigen Palace
+| Small Potion<br>Large Potion<br>Sui Iuris
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 018
+| Warlord
+| Pierce I<br>Double Strike
+| 
+| Small Potion<br>Large Potion<br>Blue Dragon
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 019
+| Marauder
+| Evasive III<br>Preemptive I<br>Firewall
+| 
+| Small Potion<br>Large Potion<br>Blue Dragon
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 020
+| Zombie Soldier
+| Regenerate<br>Darkness Blessing<br>Resurrect II
+| Yuidora Mine
+| Small Potion<br>Large Potion<br>Suzaku Sword
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 021
+| Enhanced Soldier
+| Magic Resist I<br>Prism Blast<br>O Covering Fire
+| Shigen Palace
+| Small Potion<br>Large Potion<br>Suzaku Sword
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 022
+| Disnafrody Soldier
+| Double Strike<br>Sword Flash I
+| Yuidora Mine<br>Limestone Caverns<br>Shigen Palace
+| Small Potion<br>Large Potion<br>Blue Dragon
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 023
+| Wind Lord
+| Battle Orders<br>Flurry I<br>Healing Wind<br>Thunder Carnage<br>Light Blessing<br>Wind Blessing<br>Prevail I
+| Shigen Palace
+| Jupiter Stone
+| 
+|}
+
+== Monsters 024-046 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 024
+|style="width: 13%"| Thunder Lord
+|style="width: 20%"| Battle Orders<br>Flurry I<br>Sword Flash II<br>Triple Strike<br>Intimidate I<br>Prevail I
+|style="width: 15%"| Shigen Palace
+|style="width: 20%"| Jupiter Stone
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 025
+| Dragon Lord
+| Battle Orders<br>Flurry II<br>Divine Lance<br>Ravaging Storm<br>Intimidate I<br>Prevail I
+| 
+| Mars Stone
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 026
+| Di-Phandao
+| Battle Orders<br>Flurry II<br>Divine Lance<br>Crimson Lord<br>Intimidate II<br>Prevail II<br>Tireless<br>Concentrate
+| Shigen Palace
+| Beath of Elyun
+| *Prevail Note
+|- style="background-color:#dfffa5;" align="center"
+| 027
+| Di-Phandao
+| Battle Orders<br>Flurry III<br>Divine Lance<br>O Crimson Overlord<br>Intimidate III<br>Prevail III<br>Tireless<br>Concentrate
+| Shigen Palace
+| Disna
+| *Prevail Note
+|- style="background-color:#e0ffff;" align="center"
+| 028
+| Yuidora Alchemist
+| Prevail I<br>Tireless
+| Yuidora Mine<br>Ruinic Forest Ruins
+| 
+| Green-flagged unit
+|- style="background-color:#dfffa5;" align="center"
+| 029
+| Alchemist
+| Prevail I<br>Tirelss
+| Rosean Mountains
+| 
+| Green-flagged unit
+|- style="background-color:#e0ffff;" align="center"
+| 030
+| Crew
+| Prevail I<br>Tireless
+| Rosean Mountains
+| 
+| Green-flagged unit
+|- style="background-color:#dfffa5;" align="center"
+| 031
+| Merchant
+| Prevail I
+| (Story Event)
+| 
+| Green-flagged unit
+|- style="background-color:#e0ffff;" align="center"
+| 032
+| Tribal Soldier
+| Grounded<br>Pierce I<br>Double Strike<br>Wind Blessing<br>Ferocity II
+| Yusof Riverbed
+| Soft Fur<br>Amazon Herbs<br>Amazoness Axe<br>Berserker Charm
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 033
+| Tigress
+| Insulated<br>Pierce III<br>Triple Strike<br>O Massacre<br>Wind Blessing<br>Ferocity III
+| 
+| Soft Fur<br>Berserker Charm
+| NG+ Areas
+|- style="background-color:#e0ffff;" align="center"
+| 034
+| Tribal Archer
+| Grounded<br>Pierce I<br>Anti-Air I<br>Snipe<br>Wind Blessing<br>Ferocity II
+| Yusof Riverbed
+| Soft Fur<br>Amazon Herbs<br>Berserker Charm
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 035
+| Lioness
+| Grounded<br>Pierce III<br>Anti-Air III<br>Snipe<br>Wind Blessing<br>Ferocity II
+| 
+| Soft Fur<br>Amazon Herbs<br>Berserker Charm
+| NG+ Areas
+|- style="background-color:#e0ffff;" align="center"
+| 036
+| Marsterria Knight
+| Shield III<br>Pierce I<br>Triple Strike<Br>Pervail II
+| Shipwreck Beach
+| 
+| NG+ Story Area, Green-flagged unit
+|- style="background-color:#dfffa5;" align="center"
+| 037
+| Servalwi
+| Anti-Air I<br>Leaf Gryunte
+| (Story Event)
+| 
+| Training Aht
+|- style="background-color:#e0ffff;" align="center"
+| 038
+| Copy Servalwi
+| Anti-Air II<br>Flurry II<br>Swift<br>Leaf Gelpus<br>Wind Blessing<br>Tireless<br>Concentrate
+| (Story Event)
+| 
+| NG+ Yuidora Mine Event
+|- style="background-color:#dfffa5;" align="center"
+| 039
+| Vali Elf
+| Anti-Air I<br>Targeted Shot<br>Wind Blessing
+| Amurent Forestland
+| Silver Hair<br>Elven Herbs<br>Elven Bow
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 040
+| Rubin Elf
+| Anti-Air II<br>Targeted Shot<Br>Snipe<br>Twisting Blade<br>Wind Blessing
+| Amurent Forestland
+| Silver Hair<br>Secret Herbs<br>Elven Bow
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 041
+| Neryil Soldier
+| Anti-Air II<br>Flurry III<br>Triple Volley
+| Shipwreck Beach
+| Silver Hair<br>Secret Herbs<br>Gnome Bow
+| NG+ Story Area
+|- style="background-color:#e0ffff;" align="center"
+| 042
+| Neryil Bishop
+| Anti-Air III<br>Battle Orders<br>Triple Volley<br>Healing Breath<br>Prevail I<br>Tireless<br>Concentrate
+| Shipwreck Beach
+| Gnome Bow
+| NG+ Story Area
+|- style="background-color:#dfffa5;" align="center"
+| 043
+| Harpua
+| Flight<br>Grounded<br>Harpy Shriek<br>Wind Blessing<br>Undress I
+| Lake Shisetika<br>Yuidora Woodland<br>Cliffside Church<br>Yuma Lake
+| Harpy Blood<br>Soft Fur<br>Harpua Feather<br>Sprite Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 044
+| Luto Harpua
+| Flight<br>Grounded<Br>Flurry I<br>Harpy Scream<br>Wind Blessing<br>Undress II
+| Cliffside Church<Br>Yuma Lake
+| Harpy Blood<br>Soft Fur<Br>Electric Claw<br>Sprite Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 045
+| Glou Harpua
+| Flight<br>Grounded<br>Flurry II<br>Harpy Aria<br>Wind Blessing<br>Undress III
+| LakeShisetika<br>Cliffside Church<br>Misanshel
+| Beautiful Feathers<br>Harpua Feather<br>Electric Claw<br>Bushy Hair<br>Sprite Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 046
+| Werewolf
+| Thief<br>Preemptive I<br>Earth Blessing
+| Yuidora Mine<br>Yuidora Woodland<br>Ruinic Forest Ruins
+| Alexandrite<br>Werewolf Blood<Br>Werewolf Fur<br>Werewolf Claw
+| 
+|}
+
+== Monsters 047-069 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"	
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 047
+|style="width: 13%"| Deadwolf
+|style="width: 20%"| Thief<br>Preemptive I<br>Regenerate<br>Resurrect I<br>Darkness Blessing<br>Resurrect I
+|style="width: 15%"| Yuidora Woodland<br>Chaotic Warground
+|style="width: 20%"| Discolored Blood<br>Rotted Fur<br>Electric Fang<br>Rotted Fang<Br>Revival Bracelet
+|style="width: 30%"| (Yes it listed Resurrect I twice...)
+|- style="background-color:#dfffa5;" align="center"
+| 048
+| Wolf Fang Hunter
+| Thief<br>Preemptive I<br>Swift<br>Lightning Thrust<br>Earth Blessing
+| Shigen Palace
+| Alexandrite<br>Werewolf Blood<br>Werewolf Fur<br>Werewolf Claw
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 049
+| Zel Lamia
+| Firewalk<br>Double Strike<br>Fire Barrage<br>Flame Blessing
+| Rosean Mountains
+| Silver Hair
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 050
+| Lamia Queen
+| Firewalk<br>Triple Strike<br>Firewall<br>Fire Breath<br>Flame Blessing
+| 
+| Silver Hair
+| NG+ Story Area
+|- style="background-color:#e0ffff;" align="center"
+| 051
+| Goble
+| Thief<br>Anti-Air I
+| Runic Forest Ruins
+| Goble Fang<br>Demon Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 052
+| Goble Shaman
+| Thief<br>Thunder Bolt
+| Runic Forest Ruins
+| Suspicious Mask<br>Magic Stone<br>Goble Claw<br>Goble Fang<br>Demon Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 053
+| Zombie Goble
+| Thief<br>Regenerate<br>Resurrect I<br>Targeted Shot<br>Darkness Blessing<br>Resurrect I
+| Yuidora Woodland<br>Runic Forest Ruins
+| Rotted Claw<br>Rotted Fang<br>Deathless Bracelet
+| (Yes it listed Resurrect I twice...)
+|- style="background-color:#dfffa5;" align="center"
+| 054
+| Runaway Goble
+| Thief<br>Lockpick<br>Lockpick<br>Anti-Air I<br>Volley
+| Runic Forest Ruins
+| Red Liquid<br>Goble Claw<br>Goble Fang
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 055
+| Wild Goble
+| Mine<br>Manhunter<br>Ferocity II
+| Runic Forest Ruins
+| Goble Claw<br>Goble Fang
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 056
+| Sei Goble
+| Thief<br>Shield III<br>Manhunter<br>Triple Strike
+| 
+| Goble Fang<br>Demon Essence<br>Goble Axe<br>Shell Shield
+| *Shield Note<br>NG+ Areas
+|- style="background-color:#e0ffff;" align="center"
+| 057
+| Kouki
+| Thief<br>Soul Shield I<br>Shield II<br>Rush<br>Flame Blessing<br>Cover III
+| Shrine of Flame
+| 
+| Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 058
+| Zenki
+| Thief<br>Flurry II<br>Focus III<br>Double Strike<br>Water Blessing
+| Shrine of Flame
+| 	
+| Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 059
+| Troll
+| Prevail I
+| Yuidora Woodland<br>Dijenel Borderland
+| Giant Skin
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 060
+| Cave Troll
+| Rock Throw<br>Prevail II
+| Yuidora Woodland<br>Dijenel Borderland
+| Red Giant Skin<br>Troll Hammer
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 061
+| Glou Troll
+| Smash<br>Rock Throw<br>Prevail II
+| Dijenel Borderland
+| Blue Giant Skin<br>Troll Hammer
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 062
+| Troll Chief
+| Smash<br>Rock Throw<br>Prevail III
+| Yuidora Woodland<br>Dijenel Borderland
+| Blue Giant Skin<br>Troll Hammer
+| *Prevail Note
+|- style="background-color:#e0ffff;" align="center"
+| 063
+| Ogre
+| Rock Throw<br>Prevail III
+| 
+| Giant Skin<br>Troll Hammer
+| *Prevail Note<br>NG+ Areas
+|- style="background-color:#dfffa5;" align="center"
+| 064
+| Cyclops
+| Rock Throw<br>Cover I<br>Prevail II
+| Rosean Mountains
+| 
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 065
+| Crayl
+| Grounded<br>Flurry I<br>Yuichiuri One Shot<br>Snipe<br>Wind Blessing
+| Yuidora Woodland
+| Yuichiri Nectar
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 066
+| Crayanne
+| Anti-Air II<Br>Regenerate<br>Fissure<br>Burrow<br>Earth Blessing
+| Yuidora Woodland
+| Yuichiri Honey
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 067
+| Phinilly
+| Flight<br>Reflect I<br>Particle Shot<br>Accelerated Thrust<br>Tireless<br>Concentrate
+| Mercy Light Valley
+| Fairy Beads
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 068
+| Phinilly
+| Flight<br>Reflect I<br>Particle Shot<br>Accelerated Thrust<br>Tireless<br>Concentrate
+| Mercy Light Valley
+| Fairy Wing
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 069
+| Earthman
+| Burrow<br>Regenerate<br>Earth Blessing<br>Cover I
+| Yuidora Mine
+| Gold Dust<br>Soil<br>Gnome Essence
+| 
+|}
+
+== Monsters 070-092 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 070
+|style="width: 13%"| Tainted Earthman
+|style="width: 20%"| Burrow<br>Regenerate<br>Double Strike<br>Earth Blessing<br>Darkness Blessing<br>Ferocity II
+|style="width: 15%"| Yuidora Mine<br>Yuidora Woodland
+|style="width: 20%"| Gold Dust<br>Good Soil<br>Gnome Essence<br>Pure Anklet
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 071
+| corrosive Earthman
+| Burrow<br>Regenerate<br>Rock Throw<br>Earth Blessing<br>Darkness Blessing
+| Yuidora Mine
+| Gold Dust<br>Refined Soil<br>Gnome Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 072
+| Oil Earthman
+| Burrow<br>Firewalk<br>Regenerate<Br>Magma Throw<br>Earth Blessing<br>Flame Blessing
+| Garden Ruins
+| Gold Dust<Br>Grade A Soil<br>Gnome Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 073
+| Earth Eater
+| Burrow<br>Regenerate<br>Rock Throw<br>Earth Blessing<br>Cover I<br>Prevail I
+| 
+| Gold Dust<br>Soil<br>Gnome Essence
+| NG+ Areas
+|- style="background-color:#e0ffff;" align="center"
+| 074
+| Timid Undine
+| Dive<br>Depth Charge I<br>Water Bullet<br>Water Blessing
+| Lake Shisekita
+| 
+| Green-flagged unit
+|- style="background-color:#dfffa5;" align="center"
+| 075
+| Undine
+| Dive<br>Depth Charge I<br>Water Bullet<br>Water Blessing
+| Lake Shisekita
+| Blue Liquid<br>Undine Essence<br>Undine Tear<br>Blue Crystal
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 076
+| Infected Undine
+| Dive<br>Depth Charge I<br>Water Bullet<br>Water Blessing<br>Darkness Blessing
+| Yuidora Mine<br>Lake Shisekita<br>Forest of Souls
+| Sapphire<br>Purple Liquid<br>Undine Essence<br>Purple Crystal
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 077
+| Berserk Naiad
+| Dive<br>Depth Charge II<br>Anti-Air I<br>Static Shock<br>Water Blessing<br>Wind Blessing
+| Lake Shisekita<br>Yuidora Woodland<br>Garden Ruins
+| Golden Liquid<br>Undine Essence<br>Golden Crystal<br>Refilling Bracelet
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 078
+| Lenia Nui
+| Dive<br>Depth Charge II<br>Frozen Blade<br>O Snape Freeze<br>Water Blessing<br>Tireless<Br>Concentrate
+| Lake Shisekita
+| Siren Gem
+| Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 079
+| Lacus Lenia
+| Crash Dive<br>Depth Charge III<br>Frozen Blade<br>O Blizzard<br>Water Blessing<br>Tireless<br>Concentrate
+| Lake Shisekita
+| Ice Queen Icicle
+| Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 080
+| Will o' Wisp
+| Flight<br>Photon<br>Light Blessing<br>Wind Blessing
+| Yuidora Woodland<br>Cliffside Church
+| Yellow Fruit<br>Golden Liquid<br>Golden Crystal
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 081
+| Fesp
+| Flight<br>Sunlight Burst<br>Light Blessing<br>Wind Blessing
+| Yuidora Woodland<br>Cliffside Church<br>Mercy Light Valley
+| Yellow Fruit<br>Alexandrite<br>Golden Liquid<br>Golden Crystal
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 082
+| Felura
+| Flight<br>Exorcist<br>Lightning Strike<br>O Light Veil<br>Light Blessing<br>Wind Blessing
+| Mercy Light Valley
+| Yellow Fruit<br>Alexandrite<br>Golden Liquid<br>Golden Crystal<br>Mirror Bracelet
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 083
+| Deva
+| Flight<br>Exorcist<br>Healing Touch<br>O Atonement<br>Light Blessing<br>Wind blessing
+| Yuidora Mine
+| Yellow Fruit<br>Alexandrite<br>Golden Liquid<br>Golden Crystal<br>Mirror Bracelet
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 084
+| Treant
+| Regenerate<br>Counterattack III<br>Flurry II<br>O Tentacle Dance<br>Earth Blessing
+| Yuidora Mine<br>Yuidora Woodland<br>Mercy Light Valley
+| Good Wood<br>Quality Branch<br>Sacred Root<br>Sacred Branch<br>Time Bracelet
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 085
+| Elizaseleyn
+| Flight<br>Flash Step I<br>Sunlight Burst<br>O Light Veil<br>Light Blessing<br>Tireless<br>Concentrate
+| 
+| Angel Beads
+| Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 086
+| Principatus
+| Flight<br>Battle Orders<br>Flurry II<br>O Prismatic Light<br>Light Blessing<br>Undress II
+| Cliffside Church
+| Angel Feather<br>Angel Halo<br>Angel Essence<br>Angel Beads
+| Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 087
+| Voice of God
+| Flight<br>Battle Orders<br>Flurry III<br>O Prismatic Light<br>Light Blessing<br>Undress III
+| Cliffside Church
+| Angel Feather<br>Angel Halo<br>Angel Essence<br>Angel Beads
+| NG+ Story area too
+|- style="background-color:#e0ffff;" align="center"
+| 088
+| Angel
+| Flight<br>Pierce I<br>Meteor Light Spear<br>Photon<br>Light Blessing<br>Undress I
+| Misanshel
+| Angel Feather<br>Angel Halo<br>Angel Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 089
+| Hand of God
+| Flight<br>Pierce III<br>Meteor Light Spear<br>Light Crusade<Br>Light Blessing<br>Undress I
+| Misanshel
+| Angel Feather<br>Angel Halo<br>Angel Essence
+| NG+ Story area too
+|- style="background-color:#e0ffff;" align="center"
+| 090
+| Archangel
+| Flight<br>Flurry I<br>Meteor Blade<br>Light Blessing<br>Undress I
+| Cliffside Church<br>Morigawa Palace<br>Misanshel
+| Angel Feather<br>Angel Halo<br>Angel Essence<br>Angel Blade
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 091
+| Blade of God
+| Flight<br>Flurry III<br>Meteor Blade<br>Light Blessing<br>Light Blessing<br>Undress II
+| Cliffside Church<br>Morigawa Place<br>Misanshel
+| Angel Feater<br>Angel Halo<br>Angel Essence<br>Angel Blade
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 092
+| Alquemiakelos
+| Double Action<br>Pierce III<br>Judgement Lance<br>Demon Vortex<br>Elemental<br>Intimidate III<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Teleport Bracelet
+| NG+ Area
+|}
+
+== Monsters 093-115 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 093
+|style="width: 13%"| Guardian Angel
+|style="width: 20%"| Levitation<br>Projectile Defence<br>Flash Step III<br>Prism Blast<br>Light Blessing<br>Concentrate<br>Intimidate I<br>Undress III
+|style="width: 15%"| Misanshel
+|style="width: 20%"|
+|style="width: 30%"|
+|- style="background-color:#dfffa5;" align="center"
+| 094
+| Innocent Mare
+| Flight<br>Thief<br>Seductive Smile<br>Ultra Cat Punch<br>Darkness Blessing
+|
+| Tempting Honey
+| Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 095
+| Lesser Demon
+| Flight<br>Magic Missile<br>Darkness Blessing
+| Lake Shisetika<br>Forest of Souls<br>Shrine of Flame<br>Morigawa Palace
+| Demon Claw<br>Demon Essence
+| NG+ Areas
+|- style="background-color:#dfffa5;" align="center"
+| 096
+| Sweetie
+| Flight<br>Bloodsuck I<br>Seductive Smile<br>Darkness Blessing<br>Undress I
+| Yuidora Mine
+| Tempting Honey<br>Mare Wing<br>Mare Tail<br>Mare Essence<br>Demon Essence
+|
+|- style="background-color:#e0ffff;" align="center"
+| 097
+| Rizalis
+| Flight<br>Bloodsuck II<br>Seductive Smile<br>Double Strike<br>Darkness Blessing<br>Undress II<br>
+| Yuidora Mine<br>Morigawa Palace
+| Tempting Honey<br>Mare Wing<br>Mare Tail<br>Mare Essence<br>Demon Essence
+|
+|- style="background-color:#dfffa5;" align="center"
+| 098
+| Lyriel
+| Flight<br>Bloodsuck III<br>Succubus Kiss<br>Triple Strike<br>Darkness Blessing<br>Undress III
+| Morigawa Palace
+| Tempting Honey<br>Mare Wing<br>Mare Tail<br>Mare Essence<br>Demon Essence
+| NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 099
+| Succubus
+| Bloodsuck II<br>Succubus Kiss<br>Darkness Blessing<br>Undress II
+| Lake Shisekita<br>Forest of Souls<br>Shrine of Flame
+| Tempting Honey<br>Mare Tail<br>Mare Essence<br>Demon Essence
+|
+|- style="background-color:#dfffa5;" align="center"
+| 100
+| Lilith
+| Flight<br>Bloodsuck II<br>Succubus Embrace<br>Hades Blast<br>Darkness Blessing<br>Undress III
+| Lake Shisekita<br>Forest of Souls<br>Shrine of Flame
+| Tempting Honey<br>Mare Tail<br>Mare Essence<br>Demon Essence
+| NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 101
+| Zaroul Demon
+| Battle Orders<br>Hades Blast<br>Arm Cutter<br>Darkness Blessing
+| Lake Shisekita<br>Forest of souls
+| Demon Skin<br>Demon Essence
+| NG+ Area
+|- style="background-color:#dfffa5;" align="center"
+| 102
+| Soulless Demon
+| Regenerate<br>Resurrect II<br>Hades Blast<br>Arm Cutter<br>Darkness Blessing<br>Resurrect I
+| Shrine of Flame
+| Rotted Skin<br>Rotted Claw<br>Demon Essence
+|
+|- style="background-color:#e0ffff;" align="center"
+| 103
+| Baur Demon
+| Flight<br>Battle Orders<br>Hellfire Cage<br>Arm Slash<br>Darkness Blessing
+| Shrine of Flame<br>Morigawa Palace
+| Demon Skin<br>Demon Essence
+| NG+ Area
+|- style="background-color:#dfffa5;" align="center"
+| 104
+| Spina Patrol
+| Teleport<br>Double Action<br>Forcefield<br>Card Throw<br>Darkness Blessing
+|
+| Gold Bar
+| Various Areas
+|- style="background-color:#e0ffff;" align="center"
+| 105
+| Lam Protohl
+| Teleport<br>Darkness Blessing
+| Gushimera Temple
+| Demon Claw<br>Demon Essence
+| It's a NG+ Area
+|- style="background-color:#dfffa5;" align="center"
+| 106
+| Prola
+| Teleport<br>Swift<br>Stab<br>Darkness Blessing
+| Gushimera Temple
+| Demon Claw<br>Demon Essence
+| It's a NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 107
+| Protea
+| Teleport<br>Swift<br>Card Throw<br>Explosion<br>Darkness Blessing
+| Gushimera Temple
+| Demon Claw<br>Demon Essence
+| It's a NG+ Area
+|- style="background-color:#dfffa5;" align="center"
+| 108
+| Mylen Ploa
+| Teleport<br>Double Action<br>Hellfire Cage<br>Explosion Strike<br>Darkness Blessing<br>Resurrect II<br>Prevail II<br>Concetrate
+| Gushimera Temple
+| Fiend Beads
+| It's a NG+ Area, Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 109
+| Lord of Hell
+| Battle Orders<br>Vorpal Counter I<br>Death Beckoning<br>O Darkness Torrent<br>Darkness Blessing<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Demon Skin<br>Demon Essence
+| NG+ Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 110
+| Giant Devil
+| Double Action<br>Amarous Touch<br>Abyssal Ruin<br>Wave Blast<br>Elemental<br>Intimidate III<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Devil Beads
+| NG+ Story Event, chance you wont kill him and get loot...
+|- style="background-color:#e0ffff;" align="center"
+| 111
+| Asmodeus
+| Double Action<br>Amarous Touch<br>Abyssal Ruin<br>Wave Blast<br>Elemental<br>Intimidate III<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Devil Beads
+| NG+ Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 112
+| Halphas
+| Levitation<br>Double Action<br>Sword Flash III<br>Guillotine<br>Elemental<br>Intimidate II<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Divine Claw
+| NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 113
+| Enraged Halphas
+| Levitation<br>Double Action<br>Vorpal Counter III<br>Guillotine<br>Elemental<br>Intimidate III<br>Tireless<br>Concentrate
+| Yuidora Mine
+| Divine Claw
+| NG+ Area<br>I think you need to kill Halphas Child before killing Halphas to trigger this unit
+|- style="background-color:#dfffa5;" align="center"
+| 114
+| Halphas Child
+| Levitation<br>Swift<br>Sword Flash I<br>Elemental<br>tireless<br>Concentrate
+| Yuidora Mine
+| Divine Claw
+| NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 115
+| Greyhound
+| Bite<br>Preemptive I
+| Yuidora Mine<br>Lake Shisekita<br>Cliffside Church<br>Yuma Lake
+| Lizard Blood<br>Lizard Skin<br>Lizard Claw<br>Lizard Fang
+|
+|}
+
+== Monsters 116-138 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 116
+|style="width: 13%"| Hellhound
+|style="width: 20%"| Firewalk<br>Preemptive II<br>Fireball<br>Flame Blessing
+|style="width: 15%"| Rosean Mountains<br>Limestone Caverns<br>Misanshel
+|style="width: 20%"| Lava Blood<br>Flame Skin<br>Fire Claw<br>Fire Fang<br>Ifrit Essence
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 117
+| Labrador
+| Firewalk<br>Preemptive III<br>Flash Step I<br>Fire Barrage<br>Flame Blessing
+| Rosean Mountains<br>Shrine of Flame<br>Limestone Caverns<br>Misanshel
+| Ruby<br>Red Stone<br>Lava Blood<br>Fire Fang<br>Ifrit Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 118
+| Gutehound
+| Firewalk<br>Grounded<br>Evasive III<br>Lightning Strike<br>Flame Blessing<br>Wind Blessing
+| Dijenel Borderland
+| Electric Skin<br>Electric Fang<br>Sprite Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 119
+| Guthound Pup
+| Firewalk<br>Grounded<br>Evasive II<br>Static Shock<br>Flame Blessing<br>Wind Blessing
+| Dijenel Borderland
+| Electric Skin<br>Electric Fang<br>Sprite Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 120
+| Baisehound
+| Firewalk<br>Preemptive II<br>Fireball<br>O Scattering Roar<br>Flame Blessing<br>Darkness Blessing
+| Rosean Mountains
+| Ifrit Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 121
+| Magaro
+| Burrow<br>Earth Blessing
+| Rosean Mountains<br>Kania Wastelands
+| Topaz<br>Ore<br>Corhsino Steel<br>Gallstones<br>Insect Shell
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 122
+| Magaworm
+| Burrow<br>Acid<br>Pellet<br>Earth Blessing
+| Rosean Mountains<br>Shrine of Flame<br>Chaotic Warground<br>Kania Wastelands
+| Topaz<br>Ore<br>Seton Steel<br>Gallstones<br>Insect Shell
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 123
+| Alkeni
+| Burrow<br>Pierce I<br>Poison Stab<br>Fissure<br>Earth Blessing
+| Yuidora Mine<br>Shrine of Flame<br>chaotic Warground
+| Giant Husk<br>Giant Insect Claw<br>Venomous Stinger<br>Massive Stinger<br>Charisma Bracelet
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 124
+| Magmole
+| Flight<br>Burrow<br>Super Claw<br>Aftershock<br>Earth Blessing
+| Yuidora Mine
+| Insect Wing<Br>Giant Husk<br>Giant Insect Claw<br>Venomous Stinger<br>Massive Stinger
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 125
+| Massive Creature
+| Dive<br>Depth Charge III<br>Sonic Wave<br>Water Breath<br>Water Blessing<br>Intimidate II<br>Concentrate
+| (Story Event)
+| Neptune Stone
+| chance you wont kill him and get loot... 
+|- style="background-color:#e0ffff;" align="center"
+| 126
+| Thunder Dragon
+| Flight<br>Grounded<br>Dragon Scratch<Br>Thunder Breath<br>Wind Blessing<br>Perfect Focus<br>Intimidate II<br>Concentrate
+| (Story Event)
+| 
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 127
+| Thunder Dragon
+| Flight<br>Grounded<br>Dragon Scratch<Br>Thunder Breath<br>Wind Blessing<br>Intimidate II<br>Concentrate
+| (Story Event)
+| Wing Bracelet
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 128
+| Rym Dragon
+| Relax<br>Tremor<br>Quake Breath<br>Earth Blessing<br>Tireless<br>Intimidate I
+| Forest of Souls<br>Runic Forest Ruins
+| Rym Blood<br>Rym Skin<br>Rym Claw<br>Rym Fang
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 129
+| Chamyl Dragon
+| Relax<br>Tremor<br>Quake Breath<br>Earth Blessing<br>Tireless<br>Intimidate I
+| Runic Forest Ruins
+| Chamyl Blood<Br>Chamyl Skin<br>Chamyl Claw<br>Chamyl Fang
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 130
+| Mifu Dragon
+| Relax<br>Tremor<br>Flare Breath<br>Earth Blessing<br>Tireless<br>Intimidate II
+| Shrine of Flame
+| Mifu Blood<br>Mifu Skin<br>Mifu Claw<br>Mifu Fang
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 131
+| Undead Dragon
+| Relax<br>Regenerate<br>Tremor<br>Alakel Poison<br>Earth Blessing<br>Resurrect III<br>Tireless<br>Intimidate I
+| 
+| Dark Dragon Breath<br>Rotted Skin<br> Rotted Claw<br>Rotted Fang
+| NG+ Story Area
+|- style="background-color:#e0ffff;" align="center"
+| 132
+| Ryumil Dragon
+| Flight<br>Pierce I<br>Preemptive I<br>O Prismatic Light<br>Light Blessing
+| Cliffside Church<br>Morigawa Palace
+| Dragon Beads
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 133
+| Storm Dragon
+| Dive<br>Relax<br>Rush<br>Huge Tsunami<br>Water Blessing<br>Intimidate I<br>Concentrate
+| Shipwreck Beach
+| Divine Claw
+| this is a NG+ Story Area
+|- style="background-color:#e0ffff;" align="center"
+| 134
+| Saerav
+| Firewalk<br>Preemptive I<br>Adventurer<br>Fireball<br>Flame Blessing
+| Shrine of Flame
+| 
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 135
+| Suzabu
+| Firewalk<br>Pierce I<br>Preemptive II<br>Fire Barrage<br>Flame Blessing
+| Shrine of Flame
+| 
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 136
+| Tainted Saerav
+| Firewalk<br>Regenerate<br>Flurry III<br>Dark Tail Flame<br>Darkness Blessing<br>Resurrect III
+| 
+| Fox Blood<br>Fox Claw<br>Fox Fang
+| NG+ Story Area
+|- style="background-color:#dfffa5;" align="center"
+| 137
+| Akuko Uya
+| Firewalk<br>Counterattack II<br>Dark Tail Flame<br>O Scattering Roar<br>Flame Blessing<br>Darkness Blessing<br>Concentrate
+| (Story Event)
+| Fox Blood<br>Fox Fur
+| Uya's power-up event
+|- style="background-color:#e0ffff;" align="center"
+| 138
+| Hychuei
+| Flight<br>Water Blessing
+| Yuidora Mine<Br>Lake Shisetika
+| Waterfowl Skin<br>Feathers<br>Animal Fin
+| 
+|}
+
+== Monsters 139-161 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 139
+|style="width: 13%"| Mesaichuei
+|style="width: 20%"| Flight<br>Stab<br>Water Blessing
+|style="width: 15%"| Lake Shisetika
+|style="width: 20%"| Golden Egg<br>Waterfowl Skin<br>Mesai Feathers<br>Mesai Beak
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 140
+| Zombie Hychuei
+| Flight<br>Regenerate<br>Poison Stab<br>O Scattering Roar<br>Darkness Blessing<br>Resurrect I
+| Forest of Souls
+| Discolored Blood<br>Rotted Skin
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 141
+| Bagre
+| Dive<br>Depth Charge I<br>Rush<br>Water Blessing
+| Lake Shisetika<br>Limeston Caverns
+| Large Fish Fin<br>Huge Fish Fang<br>Giant Fish Eye<br>Bagre Eyeball
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 142
+| Saw Bagre
+| Dive<br>Firewalk<br>Depth Charge II<br>Rush<br>Water Blessing<br>Flame Blessing
+| Yuma Lake<br>Limestone Caverns
+| Huge Fish Fin<br>Massive Fish Fang<br>Enormous Fish Eye<br>Bagre Eyeball
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 143
+| Guardian of the Depths
+| Dive<br>Regenerate<br>Depth Charge II<br>Rush<br>Water Blessing<br>Darkness Blessing<br>Resurrect I
+| Yuma Lake
+| Gold Scale<br>Discolored Blood<br>Fish Scale<br>Rotten Fang
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 144
+| Fang Bat
+| Flight<br>Bloodsuck I<br>Wind Blessing
+| Yuidora Mine
+| Yellow Fruit<br>Gallstones<br>Bat Wing<br>Bat Fang
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 145
+| Dark Bat
+| Flight<br>Bloodsuck II<br>Evasive I<br>Wind Blessing
+| Yuidora Mine<br>Yuma Lake<br>Limestone Caverns
+| Yellow Fruit<br>Gallstones<br>Black Bat Wing<br>Black Bat Fang
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 146
+| Green Putetto
+| 
+| Yuidora Mine<Br>Yuidora Woodland<br>Forest of souls
+| Azure Fruit<br>Green Liquid
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 147
+| Red Putetto
+| Divide<br>Swift<br>Acid
+| Yuidora Mine<br>Forest of Souls
+| Green Fruit<br>Red Liquid
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 148
+| Black Putetto
+| Divide<br>Acid
+| Yuidora Mine<br>Yuidora Woodland<br>Forest of souls<br>Runic Forest Ruins
+| Azure Fruit<br>Purple Liquid
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 149
+| Treasure Putetto
+| Escape<br>Evasive III
+| Yuidora Mine<br>Amurent Forestland<br>Yuma Lake<br>Chaotic Warground
+| Bag of Gold<br>Bag of Gems<br>Treasure Chest
+| Flurry and Counterattack to kill these faster at early levels
+|- style="background-color:#dfffa5;" align="center"
+| 150
+| Orange Putetto
+| Escape<br>Evasive III
+| Lake Shisetika<br>Yuidora Woodland<br>Rosean Mountains
+| Treasure Chest<br>Orange Jelly
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 151
+| Worm
+| Burrow<br>Acid<br>Earth Blessing
+| Forest of Souls<br>Runic Forest Ruins<br>Kania Wastelands
+| Topaz<br>Worm Blood
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 152
+| Heatworm
+| Burrow<br>Firewalk<br>Rush<br>Fireball<br>Earth Blessing<br>Flame Blessing
+| Rosean Mountains<br>Shrine of Flame<br>Limestone Caverns
+| Flame Stone<br>Lava Blood<br>Ifrit Essence<br>Red Crystal
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 153
+| Iron Worm
+| Burrow<br>Acid<br>Rush<br>Earth Blessing
+| Kania Wastlands
+| Mithril<br>Worm Blood<br>Python Bracelet
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 154
+| Bekorito
+| Flight<br>Bite<br>Wind Blessing
+| Amurent Forestland
+| Bekorito Wing<br>Bekorito Shell<br>Lucky Bracelet
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 155
+| Acidic Bekorito
+| Flight<br>Flurry I<br>Bite<br>Twisting Blade<br>Wind Blessing
+| Amurent Forestland
+| Alexandrite<br>Acid<br>Bekorito Wing<br>Bekorito Shell
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 156
+| Possessed Bekorito
+| Flight<br>Regenerate<br>Bite<br>Fear Touch<br>Darkness Blessing<br>Resurrect I
+| Yuidora Mine<br>Amurent Forestland
+| Alexandrite<br>Bekorito Wing<br>Bekorito Shell
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 157
+| Ankloshell
+| Dive<br>Depth Charge I<br>Entangle<br>Water Blessing
+| Yuma Lake
+| Rainbow Shell<br>Ammonite Fossil<br>Blue Stone<br>Blue Crystal
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 158
+| Grollshell
+| Dive<br>Depth Charge II<br>Flurry I<br>Posion Stab<br>Water Blessing
+| Yuma Lake
+| Rainbow Shell<br>Ammonite Fossil<br>Purple Stone<br>Purple Crystal
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 159
+| Avidoseras
+| Dive<br>Depth Charge III<br>Bite<br>Fire Barrage<br>Water Blessing<br>Flame Blessing
+| Yuma Lake
+| Rainbow Shell<br>Ammonite Fossil<br>Red Stone<br>Red Crystal
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 160
+| Flame Whelk
+| Dive<br>Depth Charge III<br>Bite<br>Fire Barrage<br>Water Blessing<br>Flame Blessing
+| Shipwreck Beach
+| Rainbow Shell<br>Ammonite Fossil<br>Red Stone<br>Red Crystal
+| NG+ Area
+|- style="background-color:#e0ffff;" align="center"
+| 161
+| Segpent
+| Dive<br>Depth Charge I<br>Water Gun<br>Water Blessing
+| Amurent Forestland<br>Yuma Lake<br>Limestone Caverns
+| Monster Liver<br>Serpent Blood<Br>Serpent Skin<br>Serpent Fang<br>Enduring Collar
+| 
+|}
+
+== Monsters 162-184 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 162
+|style="width: 13%"| Mitorunt
+|style="width: 20%"| Dive<br>Depth Charge II<br>Rush<br>Water Gun<br>Water Blessing
+|style="width: 15%"| Lake Shisetika<br>Yuma Lake<br>Limestone Caverns<br>Yusof Riverbed
+|style="width: 20%"| Monster Liver<br>Serpent Blood<br>Fish Scale<br>Monster Fin<br>Narwhal Horn
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 163
+| Undead Serpent
+| Dive<br>Depth Charge I<br>Regenerate<br>Poison Breath<br>Water Blessing<br>Darkness Blessing<br>Resurrect I
+| Yuidora Mine
+| Monster Liver<br>Discolored Blood<br>Rotted Skin<br>Rotten Fang
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 164
+| Takush
+| Flight<br>Breath
+| Limestone Caverns
+| Snake Blood<br>Snake Claw<br>Snake Fang<br>Deperate Bracelet
+| Story Event Area as well
+|- style="background-color:#dfffa5;" align="center"
+| 165
+| Bird of Prey
+| Flight<br>Rush<br>Swift<br>Prevail I<br>Tireless<br>Intimidate I
+| Forest of Souls<br>Yuma Lake<br>Limestone Caverns<br>Yusof Riverbed
+| Golden Egg<br>Huge Talon
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 166
+| Roc
+| Flight<br>Flurry I<br>Swift<br>Prevail II<br>Tireless<br>Intimidate II
+| Lake Shisetika
+| Golden Egg<br>Huge Talon
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 167
+| Rocktoise
+| Burrow<br>Projectile Defense<br>Relax<br>Rock Throw
+| Yuidora Mine<br>Rosean Mountains
+| Gold Bar<br>Corshino Steel<br>Seton Steel
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 168
+| Adamantoise
+| Regenerate<br>Reflect I<br>Earth Blessing
+| Amurent Forestland
+| 
+| Yuela Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 169
+| Fawn
+| Flash Step III<br>Tireless
+| Yuidora Woodland
+| 
+| Green-flagged unit
+|- style="background-color:#e0ffff;" align="center"
+| 170
+| Wraith
+| Interdimensional<br>Bloodsuck I<br>Darkness Blessing
+| Yuidora Mine<br>Forest of Souls
+| Gallstones<br>Spirit Stones<br>Soul Essence<br>Secret Bracelet
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 171
+| Wight
+| Interdimensional<br>Bloodsuck II<br>Death Beckoning<br>Darkness Blessing
+| Forest of Souls<br>Runic Forest Ruins
+| Gallstones<br>Spirit Stones<br>Soul Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 172
+| Banshee Soul
+| Interdimensional<br>Evasive I<br>Fear Touch<br>Hades Blast<br>Darkness Blessing
+| Forest of Souls<br>Runic Forest Ruins<br>Yuma Lake
+| Gallstones<br>Charming Stones<br>Ghost Essence
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 173
+| Fell Spectre
+| Interdimensional<br>Evasive II<br>Charm Touch<br>Hellfire Cage<br>Darkness Blessing
+| Yuidora Mine<br>Forest of Souls<br>Yuma Lake
+| Gallstones<br>Charming Stones<br>Ghost Essence
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 174
+| Zeitgeist
+| Interdimensional<br>Evasive III<br>Hellfire Cage<br>O Darkness Torrent<br>Darkness Blessing<br>Tireless<br>Concentrate
+| Yuma Lake
+| Minerva Stone
+| Story Event Boss
+|- style="background-color:#dfffa5;" align="center"
+| 175
+| Zielritter
+| Swift<br>Flurry I<br>Stab<br>Sunlight Burst<br>Light Blessing<br>Tireless<br>Concentrate
+| Chaotic Warground
+| Judgement Spear
+| 
+|- style="background-color:#e0ffff;" align="center"
+| 176
+| Reaper
+| Interdimensional<br>Darkness blessing
+| 
+| Mars Stone
+| Story Event, Can't beat during your first run.
+|- style="background-color:#dfffa5;" align="center"
+| 177
+| Reaper
+| Interdimensional<br>Death Invitation<br>Hades Blast<br>Darkness Blessing<br>Perfect Focus
+| 
+| 
+| You cannot beat this reaper. Hit it to get it in the dictionary.
+|- style="background-color:#e0ffff;" align="center"
+| 178
+| Reaper
+| Interdimensional<br>Death Invitation<br>Hades Blast<br>Darkness Blessing
+| Yuidora Mine
+| 
+| Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 179
+| Reaper
+| Interdimensional<br>Vorpal Counter I<br>Death Invitation<br>Hellfire Cage<br>Darkness Blessing
+| Runic Forest Ruins
+| Demon Necklace
+| Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 180
+| Reaper?
+| Interdimensional<br>Vorpal Counter I<br>Death Invitation<br>Hellfire Cage<br>Darkness Blessing
+| Yuidora Mine<br>Runic Forest Ruins
+| 
+| Story Event
+|- style="background-color:#dfffa5;" align="center"
+| 181
+| Abyss Cocoon
+| Double Action<br>Focus III<br>Persoa Raozam<br>Persoa Herz<br>Darkness Blessing<br>Intimidate III<br>Tireless<br>Concentrate
+| Morigawa Palace
+| Demeter Gem
+| Serawi Story Event
+|- style="background-color:#e0ffff;" align="center"
+| 182
+| Queen of Souls
+| Double Action<br>Tilwan's Hell<br>Fear Touch<br>Alakel Poison<br>Darkness Blessing<br>Prevail III<br>Tireless<br>Concentrate
+| Kania Wastelands
+| Aphrodite Gem
+| NG+ Event
+|- style="background-color:#dfffa5;" align="center"
+| 183
+| Spirit Envoy
+| Swift<br>Flurry III<br>Counterattack II<br>O Tentacle Dance<br>Darkness Blessing<br>Pervail I<br>Tireless<br>Concentrate
+| Yusof Riverbed
+| Jupiter Stone
+| NG+ Event
+|- style="background-color:#e0ffff;" align="center"
+| 184
+| Tartarus Envoy
+| Swift<br>Flurry III<br>Counterattack II<br>Aftershock<br>Earth Blessing<br>Prevail I<br>Tireless<br>Concentrate
+| Yusof Riverbed
+| Diana Stone
+| NG+ Event
+|}
+
+== Monsters 185-207 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 185
+|style="width: 13%"| NiflHeim Envoy
+|style="width: 20%"| Swift<br>Flurry III<br>Counter Attack II<br>Tidal Wave<br>Water Blessing<br>Prevail I<br>Tireless<br>Concentrate
+|style="width: 15%"| Yusof Riverbed
+|style="width: 20%"| Phoebus Stone
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 186
+| Hell Envoy
+| Swift<br>Flurry III<br>Counter Attack II<br>Firewall<br>Flame Blessing<br>Prevail I<br>Tireless<br>Concentrate
+| Yusof Riverbed
+| Mars Stone
+|
+|- style="background-color:#e0ffff;" align="center"
+| 187
+| Gehenna Envoy
+| Swift<br>Flurry III<br>Counter Attack II<br>Thunder Charge<br>Wind Blessing<br>Prevail I<br>Tireless<br>Concentrate
+| Yusof Riverbed
+| Vulcan Stone
+|
+|- style="background-color:#dfffa5;" align="center"
+| 188
+| Kankuri
+| Flight<br>Magic Missile<br>OSelf Destruct
+| Chaotic Warground<br>Limestone Caverns<br>Yusof Riverbed
+| Alexandrite<br>Magic Stone<br>Kankuri Fragments
+|
+|- style="background-color:#e0ffff;" align="center"
+| 189
+| Sand Kankuri
+| Flight<br>Pellet<br>ORock Explosion<br>Earth Blessing
+| Chaotic Warground
+| Alexandrite<br>Black Stone<br>????
+|
+|- style="background-color:#dfffa5;" align="center"
+| 190
+| Frozen Kankuri
+| Flight<br>Water Bullet<br>OIce Explosion<br>Water Blessing
+| Chaotic Warground
+| Sapphire<br>Blue Stone<br>Frozen Fragments
+|
+|- style="background-color:#e0ffff;" align="center"
+| 191
+| Flame Kankuri
+| Flight<br>Fireball<br>OFire Explosion<br>Flame Blessing
+| Chaotic Warground
+| Ruby<br>Red Stone<br>????
+|
+|- style="background-color:#dfffa5;" align="center"
+| 192
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 193
+| Battery Kankuri
+| Flight<br>Static Shock<br>OWind Explosion<br>Wind Blessing
+| Yusof Riverbed
+| Static Fragments
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 194
+| Spirit Kankuri
+| Flight<br>Regenerate<br>Triple Strike<br>ODark Explosion<br>Darkness Blessing<br>Antivenom<br>Resurrect I
+| Yuidora Mine
+| Alexandrite<br>Purple Stone
+|
+|- style="background-color:#e0ffff;" align="center"
+| 195
+| Ghost Princess
+| Flight<br>Regenerate<br>Seductive Smile<br>ODark Explosion<br>Darkness Blessing<br>Antivenom
+| YYuidora Mine
+| Alexandrite<br>White Stone
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 196
+| Gargoyle
+| Flight
+| Yuidora Mine<br>Garden Ruins
+| Ore<br>Stone Wing
+|
+|- style="background-color:#e0ffff;" align="center"
+| 197
+| Ancient Gargoyle
+| Flight<br>Counter Attack<br>Pierce II<br>Flurry II<br>Darkness Blessing
+| Yuidora Mine<br>Garden Ruins
+| Ore<br>Stone Wing
+|
+|- style="background-color:#dfffa5;" align="center"
+| 198
+| Stone Soldier
+| Flight<br>Flash Step I<br>Dark Strike
+| Limestone Caverns
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 199
+| Stone Slayer
+| Flight<br>Flash Step III<br>Dark Strike<br>Whirlwind Slash<br>Darkness Blessing
+| Limestone Caverns
+| Ore<br>Stone Wing
+|
+|- style="background-color:#dfffa5;" align="center"
+| 200
+| Stone Tengu
+| Flight<br>Counter Attack II<br>Dark Strike<br>Whirlwind Slash
+| Limestone Caverns
+| Ore<br>Stone Wing
+|
+|- style="background-color:#e0ffff;" align="center"
+| 201
+| Sealed Soldier
+| Flight<br>Swift<br>Bombardment<br>Particle Shot
+| Kania Wastelands
+| Corshino Steel<br>Seton Steel<br>Mithril
+|
+|- style="background-color:#dfffa5;" align="center"
+| 202
+| Volt Io
+| Flight<br>Swift<br>Heavy Fire<br>Artillery
+| Garden Ruins
+| Seton Steel<br>Mithril<br>Albunea Steel
+|
+|- style="background-color:#e0ffff;" align="center"
+| 203
+| L-Volt Io
+| Flight<br>Swift<br>Rapid Barrage<br>Divine Lance
+| Morigawa Palace
+| Mithril<br>Albunea Steel<br>Pearl Steel
+|
+|- style="background-color:#dfffa5;" align="center"
+| 204
+| Melkaveil
+| Shield II<br>Rush<br>Bombardment<br>Stab<br>Cover I
+| Yuidora Mine<br>Garden Ruins
+| Ramius Stone<br>Rocket Punch
+|
+|- style="background-color:#e0ffff;" align="center"
+| 205
+| Gun Hellion
+| Shield III<br>Rush<br>Artillery<br>Ice Jet<br>Cover I
+| Garden Ruins
+| Ramius Stone<br>Rocket Punch
+|
+|- style="background-color:#dfffa5;" align="center"
+| 206
+| Gun Knight
+| Shield III<br>Rush<br>Heavy Fire<br>Flame Jet<br>Cover I
+| Shigen Palace
+| Ramius Stone<br>Rocket Punch
+|
+|- style="background-color:#e0ffff;" align="center"
+| 206
+| Wall
+| 
+| Runic Forest Ruins
+| Ramius Stone
+|}
+
+== Monsters 208-230 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 208
+|style="width: 13%"| Stone Golem
+|style="width: 20%"| Iron Wall<br>Regenerate<br>Rock Throw<br>Earth Blessing<br>Prevail I<br>Cover III
+|style="width: 15%"| 
+|style="width: 20%"| Pearl Steel
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 209
+| Solgash
+| Swift<br>Artillery<br>Photon Cannon<br>Prevail II<br>Tireless<br>Concentrate
+| 
+| Demeter Gem
+|
+|- style="background-color:#e0ffff;" align="center"
+| 210
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 211
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 212
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 213
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 214
+| 
+| 
+| 
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 215
+| Deadbeatetto
+| 
+| Deadbeat Dungeon
+| Bag of Gold<br>Green Stone
+|
+|- style="background-color:#e0ffff;" align="center"
+| 216
+| Deadbeatine
+| Water Bullet
+| Deadbeat Dungeon
+| Bag of Gold<br>Blue Stone
+|
+|- style="background-color:#dfffa5;" align="center"
+| 217
+| Deadbeatlin
+| 
+| Deadbeat Dungeon
+| Bag of Gold<br>Black Stone
+|
+|- style="background-color:#e0ffff;" align="center"
+| 218
+| Deadbeatolf
+| 
+| Deadbeat Dungeon
+| Bag of Gold<br>White Stone
+|
+|- style="background-color:#dfffa5;" align="center"
+| 219
+| Deadbeatroll
+| 
+| Deadbeat Dungeon
+| Treasure Chest<br>Purple Stone
+|
+|- style="background-color:#e0ffff;" align="center"
+| 220
+| King Putetto
+| Reflect II<br>Swift<br>Regenerate<br>Atonement<br>Tireless<br>Concentrate
+| Deadbeat Dungeon
+| Breath of Elyun
+|
+|- style="background-color:#dfffa5;" align="center"
+| 221
+| Apprentice Warrior
+| Shield I
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 222
+| Apprentice Archer
+| Anti-Air I
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 223
+| Swift Archer
+| Flurry II
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 224
+| Bounty Hunter
+| Flurry I
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 225
+| Gladiator Wolf
+| Thief<br>Preemptive I<br>Earth Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 226
+| Hired Blade
+| Shield II<br>Double Strike
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 227
+| Hired Soldier
+| Shield II<br>Preemptive I<br>Double Strike
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 228
+| Hired Archer
+| Anti-Air II<br>Targetted Shot
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 229
+| Amazon
+| Grounded<br>Pierce I<br>Double Strike<br>Wind Blessing<br>Ferocity II
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 230
+| Amazon Archer
+| Grounded<br>Pierce I<br>Anti-Air II<br>Snipe<br>Wind Blessing<br>Ferocity II
+| Yuidora
+| 
+|}
+
+== Monsters 231-253 ==
+{|border="1" cellpadding="1" cellspacing="1" style="width: 75%;"  
+|- style="background-color:#eedd82;"
+!| Number
+!| Monster
+!| Skills
+!| Habitat
+!| Drops
+!| Notes
+|- style="background-color:#e0ffff;" align="center"
+|style="width: 2%"| 231
+|style="width: 13%"| Whimsical Soldier
+|style="width: 20%"| Flight<br>Flash Step I<br>Dark Strike
+|style="width: 15%"| Yuidora
+|style="width: 20%"| 
+|style="width: 30%"| 
+|- style="background-color:#dfffa5;" align="center"
+| 232
+| Whimsical Tengu
+| Flight<br>Counterattack II<br>Dark Strike<br>Whirlwind Slash
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 233
+| Arena Guard
+| Flight<br>Triple Strike
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 234
+| Arena Protector
+| Shield III<br>Rush<br>Bombardment<br>Stab<br>Cover I
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 235
+| Sei Goble A
+| Thief<br>Shield I<br>Double Strike
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 236
+| Goble A
+| Thief<br>Anti-Air I
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 237
+| Luta Harpua A
+| Flight<br>Grounded<br>Flurry I<br>Harpy Scream<br>Wind Blessing<br>UndressII
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 238
+| Harpua A
+| Flight<br>Grounded<br>Harpy Shrief<br>Wind Blessing<br>Undress I
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 239
+| Deadwolf A
+| Thief<br>Preemptive I<br>Regenerate<br>Resurrect I<br>Darkness Blessing<br>Resurrect I
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 240
+| Werewolf A
+| Thief<br>Preemptive I<br>Earth Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 241
+| Glou Troll A
+| Smash<br>Rock Throw<br>Prevail II
+| Yuidora
+|
+| 
+|- style="background-color:#dfffa5;" align="center"
+| 242
+| Cave Troll A
+| Rock Throw<br>Prevail II
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 243
+| Gutehound A
+| Firewalk<br>Grounded<br>Evasive III<br>Lightning Strike<br>Flame Blessing<br>Wind Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 244
+| Gutehound Pup A
+| Firewalk<br>Grounded<br>Evasive III<br>Static Shock<br>Flame Blessing<br>Wind Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 245
+| Cyclops Chief A
+| Rock Throw<br>Cover I<br>Prevail II
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 246
+| Cyclops A
+| Rock Throw<br>Cover I<br>Prevail II
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 247
+| Zielritter A
+| Swift<br>Flurry II<br>Stab<br>Sunlight Burst<br>Light Blessing<br>Tireless<br>Concentrate
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 248
+| Melkaveil A
+| Shield II<br>Rush<br>Bombardment<br>Stab<br>Cover I
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 249
+| Iron Word A
+| Ethereal<br>Acid<br>Rush<br>Earth Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 250
+| Greyhound A
+| Ethereal<br>Preemptive I<br>Earth Blessing<br>Flame Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 251
+| Infected Undine A
+| Ethereal<br>Depth Charge I<br>Water Bullet<br>Water Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#dfffa5;" align="center"
+| 252
+| Undine A
+| Ethereal<br>Depth Charge I<br>Water Bullet<br>Water Blessing
+| Yuidora
+| 
+|
+|- style="background-color:#e0ffff;" align="center"
+| 253
+| Tainted Earthman A
+| Ethereal<br>Regenerate<br>Double Strike<br>Earth Blessing<br>Ferocity II
+| Yuidora
+| 
+|}
+
+== Monsters 254-276 ==
+== Monsters 277-299 ==
+== Monsters 300-322 ==
+== Monsters 323-333 ==
+== Notes ==
+*When the note says NG+ Area, it may mean "in NG+ Areas as well".
+*Prevail Note: When fighting Prevail III users, it's wise to use Prevail II or better
+*Shield Note: When fighting Shield III users, it's wise to use flurry

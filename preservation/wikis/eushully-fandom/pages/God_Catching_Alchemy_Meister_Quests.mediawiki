@@ -1,0 +1,1687 @@
+{{God Catching Alchemy Meister nav}}
+{| class="wikitable collapsible collapsed floatright"
+|-
+|}
+==Main character Quests==
+{| border="1" style="border-collapse: collapse;"
+! scope="row" |N
+! scope="col" |Name
+! scope="col" |Difficulty
+! scope="col" style="white-space: nowrap;" |Started on Chapter<br \ />(Heroine Path)
+! scope="col" |Completable on (earliest)<br \ />Chapter, other req
+! scope="col" |Client
+! scope="col" |Task
+! scope="col" |Reward
+! scope="col" |Failure
+|-
+! scope="row" |1
+|
+[[God Catching Alchemy Meister:Quest 1|Yuela's Sword]]
+| style="text-align: center;" |5
+| style="text-align: center;" |Prologue
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Yuela
+|Restore Yuela's sword
+|Eastern Moon (1)
+|None
+|-
+! scope="row" |2
+|
+[[God Catching Alchemy Meister:Quest 2|Light Pink Dye]]
+| style="text-align: center;" |1
+| style="text-align: center;" |Prologue
+| style="text-align: center;" |Prologue
+| style="text-align: center;" |Tian
+|Synthesize Light Pink Dye<br \ />Deliver it to Tian
+|Santoeril 200Ｓ<br \ />Azure Fruit (10)<br \ />Green Fruit (10)<br \ />Yellow Fruit (10)
+|None
+|-
+! scope="row" |3
+|
+[[God Catching Alchemy Meister:Quest 3|Fruit Spice]]
+| style="text-align: center;" |1
+| style="text-align: center;" |Prologue
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Tian
+|Synthesize Fruit Spice<br \ />Deliver it to Tian
+|Santoeril 300Ｓ<br \ />Stone (2)<br \ />Clay (2)<br \ />Wood (2)<br \ />Soil (2)
+|None
+|-
+! scope="row" |4
+|
+[[God Catching Alchemy Meister:Quest 4|Withering Medicine]]
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Edoran
+|Synthesize Withering Medicine<br \ />Deliver it to Tian
+|Santoeril 2,000Ｓ<br \ />Ornamental Sword (1)
+|Time Passes (10 days)
+|-
+! scope="row" |5
+|Underground Lake
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Rosanna
+|Go to the Lake Passage at Yuma Lake
+|Santoeril 5,000Ｓ<br \ />Floating Stone (3)
+|None
+|-
+! scope="row" |6
+|Reaper
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Alchemist Guild
+|Defeat the Reaper
+|Santoeril 20,000Ｓ
+|None
+|-
+! scope="row" |7
+|Lost Chisel
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |City Boy
+|Find Chisel
+|Good Stone (1)<br \ />Good Clay (1)<br \ />Good Wood (1)<br \ />Good Soil (1)
+|None
+|-
+! scope="row" |8
+|Tengu
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 5 (Yuela)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Villager
+|Go to the Tengu Lair at the Limestone Caverns
+|Santoeril 4,000Ｓ<br \ />Antique Jar (1)
+|None
+|-
+! scope="row" |9
+|Pick-Me-Up
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4 (Emelita)
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Ella
+|Synthesize a Pick-Me-Up
+|Santoeril 5,000Ｓ<br \ />Honey Pot (1)
+|None
+|-
+! scope="row" |10
+|Modesty Perfume
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4 (Emelita)
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Ella
+|Synthesize Modesty Perfume
+|Santoeril 5,000Ｓ<br \ />Fishbowl (1)
+|None
+|-
+! scope="row" |11
+|Present
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 5 (Emelita)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Ella
+|Synthesize Gift Wine
+|Santoeril 7,000Ｓ<br \ />Chilled Honey Pot (1)
+|None
+|-
+! scope="row" |12
+|Wedding Dress
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 6 (Emelita)
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Unknown Customer
+|Synthesize a Wedding Dress
+|Santoeril 10,000Ｓ<br \ />Lovers Futon (1)
+|None
+|-
+! scope="row" |13
+|Monster Investigation
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 5 (Emelita)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Alchemist Guild
+|Investigate the Distant River at the Forest of Souls
+|Santoeril 5,000Ｓ
+|None
+|-
+! scope="row" |14
+|Fever Medicine
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 5 (Serawi)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Villager
+|Synthesize Fever Medicine
+|Santoeril 1,000Ｓ<br \ />Brown String (4)<br \ />Blue String (4)<br \ />Red String (4)<br \ />Green String (4)
+|None
+|-
+! scope="row" |15
+|New Fever Drug
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 8 (Serawi)
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Alchemist Guild
+|Synthesize New Fever Drug
+|Santoeril 3,000Ｓ
+|None
+|-
+! scope="row" |16
+|Heartmold Drug
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 9 (Emelita)
+| style="text-align: center;" |Chpt 9
+| style="text-align: center;" |Wil
+|Synthesize Heartmold Drug
+|None
+|None
+|-
+! scope="row" |17
+|Waste Catalyst
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 5 (Serawi)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Wil
+|Synthesize Waste Catalyst
+|None
+|None
+|-
+! scope="row" |18
+|Raka Village
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7 (Yuela)
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Alchemist Guild
+|Help Raka Village<br \ />Report to the Guild
+|Santoeril 8,000Ｓ<br \ />Neptune Stone (2)
+|None
+|-
+! scope="row" |19
+|River Pollution
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Fisherman
+|Investigate the Polluted Upstream at the Forest of Souls
+|Santoeril 100Ｓ<br \ />Fish Skeleton (1)<br \ />Ammonite Fossil (1)
+|None
+|-
+! scope="row" |20
+|Illegal Dumping
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 5 (Serawi)
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Alchemist Guild
+|Investigate the illegal dumping
+|Santoeril 3,000Ｓ
+|None
+|-
+! scope="row" |21
+|Kalreni's Floodgates
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 6 (Serawi)
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Alchemist Guild
+|Survey the Kalenri River at Lake Shisetika
+|Santoeril 5,000Ｓ<br \ />Venus Stone (2)
+|None
+|-
+! scope="row" |22
+|Retake Floodgates
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 8 (Serawi)
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Alchemist Guild
+|Recapture the Kalenri Floodgates at Lake Shisetika
+|Santoeril 5,000Ｓ<br \ />Minerva Stone (2)
+|None
+|}
+
+==Secondary character Quests==
+{| border="1" style="border-collapse: collapse;"
+! scope="row" |N
+! scope="col" |Name
+! scope="col" |Difficulty
+! scope="col" style="white-space: nowrap;" |Started on Chapter<br \ />(Heroine Path)
+! scope="col" |Completable on (earliest)<br \ />Chapter, other req
+! scope="col" |Client
+! scope="col" |Task
+! scope="col" |Reward
+! scope="col" |Failure
+|-
+! scope="row" |23
+|
+[[God Catching Alchemy Meister:Quest 23|Create an Earthman]]
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+|None
+|Synthesize a Gnome Stone
+|None
+|None
+|-
+! scope="row" |24
+|Clean Aht*
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 5
+|None
+|Restore Aht's form
+|None
+|None
+|-
+! scope="row" |25
+|Aht's Impurities
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Chpt 5
+|Wil
+|Synthesize Impurity Cleanser
+|None
+|None
+|-
+! scope="row" |26
+|Aht's Worries
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Aht
+|Resolve Aht's worries
+|Firewood Log (1)<br \ />Gorgon Gem (1)
+|Chapter 9 begins
+|-
+! scope="row" |27
+|
+[[God Catching Alchemy Meister:Quest 27|Investigate Shisetika]]
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+|City People
+|Investigate the Southern Shore of Lake Shisetika
+|Santoeril 200Ｓ<br \ />Branches (5)<br \ />Ivy (5)<br \ />Ripe Apple (5)
+|Chapter 4 begins
+|-
+! scope="row" |28
+|
+[[God Catching Alchemy Meister: Quest 28|Speak With Suina]]
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+|Wil
+|Meet Suina at the Southern Shore of Lake Shisetika
+|None
+|Chapter 4 begins
+|-
+! scope="row" |29
+|Clean Lake Shisetika
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 6
+|Wil
+|
+|Santoeril 3,000Ｓ<br \ />Blue Fang recipe
+|Chapter 8 begins
+|-
+! scope="row" |30
+|Lake Shisetika Project
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 5
+|Wil
+|Synthesize Water Purifier<br \ />Fulfill other conditions
+|None
+|Chapter 7 begins
+|-
+! scope="row" |31
+|Charcoal Catalyst
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 4 (Serawi)
+| style="text-align: center;" |Chpt 4
+|Alchemist Guild
+|Synthesize Charcoal Catalyst
+|Santoeril 5,000Ｓ
+|None
+|-
+! scope="row" |32
+|Purifier Core
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7 (Serawi)
+| style="text-align: center;" |Chpt 7
+|Alchemist Guild
+|Synthesize Purifier Core
+|Santoeril 10,000Ｓ
+|None
+|-
+! scope="row" |33
+|New Purifier
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 7 (Serawi)
+| style="text-align: center;" |Chpt 7
+|Alchemist Guild
+|Synthesize New Purifier
+|Santoeril 20,000Ｓ<br \ />Red Crystal (3)<br \ />Blue Crystal (3)<br \ />Golden Crystal (3)<br \ />Purple Crystal (3)
+|None
+|-
+! scope="row" |34
+|Investigate the Incident
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7,
+Suina level 22,
+
+Wil level 27
+|Wil
+|Investigate the Central Lake at Lake Shisetika
+|None
+|Chapter 9 begins
+|-
+! scope="row" |35
+|Confront Lacus Lenia
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7,
+Suina level 22,
+
+Wil level 27
+|Wil
+|Defeat Lacus Lenia at Lake Shisetika
+|None
+|Chapter 9 begins
+|-
+! scope="row" |36
+|Investigate Mischief
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+|City People
+|Investigate the Wood of Mana in the Yuidora Woodland
+|Santoeril 200Ｓ<br \ />White Stone (5)<br \ />White String (5)
+|Chapter 4 begins
+|-
+! scope="row" |37
+|Investigate the Yuichiri
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 1
+| style="text-align: center;" |Chpt 1
+|Wil
+|Investigate the twin yuichiri<br \ />Return to the Yuidora Woodland
+|None
+|Chapter 4 begins
+|-
+! scope="row" |38
+|Crayl's Request
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Crayl
+|Raise Wil to Level 10<br \ />Return to the Yuidora Woodland
+|Yuichiri Nectar (1)
+|Chapter 4 begins
+|-
+! scope="row" |39
+|Forest of Souls
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Crayl
+|Go to the Noxious Woodland in the Forest of Souls
+|Pegasus Gem (1)
+|Chapter 5 begins
+|-
+! scope="row" |40
+|Talk to Crayanne
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Wil
+|Go to the Wood of Mana in the Yuidora Woodland
+|None
+|Chapter 7 begins
+|-
+! scope="row" |41
+|Crayl's Supplement
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 6
+|Crayl
+|Synthesize Plant Supplement<br \ />Confirm its effect
+|Gallstone (10)<br \ />White Grass (10)<br \ />Ore (10)
+|Chapter 7 begins
+|-
+! scope="row" |42
+|Rescue Crayanne
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Crayl
+|Investigate the Troll's Lair in the Dijenel Borderland
+|Yuichiri Honey (1)<br \ />Flower Garden (1)
+|Chapter 7 begins
+|-
+! scope="row" |43
+|Twin's Supplement
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Crayl
+|Synthesize Twin's Supplement
+|Vegetable Garden (1)
+|Chapter 9 begins
+|-
+! scope="row" |44
+|Twin's Supplement λ
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+Crayl lvl25
+|Crayl
+|Synthesize Twin's Supplement λ
+|Beet Garden (1)
+|None
+|-
+! scope="row" |45
+|Twin's Supplement Ω
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Crayl
+|Synthesize Twin's Supplement Ω
+|Autum Garden (1)<br \ />Yuichiri Honey (1)<br \ />Yuichiri Nectar (1)
+|None
+|-
+! scope="row" |46
+|Demon Thief
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|City Woman
+|Catch the mare
+|Santoeril 500Ｓ<br \ />Evening Primrose (3)<br \ />Aromatic Herbs (3)
+|Chapter 5 begins
+|-
+! scope="row" |47
+|Beautiful Necklace
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |
+Chpt 6<br \ />(Chpt 3 on NG+)
+|Sharty
+|Synthesize Beautiful Necklace
+|Nyx Gem
+|Chapter 7 begins
+|-
+! scope="row" |48
+|Beautiful Ring
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7 
+Sharty lvl23
+|Sharty
+|Synthesize Beautiful Ring
+|Potted Corpse (1)
+|Chapter 9 begins
+|-
+! scope="row" |49
+|Meet Sharty's Sister
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Wil
+|Go to the Mare Sisters Lair in the Forest of Souls
+|None
+|Chapter 9 begins
+|-
+! scope="row" |50
+|Glass Sculpture
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Hannah
+|Deliver the Glass Sculpture to the Cliffside Church<br \ />Report to Hannah
+|Santoeril 2,000Ｓ<br \ />Sacred Charm (1)
+|Chapter 4 begins
+|-
+! scope="row" |51
+|Plant Stimulant
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Angel
+|Synthesize Plant Stimulant<br \ />Deliver it to the angel
+|Potted Fern (1)
+|Chapter 4 begins
+|-
+! scope="row" |52
+|Promise with the Angel
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 8
+|Melodiana
+|Show Melodiana that the city can change<br \ />Melodiana gets level 35 before chapter 9
+|Iris Gem (1)<br \ />Hawkeye Bracelet (1)<br \ />Wing Bracelet (1)
+|None
+|-
+! scope="row" |53
+|Trial at the Cliff
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Melodiana
+|Go to the Hallowed Ground at the Cliffside Church
+|Peach Kimono (1)
+|Chapter 9 begins
+|-
+! scope="row" |54
+|Flame Foxes
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|City People
+|Go to the Flame Fox's Den at the Rosean Mountains
+|Santoeril 500Ｓ<br \ />Simple Carpet (1)
+|Chapter 5 begins
+|-
+! scope="row" |55
+|Misunderstanding
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 5
+|Kohakuren
+|Resolve the misunderstanding
+|Sacred Rope (1)
+|Chapter 7 begins
+|-
+! scope="row" |56
+|A Good Drink
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Kohakuren
+|Obtain suitable liquor (2,000Ｓ)<br \ />Deliver it to Kohakuren
+|None
+|Chapter 5 begins
+|-
+! scope="row" |57
+|A Good Drink 2
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 2
+|Kohakuren
+|Obtain suitable liquor (5,000Ｓ)<br \ />Deliver it to Kohakuren
+|None
+|Chapter 5 begins
+|-
+! scope="row" |58
+|A Good Drink 3
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 2
+| style="text-align: center;" |Chpt 5
+|Kohakuren
+|Obtain suitable alchohol (20,000Ｓ)<br \ />Deliver it to Kohakuren
+|None
+|Chapter 7 begins
+|-
+! scope="row" |59
+|Clear the Saerav
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 4
+|City People
+|Go to the Scorching Mountains in the Rosean Mountain Range
+|Santoeril 1,000Ｓ<br \ />Blue Stone (10)<br \ />Red Stone (10)
+|Chapter 6 begins
+|-
+! scope="row" |60
+|Collect Shadowfire Gems
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Chpt 5
+|Kohakuren
+|Collect 100 Shadowfire Gems
+|Emperor Kimono (1)
+|Chapter 7 begins
+|-
+! scope="row" |61
+|Akuko
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Saerav (Uya)
+|Observe Saerav's transformation
+|Cerberus Gem (1)
+|Chapter 9 begins
+|-
+! scope="row" |62
+|Shrine of Fire
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Kohakuren
+|Visit the Shrine of Flame
+|Splendid Futon (1)<br \ />Fluffy Futon (1)
+|Chapter 9 begins
+|-
+! scope="row" |63
+|Investigate Elkaren
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 4
+|Alchemist Guild
+|Investigate the Lake of Souls at Yuma Lake
+|Santoeril 1,500Ｓ<br \ />Blue Stone (5)<br \ />Pearl Stone (2)
+|Chapter 6 begins
+|-
+! scope="row" |64
+|Investigate the Creature
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 7
+|Rosanna
+|Investigate the creature
+|Santoeril 5,000Ｓ
+|None
+|-
+! scope="row" |65
+|Substitute Shells
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 4
+| style="text-align: center;" |Chpt 5
+|Wil
+|Collect information
+|None
+|Chapter 9 begins
+|-
+! scope="row" |66
+|Prepare Substitutes
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Chpt 5
+|Wil
+|Gather possible substitutes
+|None
+|Chapter 9 begins
+|-
+! scope="row" |67
+|Prepare Substitutes
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Wil
+|Deliver the Substitutes
+|None
+|Chapter 9 begins
+|-
+! scope="row" |68
+|Collect Stone
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Wil
+|Gather stones at the Yusof Riverbed
+|None
+|Chapter 9 begins
+|-
+! scope="row" |69
+|Stone Working
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Wil
+|Synthesize the tools<br \ />Bring them to Elkaren
+|None
+|Chapter 9 begins
+|-
+! scope="row" |70
+|Complete the Altar
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 7
+|Wil
+|Wil becomes stronger
+|None
+|None
+|-
+! scope="row" |71
+|Escort the Merchants
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Chpt 5
+|Gantz
+|Merchants arrive safely
+|Santoeril 8,000Ｓ
+|Chapter 7 begins
+|-
+! scope="row" |72
+|Dragon Hunt
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Alchemist Guild
+|Hunt the thunder dragon
+|Santoeril 10,000Ｓ
+|Chapter 8 begins
+|-
+! scope="row" |73
+|Search for Gantz
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 7,
+Wil level 30
+|Alchemist Guild
+|Search for the stolen dragon egg
+|Santoeril 10,000Ｓ<br \ />Bamboo Kimono (1)<br \ />Pegasus Gem (1)
+|Chapter 9 begins
+|-
+! scope="row" |74
+|Saddle Making
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Chpt 8
+|Wil
+|Synthesize Dragon Saddle
+|None
+|None
+|-
+! scope="row" |75
+|Misanshel's Trial
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 5
+| style="text-align: center;" |Chpt 5
+|Wil
+|Wil becomes stronger<br \ />Expedition to Misanshel
+|None
+|Chapter 7 begins
+|-
+! scope="row" |76
+|Anti-Angel Measures
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|Rosanna
+|Synthesize the counter measures
+|Santoeril 10,000Ｓ<br \ />Splendid Bed (1)
+|Chapter 8 begins
+|-
+! scope="row" |77
+|Misanshel and Yuidora
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Wil
+|Go to Misanshel<br \ />Speak with Elizaslyen
+|None
+|Chapter 9 begins
+|-
+! scope="row" |78
+|New Reaper
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|City People
+|Search the Ancient Village
+|Santoeril 10,000Ｓ
+|Chapter 8 begins
+|-
+! scope="row" |79
+|The Reaper's Return
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 6
+| style="text-align: center;" |Chpt 6
+|City People
+|Go to the Dark Cavern in the Yuidora Mine
+|Santoeril 30,000Ｓ
+|Chapter 8 begins
+|-
+! scope="row" |80
+|Reaper's Hunt
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+|Ragsmuena
+|Go to the Serpent Road at the Chaotic Warfield
+|Cardboard Box (1)<br \ />Cardboard Boxes (1)<br \ />Cardboard Stack (1)
+|Chapter 9 begins
+|}
+<nowiki>*</nowiki>Aht needs to be at least Lv15 for this quest, but the transmigration interaction takes priority over this quest, so if she is 99 then remove the Fountain. May hold true for other character quests
+
+==New Game+ character Quests==
+{| border="1" style="border-collapse: collapse;"
+! scope="row" |N
+! scope="col" |Name
+! scope="col" |Difficulty
+! scope="col" style="white-space: nowrap;" |Started on Chapter<br \ />(Heroine Path)
+! scope="col" |Completable on (earliest)<br \ />Chapter, other req
+! scope="col" |Client
+! scope="col" |Task
+! scope="col" |Reward
+! scope="col" |Failure
+|-
+! scope="row" |81
+|Alert Powder
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 3 (NG+)
+Obtain the Treasure from the Forest Ruins - Ancient Ruins
+| style="text-align: center;" |Chpt 3
+|Wil
+|Synthesize Alert Powder
+|None
+|None
+|-
+! scope="row" |82
+|Mercy Light Valley
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 3 (NG+)
+| style="text-align: center;" |Chpt 3
+|Wil
+|Go to Zihito Pass in the Vally of Light
+|None
+|None
+|-
+! scope="row" |83
+|Fiend Princess
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 6 (NG+)
+Obtain the Treasure from the Chaotic Warground - Wartorn Ruins and defeat Mylen Ploa in battle
+| style="text-align: center;" |Chpt 6
+|Wil
+|Defeat the fiend at the Road to Gefaria
+|None
+|None
+|-
+! scope="row" |84
+|[https://eushully.fandom.com/wiki/Eushully.fandom.com/wiki/God_Catching_Alchemy_Meister:Quest_84 Entering New Territory]
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 3
+|Wil
+|Satisfy the entry conditions<br \ />Sufficiently large party<br \ />Wil level 50
+|None
+|Conditions become unachievable
+|-
+! scope="row" |85
+|[[God Catching Alchemy Meister:Quest 85|Exploration]]
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 3 (NG+)
+| style="text-align: center;" |Chpt 3 
+|Wil
+|Explore the Sin Gate in Yuidora Mines
+|None
+|Unable to satisfy entrance conditions
+|-
+! scope="row" |86
+|[[God Catching Alchemy Meister:Quest 86|Regroup and Reinforce]]
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 3 (NG+)
+| style="text-align: center;" |Chpt 8
+|Wil
+|Wil level 60
+Gather allies
+|None
+|Clear becomes impossible
+|-
+! scope="row" |87
+|Devil in the Ruins
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 8 (NG+)
+| style="text-align: center;" |Chpt
+|Wil
+|Go to the Ragena Ruins in Yuidora Mine
+|None
+|None
+|-
+! scope="row" |88
+|Ancient Knowledge
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 9 (NG+)
+| style="text-align: center;" |Chpt
+|Wil
+|Synthesize the ancient items
+|None
+|None
+|-
+! scope="row" |89
+|[[God Catching Alchemy Meister:Quest 89|Asmodeus]]
+| style="text-align: center;" |9
+| style="text-align: center;" |Chpt 9 (NG+)
+| style="text-align: center;" |Chpt
+|Wil
+|Go to the Beshtoral Seal in Yuidora Mine
+|None
+|None
+|-
+! scope="row" |90
+|Speak with Asmodeus
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 9 (NG+)
+| style="text-align: center;" |Chpt
+|Wil
+|Go to Asmodeus and learn why is she here
+|None
+|None
+|-
+! scope="row" |91
+|Operation Skinship
+| style="text-align: center;" |1
+| style="text-align: center;" |Chpt 9 (NG+)
+| style="text-align: center;" |Chpt
+|Wil
+|Install a Hot Springs
+|None
+|None
+|-
+! scope="row" |92
+|Automatic Broom
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 1
+|Eushully
+|Synthesize an Automatic Broom<br \ />Deliver it to Eushully's House
+|Santoeril 5,000Ｓ<br \ />Sewing Stand (1)
+|None
+|-
+! scope="row" |93
+|Pinkwing Vacuum
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 1
+|Eushully
+|Synthesize a Pinkwing Vacuum<br \ />Deliver it to Eushully's House
+|Santoeril 10,000Ｓ<br \ />Potted Pine (1)
+|None
+|-
+! scope="row" |94
+|Iron Kettle
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 1
+|B.Eushully
+|Synthesize an Iron Kettle<br \ />Deliver it to Eushully's House
+|Santoeril 10,000Ｓ<br \ />Mysterious Pine (1)
+|None
+|-
+! scope="row" |95
+|Iron Bucket
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 1
+|Anastasia
+|Synthesize an Iron Bucket<br \ />Deliver it to Eushully's House
+|Santoeril 10,000Ｓ<br \ />Very Cute Flower (1)
+|None
+|-
+! scope="row" |96
+|Iron Fan
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt 2
+|Ms. Eukleia
+|Synthesize an Iron Fan<br \ />Deliver it to Eushully's House
+|Santoeril 10,000Ｓ<br \ />Gorgeous Plant (1)
+|None
+|-
+! scope="row" |97
+|Ultimate Cleaner
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 1 (NG+)<br \ />Eushully Lv 55
+| style="text-align: center;" |Chpt
+|Eushully
+|Synthesize Ultimate Cleaner
+|Santoeril 20,000Ｓ<br \ />Pink Pillow (1)
+|None
+|-
+! scope="row" |98
+|Eggplant Ramen
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 1 (NG+)<br \ />Black Eushully Lv 55
+| style="text-align: center;" |Chpt
+|B.Eushully
+|Synthesize Eggplant Ramen
+|Santoeril 20,000Ｓ<br \ />Love Pillow (1)
+|None
+|-
+! scope="row" |99
+|Warm Straw
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 1 (NG+)<br \ />Anastasia Lv 55
+| style="text-align: center;" |Chpt
+|Anastasia
+|Synthesize Warm Straw
+|Santoeril 20,000Ｓ<br \ />Blue Pillow (1)
+|None
+|-
+! scope="row" |100
+|Blade Upkeep Kit
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 1 (NG+)<br \ />Eukleia Lv 55
+| style="text-align: center;" |Chpt
+|Ms. Eukleia
+|Synthesize Blade Upkeep Kit
+|Santoeril 20,000Ｓ<br \ />Fiery Pillow (1)
+|None
+|-
+! scope="row" |101
+|Stia Vortex
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt
+|Eushully
+|Synthesize a Stia Vortex
+|Santoeril 30,000Ｓ<br \ />Round Table (1)
+|None
+|-
+! scope="row" |102
+|Jiden Kettle
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt
+|B.Eushully
+|Synthesize a Jiden Kettle
+|Santoeril 30,000Ｓ<br \ />Square Table (1)
+|None
+|-
+! scope="row" |103
+|Balt Bucket
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt
+|Anastasia
+|Synthesize a Balt Bucket
+|Santoeril 30,000Ｓ<br \ />Mah Jong Table (1)
+|None
+|-
+! scope="row" |104
+|Rail Fan
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 1 (NG+)
+| style="text-align: center;" |Chpt
+|Ms. Eukleia
+|Synthesize a Rail Fan
+|Santoeril 30,000Ｓ<br \ />Kotatsu (1)
+|None
+|-
+! scope="row" |105
+|Demonfolk Rumors
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 2 (NG+)
+| style="text-align: center;" |Chpt 5
+|City People
+|Gather Information
+|None
+|Chapter 9 begins
+|-
+! scope="row" |106
+|[[God Catching Alchemy Meister:Quest 106|Spatial Rift]]
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 5 (NG+)
+| style="text-align: center;" |Chpt 5
+|Alchemist Guild
+|Go to Omninous Portals at the Kania Wastelands
+|Santoeril 20,000Ｓ
+|Chapter 9 begins
+|-
+! scope="row" |107
+|[[God Catching Alchemy Meister:Quest 107|Soulseal Staff]]
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 5 (NG+)
+| style="text-align: center;" |Chpt 5
+|Lyphia
+|Synthesize Soulseal Staff<br \ />Have Hot Springs
+|30,000Ｓ
+|Chapter 9 begins
+|-
+! scope="row" |108
+|[[God Catching Alchemy Meister:Quest 108|Wailing Legion]]
+| style="text-align: center;" |8
+| style="text-align: center;" |Chpt 5 (NG+)
+| style="text-align: center;" |Chpt 5
+|Lyphia
+|Investigate the Sealed Darknesss
+|50,000Ｓ
+|Chapter 9 begins
+|-
+! scope="row" |109
+|Shipwreck
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+)
+| style="text-align: center;" |Chpt 3
+|Roka
+|Go to Shipwreck Coast
+|15,000Ｓ
+|Chapter 9 begins
+|-
+! scope="row" |110
+|Crimson Aegis
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 6 (NG+)<br \ />Quest 109 Cleared<br \ />Serawi's Ifrit Armor Synthesized
+| style="text-align: center;" |Chpt 6
+|Roka
+|Synthesize Crimson Aegis
+|Santoeril 30,000Ｓ
+|Chapter 9 begins
+|-
+! scope="row" |111
+|[[Eushully.fandom.com/wiki/God Catching Alchemy Meister:Quest 111|Orange Jellies]]
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 2 (NG+)
+| style="text-align: center;" |Chpt 2
+|Hannah
+|Deliver 5 Orange Jellies to Hannah
+|Santoeril 1,000Ｓ<br \ />Small Potion (5)<br \ />Small Stimulant (5)<br \ />Small Ether (5)
+New items for sale (Hit Salve, Evasion Salve, Strength Salve, Constitution Salve, Intelligence Salve, Resistance Salve, Speed Salve, Critical Salve)
+|None
+|-
+! scope="row" |112
+|[[God Catching Alchemy Meister:Quest 112|Church Escort]]
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 4 (NG+)
+Melodiana in party
+| style="text-align: center;" |Chpt 4
+|Hannah
+|Escort Hannah
+|Santoeril 5,000Ｓ<br \ />Sacred Charm (5)
+|None
+|-
+! scope="row" |113
+|[[God Catching Alchemy Meister:Quest 113|Escort to Misanshel]]
+| style="text-align: center;" |9<br \ />Quest 112 Cleared<br \ />See Hannah's H-scene by spending 80,000Ｓ at the church
+| style="text-align: center;" |Chpt 7 (NG+)
+| style="text-align: center;" |Chpt 7
+|Hannah
+|Escort Hannah to Misanshel
+|Santoeril 10,000Ｓ<br \ />Minerva Stone (2)<br \ />Neptune stone (2)<br \ />Venus Stone (2)
+|None
+|}
+
+==Other==
+{| border="1" style="border-collapse: collapse;"
+! scope="row" |N
+! scope="col" |Name
+! scope="col" |Difficulty
+! scope="col" style="white-space: nowrap;" |Started on Chapter<br />(Heroine Path)
+! scope="col" |Completable on (earliest)<br \ />Chapter, other req
+! scope="col" |Client
+! scope="col" |Task
+! scope="col" |Reward
+! scope="col" |Failure
+|-
+! scope="row" |114
+| style="text-align: center;" |Monster at the Lake
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+), Quest 118 Cleared
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Bulletin Board
+|Defeat the monster at the Western Shore
+|Street Magician (1)
+|Time Expires (6 Days)
+|-
+! scope="row" |115
+| style="text-align: center;" |Mana of the Mine
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+)
+
+Quest 114 Cleared
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Bulletin Board
+|Defeat the mana in the Sediment Corridor
+|Fortune Teller (1)
+|Time Expires (3 Days)
+|-
+! scope="row" |116
+| style="text-align: center;" |Giant in the Forest
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+)
+
+Quest 115 Cleared
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Bulletin Board
+|Defeat the giant in the Peaceful Grounds
+|Psyhic (1)
+|Time Expires (6 Days)
+|-
+! scope="row" |117
+| style="text-align: center;" |Serpent at the Cliff
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+)
+
+Quest 116 Cleared
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Bulletin Board
+|Defeat the serpent at the Mountain in the Sky
+|Clothesline (1)
+|Time Expires (6 Days)
+|-
+! scope="row" |118
+| style="text-align: center;" |Bridge Repairs
+| style="text-align: center;" |3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |Bulletin Board
+|Fix the Bridge in the Spiritual Woods
+(Need to collect 20 Wood and 20 Good Wood)
+|Bowling Ball (1)
+|Time Expires (10 Days)
+|-
+! scope="row" |119
+| style="text-align: center;" |Spice Order
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Deliver 50 Fruit Spices
+|Abstract Sculpture (1)
+|Time Expires (25 Days)
+|-
+! scope="row" |120
+| style="text-align: center;" |Fruit Mix
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7<br />Quest 119 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Deliver 50 of each kind of fruit
+|Autumn Bench (1)
+|Time Expires (30 Days)
+|-
+! scope="row" |121
+| style="text-align: center;" |New Barrels
+| style="text-align: center;" |4
+| style="text-align: center;" |Chpt 7 (NG+)
+
+
+Quest 120 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Deliver 10 of each kind of barrel
+|Wonder Kitchen (1)
+|Time Expires
+(30 Days)
+|-
+! scope="row" |122
+| style="text-align: center;" |Tian's Invention
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 7 (NG+)
+
+
+Quest 121 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Time passes<br />Have > 100,000Ｓ on hand
+|Ojizou-sama (1)
+|None
+|-
+! scope="row" |123
+| style="text-align: center;" |Tian's Invention 2
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 7 (NG+)
+
+
+Quest 122 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Time passes<br />Have > 500,000Ｓ on hand
+|Bosatsu-sama (1)
+|None
+|-
+! scope="row" |124
+| style="text-align: center;" |Tian's Invention 3
+| style="text-align: center;" |2
+| style="text-align: center;" |Chpt 7 (NG+)
+
+
+Quest 123 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Tian
+|Time passes<br />Have > 1,000,000Ｓ on hand
+|Daibutsu-sama (1)
+|None
+|-
+! scope="row" |125
+| style="text-align: center;" |Jewel Collection
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 8 (NG+)
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Hannah
+|Deliver 5 Topazes, 5 Sapphires and 5 Emeralds
+|
+Rabbit Stump (1)
+
+New items for sale (Zeus Gem, Artemis Gem and Apollo Gem)
+|Time Expires (60 Days)
+|-
+! scope="row" |126
+| style="text-align: center;" |Angel Study
+| style="text-align: center;" |6
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 125 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Hannah
+|Deliver 20 Angel Feathers, 20 Angel Halos and 20 Angel Essences
+|
+Hibernation Beds (1)
+
+New item for sale (Angel's Charm)
+|Time Expires (60 Days)
+|-
+! scope="row" |127
+| style="text-align: center;" |Hannah's Stock
+| style="text-align: center;" |4
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 126 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Hannah
+|Deliver 20 Blue Liquids
+|
+Angel Poster (1)
+
+New item for sale (Massive Potion)
+|None
+(It's written in the translation, that you have 60 days time limit but if you check the quest log or pass the 'limit' nothing happens.)
+|-
+! scope="row" |128
+| style="text-align: center;" |Hannah's Stock 2
+| style="text-align: center;" |5
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 127 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |Hannah
+|Deliver 10 Pearl Stones, 10 Undine Tears, 10 Chunks of Ice and 10 Magic Sand
+|
+Mirror (1)
+
+New items for sale (HP Supplement, SP Supplement, FS Supplement, Purifying Salt and Holy Water)
+|Time Expires (60 Days)
+|-
+! scope="row" |129
+| style="text-align: center;" |Intruders
+| style="text-align: center;" |7
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |Jane
+|Victory in the arena
+|Songbird Cage (1)
+|Time Expires Defeat in the arena
+|-
+! scope="row" |130
+| style="text-align: center;" |Weapon Making
+| style="text-align: center;" |4
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |Jane
+|Deliver 10 Iron Weapon Stands
+|Training Ring (1)<br />Parrot Cage (1)
+|Time Expires
+|-
+! scope="row" |131
+| style="text-align: center;" |Jane's Challenge
+| style="text-align: center;" |8
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |Jane
+|Victory in the arena
+|Wrestling Ring (1)<br />Nightingale Cage (1)
+|Defeat in the arena
+|-
+! scope="row" |132
+| style="text-align: center;" |Jane's Challenge 2
+| style="text-align: center;" |9
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |Jane
+|Victory in the arena
+|Alien Specimen (1)
+|Defeat in the arena
+|-
+! scope="row" |133
+| style="text-align: center;" |Present for a Girl
+| style="text-align: center;" |5
+| style="text-align: center;" |Quest 131 Cleared
+| style="text-align: center;" |
+| style="text-align: center;" |Yuidora Soldier
+|Deliver 5 Rainbow Shells
+|Adult Poster (1)
+|Time Expires (30 Days)
+|-
+! scope="row" |134
+| style="text-align: center;" |New Spears
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 7<br />Quest 147 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Yuidora Soldier
+|Deliver 10 Partisans
+|Demon Guard (1)
+|Time Expires (25 Days)
+|-
+! scope="row" |135
+| style="text-align: center;" |New Shields
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 7<br />Quest 134 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Yuidora Soldier
+|Deliver 10 Knight's Shields
+|Ultimate Guard (1)
+|Time Expires (25 Days)
+|-
+! scope="row" |136
+| style="text-align: center;" |Magical Girl
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 128 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |City Girl
+|Deliver a Pumpkin Rod
+|Puppeteer (1)
+|Time Expires (10 Days)
+|-
+! scope="row" |137
+| style="text-align: center;" |Witch Dream
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 136 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |City Girl
+|Deliver a Magic Broom
+|Puppet Troupe (1)
+|Time Expires (10 Days)
+|-
+! scope="row" |138
+| style="text-align: center;" |Ancient Dolls
+| style="text-align: center;" |5
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 137 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |City Boy
+|Deliver 3 Mysterious Dolls and 3 Cactus Statues
+|Manly Poster (1)
+|Time Expires (20 Days)
+|-
+! scope="row" |139
+| style="text-align: center;" |Cat's Cradle
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 8 (NG+)
+
+Quest 138 Cleared
+| style="text-align: center;" |Chpt 8
+| style="text-align: center;" |City Children
+|Deliver 10 Rainbow Threads
+|Himegari Poster (1)<br />Battle Goddess Poster (1)
+|Time Expires (30 Days)
+|-
+! scope="row" |140
+| style="text-align: center;" |Colorful Cloth
+| style="text-align: center;" |3
+| style="text-align: center;" |
+Chpt 7<br />Quest 143 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |City Woman
+|Deliver 10 of each cloth
+|Beautiful Mirror (1)
+|Time Expires (30 days)
+|-
+! scope="row" |141
+| style="text-align: center;" |[[God Catching Alchemy Meister:Quest 141|Workshop Shelves]]
+| style="text-align: center;" |4
+| style="text-align: center;" |
+Chpt 7<br />Quest 140 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |City Woman
+|Deliver a Large Wardrobe
+|Magic Mirror (1)
+|None
+|-
+! scope="row" |142
+| style="text-align: center;" |Trapping
+| style="text-align: center;" |7
+| style="text-align: center;" |Chpt 3 (NG+)
+
+Quest 117 Cleared
+| style="text-align: center;" |Chpt 3
+| style="text-align: center;" |City Man
+|Kill 100 greyhounds<br />Invent a trap
+|Frozen Hammer (1)<br />Ice Crag (1)
+|None
+|-
+! scope="row" |143
+| style="text-align: center;" |[[God Catching Alchemy Meister:Quest 143|Present for a Wife]]
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7<br />Quest 049 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |City Man
+|Deliver a Sanctified Necklace
+|Herbal Path(1)<br />Great Eagle Roost(1)
+|Time Expires (10 days)
+|-
+! scope="row" |144
+| style="text-align: center;" |Shell Charms
+| style="text-align: center;" |6
+| style="text-align: center;" |Chpt 7
+(NG+)
+
+Quest 124 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Merchant
+|Deliver 50 Ammonite Fossils
+|Serving Doll (1)<br />Adding Machine (1)
+|Time Expires
+(15 days)
+|-
+! scope="row" |145
+| style="text-align: center;" |Temperature Issues
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+(NG+)
+
+Quest 144 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Merchant
+|Deliver a Blizzard Necklace and an Inferno Necklace
+|Megalith Guard (1)<br />Industrail Lathe (1)
+|Time Expires
+(20 days)
+|-
+! scope="row" |146
+| style="text-align: center;" |Noble's Order
+| style="text-align: center;" |5
+| style="text-align: center;" |Chpt 7
+(NG+)
+
+Quest 145 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Merchant
+|Deliver 3 Elegant Screens, 3 Exquisite Vases and 3 Impressive Scrolls
+|Iron Guard (1)<br />Solar Generator (1)
+|Time Expires
+(20 days)
+|-
+! scope="row" |147
+| style="text-align: center;" |Forest Revival Omega
+| style="text-align: center;" |4
+| style="text-align: center;" |
+Chpt 7<br />Quest 045 Cleared
+| style="text-align: center;" |Chpt 7
+| style="text-align: center;" |Crayl
+|Bring 10 Supplement Omegas to the Yuidora Woodland
+|Fruit Grove (1)<br />Pumpkin Field (1)
+|None
+|-
+! scope="row" |148
+| style="text-align: center;" |Training
+| style="text-align: center;" |8
+| style="text-align: center;" |Meister Guild Rank
+(NG+)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Wil reach 500 kills
+|Ultimate Recipe (1)
+|None
+|-
+! scope="row" |149
+| style="text-align: center;" |Mining Development
+| style="text-align: center;" |2
+| style="text-align: center;" |Quest 148 Cleared
+(NG+)<br />>500,000Ｓ (x2)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Invest in your project and wait for the results
+|Red Crystal Cave (1)<br />Blue Crystal Cave (1)<br />Gold Crystal Cave (1)<br />Dark Crystal Cave (1)
+|None
+|-
+! scope="row" |150
+| style="text-align: center;" |Magic Mining
+| style="text-align: center;" |2
+| style="text-align: center;" |Quest 149 Cleared
+(NG+)<br />>800,000Ｓ (x2)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Invest in your project and wait for the results
+|Magic Stone Mine (1)<br />Purple Stone Mine (1)<br />Blue Stone Mine (1)<br />Green Stone Mine (1)
+|None
+|-
+! scope="row" |151
+| style="text-align: center;" |Magic Mining 2
+| style="text-align: center;" |2
+| style="text-align: center;" |Quest 150 Cleared
+(NG+)<br />>1,000,000Ｓ (x2)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Invest in your project and wait for the results
+|Black Mine Stone (1)<br />Fire Mine Stone (1)<br />Water Mine Stone (1)
+|None
+|-
+! scope="row" |152
+| style="text-align: center;" |Liquid Collecting
+| style="text-align: center;" |2
+| style="text-align: center;" |Quest 151 Cleared
+(NG+)<br />>1,500,000Ｓ (x2)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Invest in your project and wait for the results
+|Blue Pond (1)<br />Yellow Pond (1)<br />Purple Pond (1)
+|None
+|-
+! scope="row" |153
+| style="text-align: center;" |Liquid Collecting 2
+| style="text-align: center;" |2
+| style="text-align: center;" |Quest 152 Cleared
+(NG+)<br />>2,000,000Ｓ (x2)
+| style="text-align: center;" |
+| style="text-align: center;" |Wil
+|Invest in your project and wait for the results
+|Green Pond (1)<br />Red Pond (1)<br />Acidic Pond (1)
+|None
+|}[[Category:God Catching Alchemy Meister|Quests]]

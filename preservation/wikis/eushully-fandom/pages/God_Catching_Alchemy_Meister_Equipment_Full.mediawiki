@@ -1,0 +1,30 @@
+{{Template:God Catching Alchemy Meister nav}}
+==Equipment==
+===Will's clothes===
+====Will's everyday wear (ウィルの普段着)====
+Wilfred's default armor.
+
+Default stats:
+
+Full upgrade stats:
+
+===Yuera's clothes===
+====Yuera's everyday wear (ユエラの普段着)====
+Yuera's default armor.
+
+====Beast soldier's battle clothes (獣剣士の闘衣)====
+Yuera's earth armor. Available after synthesis. To get recipe you need to have Earth Sprite Ato join your party and Ato should gain at least 1 level. Ato's event in workshop unlocks recipe to create this armor.
+
+===Emiritta's clothes===
+====Emiritta's everyday wear (エミリッタの普段着)====
+Emiritta's default armor.
+====Water bird's art clothes (水鳥の術衣)====
+Emiritta's water armor. Available after synthesis. To get recipe you need to have Water Sprite Suina join your party and Suina should gain at least 1 level. Suina's event in workshop unlocks recipe to create this armor.
+
+===Serawi's clothes===
+====Serawi's everyday wear (セラウィの普段着)====
+Serawi's default armor.
+
+====Battlewear of Wind Spirit (風精霊の戦衣) ====
+
+Serawi's lightning armor. Available after synthesis. Can be crafted after Crayl (the brother of the yuichiri twins) joins and levels up once, then an ADV event is to be done with him at Will's workshop.

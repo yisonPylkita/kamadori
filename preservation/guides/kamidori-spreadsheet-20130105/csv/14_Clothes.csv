@@ -1,0 +1,30 @@
+,Item,Physical ,Earth ,Ice ,Fire ,Wind ,Holy ,Dark,Skill,* Cutscene,Requirements
+Wil,Wil's Clothing ,B ,B ,B ,B ,B,B ,B ,-,-,None
+,Alchemist Clothing ,A ,A ,A ,A ,A ,B ,B ,-,-,Wil Rank 7 (Virtuoso)
+Yuela,Yuela's Armor ,B ,B ,B ,B ,B ,B ,B,-,-,None
+,Beast Master Armor ,B ,A+ ,B ,B ,F- ,B ,B,Burrow,Yuidora Woodland,"Ch1, Aht Lv6"
+,Dark Knight Armor ,B ,A ,C ,A ,C ,F- ,A+,-,Amurent Forestland,"Ch3, Sharty Lv12"
+,Flare Hunter Armor ,B ,B ,F- ,A+ ,B ,B ,B,Firewalk,Rosean Mountains,"Ch4, Clear Quest 59 (given by Tian in chapter. Requires Uya)"
+,Brave Lord Armor ,A ,A ,A ,A ,A ,B ,B,-,Yuidora Mine,"Ch6, Aht Lv14, Suina Lv12, Uya Lv18, Crayl Lv18"
+,Vestal Blade Armor ,B ,A ,A ,A ,A ,A ,F-,-,Cliffside Church,"Ch7, Elizasleyn joined"
+,Gothic Doll Armor ,B ,B ,B ,B ,B ,B ,B,-,**,NG+
+,God Slayer Armor,A ,A ,A ,A ,A ,B ,B ,Flurry III,Dijenel Borderland,NG+ with Append Data
+Emelita,Emelita's Robe ,B ,B ,B ,B ,B ,B ,B,-,-,None
+,Swan Robe ,B ,F- ,A+ ,B ,B ,B ,B,Plunge Dive,Lake Shisetika,"Ch1, Suina Lv7"
+,Sage Robe ,A ,A ,A ,A ,A ,B ,B,-,Yuidora Mine,"Ch3, Melodiana joined"
+,Blessed Robe ,B ,C ,A ,C ,A ,A+ ,F-,-,Cliffside Church,"Ch5, Clear Quest 75 (Melodiana lv 15, Wil lv 22)"
+,Pumpkin Robe ,B ,A+ ,B ,B ,F- ,B ,B,Burrow,Dijenel Borderland,"Ch6, Crayanne Lv 28"
+,Frog Queen Robe ,B ,B ,B ,F- ,A+ ,B ,B,Grounded,Runic Forest Ruins,"Ch8, Gaptahl joined"
+,Gothic Rocker Robe ,B ,A ,A ,A ,A ,A ,A,-,**,NG+
+,Little Devil Robe ,A ,A ,A ,A ,A ,B ,B ,Levitation,Chaotic Warground,NG+ with Append Data
+Serawi,Serawi's Tunic ,B ,A,B ,B ,A+ ,B ,B,-,-,None
+,Sprite Tunic,B ,A,B ,F- ,S+,B ,B,Grounded,Yuidora Woodland,"Ch2, Crayl joined"
+,Undine Tunic,B ,F,A+,B ,A+ ,B ,B,Dive,Yuidora Mine,"Ch3, Suina Lv 15, Quest 5 cleared (mandatory Ch3 quest)"
+,Shade Tunic,B ,A+ ,C,A ,A ,F-,A+,-,Chaotic Warground,"Ch6, Melodiana Lv25, Sharty Lv25"
+,Ifrit Tunic,B ,A,F-,A+,A+ ,B ,B,Firewalk,Rosean Mountains,"Ch7, Clear Fox Shrine dungeon (Clear Kohakuren quests, then Uya events in Ch7 to open it)"
+,Harmonic Tunic,A ,A+ ,A,A,S,B ,B,Flight,Amurent Forestland,"Ch7, All Yuichiri, Gaptahl, and Paraskevas events cleared, Crayanne Lv 28, Kohakuren Lv35"
+,Gothic Maid Tunic,B ,A,B ,B ,A+ ,B ,B,-,**,NG+
+,Elf Princess Tunic,A ,A+ ,A,A,S,B ,B,Elemental,Lake Shisetika,NG+ with Append Data
+,,,,,,,,,,,
+,,,,,,,,,,* Requires clothes to be enhanced to a certain level,
+,,,,,,,,,,** Requires all heroines to be wearing Gothic clothes.,

@@ -1,0 +1,20 @@
+==Yuela's Sword==
+{|
+|Given by
+|Yuela
+|-
+|Available
+|Prologue
+|-
+|Prerequisites
+|None*
+|-
+|Unlocks
+|Nothing                                                               
+|-
+|Failure Condition             
+|None
+|}
+<nowiki>*</nowiki>Note: When fighting the Adamantoise with level 99 characters, it is easiest to use a training bracelet to keep it alive to complete the quest.
+
+[[Category:God Catching Alchemy Meister guides]]

@@ -1,0 +1,804 @@
+
+{{God Catching Alchemy Meister nav}}
+
+==Stages==
+'''Amount '''- amount of enemies when you replay the map. A+B(xC) or A+B(C): A - amount at the beginning of battle, B - position of portal (w = west, nw = north west, etc...), B(xC) - comes from B portal each C turns, B(C) - comes from portal once at C turn.
+
+'''Stars''' - certain conditions to get extra rewards for a map. Each map has one to three stars. You can see those conditions during battle if you press button located next to Items button.
+===Yuidora Mine (ユイドラ鉱脈)===
+Travel time 1 day
+{| border="1" cellpadding="1" cellspacing="1" style="width: 950px;"
+! scope="row"|
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Free
+! scope="col"|Mining
+! scope="col"|Gathering
+! scope="col"|Monsters
+! scope="col"|Amount
+! scope="col"|Stars
+! scope="col"|Reward
+|-
+! scope="row"|1
+|
+鈍重の土砂回廊
+
+Dull corridor of earth and sand
+|5
+|yes
+|
+石材
+
+Building stone
+|
+緑草
+
+Green grass
+|
+アースマン
+
+Earthman
+|4+se(x4)
+|
+占有率100%
+
+100% of territory
+|
+お金(500)
+
+500 gold
+|-
+! scope="row"|
+|
+|
+|
+|
+新鮮な泥
+
+Fresh mud
+|
+茶の魔術糸
+
+Tea's magic thread
+|
+捕石亀
+
+Snatching turtle
+|w(20)
+| -
+| -
+|-
+! scope="row"|
+|
+|
+|
+|
+研磨した土塊
+
+Grinding earth soul
+|
+|
+緑プテテット
+
+Green putetetto
+|2
+| -
+| -
+|-
+! scope="row"|
+|
+|
+|
+|
+魔法の砂
+
+Magic sand
+|
+|
+赤プテテット
+
+Red putetetto
+|3+n(5)
+|
+|
+|-
+! scope="row"|2
+|
+工匠会試験地区
+
+Examination grounds of artisan's association
+|1
+| -
+|
+石材
+
+Building stone
+|
+緑草
+
+Green grass
+|
+グレイハウド
+
+Gray howd
+|1
+|
+占有率100%
+
+100% of territory
+|
+お金(100)
+
+100 gold
+|-
+! scope="row"|
+|
+|
+|
+|
+鉱石
+
+Ore
+|
+茶の魔術糸
+
+Tea's magic thread
+|
+牙コウモリ
+
+Fang bat
+|2
+|
+ステージクリア
+
+Clear stage
+|
+評価(10)
+
+Evaluation (10)
+|-
+! scope="row"|
+|
+|
+|
+|
+コルシノ鋼
+
+Corsino steel
+|
+|
+緑プテテット
+
+Green putetetto
+|2+w(x6)
+|
+全ての出撃門占有
+
+All assault gates occ.
+|
+木星石(1)
+
+Jupiter stone (1)
+|-
+! scope="row"|3
+|
+一陣の訓練地
+
+Vanguard's training ground
+|4
+| -
+|
+石材
+
+Building stone
+|
+緑草
+
+Green grass
+|
+アースマン
+
+Earthman
+|3+sw(x6)
+|
+占有率100%
+
+100% of territory
+|
+お金(400)
+
+400 gold
+|-
+! scope="row"|
+|
+|
+|
+|
+新鮮な泥
+
+Fresh mud
+|
+茶の魔術糸
+
+Tea's magic thread
+|
+牙コウモリ
+
+Fang bat
+|3+n(x6)
+|
+ステージクリア
+
+Stage clear
+|
+評価(20)
+
+Evaluation (20)
+|-
+! scope="row"|
+|
+|
+|
+|
+研磨した土塊
+
+Grinding earth soul
+|
+|
+捕石亀
+
+Snatching turtle
+|nw(15)
+|
+出現した捕石亀の撃破
+
+Kill snatching turtle
+|
+土精の首飾り(1)
+
+Earth necklace (1)
+|-
+! scope="row"|
+|
+|
+|
+|
+魔法の砂
+
+Magic sand
+|
+|
+緑プテテット
+
+Green putetetto
+|3+se(x5)
+|
+|
+|}
+
+===Forest in elven area (エルフ領域の森)===
+Travel time 2 days
+{| border="1" cellpadding="1" cellspacing="1" style="width: 900px;"
+! scope="row"|
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Free
+! scope="col"|Mining
+! scope="col"|Gathering
+! scope="col"|Monsters
+! scope="col"|Amount
+! scope="col"|Stars
+! scope="col"|Reward
+|-
+! scope="row"|1
+|
+平穏なる採取地
+
+Peaceful collection ground
+|2
+| -
+| -
+|
+木材
+
+Lumber
+|
+ウェスプ
+
+Wisp
+|3(or 4)+n(x4)^
+|
+占有率100%
+
+Occupation 100%
+|
+お金(200)
+
+200 gold
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+香葉
+
+Arouma leaves
+|
+緑プテテット
+
+Green putetetto
+|3(or 2)+n(x4)^
+|
+ステージクリア
+
+Stage clear
+|
+評価(10)
+
+Evaluation (10)
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+白草
+
+White grass
+|
+|
+|
+全てのユニット撃破
+
+Kill all enemies
+|
+月星石(1)
+
+Moon stone (1)
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+木枝
+
+Branch
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+赤キノコ
+
+Red mushroom
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+完熟林檎
+
+Ripe apple
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+白い魔術糸
+
+White magic thread
+|
+|
+|
+|
+|-
+! scope="row"|2
+|木漏れ日の深緑地
+|3
+| -
+|
+粘土
+
+Clay
+|
+木材
+
+Lumber
+|
+ハルピュア
+
+Harpy
+|3+sw(x4)
+|
+占有率100%
+
+Occupation 100%
+|
+お金(500)
+
+500 gold
+|-
+! scope="row"|
+| colspan="1" rowspan="2"|
+Deep green glade
+
+with sunshine through leaves
+|
+|
+|
+
+土
+
+Earth
+|
+香葉
+
+Arouma leaves
+|
+ウェスプ
+
+Wisp
+|2+w(x4)
+|
+ステージクリア
+
+Stage clear
+|
+評価(30)
+
+Evaluation (30)
+|-
+! scope="row"|
+|
+|
+|
+魔法石
+
+Magic stone
+|
+白草
+
+White grass
+|
+緑プテテット
+
+Green putetetto
+|8+e(x4)+ne(x5)
+|
+財宝の回収
+
+Collect all treasures
+|
+太陽石(1)
+
+Sun stone (1)
+|-
+! scope="row"|
+|
+|
+|
+|
+白魔法石
+
+White magic stone
+|
+木枝
+
+Branch
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+赤キノコ
+
+Red mushroom
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+完熟林檎
+
+Ripe apple
+|
+|
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+白い魔術糸
+
+White magic thread
+|
+|
+|
+|
+|-
+! scope="row"|3
+|精霊の住まう森
+|5
+| -
+|
+粘土
+
+Clay
+|
+木材
+
+Lumber
+|
+ハルピュア
+
+Harpy
+|2+s(x6)
+|
+占有率100%
+
+Occupation 100%
+|
+お金(500)
+
+500 gold
+|-
+! scope="row"|
+|Forest where spirits dwell
+|
+|
+|
+土
+
+Earth
+|
+香葉
+
+Arouma leaves
+|
+ウェスプ
+
+Wisp
+|4+n(x5)
+|
+ステージクリア
+
+Stage clear
+|
+評価(30)
+
+Evaluation (30)
+|-
+! scope="row"|
+|
+|
+|
+|
+魔法石
+
+Magic stone
+|
+木枝
+
+Branch
+|
+フェスプ
+
+Fesp
+|n(x5)^^
+|
+フェスプ出現
+
+Appearance of Fesp
+|
+風精の首飾り(1)
+
+Necklace of wind (1)
+|-
+! scope="row"|
+|
+|
+|
+|
+白魔法石
+
+White magic stone
+|
+赤キノコ
+
+Red mushroom
+|
+|
+|
+|
+|}
+^ - north demon whirlpool produces both types of enemies randomly, each 4th turn. During first turn the enemy that stands on it is also random
+
+^^ - Fesp spawns in the demon whirlpool that is spawning wisp each 5 turn. I had it appear on turn 20, 25, 30, 35.
+
+===Shiseteika Lake (シセティカ湖)===
+Travel time 2 days
+{| border="1" cellpadding="1" cellspacing="1" style="width: 850px;"
+! scope="row"|
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Free
+! scope="col"|Mining
+! scope="col"|Gathering
+! scope="col"|Monsters
+! scope="col"|Amount
+! scope="col"|Stars
+! scope="col"|Reward
+|-
+! scope="row"|1
+| colspan="1" rowspan="3"|
+開けた涼風西湖畔
+
+Open west lake shore
+
+of cool breze
+|4
+|yes
+| -
+|
+緑草
+
+Green grass
+|
+ハルピュア
+
+Harpy
+|1+nw(x5)
+|
+占有率100%
+
+Occupation 100%
+|
+お金(400)
+
+400 gold
+|-
+! scope="row"|
+|
+|
+|
+|
+弾力のある蔦
+
+Flexible ivy
+|
+水精
+
+Water spirit
+|2+e(x9)
+|
+|
+|-
+! scope="row"|
+|
+|
+|
+|
+緑の魔術糸
+
+Green magic thread
+|
+ハイチュエ
+
+Haichue
+|
+2+se(x4)
+|
+|
+|-
+! scope="row"|2
+| colspan="1" rowspan="2"|
+蒼月の南湖畔
+
+South lake shore
+
+of blue moon
+|5
+| -
+|
+蒼石
+
+Blue stone
+|
+青のキノコ
+
+Blue mushroom
+|
+グレイハウド
+
+Grey hawd
+|3
+|
+占有率100%
+
+Occupation 100%
+|
+お金(500)
+
+500 gold
+|-
+! scope="row"|
+|
+|
+|
+青魔法石
+
+Blue magic stone
+|
+青の魔術糸
+
+Blue magic thread
+|
+バギル
+
+Bagir
+|4+w(x5)+e(x5)
+|
+ステージクリア
+
+Stage clear
+|
+評価(30)
+
+Evaluation (30)
+|-
+! scope="row"|
+|
+|
+|
+|
+|
+|
+|
+|
+全ての魔物の渦封鎖
+
+Seal all demon whirlpools
+|
+水精の首飾り(1)
+
+Water necklace
+|}

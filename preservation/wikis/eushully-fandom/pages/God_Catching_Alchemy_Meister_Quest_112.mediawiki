@@ -1,0 +1,18 @@
+==Church Escort<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Hannah
+|-
+|Available
+|Chapter 4
+|-
+|Prerequisites
+|Clear Quest 50 & 51, Melodiana is an active party member
+|-
+|Unlocks
+|
+|-
+|Failure Condition
+|None
+|}
+Just like Quest 50 you have to get to the Cliffside Church while escorting Hannah. But unlike Wil you can't control Hannah. So you got to clear the way fast before she enters an area and if necessary bodyblock attacks with your characters so she won't get hit. Due to the many pits, characters with the flight ability should be preferred choice for your team.

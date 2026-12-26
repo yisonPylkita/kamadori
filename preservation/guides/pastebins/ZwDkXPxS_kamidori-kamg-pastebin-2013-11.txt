@@ -1,0 +1,168 @@
+						GAME DOWNLOAD
+
+
+Torrents:
+http://sukebei.nyaa.se/?page=view&tid=180935
+
+DDL:
+http://erogedownload.com/downloads/kamidori-alchemy-meister/
+
+Append patches (extra content) + 2.00 update patch: (ZIP files)
+http://www.mediafire.com/?fgwwpcdl9610nxp
+http://www.mediafire.com/?309ay49p627c48c
+http://www.mediafire.com/?x151hqco0togpo1
+
+(DEAD)Thread with Translation Patch:
+http://games.seiha.org/viewtopic.php?f=11&t=59
+
+(DEAD)Text fix:
+http://games.seiha.org/patches/Kami_Textfix_1_0.zip
+
+
+						USEFUL LINKS
+
+
+http://games.seiha.org/viewforum.php?f=11			Seiha Translations Forums
+http://kamidori.seiha.org					English Kamidori Wiki (Work-in-progress)
+http://www44.atwiki.jp/kamidori/				Japanese Kamidori Wiki
+http://eushully.wikia.com/wiki/God_Catching_Alchemy_Meister	Eushully Wiki
+http://www.mediafire.com/download/a8ajb6ubgfusrdm/KamidoriInfo_20130105.rar Kamidori Alchemy Meister Spreadsheet
+
+
+						INSTALLATION
+
+
+If you use the NyaaTorrents download, it doesn't appear as though any installation is necessary. It automatically comes fully patched and with the Seiha Translation applied.
+
+
+
+						TROUBLESHOOTING FAQ (DOES NOT APPLY TO NYAATORRENT VERSION)
+
+
+Q: How do I change my system locale to Japanese?
+A: For Windows 7:
+Control Panel - Clock, Language and Region, Region and Language, Administrative Tab, Change system locale...
+Change 'Current Sysem Locale:' to 'Japanese (Japan)'
+Apply and restart your computer
+
+For More instructions and other OS, check here: http://windows.microsoft.com/en-US/windows-vista/Change-the-system-locale
+
+NOTE: DO NOT change anything in the 'Formats' or 'Keyboards and Languages' tabs. These will install unnecessary moonspeak options onto your computer. You MUST change 'Language for non-Unicode programs'.
+
+Q: Can I install this game using AppLocale?
+A: No.
+
+Q. Can I turn off the japanese locale settings after I install and run the game?
+A. Some users have reported success running the game AFTER installing it in Japanese Locale using AppLocale.
+
+Q: What do I do if my installer is frozen/the progress bar isn't moving?
+A: Mount the .MDS file instead of the .MDF file and be sure the image file is in a folder with English characters.
+
+Q: My game crashes at the intro!
+A: Most likely a problem with your codec pack. Uninstall whatever codec pack you're using and get CCCP.
+http://www.cccp-project.net/
+There's also an issue with the opening video and effect animations in game and if you are using LAV splitter. To fix this, open "Lav Splitter Configuration" and disable "mpeg (MPEG PS format)"
+
+Q: My game crashes when I try and navigate away from the main menu!
+A: You are missing a japanese font. Make sure that Japanese locale is enabled and reinstall the game.
+
+Q: I get an archive error message when trying to run the English patch!
+A: You have to have Japanese Locale enabled in order for it to work properly. Yes! It's possible to patch the game by renaming the Kamidori main folder to something English but that won't help you play it.
+As in, the game is patched but when you attempt to run it the game stops working.
+TL;DR use Japanese Locale.
+Also, some anti-virus programs such as Avira might delete the AGE.EXE file.
+
+
+						GAMEPLAY FAQ
+
+
+Q: Where can I find X item?
+A: Either check the in-game encyclopedia under the "Item" tab or check out http://kamidori.seiha.org/index.php?title=Materials
+
+Q: How do I know what a skill does?
+A: Check the in-game encyclopedia under the "Skill" tab.
+
+Q: How do I continue X quest?
+A: Check the in-game encyclopedia under the "Quest" tab for any events that expire on the chapter you're on. Most questS continue over the course of several chapters and battles, so if your quest is not expiring that chapter and you can't find an event for it, then it will continue in the next.
+
+Q: Is harvesting materials random?
+A: Yes! All harvest spots in a dungeon share the same loot table, but the loot itself is random for that spot.
+
+Q: How do I get X character's path/ending?
+A: From Aroduc's post:
+Route split begins near the end of chapter 3 when the kid asks you to find the chisel. Once that quest is finished, the route is fixed. The priority goes Yuela > Serawi > Emelita. If you don't fulfill either the Yuela or Serawi requirements, you automatically default to Emelita.
+
+Almost all character events are tied to either level or chapter. If you aren't getting their events, level them (or Wil) up more. Crayanne and Crayl also share events, so you need to level both to trigger them.
+
+Yuela Route:
+View Yuela's measurement scene (Aht lv 6 or Sharty lv 12)
+Saerav joined 
+Melodiana guest (or joined)
+View her event when given the option in chapter 2 or 3
+
+Serawi Route:
+Aht joined
+Suina joined
+Crayl joined
+View her event when given the option in chapter 2 or 3
+
+Q: Does X (female) get an H-scene?
+A: Almost all named females get a H-scene. However, you can only view 1of the 3 heroine's scenes in one playthrough. There are also a few that are not available
+
+Q: Does X character ever get useful?
+A: Yes! With enough grinding, levels and items anyone can become useful.
+
+Q: I can't move onto/over a spot on the map!/What do those swirly portals on the floor do?
+A: Right-click on the square to receive information on it. Some areas require you to have a skill to move your character onto them (ex. [Dive], [Flight], [Burrow])
+
+Q: How do I deploy more units in battle?
+A: Click on either the [Party] button or one of the [Select Unit] spaces, select and [Deploy]
+
+Q: Battles take way too long.
+You can skip through the enemies turn by holding [Ctrl] down. You can also turn off Battle Animations in the game configuration.
+
+Q: How do I reset the RNG during battle?
+A: It resets after every turn.
+
+Q: Is there a penalty for doing the Deadbeat dungeon?
+A: No actual gameplay affecting penalty, no. The only penalty is that you will live with the shame of doing the Deadbeat dungeon.
+It's possible to remove the Deadbeat status by killing a relatively hard boss at chapter 8 in the Deadbeat dungeon.
+
+Q: Help! I don't know which costume I should use!
+A: Most costumes have skills unique to them, for example Yuela's fire elemental costume has [Prevail].
+Skills carry over between costumes, but stats do not.
+A rule of thumb is that the omni elemental costumes got the best stats but most likely the worst skills.
+
+Q: There's a skull on a piece of equipment I'm wearing and I can't take it off! What do?
+A: Go to the church in Yuidora and select [Uncurse] to remove the item for 500s. You can also buy items that will remove the item for you on-the-go for 1,000s
+
+Q: What does Ful's Mill do?
+A: It gives you +1 additional drop for each enemy the character wearing it defeats, which is great for farming materials.
+
+Q: Aht is so slow, what do?
+A: [Tainted Earthmen] has a rare drop [Pure Anklet], which will give Aht +1 move speed, and Aht will receive a movement bonus during the course of their storyline as you level them.
+
+Q: [Prayer Grounds] on Emelita's route is impossible!
+A: This event was very poorly balanced and is unnecessarily difficult:
+1. Synthesize [Portal Stones] to close the Goble spawns if the recipe is available.
+2. Equip Wil with the skill [Emelita's Guardian] and have him stay behind Emelita.
+3. Equip Emelita with [Sword Cane] and have her up front and tank the Gobles.
+4. Drinks pots, Savescum
+5. ???
+6. PROFIT
+
+Q: What's the difference between Cute Merchant and Rich Merchant?
+A: If you select Rich Merchant and pay 30,000, you will be able to get one Full's Mil in a later dungeon and two treasures worth 30,000 each.
+
+Q: What chests do I open for the exam on Chapter 6?
+A: Close all the chests except for the top-left corner chest and bottom middle chest. The door should open in the following turn.
+
+Q: How do I complete Quest #118/What is the quickest way to get [Wood] and [Good Wood]?
+A: It is best if you do this quest BEFORE you accept it to avoid the time limit. Go to [Yuma Lake] [Underground Lake], there is a Harvesting spot in the room next to the base that gives a fair amount of wood.
+
+Q: How do I create a [Large Wardrobe] for Quest #141?
+A: It is best if you do this quest BEFORE you accept it to avoid the time limit. You have to synthesize [Large Bookshelf] until it mutates into one. The [Kiln] and [Cauldron] furnitures for your workshop add to your mutation chance.
+NOTE: The quests asks for a [Large Drawer] when you actually need a [Large Wardrobe].
+
+Q. How do I complete quest #120/What is the quickest way to get [Ripe Apple] and [Aromatic Herb]?
+A: It is best if you do this quest BEFORE you accept it to avoid the time limit. Go to [Yuidora Woodland] and you can harvest the items from either [Peaceful Grounds] and [Sunlit Clearing].

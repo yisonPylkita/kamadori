@@ -1,0 +1,28 @@
+,,Normal,,,,,Special,,,,,Element,,,,,,,,Gauntlet,,,,,,
+,Type,3 vs 3 battle,,,,,1 vs 5 battle,,,,,3 vs 3 battle,,,,,,Type,,Successive battles,,,,,,
+,Requirement,None,,,,,5 Arena wins,,,,,10 Arena wins,,,,,,Requirement,,"Chapter 9, 20 Arena wins",,,,,,
+,,Level,Cost,Prize,Eval,Reward,Level,Cost,Prize,Eval,Reward,Level,Element,Cost,Prize,Eval,Reward,,,Character,* Level,Cost,Prize,Eval,Reward,
+1,Rank E,5,400,1200,30,Diana Stone,15,800,2400,50,Zeus Gem,12,-,500,1500,70,Plutus Gem,Rank E,1,Wil,,10000,30000,100,Baroque Axe,1
+2,Rank D,10,800,2400,40,Vulcan Stone,15,1600,4800,60,Artemis Gem,18,Ice,1000,3000,80,Siren Gem,Rank D,2,Yuela,,10000,30000,100,Divine Blue Fang,2
+3,Rank C,15,1200,3600,50,Purple Garden,20,2400,7200,70,Apollo Gem,24,Earth,1500,4500,90,Gorgon Gem,Rank C,3,Emelita,,10000,30000,100,Archmage Staff,3
+4,Rank B,20,1600,4800,60,Magic Shelf,25,3200,9600,80,Ares Gem,30,Fire,2000,6000,100,Cerberus Gem,Rank B,4,Serawi,,10000,30000,100,Herse Parfaite,4
+5,Rank A,25,2000,6000,70,Warrior Statue,30,4000,12000,90,Hephaestus Gem,36,Storm,2500,7500,110,Pegasus Gem,Rank A,5,Suina,22,10000,30000,100,Soul Crystal,5
+6,Rank S,30,4000,12000,80,Goddess Statue,35,8000,24000,100,Hermes Gem,42,"Ice, Storm",5000,15000,120,Nyx Gem,Rank S,6,Aht,28,10000,30000,100,Soulfire Claws,6
+7,Rank M,35,8000,24000,90,God Slayer Statue,35,16000,32000,110,Punching Bag,48,"Fire, Earth",10000,30000,130,Iris Gem,Rank M,7,Crayl,24,10000,30000,100,Dryad Flatbow,7
+,,,,,,,,,,,,,,,,,,,8,Uya,30,10000,30000,100,Hilfe Fang,8
+,Rank battles open by completing the previous rank,,,,,,,,,,,,,,,,,,9,Melodiana,35,10000,30000,100,Qualfyr,9
+,,,,,,,,,,,,,,,,,,,10,Sharty,25,10000,30000,100,Tiger Gloves,10
+,,,,,,,,,,,,,,,,,,,11,Crayanne,30,10000,30000,100,Dryad Shortbow,11
+,,,,,,,,,,,,,,,,,,,12,Kohakuren,34,10000,30000,100,Golden Pipe,12
+,,Normal Battles for specific route,,,,,,,,,,,,,,,,,13,Elizasleyn,38,10000,30000,100,Seal Staff,13
+,,,,,,,,,,,,,,,,,,,14,Ragsmuena,41,10000,30000,100,Guilty Scythe,14
+,Route,Cost,Prize,Eval,Requirement,,Normal,,,,Reward,,,,,,,,,,,,,,,
+8,Emelita,0,-,-,"Rank B, Level 25",,Tournament - Round 1,,,,-,,,,,,,,*Characters at specific level prior to Chapter 9,,,,,,,
+9,Emelita,0,-,-,"Rank B, Level 27",,Tournament - Semifinal,,,,-,,,,,,,,,,,,,,,
+10,Emelita,0,-,-,"Rank A, Level 30",,Tournament - Final,,,,-,,,,,,,,,,,,,,,
+11,Append 2.0,0,-,-,Q129,,Intruders,,,,Songbird Cage,,,,,,,,Jane's cutscenes trigger after completing:,,,,,,,
+12,Append 2.0,0,-,-,Q131,,Jane's Challenge,,,,Wrestling Ring,,,,,,,,,Normal Rank M,,,,,,
+,,,,,,,,,,,Nightingale Cage,,,,,,,,,Special Rank M,,,,,,
+13,Append 2.0,0,-,-,Q132,,Jane's Challenge 2,,,,Alien Specimen,,,,,,,,,Elemental Rank M,,,,,,
+,,,,,,,,,,,,,,,,,,,,Wil Gauntlet,,,,,,
+,Emelita tournament battles occur at chapter 6 after completion of Quest 12.,,,,,,,,,,,,,,,,,,,,,,,,,

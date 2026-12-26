@@ -1,0 +1,390 @@
+{{Template:God Catching Alchemy Meister nav}}
+There are 44 important items in the game. A few, like the Gold Key, are only accessible after clearing the game once. Some are meant for quests, others are just for show.
+
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! align="center"|No.
+! align="center"|Icon
+! style="white-space:nowrap;text-align:center;" |Name (Japanese)
+! align="center"|Name
+! align="center"|Description
+! align="center"|Obtained
+! align="center"|Use
+|-
+| align="center"|001
+| [[File:Kamidori-item-key-key-bronze.png]]
+| 銅の魔鍵
+| Bronze Key
+| Opens and closes bronze doors
+| Alchemy
+| Opens bronze doors
+|-
+| align="center"|002
+| [[File:Kamidori-item-key-key-silver.png]]
+| 白銀の魔鍵
+| Silver Key
+| Opens and closes silver doors
+| Alchemy
+| Opens silver doors
+|-
+| align="center"|003
+| [[File:Kamidori-item-key-key-gold.png]]
+| 黄金の魔鍵
+| Gold Key
+| Opens and closes gold doors
+| Alchemy
+| Opens gold doors
+|-
+| align="center"|004
+| [[File:Kamidori-item-key-license.png]]
+| 免許章「匠巣」
+| Initiate License
+| Proof of Alchemist Guild membership
+| Initiate rank
+|
+|-
+| align="center"|005
+| [[File:Kamidori-item-key-license.png]]
+| 免許章「練士」
+| Fledgling License
+| Proof of Alchemist Guild membership
+| Fledgling rank
+|
+|-
+| style="white-space:nowrap;text-align:center;" |006
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「匠士」
+| style="white-space: nowrap;"|Tradesman License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Tradesman rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |007
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「少工匠」
+| style="white-space: nowrap;"|Craftsman License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Craftsman rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |008
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「中工匠」
+| style="white-space: nowrap;"|Artisan License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Artisan rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |009
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「大工匠」
+| style="white-space: nowrap;"|Artificer License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Artificer rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |010
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「工匠長」
+| style="white-space: nowrap;"|Virtuoso License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Virtuoso rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |011
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「匠範」
+| style="white-space: nowrap;"|Master License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Master rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |012
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許章「匠貴」
+| style="white-space: nowrap;"|Grand Master License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Grand Master rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |013
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-license.png]]
+| style="white-space: nowrap;"|免許証「匠王」
+| style="white-space: nowrap;"|Meister License
+| style="white-space: nowrap;"|Proof of Alchemist Guild membership
+| style="white-space:nowrap;" |Meister rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |014
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-sign.png]]
+| style="white-space: nowrap;"|工匠会の看板
+| style="white-space: nowrap;"|Guild Signboard
+| style="white-space: nowrap;"|Proof that you are permitted to do business
+| style="white-space:nowrap;" |Initiate rank
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |015
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-gnomestone.png]]
+| style="white-space: nowrap;"|土精召喚石
+| style="white-space: nowrap;"|Gnome Stone
+| style="white-space: nowrap;"|Allows the summoning of earth spirits
+| style="white-space:nowrap;" |Alchemy
+| style="white-space:nowrap;" |Quest 023 (recruits Aht)
+|-
+| style="white-space:nowrap;text-align:center;" |016
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-sculpture.png]]
+| style="white-space: nowrap;"|精巧なガラス細工
+| style="white-space: nowrap;"|Glass Sculpture
+| style="white-space: nowrap;"|Given to you by Hannah
+| style="white-space:nowrap;" |Hannah
+| style="white-space:nowrap;" |Quest 050 (recruits Melodiana)
+|-
+| style="white-space:nowrap;text-align:center;" |017
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-sake.png]]
+| style="white-space: nowrap;"|清酒
+| style="white-space: nowrap;"|Sumisake
+| style="white-space: nowrap;"|An apology for Kohakuren
+| style="white-space:nowrap;" |Tian (2000 gold)
+| style="white-space:nowrap;" |Quest 056
+|-
+| style="white-space:nowrap;text-align:center;" |018
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-sake.png]]
+| style="white-space: nowrap;"|喉殺し
+| style="white-space: nowrap;"|Rotgut
+| style="white-space: nowrap;"|Western alcohol for Kohakuren
+| style="white-space:nowrap;" |Tian (5000 gold)
+| style="white-space:nowrap;" |Quest 057
+|-
+| style="white-space:nowrap;text-align:center;" |019
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-sake.png]]
+| style="white-space: nowrap;"|マノ刻
+|Elder Mano
+|The finest alcohol in the land
+|Tian (20000 gold)
+|Quest 058
+|-
+| style="white-space:nowrap;text-align:center;" |020
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-chisel.png]]
+| style="white-space: nowrap;"|年季の入ったノミ
+|Apprentice Chisel
+|The chisel requested by a boy in the city
+|Yuidora Woodland - Peaceful Grounds
+|Quest 007
+|-
+| style="white-space:nowrap;text-align:center;" |021
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-purifier1.png]]
+| style="white-space: nowrap;"|水質浄化促進装置
+|Water Purifier
+|Cleans the pollution at Lake Shisetika
+|Alchemy
+|Quest 030
+|-
+| style="white-space:nowrap;text-align:center;" |022
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-arenacup.png]]
+| style="white-space: nowrap;"|闘技王の証
+|Warrior King Proof
+|Trophy of mastery of the Battle Arena
+|Arena - Wil's Gauntlet
+|Unlocks new recipes
+|-
+| style="white-space:nowrap;text-align:center;" |023
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-cleanser.png]]
+| style="white-space: nowrap;"|霊木の夾雑物
+|Impurity Cleanser
+|Removes the impurities in Aht
+|Alchemy
+|Quest 025
+|-
+| style="white-space:nowrap;text-align:center;" |024
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-necklace.png]]
+| style="white-space: nowrap;"|豪華な首飾り
+|Beautiful Necklace
+|Requested by Sharty
+|Alchemy
+|Quest 047
+|-
+| style="white-space:nowrap;text-align:center;" |025
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-ring.png]]
+| style="white-space: nowrap;"|豪華な指輪
+|Beautiful Ring
+|Requested by Sharty
+|Alchemy
+|Quest 048
+|-
+| style="white-space:nowrap;text-align:center;" |026
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-starfall.png]]
+| style="white-space: nowrap;"|隕結鉱
+|Starfall Ore
+|
+|Amurent Forestland - Rock Turtle Nest
+|Quest 001 (Yuela route only)
+|-
+| style="white-space:nowrap;text-align:center;" |027
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-book.png]]
+| style="white-space: nowrap;"|北方の文献
+|Northern Book
+|Holds information on the northern regions
+|Merchant in Yuidora (10000 gold)
+|Quest 066; unlocks new recipes
+|-
+| style="white-space:nowrap;text-align:center;" |028
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-clam.png]]
+| style="white-space: nowrap;"|ザルメ貝
+|Zalme Clam
+|Rare clam found only in deep water
+|Yuma Lake - Lake Passage
+|Quest 005
+|-
+| style="white-space:nowrap;text-align:center;" |029
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-wine.png]]
+| style="white-space: nowrap;"|贈答用の名酒
+|Gift Wine
+|Boxed wine to be given as a gift
+|Alchemy
+|Quest 011
+|-
+| style="white-space:nowrap;text-align:center;" |030
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-dress.png]]
+| style="white-space: nowrap;"|幸せの花嫁衣装
+|Wedding Dress
+|A beautiful pure white dress
+|Alchemy
+|Quest 012
+|-
+| style="white-space:nowrap;text-align:center;" |031
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-ebonypearl.png]]
+| style="white-space: nowrap;"|漆黒の魔珠
+|Ebony Pearl
+|
+|Chaotic Warground - Wartorn Ruins
+|Starts Mylen's quest line
+|-
+| style="white-space:nowrap;text-align:center;" |032
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-candlestick.png]]
+| style="white-space: nowrap;"|精霊の燭台
+|Fairy Candlestick
+|Allows entry to Mercy Light Valley
+|Runic forest Ruins - Ancient Ruins
+|Starts Phinilly's quest line
+|-
+| style="white-space:nowrap;text-align:center;" |033
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-catalyst1.png]]
+| style="white-space: nowrap;"|浄水の触媒炭
+|Charcoal Catalyst
+|Catalyst to purify dirty water.
+|Alchemy
+|Quest 031
+|-
+| style="white-space:nowrap;text-align:center;" |034
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-catalyst2.png]]
+| style="white-space: nowrap;"|浄化機構の心臓部
+|Purifier Core
+|Mechanism that is core of the new purifier.
+|Alchemy
+|Quest 032
+|-
+| style="white-space:nowrap;text-align:center;" |035
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-purifier2.png]]
+| style="white-space: nowrap;"|新型浄化機構
+|New Purifier
+|Yuridora's new purifier.
+|Alchemy
+|Quest 033
+|-
+| style="white-space:nowrap;text-align:center;" |036
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-saddle.png]]
+| style="white-space: nowrap;"|雷竜の鞍
+|Dragon Saddle
+|Saddle for Gaptahl
+|Alchemy
+|Quest 074
+|-
+| style="white-space:nowrap;text-align:center;" |037
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-vessel.png]]
+| style="white-space: nowrap;"|真納の器
+|Spirit Vessel
+|An offering to the gods
+|Alchemy
+|Quest 067
+|-
+| style="white-space:nowrap;text-align:center;" |038
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-tools.png]]
+| style="white-space: nowrap;"|石材用の工具
+|Stoneworking Tools
+|For doing stonework
+|Alchemy
+|Quest 069
+|-
+| style="white-space:nowrap;text-align:center;" |039
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-grindingstone.png]]
+| style="white-space: nowrap;"|石の研磨剤
+|Grinding Stone
+|For smoothing down stone
+|Alchemy
+|Quest 069
+|-
+| style="white-space:nowrap;text-align:center;" |040
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-crab.png]]
+| style="white-space: nowrap;"|甲殻類生物
+|Crustacean
+|Mysterious marine product
+|Tian (??? gold)
+|Quest 067
+|-
+| style="white-space:nowrap;text-align:center;" |041
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-bracelet-shaderune.png]]
+| style="white-space: nowrap;"|影詠の腕輪
+|Shaderune Bracelet
+|
+|
+|
+|-
+| style="white-space:nowrap;text-align:center;" |042
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-bracelet-celestial.png]]
+| style="white-space: nowrap;"|星辰廻廊の腕輪
+|Celestial Bracelet
+|
+|
+|Recruits Asmodeus
+|-
+| style="white-space:nowrap;text-align:center;" |043
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-blackstone.png]]
+| style="white-space: nowrap;"|黒き石
+|Odd Black Stone
+|
+|
+|
+|-
+| style="white-space:nowrap;text-align:center;" |044
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-key-alertpowder.png]]
+| style="white-space: nowrap;"|光憐の気付け薬
+|Alert Powder
+|
+|Alchemy
+|Quest 081
+|- style="white-space:nowrap;"
+| align="center"|045
+| [[File:Kamidori-item-key-aegis.png]]
+| 真紅の魔道鎧
+| Crimson Aegis
+|
+| Alchemy
+| Quest 110
+|- style="white-space:nowrap;"
+| align="center"|046
+| [[File:Kamidori-item-key-eucard.png]]
+| カードのお守り
+| Lucky Card
+| Eushully Cards appear in dungeons
+| Eushully-chan's House
+| Spawns Eushully cards
+|- style="white-space:nowrap;"
+| align="center"|047
+| [[File:Kamidori-item-key-recipe.png]]
+| 究極武具のレシピ
+| Ultimate Recipe
+|
+| Magnus rank (quest 148)
+| Unlocks ultimate weapon recipes
+|}
+[[Category:God Catching Alchemy Meister|Important]]

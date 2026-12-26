@@ -1,0 +1,314 @@
+[[File:Placeholder|right|300px]]
+Write the text of your article here!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==Chapter 4: Winds from Home (Yuela)==
+To be added later
+
+
+
+a77aa
+
+==Chapter 5: The Moon and the Owl (Yuela)==
+
+===Get promoted to the next rank!===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Raise your Shop to Level 6.<br />Raise your Workshop to Level 6.<br />Raise your Evaluation above 3500.</p>
+
+
+*When you have accomplished the above and completed the rest of the chapter's content, visit the Manor to advance to the next chapter.
+*You will receive the title "Craftsman" (Command +)
+*You will receive the Craftsman License.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">At the beginning of Chapter 5:</p>
+
+
+*The Limestone Caverns are now open.
+*The Dijenel Borderlands are now open.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Return to Wil's home to receive your Alchemist Promotion Reward: 10x Blue Stone, 10x Red Stone, 10x Green Stone, 10x White Stone</p>
+===Talk to your friends!===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">To know more about Yuela, you need to know more about the east. If you talk to your friends, maybe you'll learn something.</p>
+
+
+*Cleared upon starting the ''Go to Misanshel!'' mission.
+===Go to Misanshel!===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Go to Misanshel to research the east.</p>
+
+
+*Talk to Melodiana at Wil's home, then at the Plaza.
+*Misanshel's Trial quest begins.
+===Quest: Misanshel's Trial===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">You will need: 5000S, 5x Large Potion, 5x Large Stimulant, 5x Large Ether, and Wil Lv. 22</p>
+
+
+*Gather the required items and view Melodiana's event at Wil's home.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;"><span style="font-size:19px;">Help Raka village!</span></p>
+
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">To fulfill the village's request, go to the Tengu Lair at the Limestone Caverns.</p>
+
+
+*Available at Wil's home.
+===Quest: Tengu===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Raka village has asked that you help the Lord Tengu in the Limestone Caverns.</p>
+
+
+*Tengu's Abode in the Limestone Caverns is now open.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Lv. 22 - Tengu's Abode (Limestone Caverns)'''<br />Must dispatch on first run: Yuela, Emelita, Servalwi, Uya</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="70"|
+! style="border-color:rgb(170,170,170);" width="200"|First run
+! style="border-color:rgb(170,170,170);" width="200"|Subsequent runs
+|-
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|Victory
+| style="border-top-width:2px;border-color:grayrgb(170,170,170)rgb(170,170,170);"|Defeat the red forces
+| style="border-top-width:2px;border-color:grayrgb(170,170,170)rgb(170,170,170);"|40 turns pass
+|-
+| rowspan="4" style="border-color:rgb(170,170,170);"|Defeat
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+|-
+| style="border-color:rgb(170,170,170);"|All allies defeated
+| style="border-color:rgb(170,170,170);"|All allies defeated
+|-
+| style="border-color:rgb(170,170,170);"|50 turns pass
+| style="border-color:rgb(170,170,170);"|
+|-
+| style="border-color:rgb(170,170,170);"|Stone Tengu defeated
+| style="border-color:rgb(170,170,170);"|
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Notes:</p>
+
+
+*'''Yuela route only'''
+*The enemies will target the Stone Tengu, so hurry southward.
+**If a party member is within attack range of a monster, it will attack you instead of the Stone Tengu.
+*On the first run, monsters from the Rosean Mountains will be present.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Clear Bonuses'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="20"|
+! style="border-color:rgb(170,170,170);" width="200"|Condition
+! style="border-color:rgb(170,170,170);" width="150"|Reward
+! style="border-color:rgb(170,170,170);" width="100"|First run
+|-
+| style="border-color:rgb(170,170,170);"|1
+| style="border-color:rgb(170,170,170);"|100% Control
+| style="border-color:rgb(170,170,170);"|3000 Santoeril
+| style="border-color:rgb(170,170,170);"|Impossible
+|-
+| style="border-color:rgb(170,170,170);"|2
+| style="border-color:rgb(170,170,170);"|Stage Clear
+| style="border-color:rgb(170,170,170);"|30 Evaluation
+| style="border-color:rgb(170,170,170);"|Possible
+|-
+| style="border-color:rgb(170,170,170);"|3
+| style="border-color:rgb(170,170,170);"|Suppress Underwater Portal
+| style="border-color:rgb(170,170,170);"|1x Sword Cane
+| style="border-color:rgb(170,170,170);"|Impossible
+|-
+| style="border-color:rgb(170,170,170);"|4
+| style="border-color:rgb(170,170,170);"|40 Turns Pass
+| style="border-color:rgb(170,170,170);"|1x Aquarium
+| style="border-color:rgb(170,170,170);"|Difficult
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Treasure''': ??</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Excavation Point''': Refined Stone, Grade A Stone, Pearl Stone</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Harvest Point''': Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Monsters''': Sawbagre, Segpent, Mitorunt</p>
+===Side Quests===
+===Quest: Clean Aht===
+*Continuing from Chapter 4
+*You need to reach level 15 with Aht before continuing further.
+*After completing Aht's Impurities, view Aht's event at Wil's home.
+
+
+===Quest: Aht's Impurities===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">You'll need Rotted Skin, Sacred Tree Branch, and Purple Crystal to clean Aht's impurities.</p>
+
+
+*Available while on the Clean Aht quest.
+*Impurity Cleanser recipe registered.
+*Synthesize the Impurity Cleanser.
+
+
+===Quest: Collect Shadowfire Gems===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Gather Shadowfire Gems from the Giants' Mine at the Rosean Mountains and apologize to Kohakuren.</p>
+
+
+*Available upon completing A Good Drink 3.
+*Giant's Mine in the Rosean Mountains is now open.
+*After clearing the Giants' Mine, Kohakuren decides to accompany you (guest status)
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Lv. 23 - Giants' Mine (Rosean Mountains)'''<br />Must dispatch on first run: Yuela, Emelita, Servalwi, Uya</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="70"|
+! style="border-color:rgb(170,170,170);" width="200"|First run
+! style="border-color:rgb(170,170,170);" width="200"|Subsequent runs
+|-
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|Victory
+| style="border-top-width:2px;border-color:grayrgb(170,170,170)rgb(170,170,170);"|Units reach all target locations
+| style="border-top-width:2px;border-color:grayrgb(170,170,170)rgb(170,170,170);"|40 turns pass
+|-
+| rowspan="4" style="border-color:rgb(170,170,170);"|Defeat
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+|-
+| style="border-color:rgb(170,170,170);"|All allies defeated
+| style="border-color:rgb(170,170,170);"|All allies defeated
+|-
+| style="border-color:rgb(170,170,170);"|70 turns pass
+| style="border-color:rgb(170,170,170);"|
+|-
+| style="border-color:rgb(170,170,170);"|Encounter a Cyclops Chief
+| style="border-color:rgb(170,170,170);"|
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Notes:</p>
+
+
+*On the first run, encountering one of the red Cyclops will result in instant failure no matter how you approach it.
+*Heatworms and Hellhounds will spawn from the room to the west; deal with those first.
+*You can take out the regular Cyclops with water attacks.
+*The Cyclops Chief to the north will attack you if you are in range, and has a movement range of 7 squares. It's best to use a character with the Firewalk skill and stay on the lava.
+**Also, if you let it walk around for around 10 turns, its FS will deplete and it will only be able to move 2 squares at a time.
+*Both the Cyclops and the Cyclops Chiefs USUALLY will NOT follow you into the small 1-square rooms. (EDIT in Kouhi: I just experienced a normal Cyclops following my Melodiana into one of the 1-square rooms in the northern section of the stage.)
+*The Cyclops Chiefs in the two southern rooms will only move 2 squares.
+*When aiming for the 4th clear bonus, you can reload the map until you get ideal enemy positions.
+**This is technically also possible on the first run if you defeat all of the regular Cyclops within 5 turns.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Clear Bonuses'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="20"|
+! style="border-color:rgb(170,170,170);" width="200"|Condition
+! style="border-color:rgb(170,170,170);" width="150"|Reward
+! style="border-color:rgb(170,170,170);" width="100"|First run
+|-
+| style="border-color:rgb(170,170,170);"|1
+| style="border-color:rgb(170,170,170);"|100% Control
+| style="border-color:rgb(170,170,170);"|2800 Santoeril
+| style="border-color:rgb(170,170,170);"|Impossible (Silver Key)
+|-
+| style="border-color:rgb(170,170,170);"|2
+| style="border-color:rgb(170,170,170);"|Stage Clear
+| style="border-color:rgb(170,170,170);"|30 Evaluation
+| style="border-color:rgb(170,170,170);"|Possible
+|-
+| style="border-color:rgb(170,170,170);"|3
+| style="border-color:rgb(170,170,170);"|Collect All Cards
+| style="border-color:rgb(170,170,170);"|1x Clotho Gem
+| style="border-color:rgb(170,170,170);"|Possible
+|-
+| style="border-color:rgb(170,170,170);"|4
+| style="border-color:rgb(170,170,170);"|Less than 3 Enemies Left After 5 Turns
+| style="border-color:rgb(170,170,170);"|1x Fire Circle
+| style="border-color:rgb(170,170,170);"|Difficult
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Treasure''': ??</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Excavation Point''': Stone, Flame Stone, Red Stone, Fire Bones</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Harvest Point''': Red Mushroom, Red String</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Monsters''': Cyclops, Hellhound, Labrador, Heatworm</p>
+===Quest: Lake Shisetika Project===
+*Continuing from Chapter 4
+**Synthesize the Water Purifier (Electric Bones can be excavated from the Monster Nest at Dijenel Borderland).
+**Go to the Manor, making sure to have 20000S on hand. You are to hand that amount to the Guild to help hiring more non-Guild personels.
+===Quest: Clean Lake Shisetika===
+*Continuing from Chapter 4
+*After completing Lake Shisetika Project, view the event at the Bar and then Suina's event at Wil's home.
+===Quest: Escort the Merchants===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Escort the merchants safely to Zof-Retol. Go to the tavern when ready.</p>
+
+
+*Available by viewing Wil's events at the Plaza and the Bar.
+*You will have the option of going to Zof-Retol (map [http://chaosmemo.net/kamidori/dungeon/0x-02.html ソフ＝レトルへの道] )from the world map screen.
+===Free Maps===
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Lv. 24 - ◆Stream Cave◆ (Limestone Caverns)'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="70"|
+! style="border-color:rgb(170,170,170);" width="400"|Conditions
+|-
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|Victory
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|40 turns pass
+|-
+| rowspan="2" style="border-color:rgb(170,170,170);"|Defeat
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+|-
+| style="border-color:rgb(170,170,170);"|All allies defeated
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Notes:</p>
+
+
+*The Sawbagre's stats are similar to a boss, so be careful. It has Depth Charge II, so try to use indirect attacks.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Clear Bonuses'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="20"|
+! style="border-color:rgb(170,170,170);" width="200"|Condition
+! style="border-color:rgb(170,170,170);" width="150"|Reward
+! style="border-color:rgb(170,170,170);" width="100"|First run
+|-
+| style="border-color:rgb(170,170,170);"|1
+| style="border-color:rgb(170,170,170);"|100% Control
+| style="border-color:rgb(170,170,170);"|2400 Santoeril
+| style="border-color:rgb(170,170,170);"|Possible
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Treasure''': 1x Bag of Gold</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Excavation Point''': Refined Stone, Grade A Stone, Pearl Stone</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Harvest Point''': Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Monsters''': Bagre, Sawbagre, Dark Bat, Segpent</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Lv. 22 - ◆Monster Nest◆ (Dijenel Borderland)'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="70"|
+! style="border-color:rgb(170,170,170);" width="400"|Conditions
+|-
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|Victory
+| style="border-top-width:2px;border-bottom-width:2px;border-color:grayrgb(170,170,170);"|40 turns pass
+|-
+| rowspan="2" style="border-color:rgb(170,170,170);"|Defeat
+| style="border-color:rgb(170,170,170);"|Lose control of home base
+|-
+| style="border-color:rgb(170,170,170);"|All allies defeated
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">Notes:</p>
+
+
+*On the first run, there is a Gutehound Pup surrounded by enemies in the centre room. In order to unlock the rest of the map, you must defeat all of the Trolls surrounding the Gutehound and wait for it to reach the event point.
+*The Trolls have a lot of HP as well as Prevail, and deal a lot of damage when they're close to death.
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Clear Bonuses'''</p>
+{| class="wikitable" style="color:rgb(0,0,0);border-color:rgb(170,170,170);font-family:sans-serif;line-height:19.200000762939453px;"
+! style="border-color:rgb(170,170,170);" width="20"|
+! style="border-color:rgb(170,170,170);" width="200"|Condition
+! style="border-color:rgb(170,170,170);" width="150"|Reward
+! style="border-color:rgb(170,170,170);" width="100"|First run
+|-
+| style="border-color:rgb(170,170,170);"|1
+| style="border-color:rgb(170,170,170);"|100% Control
+| style="border-color:rgb(170,170,170);"|2400 Santoeril
+| style="border-color:rgb(170,170,170);"|Possible
+|}
+<p style="line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Treasure''': 1x Anfal</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Excavation Point''': Refined Stone, Refined Clay, Rien Stone (Chapter 8+), Albunea Steel, Electric Bones</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Harvest Point''': Ivy, Wood, Refined Wood</p>
+
+<p style="margin-top:0.4em;margin-bottom:0.5em;line-height:19.200000762939453px;color:rgb(0,0,0);font-family:sans-serif;">'''Monsters''': Troll, Gutehound Pup, Gutehound</p>
+[[Category:God Catching Alchemy Meister guides]]

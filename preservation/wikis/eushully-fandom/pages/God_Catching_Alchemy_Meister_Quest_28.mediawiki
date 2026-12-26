@@ -1,0 +1,25 @@
+==Let's Go Meet Suina==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Nobody
+|-
+|Available
+|Chapters 1-3
+|-
+|Prerequisites
+|[[God Catching Alchemy Meister:Quest 27|Quest 27]] complete, Will Lv. 5
+|-
+|Unlocks
+|Nothing
+|-
+|Failure Condition
+|Chapter 4 begins
+|}
+Eventually Will decides that he's worried about Suina and wants to check up on her.
+
+
+An event is now available at the lake. Suina turns out to be fine, if a bit lonely and still concerned about the growing numbers of monsters in the region. Still, when Will invites her to come stay at his place, she's delighted to accept.
+
+Reward
+*Suina joins after this request is complete.
+[[Category:God Catching Alchemy Meister guides]]

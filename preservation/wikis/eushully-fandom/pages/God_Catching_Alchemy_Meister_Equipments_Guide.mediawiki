@@ -1,0 +1,776 @@
+{{God Catching Alchemy Meister nav}}
+
+==Leveling Weapon Proficiency/Mastery==
+
+Some weapons, particularly the late-game weapons or weapons obtained in the New Game+ cannot be equipped until a character's reach certain Weapon Mastery. Some examples:
+
+*'''Miracle Rod: [ Staff | Lv S]''': Meaning the user must have S rank in Weapon Mastery to equip it.
+*'''Lun-Stelina: [ Bow | Lv M ]''' '''Regen All III''': Meaning the user must have M rank in Weapon Mastery to equip it.
+
+Points required between levels:
+*E → D: 3000
+*D → C: 6000
+*C → B: 10000
+*B → A: 15000
+*A → S: 21000
+*S → M: 30000
+
+The character that engages in combat with an enemy will gain proficiency points equal to the character’s current level (1-99). Points gained are independent of enemy’s level and number of attacks done during combat. Points are also gained regardless of the number of misses during combat, and also regardless of whether the enemy gets defeated or not. Points are not obtained if the enemy has Perfect Focus, nor if the character is Defending or has no weapon equipped. Points are obtained for magic and AOE attacks, but it counts as only one round of combat no matter how many enemies are defeated by the AOE.
+
+One method of leveling weapon proficiency is therefore to equip a high-level character with a melee weapon (one without Death) and Training Bracelet (or Mercy skill if the character has it) and head to the Troll's Lair (Dijenel Borderland). The character should have a high enough Constitution (defence), as the Trolls have the Prevail skill which will increase their damage when they are at low HP. Bloodsuck skill and HP Absorb on a weapon are useful to have. Red and blue trolls also have a ranged attack, so you may want to get rid of them with a long-ranged attack.
+
+To make leveling faster, equip characters with Intimidation skill to prevent enemies from attacking and turn off battle animation in the Config.
+
+==Leveling Equipments==
+Some weapons can be leveled up (e.g. Eastern Moon). Weapon level is indicated by the number of gray/yellow pips at the top-right of the tooltip. Weapon level is increased by defeating a set number of enemies. Note that this is different from a character’s [http://eushully.wikia.com/wiki/God_Catching_Alchemy_Meister:Gameplay#Weapon_skill Weapon Mastery].
+
+Defeating more than 1 enemy at once with an AOE attack will register as separate kills. If the character gains a level after the first enemy in the AOE dies, however, the rest 
+of the kills do not go towards weapon level exp.
+
+Number of enemies a character while equipped with the weapon for the weapon to go to the next rank:
+{| class="article-table"
+|-
+!Lv1!!Lv2!!Lv3!!Lv4!!Lv5!!Lv6!!Lv7!!Lv8!!Lv9
+|-
+|6||12||15||18||21||24||27||30||30
+|}
+
+Accessories that can be leveled (e.g. Iron Wall Ring) will level up after 50 kills. Accessories that can be leveled up have only one level.
+
+Waiting next to a monster spawn that produces mobs quickly (e.g. Amurent Forestland – Jungle Tribeland and Dijinel Borderland – Troll’s Lair) is 
+the fastest way to gain kills. For ranged weapons, pick an area where ranged enemies spawn.
+
+Yuidora Mine - Demonic Banquet, spawns an exceptionaly  large number of Sei Gobles. Great for farming melee characters at high levels.
+
+Chaotic Warground – Wartorn Ruin, for example, has a great number of Kankuri enemies. Omni or physical attacks work best since different Kankuri subtypes have different elemental weaknesses.
+
+For characters with a long-range AOE attack, Siege Grounds in Yuidora Mines works well. The Black Putetto enemies there spawn in great numbers and often Divide. Seal the Earthman monster portals to the left and right, as well as the Bat portals directly above home base, then pass until turn 10~20. By then, the bottom left, bottom right, top left and top right corners of the map should be covered with Black Putetto. Targeting those corners with an AOE attack should net you 8-10 kills at a go. If the character is close to level up, however, you may want to kill the mobs one at a time, as additional kills after a level up do not count towards weapon level (as previously mentioned).
+
+==Level M Weapons quick reference sheet==
+
+All Level M Weapons can only be obtained in the New Game+. Most of them needs Ultimate Recipe, which will be obtained once Quest No 148 (Training) is completed in New Game+. The rest can be obtained from Yuidora Mine EX Map.
+
+{|class="article-table"
+|+Character-exclusive weapons
+|-
+!Character!!Weapons!!Element!!Skill!!Passive!!Info
+|-
+|rowspan="2"|Wil
+|style="white-space:nowrap;"|God King Hammer
+|Omni
+|style="white-space:nowrap;"|Pierce III
+|style="white-space:nowrap;"|Regen All III
+|Yuidora Mine EX Map, Room of Legensaad, chest
+|-
+|style="white-space:nowrap;"|Legendary Hammer
+|Omni
+|style="white-space:nowrap;"|Forcefield
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|rowspan="3"|Yuela
+|style="white-space:nowrap;"|Soulking Sword
+|Omni
+|style="white-space:nowrap;"|Pierce III
+|style="white-space:nowrap;"|Regen All V
+|Yuidora Mine EX Map, Room of Legensaad, chest
+|-
+|style="white-space:nowrap;"|Haishel Sword
+|Omni
+|style="white-space:nowrap;"|Trophy Hunter
+|style="white-space:nowrap;"| -
+|New Game+ along with her new two clothings
+|-
+|style="white-space:nowrap;"|Kitchen Knife
+|Omni
+|style="white-space:nowrap;"|Fine Chop
+|style="white-space:nowrap;"|FS Regen V
+|Needs Ultimate Recipe. Cutting Moon reach max level
+|-
+|rowspan="2"|Emelita
+|style="white-space:nowrap;"|Archmage Staff
+|Holy
+|style="white-space:nowrap;"|Healing Wind
+|style="white-space:nowrap;"|SP Regen V
+|Yuidora Arena, Emelita's Gauntlet
+|-
+|style="white-space:nowrap;"|Zilterry Staff
+|Omni
+|style="white-space:nowrap;"|New Life
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Royal Necklace (Emelita's route only)
+|-
+|Servalwi
+|style="white-space:nowrap;"|Sylph Parfaite
+|Wind
+|style="white-space:nowrap;"|Leaf Graos
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Herse Parfaite. Kinolas Retel reach max level
+|-
+|Aht
+|style="white-space:nowrap;"|Brass Knuckles
+|Earth
+|style="white-space:nowrap;"|Tornado Upper
+|style="white-space:nowrap;"| -
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Suina
+|style="white-space:nowrap;"|Crystal Ball
+|Ice
+|style="white-space:nowrap;"|Flash Step III
+|style="white-space:nowrap;"|SP Absorb III
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Crayl
+|style="white-space:nowrap;"|Sister's Love
+|Wind
+|style="white-space:nowrap;"|Yuichiri Guardian
+|style="white-space:nowrap;"|SP Regen II<br />FS Regen II
+|Needs Ultimate Recipe and Ev-Yuichiri
+|-
+|Sharty
+|style="white-space:nowrap;"|Drill Gloves
+|Dark
+|style="white-space:nowrap;"|Pierce III
+|style="white-space:nowrap;"| -
+|Needs Ultimate Recipe and Rocket Punch (Rare Drop from Melkaveil, Gun Hellion, or Gun Knight)
+|-
+|Uya
+|style="white-space:nowrap;"|Saerav Fangs
+|Fire
+|style="white-space:nowrap;"|Evasive III
+|style="white-space:nowrap;"|HP Absorb V
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Melodiana
+|style="white-space:nowrap;"|Stasia Lance
+|Holy
+|style="white-space:nowrap;"|Flurry III
+|style="white-space:nowrap;"|Regen All II
+|Needs Ultimate Recipe and Persoa's Lance (see below)
+|-
+|Crayanne
+|style="white-space:nowrap;"|Brother's Love
+|Earth
+|style="white-space:nowrap;"|Yuichiri Guardian
+|style="white-space:nowrap;"|SP Regen II<br />FS Regen II
+|Needs Ultimate Recipe and Ev-Yuichiri
+|-
+|Paraskevas
+|style="white-space:nowrap;"|Shell Battlehammer
+|Ice
+|style="white-space:nowrap;"|Pierce III
+|style="white-space:nowrap;"| -
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Kohakuren
+|style="white-space:nowrap;"|Conflagration Pipe
+|Fire
+|style="white-space:nowrap;"|Fox Inferno
+|style="white-space:nowrap;"|Burn V<br />Regen All III
+|Needs Ultimate Recipe. Also Goddess Pipe (see below) and Athena Gem (Emelita's route only)
+|-
+|Elizasleyn
+|style="white-space:nowrap;"|Seraphic Staff
+|Holy
+|style="white-space:nowrap;"|Magic Resist III
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Karmic Staff (see below)
+|-
+|Gaptahl
+|style="white-space:nowrap;"|Gaptahl Fangs
+|Wind
+|style="white-space:nowrap;"|Counterattack III
+|style="white-space:nowrap;"|HP Absorb V
+|Needs Ultimate Recipe and Thunder Bite (see below)
+|-
+|Ragsmuena
+|style="white-space:nowrap;"|Burial Scythe
+|Dark
+|style="white-space:nowrap;"|Zeleraoben
+|style="white-space:nowrap;"|Death<br />Regen All III
+|Needs Ultimate Recipe and Maria's Heart from Yuma Lake, Western Shore (Yuela's route only)
+|-
+|Mylen
+|style="white-space:nowrap;"|B.N.H. Knife
+|Dark
+|style="white-space:nowrap;"|Sniping Knife
+|style="white-space:nowrap;"|FS Regen V
+|Needs Ultimate Recipe and Persoa's Blade from Yuidora Mine EX Map, Beshtora Seal, chest
+|-
+|Phinilly
+|style="white-space:nowrap;"|Spirit Lance
+|Omni
+|style="white-space:nowrap;"|Bloodsuck III
+|style="white-space:nowrap;"|Regen All II
+|Needs Ultimate Recipe and Marwen's Necklace
+|-
+|Asmodeus
+|style="white-space:nowrap;"|The Annihilator
+|Earth
+|style="white-space:nowrap;"|Flurry III
+|style="white-space:nowrap;"|Death
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Eushully
+|style="white-space:nowrap;"|Infini Spira
+|Omni
+|style="white-space:nowrap;"|Infinite Beating
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Stynia. Stia Vortex reach max level
+|-
+|Black Eushully
+|style="white-space:nowrap;"|Infini Kettle
+|Omni
+|style="white-space:nowrap;"|Endless Heaven
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Stynia. Jiden Kettle reach max level
+|-
+|Anastasia
+|style="white-space:nowrap;"|Infini Bucket
+|Omni
+|style="white-space:nowrap;"|Endless Hell
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Stynia. Balt Bucket reach max level
+|-
+|Ms. Eukleia
+|style="white-space:nowrap;"|Infini Fan
+|Omni
+|style="white-space:nowrap;"|Infinite Petals
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Stynia. Rail Fan reach max level
+|-
+|Roka
+|style="white-space:nowrap;"|Marsterria Spear
+|Holy
+|style="white-space:nowrap;"|Flurry III
+|style="white-space:nowrap;"|Regen All III
+|Needs Ultimate Recipe and Tear of Mars
+|-
+|Lyphia
+|style="white-space:nowrap;"|Age Rod
+|Omni
+|style="white-space:nowrap;"|Soul Shield III
+|style="white-space:nowrap;"|Regen All II
+|Needs Ultimate Recipe from Magnus Rank
+|-
+|Evelyn
+|style="white-space:nowrap;"|Devil's Blue Sky
+|Dark
+|style="white-space:nowrap;"|Trophy Hunter
+|style="white-space:nowrap;"|Poison V
+|Needs Ultimate Recipe and Grotina x2
+|-
+|Hannah
+|style="white-space:nowrap;"|Folter Rod
+|Omni
+|style="white-space:nowrap;"|Light Crusade
+|style="white-space:nowrap;"|SP Regen III
+|Needs Ultimate Recipe. Also Sky Mana Staff and Temple Staff.
+|-
+|Lily
+|style="white-space:nowrap;"|Demon Lord Gloves
+|Omni
+|style="white-space:nowrap;"|Demon Lord's Power
+|style="white-space:nowrap;"|HP Absorb V
+|Needs Ultimate Recipe and Sage Proof
+|-
+|Leguna
+|style="white-space:nowrap;"|Genesis Gloves
+|Omni
+|style="white-space:nowrap;"|Burning Fist
+|style="white-space:nowrap;"|HP Regen V
+|Needs Ultimate Recipe. Also Maria's Heart from Yuma Lake, Western Shore (Yuela's route only) and Miracle Gloves (Yuidora Mine EX Map, Suppression Cavity, chest)
+|-
+|Stone Golem
+|style="white-space:nowrap;"|Diamond Fist
+|Omni
+|style="white-space:nowrap;"|Pierce III
+|style="white-space:nowrap;"|HP Absorb III<br />HP Regen III
+|Needs Ultimate Recipe and Knight Proof
+|}
+
+{| class="article-table"
+|+Multi-Characters Weapons
+|-
+!Type!!Weapons!!Element!!Skill!!Passive!!Info
+|-
+|Hammer
+|style="white-space:nowrap;"|Carbonel's Hammer
+|Holy
+|style="white-space:nowrap;"|Pierce I
+|style="white-space:nowrap;"|Death
+|New Game+, Asmodeus joined
+|-
+|rowspan="2"|Staves
+|style="white-space:nowrap;"|Frozen Staff
+|Ice
+|style="white-space:nowrap;"|Blizzard
+|style="white-space:nowrap;"|Chill V
+|New Game+, Suina friendship
+|-
+|style="white-space:nowrap;"|Karmic Staff
+|Holy
+|style="white-space:nowrap;"|Resurrect III
+|style="white-space:nowrap;"|Death
+|Yuidora Mine EX Map, Oppression Corridor, chest
+|-
+|rowspan="2"|Bow
+|style="white-space:nowrap;"|Ev-Yuichiri
+|Earth
+|style="white-space:nowrap;"| -
+|style="white-space:nowrap;"|Confuse III
+|Crayanne friendship. Can be equipped only by Crayl or Crayanne.
+|-
+|style="white-space:nowrap;"|Lun-Stelina
+|Wind
+|style="white-space:nowrap;"| -
+|style="white-space:nowrap;"|Regen All III
+|Yuidora Mine EX Map, Suppression Cavity, chest
+|-
+|Orb
+|style="white-space:nowrap;"|Silver Crystal
+|Ice
+|style="white-space:nowrap;"| -
+|style="white-space:nowrap;"|Regen All III
+|New Game+<br />200 Knowledge<br />200 Sense
+|-
+|Claws
+|style="white-space:nowrap;"|Auela Claws
+|Omni
+|style="white-space:nowrap;"|Rock Throw
+|style="white-space:nowrap;"|HP Regen III
+|Yuidora Mine EX Map, Devil Bird Nest, chest
+|-
+|rowspan="3"|Gloves
+|style="white-space:nowrap;"|Cat Maid Gloves
+|Omni
+|style="white-space:nowrap;"|Mega Cat Punch
+|style="white-space:nowrap;"|Charm II
+|New Game+<br />Automatic-Broom quest cleared<br />200 Sense
+|-
+|style="white-space:nowrap;"|Miracle Gloves
+|Holy
+|style="white-space:nowrap;"|Omega Cat Punch
+|style="white-space:nowrap;"| -
+|Yuidora Mine EX Map, Suppression Cavity, chest
+|-
+|style="white-space:nowrap;"|Dragon Gloves
+|Fire
+|style="white-space:nowrap;"|Mega Cat Punch
+|style="white-space:nowrap;"|Fear V
+|Yuidora Mine EX Map, Oppression Corridor, chest
+|-
+|Fangs
+|style="white-space:nowrap;"|Thunder Bite
+|Wind
+|style="white-space:nowrap;"|Manhunter
+|style="white-space:nowrap;"|Shock I<br />Rage I
+|Yuidora Mine EX Map, Verdant Cave, chest
+|-
+|rowspan="2"|Spears
+|style="white-space:nowrap;"|Valkyrie Halberd
+|Ice
+|style="white-space:nowrap;"|Projectile Defense
+|style="white-space:nowrap;"|Regen All II
+|New Game+<br />200 Knowledge<br />100 Sense<br />Melodiana joined
+|-
+|style="white-space:nowrap;"|Persoa's Lance
+|Omni
+|style="white-space:nowrap;"|Flurry III
+|style="white-space:nowrap;"|Fear III
+|Yuidora Mine EX Map, Strange Cavern, chest
+|-
+|rowspan="3"|Pipes
+|style="white-space:nowrap;"|Azure Sky Pipe
+|Wind
+|style="white-space:nowrap;"| -
+|style="white-space:nowrap;"| -
+|New Game+
+|-
+|style="white-space:nowrap;"|Devil Pipe
+|Omni
+|style="white-space:nowrap;"|Dark Lance
+|style="white-space:nowrap;"|HP Regen V
+|Yuidora Mine EX Map, Corrupt Dungeon, chest
+|-
+|style="white-space:nowrap;"|Goddess Pipe
+|Holy
+|style="white-space:nowrap;"|Divine Lance
+|style="white-space:nowrap;"|Regen All III
+|Yuidora Mine EX Map, Devil Bird Nest, chest
+|-
+|rowspan="2"|Scythes
+|style="white-space:nowrap;"|Karmic Scythe
+|Holy
+|style="white-space:nowrap;"|Ferocity III
+|style="white-space:nowrap;"|Death
+|New Game+, 200 Knowledge, 100 Sense
+|-
+|style="white-space:nowrap;"|Rebirth Scythe
+|Omni
+|style="white-space:nowrap;"|Resurrect III
+|style="white-space:nowrap;"|Death
+|Yuidora Mine EX Map, Closing Space, chest
+|}
+
+Some items (Sage Proof, Maria's Heart, etc) can only be obtained once per playthrough, so be wise before using them for crafting. Some characters like Servalwi does not have any Level M weapons with Omni element, so if you don't want to spend more times changing weapons everytime you enter different dungeons, better stick with her lower level Omni weapons such as One Ton Ball or Kinolas Retel.
+
+==Relic Accessory quick reference sheet==
+
+All Relics can only be obtained in the New Game+. No Relic drop on the first run, you must clear the Append Disk dungeon at least once (no need for 100% Completion).
+
+{| class="article-table"
+|+Append Disk dungeon accessories
+|-
+!Location
+!style="white-space:nowrap;"|Character
+!style="white-space:nowrap;"|Relic accessory
+!Mob it drops from
+!style="white-space:nowrap;"|Skill
+!style="white-space:nowrap;"|Skill components
+|-
+|rowspan="6"|Advent Bay
+|style="white-space:nowrap;"|Mylen
+|style="white-space:nowrap;"|Magician’s Mask
+|Pale Rider
+|style="white-space:nowrap;"|Warped Essence
+|style="white-space:nowrap;"|Double Action<br />Teleport<br />Darkness Blessing
+|-
+|style="white-space:nowrap;"|Melodiana
+|style="white-space:nowrap;"|Blue Sky Bracers
+|Cherubim
+|style="white-space:nowrap;"|Angelic Awakening
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Regenerate<br />Light Blessing
+|-
+|style="white-space:nowrap;"|Evelyn
+|style="white-space:nowrap;"|Ring of Control
+|Seraphim
+|style="white-space:nowrap;"|Devil’s Seriousness
+|style="white-space:nowrap;"|Double Action<br />Teleport<br />Concentrate<br />Tireless<br />Elemental
+|-
+|style="white-space:nowrap;"|Asmodeus
+|style="white-space:nowrap;"|Beggiade Veil
+|Ophanim
+|style="white-space:nowrap;"|Devil’s Play
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Teleport<br />Elemental
+|-
+|style="white-space:nowrap;"|Crayl
+|style="white-space:nowrap;"|Twin Leaf Clover ♂
+|Ascended One
+|style="white-space:nowrap;"|Force of Nature
+|style="white-space:nowrap;"|Double Action<br />Burrow<br />Tireless<br />Regenerate<br />Earth Blessing
+|-
+|style="white-space:nowrap;"|Lily
+|style="white-space:nowrap;"|Demon Lord Shard
+|Chest where Slime Princess was on revisit
+|style="white-space:nowrap;"|Double Action
+|style="white-space:nowrap;"|Double Action
+|-
+|rowspan="6"|Valkyrie Falls
+|style="white-space:nowrap;"|Yuela
+|style="white-space:nowrap;"|Eastern Hairpin
+|Gigas
+|style="white-space:nowrap;"|Peerless Swordsman
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Forcefield
+|-
+|style="white-space:nowrap;"|Wil
+|style="white-space:nowrap;"|Adventurer Set
+|Orc
+|style="white-space:nowrap;"|Peerless Alchemist
+|style="white-space:nowrap;"|Adventurer<br />Interdimensional
+|-
+|style="white-space:nowrap;"|Lyphia
+|style="white-space:nowrap;"|Menfil Proof
+|Drakaina
+|style="white-space:nowrap;"|Curiosity
+|style="white-space:nowrap;"|Double Action<br />Adventurer<br />Elemental
+|-
+|style="white-space:nowrap;"|Ms. Eukleia
+|style="white-space:nowrap;"|Wooden Sword
+|Norn
+|style="white-space:nowrap;"|Peerless Swordsman
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Forcefield
+|-
+|style="white-space:nowrap;"|Black Eushully
+|style="white-space:nowrap;"|Black Maid Charm
+|Idisi
+|style="white-space:nowrap;"|Black Angel Service
+|style="white-space:nowrap;"|Double Action<br />Levitate
+|-
+|style="white-space:nowrap;"|Eushully
+|style="white-space:nowrap;"|White Maid Charm
+|Valkyrie
+|style="white-space:nowrap;"|White Angel Service
+|style="white-space:nowrap;"|Double Action<br />Levitate
+|-
+|rowspan="5"|Mirage Forest
+|style="white-space:nowrap;"|Ragsmuena
+|style="white-space:nowrap;"|Jet Black Gem
+|Daitengu
+|style="white-space:nowrap;"|Black Spirit
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Teleport<br />Darkness Blessing
+|-
+|style="white-space:nowrap;"|Aht
+|style="white-space:nowrap;"|Training Dumbbell
+|Jormungand
+|style="white-space:nowrap;"|Enduring Spirit
+|style="white-space:nowrap;"|Double Action<br />Burrow<br />Regenerate<br />Earth Blessing
+|-
+|style="white-space:nowrap;"|Roka
+|style="white-space:nowrap;"|Marsterria Crest
+|Bahamut
+|style="white-space:nowrap;"|Inherited Memories
+|style="white-space:nowrap;"|Double Action<br />Regenerate<br />Light Blessing
+|-
+|style="white-space:nowrap;"|Crayanne
+|style="white-space:nowrap;"|Twin Leaf Clover ♀
+|Fafnir
+|style="white-space:nowrap;"|Force of Nature
+|style="white-space:nowrap;"|Double Action<br />Burrow<br />Hyper Regeneration<br />Earth Blessing
+|-
+|style="white-space:nowrap;"|Servalwi
+|style="white-space:nowrap;"|Elven Ornament
+|Erdgeist
+|style="white-space:nowrap;"|Peerless Elf
+|style="white-space:nowrap;"|Double Action<br />Grounded<br />Concentrate<br />Tireless<br />Wind Blessing
+|-
+|rowspan="5"|Phema Sluicegate
+|style="white-space:nowrap;"|Paraskevas
+|style="white-space:nowrap;"|Shell of Memories
+|Abyssal Terror
+|style="white-space:nowrap;"|Power of Nature
+|style="white-space:nowrap;"|Double Action<br />Crash Dive<br />Water Blessing
+|-
+|style="white-space:nowrap;"|Gaptahl
+|style="white-space:nowrap;"|Gaptahl’s Saddle
+|Garuda
+|style="white-space:nowrap;"|Dragon Instinct
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Grounded<br />Wind Blessing
+|-
+|style="white-space:nowrap;"|Anastasia
+|style="white-space:nowrap;"|Eggy Bucket
+|Devilfish
+|style="white-space:nowrap;"|Beast Spirit
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Teleport
+|-
+|style="white-space:nowrap;"|Kouhakuren
+|style="white-space:nowrap;"|Flame Pouch
+|Quetzalcoatl
+|style="white-space:nowrap;"|Earnest Effort
+|style="white-space:nowrap;"|Double Action<br />Firewalk<br />Concentrate<br />Tireless<br />Fire Blessing
+|-
+|style="white-space:nowrap;"|Suina
+|style="white-space:nowrap;"|Ice Mana Soul
+|Lenia Vea
+|style="white-space:nowrap;"|Alter Ego
+|style="white-space:nowrap;"|Double Action<br />Crash Dive<br />Regenerate<br />Water Blessing
+|-
+|rowspan="4"|Phema Mountains
+|style="white-space:nowrap;"|Phinilly
+|style="white-space:nowrap;"|Fairy Wings
+|Razorwing
+|style="white-space:nowrap;"|Dazzling Air
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Light Blessing<br />Darkness Blessing
+|-
+|style="white-space:nowrap;"|Emelita
+|style="white-space:nowrap;"|Zilterry Insignia
+|Thunder Wyrm
+|style="white-space:nowrap;"|Royal Lineage
+|style="white-space:nowrap;"|Double Action<br />Concentrate<br />Tireless<br />Teleport
+|-
+|style="white-space:nowrap;"|Uya
+|style="white-space:nowrap;"|Tail Ornament
+|Freki
+|style="white-space:nowrap;"|True Tail’s Power
+|style="white-space:nowrap;"|Double Action<br />Firewalk<br />Regenerate<br />Flame Blessing
+|-
+|style="white-space:nowrap;"|Elizaleyn
+|style="white-space:nowrap;"|Lieve Microphone
+|Siren
+|style="white-space:nowrap;"|Listen to My Song!
+|style="white-space:nowrap;"|Double Action<br />Levitate<br />Regenerate<br />Light Blessing
+|}
+{| class="article-table"
+|+Otherwise acquired accessories
+|-
+!style="white-space:nowrap;"|Character
+!style="white-space:nowrap;"|Relic accessory
+!Method
+!Requirements
+!style="white-space:nowrap;"|Skill
+!style="white-space:nowrap;"|Skill components
+|-
+|style="white-space:nowrap;"|Sharty
+|style="white-space:nowrap;"|Beautiful Jewels
+|Crafted
+|Valkyrie Falls cleared<br />250 Sense
+|style="white-space:nowrap;"|Master Thief
+|style="white-space:nowrap;"|Double Action<br />Adventurer
+|-
+|style="white-space:nowrap;"|Hannah
+|style="white-space:nowrap;"|Saint’s Necklace
+|Crafted
+|Ultimate Recipe obtained
+|style="white-space:nowrap;"|Miracle of Prayer
+|style="white-space:nowrap;"|Double Action<br />Teleport<br />Concentrate<br />Tireless<br />Light Blessing
+|-
+|style="white-space:nowrap;"|Leguna
+|style="white-space:nowrap;"|Pompous Mantle
+|Mutated from Red Mantle
+|Stone Golem joined<br />250 Sense
+|style="white-space:nowrap;"|Barrier II
+|style="white-space:nowrap;"|Double Action<br />Ethereal
+|-
+|style="white-space:nowrap;"|Golem
+|style="white-space:nowrap;"|Almighty Stone
+|Mutated from Animation Stone
+|Leguna joined<br />250 Knowledge
+|style="white-space:nowrap;"|Double Action
+|style="white-space:nowrap;"|Double Action
+|}
+
+Relic drops are considered Rare drops, therefore they will not be displayed in the usual drop list window with brown/bronze color, but yellow/gold window instead.
+
+==Append disk dungeon tips==
+
+Recommended time to clear: second game, chapter 9 (after Wil reaches Magnus), after finishing all Yuidora Mine EX dungeons. At Magnus rank, Wil has 400 command which is vital for deploying the more expensive units (Asmodeus, etc). Note that your party doesn’t get any better if you wait for third game to clear it.
+
+Obtain Fountain of Youth on your first run, rebirth Leguna and Hannah (and Stone Golem if you got Bronze Coins from that run), level them to cap their stats, and the second run should be far easier. Hunt for the remaining Advent Bay accessories and transmigrate more characters. Clear Phema Mountains to obtain Reaper Bane recipe and materials, then clear the rest.
+
+It is possible to utilize a character with double action to explore/gap close/attack before returning them to the base. Abusing consumables will also makes your run a lot easier. Particularly, the combination of teleport and recall allows you to secure the map, hold key positions, reposition, re-formation, and clear all portals on-sight with the exception of advent bay. Dying is also a good option, as revive acts as a free reset, allowing you to use that unit again within the same turn. Even so, owning at least 2-3 characters with killing potential is necessary to attempt a clear, though theoretically you could also equip a character with barely any res/con with a mirror and do suicidal reflect attack, revive, teleport, rinse and repeat. 
+===Advent Bay - Pagan Seal===
+{| border="1" class="article-table"
+! style="white-space: nowrap; text-align: right;"|Unlock
+|Chapter 1
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;"|Recommended Units
+|-
+| style="white-space: nowrap; text-align: right;"|Holy resist
+|Holy AOE and ranged attacks
+|-
+| style="white-space: nowrap; text-align: right;"|Melee
+|Some enemies have Projectile Defence and Forcefield, especially early on
+|-
+| style="white-space: nowrap; text-align: right;"|Flight
+|Required to seal a few portals early in the map
+|-
+| style="white-space: nowrap; text-align: right;"|Anti-Death
+|The 2 Pale Rider enemies instant-kill.
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;"|Guide and Tips
+|-
+| colspan="2"|Tips for Advent Bay first-timers: you may want to level Lily, Leguna and Stone Golem exclusively at Deadbeat Dungeon with Marwen’s Ring and Necklace to increase their stats. This way they’ll be more useful in the first Advent Bay run.
+
+Most enemies are weak to Dark damage. With the exception of Pale Riders(S+), Slime Spearmaid(B), Slime Swordmaid(B), Slime War Princess(B) and Slime Elf (B). All angels enemies (Seraphim, Cherubim, Ophanim) has ''Undress III'', ''Prevail II'' and ''Hyper Regeneration''. Be very careful against Seraphim, since they have ''Reflect III'' which can kill your characters if they happen to have very high damage output (Ragsmuena, Yuela, Asmodeus, etc).
+
+You may want to save-end turn-kill-load (save-scum) the two Pale Riders for their accessory, since there are only two of them per try.
+
+Slime enemy drops:
+
+Slime Princess - Dark Dragon Staff<br />Slime Swordmaid - Inferno Pipe<br />Slime Spearmaid - Byakko<br />Slime War Princess - Rain Scythe<br />Slime Elf - Icicle Bow<br />Slime Priestess - Razor Gloves
+
+The slimes do NOT spawn in the second run onwards, so the first run is your only chance to get these weapons until you start another New Game+.
+|}
+
+
+===Phema Mountains - Thunder Peak===
+{| border="1" class="article-table"
+! style="white-space: nowrap;text-align:right;"|Unlock
+|Gaptahl joined your party, not as clone unit or guest
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;"|Recommended Units
+|-
+| style="white-space: nowrap; text-align: right;"|Flight
+|Or any skill combination that includes this (e.g. Interdimensional)
+|-
+| style="white-space: nowrap; text-align: right;"|Grounded
+|Most areas are electrified.
+|-
+| style="white-space: nowrap; text-align: right;"|Forcefield/Seal
+|So that characters don’t get targeted by Nightmare Lightning skill
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;"|Guide and Tips
+|-
+| colspan="2"|Lightning strikes the map 3 times at the end of every turn at random places. Any unit (allied or enemy) struck by lightning will be reduced to 1 HP, 0 SP and 0 FS. Have some healing items ready. Wind resist rank does not prevent this lightning strikes. All enemies have '''Nightmare Lightning''' attack (range 5, Wind), and this attack has ''Charm III'', ''Confuse III'', ''Shock III'' and ''Fear III'' status effects, can be prevented by raising Wind resistance to X level. Units with Charm status will skip their turn completely.
+
+It is highly recommended to raise Wind resistance to X using Gems for Wil and the three heroines, also Typhoon Necklace for Lily, since they are capable of traveling through any type of terrain. Gaptahl is also recommended for this map but don't use his Level M Gaptahl Fangs weapon. You can equip Crayl with Wing Bracelet (Flight). The rest must sacrifice their accessory slots to equip either Wing Bracelet or Rubber Bracelet. You can also craft Faithful Necklace to prevent Charm.
+|}
+
+
+===Valkyrie Falls - Land of Regrets===
+{| class="article-table" border="1"
+! style="white-space: nowrap; text-align: right;"|Unlock
+|Kohakuren joined your party, not as clone unit or guest
+|-
+!colspan="2" style="white-space: nowrap; text-align: center;"|Recommended Units
+|-
+| style="white-space: nowrap; text-align: right;"|Anti-Death
+|Ragsmuena, Asmodeus, Stone golem, Lyphia and Evelyne are naturally immune to instant death
+|-
+| style="white-space: nowrap; text-align: right;"|Displace
+|Teleport Stone works as well
+|-
+| style="white-space: nowrap; text-align: right;" |Range 5+ attacks
+|Against Idisi. Hannah and Serawi can kill them without risk (seal + long range attack)
+|-
+| style="white-space: nowrap; text-align: right;" | Ranged units
+|Most enemies have short range
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;" |Guide and Tips
+|-
+| colspan="2" |All enemies on this map are able to intant-kill characters without Anti-Death. Clearing Phema Mountains and crafting Reaper Bane before this map will allow you to have a much easier time. Range 5 or greater attacks are needed to clear Idisi enemies (which have range 9 instant-kill attacks and located beyong your melee characters could reach) before you can Displace your units to clear the map and claim treasure.
+Other than the Idisi, most enemies do not have a ranged attack (or limited ranged capabilities). Gigas have a 2-range rock throw attack, and other than Drakaina (seal + 3 range fire attack)/Idisi (9 range snipe), extensive map control and kiting ensures nothing can ever touch you.
+
+While Idisi sniping can be annoying, characters with Seal or Forcefield is immune to their harassment. Characters with long range high evade are also viable options to take them out with minimal risks. Hannah and Serawi both possess seal and an ability that can reach the Idisi, and Serawi in particular possess Enhanced Battery, a 9-range attack. Alternatively, Mylen with her Explosive Barrage also works wonder. On your second run forward, as the Idisi is all within 9 range of the base/gates, you can also take risk and just revive your character if they do get killed while sniping back.
+
+Additional rare drop besides the relic accessories:<br />Orc - Storm Scythe
+|}
+
+===Phema Sluicegates - Parallel Rivers===
+{| class="article-table" border="1"
+! style="white-space: nowrap; text-align: right;" |Unlock
+|Ragsmuena joined your party, not as clone unit or guest
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;" |Recommended Units
+|-
+| style="white-space: nowrap; text-align: right;" |Teleport
+|To access north and south part of the map
+|-
+| style="white-space: nowrap; text-align: right;" |Dive
+|To access west and east part of the map
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;" |Guide and Tips
+|-
+| colspan="2" |The six areas at the sides flood and drain every 3 turns. A large amount of enemies are present, but monster spawns are slow so it’s possible to clean up the map quickly. Monster spawn on turns 2, 8, 14, and so on.
+Long range bombard attacks (e.g Mylen) will make farming on this map much easier.
+
+Additional rare drops besides the relic accessories:<br />Garuda – Dragonfire Staff<br />Lenia Vea – Icicle Gloves
+|}
+
+===Mirage Forest - Burning Sands===
+{| class="article-table" border="1"
+! style="white-space:nowrap;text-align: right;" |Unlock
+|Chapter 1
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;" |Recommended Units
+|-
+| style="white-space: nowrap;text-align: right;" |Teleport/Flight
+|Characters that have neither will expend 4 FS per tile moved
+|-
+| style="white-space: nowrap;text-align: right;" |Earth resist S
+|Characters without at least S-rank resist will take damage every turn from sandstorm
+|-
+| style="white-space: nowrap;text-align: right;" |Melee
+|Most enemies have Projectile Defense
+|-
+! colspan="2" style="white-space: nowrap; text-align: center;" |Guide and Tips
+|-
+| colspan="2" |Dragon enemies can waste your character's attacks completely (no matter if you can one-shot them) with their high chance to trigger their ''Counterattack III'' and ''Intimidate III'' skill, most of them also have ''Shield III'', ''Cover III'' and ''Prevail II'' skill, so use Area attacks whenever they start to flock at each other. All enemies are weak to Wind damage.
+If you plan to clear this map after advent bay (while being overall difficult, advent bay gimmicks are much less annoying in general), the razor gloves can make the map extremely easy, as it can be worn by Aht, Stone golem, Leguna, and Lily, and turn them into powerhouses. Given that most enemies have prevail II/III, is tanky, and many have Cover III, intimidate and Counterattack, being able to kill secure quickly is critical and can make the run much easier. Having an enemy at stage 2 prevail (+50% stat) is arguably much worse than having them at full health. Prevail II thresholds are 65% and 35%.
+
+Additional rare drops besides the relic accessories:<br />Fafnir – Explosive Hammer<br />Bahamut – Dragon Eye
+|}
+
+All append disk dungeons are availabe only in New Game+ with the option '''Version 2.0 Extra Maps''' enabled.
+[[Category:God Catching Alchemy Meister|Equipment guide]]

@@ -1,0 +1,185 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+==Clothes==
+Most recipes here are unlocked when you gain new companions, complete their quests, or see their events; to get some events, you need to level those characters. You can access extra H-scenes for current route heroine by upgrading her clothes to a certain point (two fabric treatment used?)
+
+{| border="1" cellpadding="0" cellspacing="0" class="article-table"
+!rowspan="2" style="text-align:center;"|No.
+!rowspan="2" style="text-align:center;"|Name
+!colspan="4" style="text-align:center;"|Reagents
+!rowspan="2" style="text-align:center;"|Requirements
+|-
+!style="text-align:center;"|1
+!style="text-align:center;"|2
+!style="text-align:center;"|3
+!style="text-align:center;"|4
+|-
+!scope="row" style="text-align:center;"|001
+|style="white-space:nowrap;"|Beast Master Armor
+|style="white-space:nowrap;"|Lizard Fang x1
+|style="white-space:nowrap;"|Lizard Skin x2
+|style="white-space:nowrap;"|Corshino Steel x1
+|style="white-space:nowrap;"|Gnome Essence x1
+|Chapter 1+<br />Aht Lvl 6
+|-
+!scope="row" style="text-align:center;"|002
+|style="white-space:nowrap;"|Dark Knight Armor
+|style="white-space:nowrap;"|Seton Steel x1
+|style="white-space:nowrap;"|Black Stone x2
+|style="white-space:nowrap;"|Fire Fang x1
+|style="white-space:nowrap;"|Demon Essence x1
+|Chapter 3+<br />Sharty Lvl 12
+|-
+!scope="row" style="text-align:center;"|003
+|style="white-space:nowrap;"|Flare Hunter Armor
+|style="white-space:nowrap;"|Flame Stone x3
+|style="white-space:nowrap;"|Harpua Feather x3
+|style="white-space:nowrap;"|Huge Fish Fang x4
+|style="white-space:nowrap;"|Ifrit Essence x1
+|Chapter 4+<br />Quest #59 "Clear the Saerav" clear
+|-
+!scope="row" style="text-align:center;"|004
+|style="white-space:nowrap;"|Brave Lord Armor
+|style="white-space:nowrap;"|Albunea Steel x1
+|style="white-space:nowrap;"|Rainbow Grass x4
+|style="white-space:nowrap;"|Pearl Stone x2
+|style="white-space:nowrap;"|Elemental Essence x1
+|Chapter 6+<br />Aht Lvl 14<br />Suina Lvl 12<br />Uya Lvl 18<br />Crayl Lvl 18
+|-
+!scope="row" style="text-align:center;"|005
+|style="white-space:nowrap;"|Vestal Blade Armor
+|style="white-space:nowrap;"|Pearl Steel x1
+|style="white-space:nowrap;"|Silver Hair x4
+|style="white-space:nowrap;"|Angel Halo x2
+|style="white-space:nowrap;"|Angel Essence x2
+|Chapter 7+<br />Elizasleyn joined
+|-
+!scope="row" style="text-align:center;"|006
+|style="white-space:nowrap;"|Gothic Doll Armor
+|style="white-space:nowrap;"|Reyshia Steel x1
+|style="white-space:nowrap;"|Black String x10
+|style="white-space:nowrap;"|Angel Beads x1
+|style="white-space:nowrap;"|Elemental Essence x3
+|NG+
+|-
+!scope="row" style="text-align:center;"|007
+|style="white-space:nowrap;"|God Slayer Armor
+|style="white-space:nowrap;"|Reyshia Steel x1
+|style="white-space:nowrap;"|Divine Bones x2
+|style="white-space:nowrap;"|Angel Essence x2
+|style="white-space:nowrap;"|Devil Beads x1
+|NG+
+|-
+!scope="row" style="text-align:center;"|008
+|style="white-space:nowrap;"|Swan Robe
+|style="white-space:nowrap;"|Feathers x1
+|style="white-space:nowrap;"|Animal Fin x1
+|style="white-space:nowrap;"|Waterfowl Skin x2
+|style="white-space:nowrap;"|Undine Essence x1
+|Chapter 1+<br />Suina Lvl 7
+|-
+!scope="row" style="text-align:center;"|009
+|style="white-space:nowrap;"|Sage Robe
+|style="white-space:nowrap;"|Black String x5
+|style="white-space:nowrap;"|Soft Fur x2
+|style="white-space:nowrap;"|Rainbow Thread x1
+|style="white-space:nowrap;"|Elemental Essence x1
+|Chapter 3+<br />Melodiana joined
+|-
+!scope="row" style="text-align:center;"|010
+|style="white-space:nowrap;"|Blessed Robe
+|style="white-space:nowrap;"|Pearl Stone x4
+|style="white-space:nowrap;"|Angel Feather x5
+|style="white-space:nowrap;"|White String x5
+|style="white-space:nowrap;"|Angel Essence x2
+|Chapter 5-6<br />Quest #75 "Misanshel's Trial" clear
+|-
+!scope="row" style="text-align:center;"|011
+|style="white-space:nowrap;"|Pumpkin Robe
+|style="white-space:nowrap;"|Ramius Stone x1
+|style="white-space:nowrap;"|Brown String x4
+|style="white-space:nowrap;"|Pumpkin x5
+|style="white-space:nowrap;"|Gnome Essence x2
+|Crayanne Lvl 28
+|-
+!scope="row" style="text-align:center;"|012
+|style="white-space:nowrap;"|Frog Queen Robe
+|style="white-space:nowrap;"|Rien Stone x1
+|style="white-space:nowrap;"|Electric Skin x3
+|style="white-space:nowrap;"|Water Bones x2
+|style="white-space:nowrap;"|Sprite Essence x2
+|Chapter 8<br />Gaptahl joined
+|-
+!scope="row" style="text-align:center;"|013
+|style="white-space:nowrap;"|Gothic Rocker Robe
+|style="white-space:nowrap;"|Diamond x2
+|style="white-space:nowrap;"|Black String x10
+|style="white-space:nowrap;"|Fairy Beads x1
+|style="white-space:nowrap;"|Elemental Essence x3
+|NG+
+|-
+!scope="row" style="text-align:center;"|014
+|style="white-space:nowrap;"|Little Devil Robe
+|style="white-space:nowrap;"|Dark Bones x3
+|style="white-space:nowrap;"|Mare Tail x1
+|style="white-space:nowrap;"|Mare Wing x2
+|style="white-space:nowrap;"|Mare Essence x1
+|NG+
+|-
+!scope="row" style="text-align:center;"|015
+|style="white-space:nowrap;"|Sprite Tunic
+|style="white-space:nowrap;"|Harpua Feather x2
+|style="white-space:nowrap;"|White String x2
+|style="white-space:nowrap;"|Evening Primrose x2
+|style="white-space:nowrap;"|Sprite Essence x1
+|Chapter 2+<br />Crayl joined
+|-
+!scope="row" style="text-align:center;"|016
+|style="white-space:nowrap;"|Undine Tunic
+|style="white-space:nowrap;"|Mithril x1
+|style="white-space:nowrap;"|Monster Fin x2
+|style="white-space:nowrap;"|Fish Scale x2
+|style="white-space:nowrap;"|Undine Essence x1
+|Chapter 3+<br />Suina Lvl 15<br />Quest #5 "Underground Lake" clear
+|-
+!scope="row" style="text-align:center;"|017
+|style="white-space:nowrap;"|Shade Tunic
+|style="white-space:nowrap;"|Insect Shell x2
+|style="white-space:nowrap;"|Mare Wing x2
+|style="white-space:nowrap;"|Spirit Stone x4
+|style="white-space:nowrap;"|Demon Essence x1
+|Chapter 5+<br />Sharty Lvl 25<br />Melodiana Lvl 25
+|-
+!scope="row" style="text-align:center;"|018
+|style="white-space:nowrap;"|Ifrit Tunic
+|style="white-space:nowrap;"|Fire Bones x1
+|style="white-space:nowrap;"|Red String x2
+|style="white-space:nowrap;"|Sunflower x2
+|style="white-space:nowrap;"|Ifrit Essence x2
+|Chapter 7+<br />Dungeon "Fox Shrine" clear
+|-
+!scope="row" style="text-align:center;"|019
+|style="white-space:nowrap;"|Harmonic Tunic
+|style="white-space:nowrap;"|Holy Bones x1
+|style="white-space:nowrap;"|Rainbow Thread x3
+|style="white-space:nowrap;"|Mifu Skin x1
+|style="white-space:nowrap;"|Elemental Essence x2
+|Chapter 7<br />Paraskevas and Gaptahl joined<br />Crayanne Lvl 28<br />Kohakuren Lvl 35
+|-
+!scope="row" style="text-align:center;"|020
+|style="white-space:nowrap;"|Gothic Maid Tunic
+|style="white-space:nowrap;"|Divine Bones x1
+|style="white-space:nowrap;"|Black String x10
+|style="white-space:nowrap;"|Devil Beads x1
+|style="white-space:nowrap;"|Elemental Essence x3
+|NG+
+|-
+!scope="row" style="text-align:center;"|021
+|style="white-space:nowrap;"|Elf Princess Tunic
+|style="white-space:nowrap;"|Mifu Skin x1
+|style="white-space:nowrap;"|Mithril x10
+|style="white-space:nowrap;"|Secret Herbs x3
+|style="white-space:nowrap;"|Devil Beads x1
+|NG+
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Clothes)]]

@@ -1,0 +1,1142 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==Alchemy==
+For successfully producing an item you must acquire a recipe and gather enough ingredients. To get recipe your workshop must meet level requirement if they are set ('''Workshop'''), you also must have enough skill in synthesis ('''Synth2'''). They may also be certain special requirements, like having a companion join you, or meeting a certain event ('''Special'''). After you get a recipe, you need to have enough ingredients (you may need 1 to 4 different types of them '''Ingr 1-4''') and have enough skill in synthesis ('''Synth1'''). '''LV''' is the level of item, you can't use higher level weapons, if you don't have enough mastery in weapon skill.
+
+==消費(Consumables) ==
+
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1100px;"
+! scope="row"|
+装飾
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+【発明：薄桃色の染料】
+
+Recipe: Light pink dye
+|E
+|
+赤キノコ(1)
+
+Red mushroom (1)
+|
+白草(1)
+
+White grass (1)
+| -
+| -
+|E
+|
+お酒等の色を付ける際に使う染料
+
+Dye for sake coloring
+| -
+| -
+| Trigger quest#2
+|-
+! scope="row"|2
+|
+【発明：薄水色の染料】
+
+Recipe: Light blue dye
+|E
+|
+青のキノコ(1)
+
+Blue mushroom (1)
+|
+白草(1)
+
+White grass (1)
+| -
+| -
+|E
+|
+売却専用の薄水色の染料
+
+Ligth blue dye for sale
+| -
+| -
+| -
+|-
+! scope="row"|3
+|
+【発明：薄緑色の染料】
+
+Recipe: Light green dye
+|E
+|
+緑草(1)
+
+Green grass (1)
+|
+白草(1)
+
+White grass (1)
+| -
+| -
+|E
+|
+売却専用の薄緑色の染料
+
+Ligth green dye for sale
+| -
+| -
+| -
+|-
+! scope="row"|4
+|
+【発明：甘い果物の香料】
+
+Recipe: Flavor of sweet fruit
+|E
+|
+完熟林檎(1)
+
+Ripe apple (1)
+|
+香葉(1)
+
+Aroma leaves (1)
+| -
+| -
+|E
+|
+お酒等に香りを付ける香料
+
+Spice for sake flavoring
+| -
+| -
+| -
+|-
+! scope="row"|5
+|【発明：痩養病の薬】
+|E
+|
+治癒の水・小(3)
+
+Small healing potion (3)
+|
+香葉(1)
+
+Aroma leaves (1)
+|
+白草(1)
+
+White grass (1)
+| -
+|E
+|
+売却専用の体力回復剤
+
+Healing water for sale
+| -
+| -
+| Trigger quest#4
+|-
+! scope="row"|6
+|
+【発明：甘蜜樽】
+
+Recipe: Barrel of sweet nectar
+|E
+|
+完熟林檎(1)
+
+Ripe apple (1)
+|
+香葉(1)
+
+Aroma leaves (1)
+| -
+| -
+|E
+|
+売却専用の甘蜜樽
+
+Barrel of sweet nectar for sale
+| -
+| -
+| -
+|-
+! scope="row"|7
+|
+【発明：青く光る石細工】
+
+Recipe: Blue shining sculpture
+|E
+|
+青魔法石(1)
+
+Blue magic stone (1)
+|
+白魔法石(1)
+
+White magic stone (1)
+| -
+| -
+|E
+|
+売却専用の青い石細工
+
+Blue sculpture for sale
+| -
+| -
+| -
+|-
+! scope="row"|8
+|
+【発明：茶色の生地】
+
+Recipe: Brown material
+|E
+|
+茶の魔術糸(3)
+
+Brown magic thread (3)
+| -
+| -
+| -
+|E
+|
+売却専用の茶色の生地
+
+Brown material for sale
+| -
+| -
+| -
+|-
+! scope="row"|9
+|
+【発明：青色の生地】
+
+Recipe: Blue material
+|E
+|
+白い魔術糸(3)
+
+White magic thread (3)
+| -
+| -
+| -
+|E
+|
+売却専用の青色の生地
+
+Blue material for sale
+| -
+| -
+| -
+|-
+! scope="row"|10
+|
+【発明：緑色の生地】
+
+Recipe: Green material
+|E
+|
+緑の魔術糸(3)
+
+Green magic thread (3)
+| -
+| -
+| -
+|E
+|
+売却専用の緑色の生地
+
+Green material for sale
+| -
+| -
+| -
+|-
+! scope="row"|11
+|
+【消費：治癒の水・小】
+
+Recipe: Small healing potion
+|E
+|
+橙色の木の実(2)
+
+Orange nut (2)
+| -
+| -
+| -
+|E
+|
+HPを30回復する
+
+30 HP is recovered
+| -
+| -
+| -
+|-
+! scope="row"|12
+|
+【消費：闘技の水・小】
+
+Recipe: Small potion of battle
+|E
+|
+緑色の木の実(2)
+
+Green nut (2)
+| -
+| -
+| -
+|E
+|
+SPを30回復する
+
+30 SP is recovered
+| -
+| -
+| -
+|-
+! scope="row"|13
+|
+【消費：勇壮の水・小】
+
+Recipe: Small potion of bravery
+|E
+|
+黄色の木の実(2)
+
+Yellow nut (2)
+| -
+| -
+| -
+|E
+|
+FSを30回復する
+
+30 FS is recovered
+| -
+| -
+| -
+|}
+
+==武器(Weapons)==
+
+
+{| border="1" cellpadding="1" cellspacing="1" style="color: inherit; background: inherit; width: 1300px;"
+! scope="row"|武器
+! scope="col"|Name
+! scope="col"|Type
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Attribute
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+新米の鉄槌
+
+Novice's hammer
+|
+鉄槌
+
+Hammer
+|E
+|
+鉄石(1)
+
+Ore (1)
+|
+蝙蝠の牙(1)
+
+Bat's fang (1)
+| -
+| -
+|E
+|物理 (Physical)
+|
+駆け出しの新米職人が使うハンマー
+
+Hammer used by novice craftsman
+| -
+| -
+| -
+|-
+! scope="row"|2
+|呪鍛ナイフ
+|
+剣
+
+Sword
+|E
+|
+鉄石(1)
+
+Ore (1)
+|
+蝙蝠の牙(1)
+
+Bat's fang (1)
+| -
+| -
+|E
+|物理 (Physical)
+|
+職人が鍛え上げたナイフ
+
+Knife, trained by craftsman
+| -
+| -
+| -
+|-
+! scope="row"|3
+|
+光の杖
+
+Staff of light
+|
+杖
+
+Staff
+|E
+|
+白魔法石(1)
+
+White magic stone (1)
+|
+白い魔術糸(1)
+
+White magic thread (1)
+|
+木枝(1)
+
+Branch (1)
+| -
+|E
+|神聖 (Sacred)
+|
+不死や霊体に有効な聖なる杖
+
+Holy staff effective against undead and ghosts
+| -
+| -
+|
+エミリッタの加入
+
+Emilitta is joined
+|-
+! scope="row"|4
+|
+羽弓
+
+Weak bow
+|
+弓
+
+Bow
+|E
+|
+水鳥の羽毛(1)
+
+Water bird's feather (1)
+|
+木枝(1)
+
+Branch (1)
+|
+弾力のある蔦 (1)
+
+Flexible ivy (1)
+| -
+|E
+|電撃(Lightning)
+|
+ハルピュアの足で扱う細工の弓
+
+Bow made from harpy's leg
+| -
+| -
+|
+セラウィの加入
+
+Serawi is joined
+|-
+! scope="row"|5
+|
+蒼水晶
+
+Blue crystal
+|
+水晶
+
+Crystal
+|E
+|
+青魔法石(1)
+
+Blue magic stone (1)
+|
+青い水晶片(1)
+
+Piece of blue crystal (1)
+| -
+| -
+|E
+|冷却 (Cold)
+|
+全体が蒼に染まった水晶
+
+Entirely blue crystal
+| -
+| -
+|
+水精スイナの加入
+
+Water spirit Suina is joined
+|-
+! scope="row"|6
+|
+石塊ナックル
+
+Stone knuckle
+|
+鈎爪
+
+Claw
+|E
+|
+鉄石(5)
+
+Ore (5)
+|
+研磨した土塊(2)
+
+Grinding earth soul (2)
+| -
+| -
+|E
+|地脈(Earth)
+|
+石塊で作った硬い拳
+
+Hard fist made from stone
+| -
+| -
+|
+土精アトの加入
+
+Earth spirit Ato is joined
+|}
+
+==装飾(Accessories)==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1100px;"
+! scope="row"|
+装飾
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+歴戦の指輪
+
+Ring of army
+|E
+|
+コルシノ鋼(1)
+
+Corsino steel (1)
+|
+魔法石(1)
+
+Magic stone (1)
+|
+赤の液(1)
+
+Red liquid (1)
+| -
+|E
+|
+物理攻撃が増す魔法の指輪
+
+Magic ring, increasing p. attack
+| -
+| -
+|
+『歴戦の指輪』成長MAX
+
+Ring of army growth MAX
+|-
+! scope="row"|2
+|
+砦の指輪
+
+Ring of fort
+|E
+|
+コルシノ鋼(1)
+
+Corsino steel (1)
+|
+魔法石(1)
+
+Magic stone (1)
+|
+緑の液(1)
+
+Green liquid (1)
+| -
+|E
+|
+物理防御が増す魔法の指輪
+
+Magic ring, increasing p. defence
+| -
+| -
+|
+『砦の指輪』成長MAX
+
+Ring of fort growth MAX
+|-
+! scope="row"|3
+|
+塔の首輪
+
+Collar of tower
+|E
+|
+コルシノ鋼(1)
+
+Corsino steel (1)
+|
+魔法石(1)
+
+Magic stone (1)
+|
+黄の液(1)
+
+Orange liquid (1)
+| -
+|E
+|
+魔法攻撃が増す魔法の首輪
+
+Magic collar, increasing m. attack
+| -
+| -
+|
+『塔の首輪』成長MAX
+
+Collar of tower growth MAX
+|}
+
+==衣装 (Clothes)==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1200px;"
+! scope="row"|
+衣装
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+獣剣士の闘衣
+
+Battle suit of beast swordsman
+|D
+|
+蜥蜴の牙(1)
+
+Lizard's fang (1)
+|
+柔らかい毛皮(2)
+
+Soft fur (2)
+|
+コルシノ鋼(1)
+
+Corsino steel (1)
+|
+地精魂片(1)
+
+Piece of earth spirit's soul (1)
+|E
+|
+ユエラの為に作った地脈属性の衣装
+
+Earth attribute clothes for Yuera
+| -
+| -
+|
+土精アトの加入・LVUP
+
+Earth spirit Ato joined and LVL UP
+|-
+! scope="row"|2
+|
+水鳥の術衣
+
+Art clothes of water bird
+|D
+|
+水鳥の羽毛(1)
+
+Water bird's feather (1)
+|
+水鳥のヒレ(1)
+
+Water bird's fillet (1)
+|
+水鳥の白皮(2)
+
+Water bird's white skin (2)
+|
+水精魂片(1)
+
+Piece of water spirit's soul (1)
+|E
+|
+エミリッタの為に作った冷却属性の衣装
+
+Cold attribute clothes for Emilitta
+| -
+| -
+|
+水精スイナの加入・LVUP
+
+Water spirit Suina joined and LVL UP
+|}
+
+==家具 (Furniture)==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1100px;"
+! scope="row"|家具
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+小さな本棚
+
+Small bookshelf
+|E
+|
+木枝(1)
+
+Branch (1)
+|
+鉱石(1)
+
+Ore (1)
+| -
+| -
+|E
+|
+『部屋』に配置可能な家具　知識UP
+
+For "Room". Knowledge UP
+| -
+| -
+| -
+|-
+! scope="row"|2
+|
+硬いベッド
+
+Hard bed
+|E
+|
+鉱石(2)
+
+Ore (2)
+|
+木枝(1)
+
+Branch (1)
+| -
+| -
+|E
+|
+『部屋』に配置可能な家具　店員数UP
+
+For "Room". Number of assistant UP
+| -
+| -
+| -
+|-
+! scope="row"|3
+|
+木製の商品棚
+
+Wooden shelf for goods
+|E
+|
+鉱石(1)
+
+Ore (1)
+|
+木枝(1)
+
+Branch (1)
+| -
+| -
+|E
+|
+『店舗』に配置可能な家具　販売数UP
+
+For "Store". Number of items for sale UP
+| -
+| -
+| -
+|-
+! scope="row"|4
+|
+木製の武器立て
+
+Wooden stand for weapons
+|E
+|
+木枝(2)
+
+Branch (2)
+| -
+| -
+| -
+|E
+|
+『店舗』に配置可能な家具　購買欲UP
+
+For "Store". Purchase desire UP
+| -
+| -
+| -
+|-
+! scope="row"|5
+|
+木製の受付
+
+Wooden deck
+|E
+|
+木枝(2)
+
+Branch (2)
+| -
+| -
+| -
+|E
+|
+『店舗』に配置可能な家具　高値段UP
+
+For "Store". Max price UP
+| -
+| -
+| -
+|-
+! scope="row"|6
+|
+合成壺
+
+Synthetic jar
+|E
+|
+研磨した土塊(2)
+
+Gringind earth soul (2)
+| -
+| -
+| -
+|E
+|
+『工房』に配置可能な家具　設備・変異UP
+
+For "Atelier". Equipment and alchemy UP
+| -
+| -
+| -
+|-
+! scope="row"|7
+|
+作業台
+
+Work table
+|E
+|
+木枝(2)
+
+Branch (2)
+| -
+| -
+| -
+|E
+|
+『工房』に配置可能な家具　情報UP
+
+For "Atelier". Information UP
+| -
+| -
+| -
+|-
+! scope="row"|8
+|
+素材箱Ⅰ
+
+Box for materials 1
+|E
+|
+木枝(2)
+
+Branch (2)
+|
+鉱石(1)
+
+Ore (1)
+| -
+| -
+|E
+|
+『工房』に配置可能な家具　設備UP
+
+For "Atelier". Equipment UP
+| -
+| -
+| -
+|-
+! scope="row"|9
+|
+溶炉
+
+Smelting furnace
+|E
+|
+鉱石(3)
+
+Ore (3)
+|
+胆石(2)
+
+Gallstone (2)
+| -
+| -
+|E
+|
+『工房』に配置可能な家具　設備・変異UP
+
+For "Atelier". Equipment and alchemy UP
+| -
+| -
+|
+工房LV2以上
+
+Atelier LV 2
+|-
+! scope="row"|10
+|
+巨大豆の畑
+
+Field of huge beans
+|E
+|
+新鮮な泥(1)
+
+Fresh mud (1)
+|
+黄の液(1)
+
+Yellow fluid (1)
+| -
+| -
+|E
+|
+『庭園』に配置可能な家具
+
+For "Garden"
+| -
+| -
+|『一陣の訓練地』クリア
+Clear Map "Vanguard's Training Ground"
+|-
+! scope="row"|11
+|
+地衣野菜の畑
+
+Field of lichen vegetables
+|E
+|
+新鮮な泥(1)
+
+Fresh mud (1)
+|
+緑の液(1)
+
+Green fluid (1)
+| -
+| -
+|E
+|
+『庭園』に配置可能な家具
+
+For "Garden"
+| -
+| -
+| 『一陣の訓練地』クリア
+Clear Map "Vanguard's Training Ground"
+|-
+! scope="row"|12
+|
+野営テント小
+
+Small Camping Tent
+|E
+|
+茶の魔術糸(4)
+
+Brown Magic Thread(4)
+|
+蝙蝠の羽(2)
+
+Bat Wing (2)
+| -
+| -
+|E
+|
+『庭園』に配置可能な家具
+
+For "Garden"
+| -
+| -
+| -
+|}
+
+==素材 (Materials)==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1200px;"
+! scope="row"|素材
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|
+七色の糸
+
+Rainbow thread
+|D
+|
+茶の魔術糸(1)
+
+Brown magic thread (1)
+|
+青い魔術糸(1)
+
+Blue magic thread (1)
+|
+白い魔術糸(1)
+
+White magic thread (1)
+|
+緑の魔術糸(1)
+
+Green magic thread (1)
+|D
+|
+七つの色をもつ珍しい糸
+
+Unusual seven-colored thread
+|[1] 匠巣
+| -
+|
+Web版知識22以上
+
+In demo: knowledge 22+
+|}
+
+==重要 (Important)==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 1000px;"
+! scope="row"|
+重要
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth2
+! scope="col"|Special
+|-
+! scope="row"|1
+|土精召喚石
+|E
+|新鮮な泥(3)
+|研磨した土塊(1)
+|魔法の砂(3)
+| -
+|E
+|土精を召喚する為の喚石
+| -
+| -
+|土精アースマンの情報入手後
+|}<includeonly>
+[[Category:God Catching Alchemy Meister guides| {{#explode:{{PAGENAME}}|:|1}}]]</includeonly>

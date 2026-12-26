@@ -1,0 +1,28 @@
+==Investigate Lake Cisetica==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Rumors
+|-
+|Available
+|Chapters 1-2
+|-
+|Prerequisites
+|None
+|-
+|Unlocks
+|Blue Moon's Southern Shore (蒼月の南湖畔)
+|-
+|Failure Condition
+|Chapter 4 begins
+|}
+Keeping an ear out around town, you'll hear reports of monsters and other strange sightings around Cisetica lake. Will takes it upon himself to investigate.
+
+
+The Blue Moon's Southern Shore will be unlocked; simply go there and clear the map by wiping out the enemies while protecting Suina from harm.
+
+====Reward====
+*200s
+*Tree Branch x5
+*Elastic Vine x5
+*Ripe Apple x5
+[[Category:God Catching Alchemy Meister guides]]

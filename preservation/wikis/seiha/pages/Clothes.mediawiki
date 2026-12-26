@@ -1,0 +1,3175 @@
+== Armor ==
+Armor can only be changed in the workshop.
+
+Once a skill is unlocked it can be used in any armor, however all other bonuses from upgrading only apply when that armor is equipped.
+
+Extra H-scenes can be accessed once a certain amount of upgrades has been done on an armor. The scenes are armor specific (Excluding the starting armors) and are accessed by going to certain regions while wearnig the armor. The scene is accessible on a Heroine Specific Route and once a dialogue talking about checking the armor occurs.
+
+The Gothic Costumes and Costumes from previous games occur only in a New Game +, with the Game Costumes giving you a scene like any of the Armor-specific Scenes and the Gothic Costumes scene occurring only when all three are equipped at the same time.
+
+As you Enhance your armor, some upgrade slots will give you a choice between which stat to increase. If you've completed the game once, you can choose 2 of the choices given. If you've completed the game twice, youcan choose 3 of the choices given.
+
+Some enhancements will require items which may or may not be available at the time. They also may require Fabric Treatments. The Fabric Treatment Requirements will be referred to as "Fabric Treatment Lv. #" instead of their item names to simplify things.
+
+==Elemental Resistances==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+! scope="col"|F-
+! scope="col"|F
+! scope="col"|E
+! scope="col"|D
+! scope="col"|C
+! scope="col"|B
+! scope="col"|A
+! scope="col"|A+
+! scope="col"|S
+! scope="col"|S+
+! scope="col"|X
+! scope="col"|O
+|-
+| style="background-color: Blue;"|150
+| style="background-color: Blue;"|140
+| style="background-color: Blue;"|130
+| style="background-color: Blue;"|120
+| style="background-color: Blue;"|110
+|100
+| style="background-color: Red;"|90
+| style="background-color: Red;"|75
+| style="background-color: Red;"|50
+| style="background-color: Red;"|25
+| style="background-color: Red;"|0
+| style="background-color: Green;"|100
+|}
+The Base Elemental Resistance is B. Resistances below that (C - F-) will show up with Blue Text when fighting and indicate increased damage. Resistances above (A - S+) will show up with Red Text when fighting and indicate reduced damage. X Resistance indicates damage Nullification. O Resistance show up with Green Text when fighting and indicate absorbed damage.
+==Base Stats==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="height: 750px; width: 750px;"
+! scope="col"|
+! colspan="13" rowspan="1" scope="col" style="text-align: center;"|Status
+! colspan="7" rowspan="1" scope="col" style="text-align: center;"|Resistances
+! scope="col"|
+|-
+! scope="col"|Name
+! scope="col"|HP
+! scope="col"|SP
+! scope="col"|FS
+! scope="col"|Hit
+! scope="col"|Evd
+! scope="col"|Str
+! scope="col"|Con
+! scope="col"|Int
+! scope="col"|Res
+! scope="col"|Spd
+! scope="col"|Luk
+! scope="col"|Crit
+! scope="col"|Mov
+! scope="col"|Phys
+! scope="col"|Erth
+! scope="col"|Ice
+! scope="col"|Fire
+! scope="col"|Wind
+! scope="col"|Holy
+! scope="col"|Dark
+! scope="col"|Skill
+|-
+| scope="row" style="white-space: nowrap;"|Wil's Clothing
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Alchemist Clothing
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Yuela's Armor
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Beast Master Armor
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Burrow
+|-
+| scope="row" style="white-space: nowrap;"|Dark Knight Armor
+| style="white-space: nowrap;"|
+
+-
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -5
+| style="white-space: nowrap;"| -10
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Flare Hunter Armor
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Firewalk
+|-
+| scope="row" style="white-space: nowrap;"|Brave Lord Armor
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Vestal Blade Armor
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Gothic Doll Armor
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|God Slayer Armor
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Flurry III
+|-
+| scope="row" style="white-space: nowrap;"|Emelita's Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Swan Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Plunge Dive
+|-
+| scope="row" style="white-space: nowrap;"|Sage Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Blessed Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Pumpkin Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Burrow
+|-
+| scope="row" style="white-space: nowrap;"|Frog Queen Robe
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"| -5
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Grounded
+|-
+| scope="row" style="white-space: nowrap;"|Gothic Rocker Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Little Devil Robe
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Levitation
+|-
+| scope="row" style="white-space: nowrap;"|Serawi's Tunic
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Sprite Tunic
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Grounded
+|-
+| scope="row" style="white-space: nowrap;"|Undine Tunic
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Dive
+|-
+| scope="row" style="white-space: nowrap;"|Shade Tunic
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Blue;"|C
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Ifrit Tunic
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap; background-color: Blue;"|F-
+| style="white-space: nowrap; background-color: Red;"|A+
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Firewalk
+|-
+| scope="row" style="white-space: nowrap;"|Harmonic Tunic
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Flight
+|-
+| scope="row" style="white-space: nowrap;"|Gothic Maid Tunic
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+|-
+| scope="row" style="white-space: nowrap;"|Elf Princess Tunic
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap;"| -
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap; background-color: Red;"|A
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|Elemental
+|}
+
+=='''Equipment Upgrades'''==
+==='''Wil's Armor'''===
+===='''Wil's Clothing'''====
+Minimum Santoeril: 90 580
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. I - IV x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|12
+| style="text-align: center;"|SP
+| style="text-align: center;"|12
+| style="text-align: center;"|FS
+| rowspan="1" style="text-align: center;"|8
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|3
+| style="text-align: center;"|Int
+| style="text-align: center;"|3
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|10
+| style="text-align: center;"|Con
+| style="text-align: center;"|4
+| style="text-align: center;"|Res
+| style="text-align: center;"|3
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| rowspan="1" style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+|
+<p style="text-align: center;">Burrow</p>
+
+<p style="text-align: center;">Dive</p>
+
+<p style="text-align: center;">Firewalk</p>
+
+<p style="text-align: center;">Grounded</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+|
+
+<p style="text-align: center;">Rune - Defense</p>
+
+<p style="text-align: center;">Rune - Strength</p>
+
+<p style="text-align: center;">Rune - Enhance</p>
+
+<p style="text-align: center;">High Rune</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+|}
+
+
+===='''Alchemist Clothing'''====
+Minimum Santoeril: 176 760
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. V - VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|14
+| style="text-align: center;"|SP
+| style="text-align: center;"|18
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|12
+| style="text-align: center;"|Str
+| style="text-align: center;"|5
+| style="text-align: center;"|Int
+| style="text-align: center;"|5
+| style="text-align: center;"|Spd
+|8
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|17
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|7
+| style="text-align: center;"|Luk
+|8
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table article-table-selected"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+|
+<p style="text-align: center;">Burrow</p>
+
+<p style="text-align: center;">Dive</p>
+
+<p style="text-align: center;">Firewalk</p>
+
+<p style="text-align: center;">Grounded</p>
+|
+<p style="text-align: center;">Antivenom</p>
+
+<p style="text-align: center;">Flash Step I</p>
+
+<p style="text-align: center;">Flash Step II</p>
+
+<p style="text-align: center;">Flash Step III</p>
+
+<p style="text-align: center;">Yuela's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+| style="text-align: center;"|
+|
+<p style="text-align: center;">Rune - Defense</p>
+
+<p style="text-align: center;">Rune - Strength</p>
+
+<p style="text-align: center;">Rune - Enhance</p>
+
+<p style="text-align: center;">High Rune</p>
+| style="text-align: center;"|
+|
+<p style="text-align: center;">Double Blade</p>
+
+<p style="text-align: center;">Triumphant Duet</p>
+
+<p style="text-align: center;">Archery Volley</p>
+|}
+
+
+==='''Yuela's Armor'''===
+===='''Yuela's Armor'''====
+Minimum Santoeril: 88 640
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. I-II x1
+
+: Fabric Treatment Lv. III x2
+
+: Fabric Treatment Lv. IV x1
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|16
+| style="text-align: center;"|SP
+| style="text-align: center;"|14
+| style="text-align: center;"|FS
+| style="text-align: center;"|10
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|7
+| style="text-align: center;"|Str
+| style="text-align: center;"|6
+| style="text-align: center;"|Int
+| style="text-align: center;"|3
+| style="text-align: center;"|Spd
+|5
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|7
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|3
+| style="text-align: center;"|Luk
+|5
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+|
+
+<p style="text-align: center;">Poacher</p>
+
+<p style="text-align: center;">Focus I</p>
+
+<p style="text-align: center;">Focus II</p>
+
+<p style="text-align: center;">Counterattack I</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Twin Heaven
+|}
+
+
+===='''Beast Master's Armor'''====
+Minimum Santoeril: 240 280
+
+Required Items:
+
+: Brown String x4, Magic Stone + Rainbow Stone x2
+
+: Fabric Treatment Lv. I - II x2
+
+: Fabric Treatment Lv. III - IV x1
+
+: Fabric Treatment Lv. V x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|31
+| style="text-align: center;"|SP
+| style="text-align: center;"|16
+| style="text-align: center;"|FS
+| style="text-align: center;"|15
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|4
+| style="text-align: center;"|Int
+| style="text-align: center;"|2
+| style="text-align: center;"|Spd
+|9
+|-
+| style="text-align: center;"|Eva
+| style="text-align: center;"|15
+| style="text-align: center;"|Con
+| style="text-align: center;"|3
+| style="text-align: center;"|Res
+| style="text-align: center;"|1
+| style="text-align: center;"|Luk
+|8
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+|
+
+<p style="text-align: center;">Search</p>
+
+<p style="text-align: center;">Mine</p>
+<p style="text-align: center;">Earth Blessing</p>
+
+<p style="text-align: center;">Ferocity I</p>
+
+<p style="text-align: center;">Ferocity II</p>
+
+<p style="text-align: center;">Ferocity III</p>
+
+<p style="text-align: center;">Resurrect I</p>
+
+<p style="text-align: center;">Resurrect II</p>
+
+<p style="text-align: center;">Resurrect III</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+<p style="text-align: center;">Earth Sword Dance</p>
+
+<p style="text-align: center;">Rym Sword Dance</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Double Quake
+|}
+
+
+===='''Dark Knight Armor'''====
+Minimum Santoeril: 159 400
+
+Required Items:
+
+: Black String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. II-III x1
+
+: Fabric Treatment Lv. IV x2
+
+: Fabric Treatment Lv. V-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|26
+| style="text-align: center;"|SP
+| style="text-align: center;"|25
+| style="text-align: center;"|FS
+| style="text-align: center;"|16
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"| -2
+| style="text-align: center;"|Str
+| style="text-align: center;"|10
+| style="text-align: center;"|Int
+| style="text-align: center;"|4
+| style="text-align: center;"|Spd
+|1
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"| -7
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|4
+| style="text-align: center;"|Luk
+|3
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Blue;"|C
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Blue;"|C
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Green;"|O
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+|
+<p style="text-align: center;">Darkness Blessing</p>
+
+<p style="text-align: center;">Soul Shield I</p>
+
+<p style="text-align: center;">Soul Shield II</p>
+
+<p style="text-align: center;">Soul Shield III</p>
+
+<p style="text-align: center;">Vorpal Counter I</p>
+
+<p style="text-align: center;">Vorpal Counter II</p>
+
+<p style="text-align: center;">Vorpal Counter III</p>
+
+<p style="text-align: center;">Wil's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+<p style="text-align: center;">Black Wing Dance</p>
+
+<p style="text-align: center;">Shadow Dance</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Twin Shadow Fang
+|}
+
+
+===='''Flare Hunter Armor'''====
+Minimum Santoeril: 153 600
+
+Required Items:
+
+: Red String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III-IV x2
+
+: Fabric Treatment Lv. V-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|18
+| style="text-align: center;"|SP
+| style="text-align: center;"|21
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|8
+| style="text-align: center;"|Int
+| style="text-align: center;"|2
+| style="text-align: center;"|Spd
+|7
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|5
+| style="text-align: center;"|Con
+| style="text-align: center;"|5
+| style="text-align: center;"|Res
+| style="text-align: center;"|1
+| style="text-align: center;"|Luk
+|6
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Fire
+| style="background-color: Green;"|O
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+|
+<p style="text-align: center;">Flame Blessing</p>
+
+<p style="text-align: center;">Mythbuster</p>
+
+<p style="text-align: center;">Prevail I</p>
+
+<p style="text-align: center;">Prevail II</p>
+
+<p style="text-align: center;">Prevail III</p>
+
+<p style="text-align: center;">Pierce I</p>
+
+<p style="text-align: center;">Pierce II</p>
+
+<p style="text-align: center;">Pierce III</p>
+
+<p style="text-align: center;">Wil's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+
+<p style="text-align: center;">Flame Flash</p>
+
+<p style="text-align: center;">Divine Blaze</p>
+| style="text-align: center;"|
+| style="text-align: center;"|Massacre
+| style="text-align: center;"|Raging Wildfire
+|}
+
+
+===='''Brave Lord Armor'''====
+Minimum Santoeril: 109 400
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|18
+| style="text-align: center;"|SP
+| style="text-align: center;"|20
+| style="text-align: center;"|FS
+| style="text-align: center;"|14
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|6
+| style="text-align: center;"|Str
+| style="text-align: center;"|7
+| style="text-align: center;"|Int
+| style="text-align: center;"|5
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|6
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|5
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+|
+<p style="text-align: center;">Disruptor</p>
+
+<p style="text-align: center;">Focus I</p>
+
+<p style="text-align: center;">Focus II</p>
+
+<p style="text-align: center;">Focus III</p>
+
+<p style="text-align: center;">Intimidate I</p>
+
+<p style="text-align: center;">Intimidate II</p>
+
+<p style="text-align: center;">Intimidate III</p>
+
+<p style="text-align: center;">Counterattack I</p>
+
+<p style="text-align: center;">Counterattack II</p>
+
+<p style="text-align: center;">Counterattack III</p>
+
+<p style="text-align: center;">Wil's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+<p style="text-align: center;">Dream Sever</p>
+
+<p style="text-align: center;">Heavenly Phantasm</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|
+|}
+
+
+===='''Vestal Blade Armor'''====
+Minimum Santoeril: 147 280
+
+Required Items:
+
+: White String x5, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|19
+| style="text-align: center;"|SP
+| style="text-align: center;"|27
+| style="text-align: center;"|FS
+| style="text-align: center;"|17
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|5
+| style="text-align: center;"|Str
+| style="text-align: center;"|5
+| style="text-align: center;"|Int
+| style="text-align: center;"|6
+| style="text-align: center;"|Spd
+|6
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|5
+| style="text-align: center;"|Con
+| style="text-align: center;"|5
+| style="text-align: center;"|Res
+| style="text-align: center;"|6
+| style="text-align: center;"|Luk
+|5
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="background-color: Red; text-align: center;"|A
+| style="text-align: center;"|Ice
+| style="background-color: Red; text-align: center;"|A
+| style="text-align: center;"|Fire
+| style="background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="background-color: Red; text-align: center;"|A
+| style="text-align: center;"|Holy
+| style="background-color: Green; text-align: center;"|O
+| style="text-align: center;"|Dark
+| style="background-color: Blue; text-align: center;"|F-
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Teleport
+|
+<p style="text-align: center;">Regenerate</p>
+
+<p style="text-align: center;">Light Blessing</p>
+
+<p style="text-align: center;">Exorcist</p>
+
+<p style="text-align: center;">Magic Resist I</p>
+
+<p style="text-align: center;">Magic Resist II</p>
+
+<p style="text-align: center;">Magic Resist III</p>
+
+<p style="text-align: center;">Projectile Defense</p>
+
+<p style="text-align: center;">Wil's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+
+<p style="text-align: center;">Light Sword Dance</p>
+
+<p style="text-align: center;">Divine Flight</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|
+|}
+
+
+===='''Gothic Doll Armor'''====
+Minimum Santoeril: 159 760
+
+Required Items:
+
+: Black String x1, White String x1, Magic Stone + Rainbow Thread x1
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|22
+| style="text-align: center;"|SP
+| style="text-align: center;"|40
+| style="text-align: center;"|FS
+| style="text-align: center;"|24
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|6
+| style="text-align: center;"|Int
+| style="text-align: center;"|2
+| style="text-align: center;"|Spd
+|3
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|10
+| style="text-align: center;"|Con
+| style="text-align: center;"|6
+| style="text-align: center;"|Res
+| style="text-align: center;"|2
+| style="text-align: center;"|Luk
+|3
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Red;"|A+
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+|
+<p style="text-align: center;">Ethereal</p>
+
+<p style="text-align: center;">Double Action</p>
+|
+<p style="text-align: center;">Disruptor</p>
+
+<p style="text-align: center;">Wil's Guardian</p>
+
+<p style="text-align: center;">Emelita's Guardian</p>
+
+<p style="text-align: center;">Serawi's Guardian</p>
+|
+<p style="text-align: center;">100 Blade Dance</p>
+
+<p style="text-align: center;">1000 Blade Dance</p>
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Double Shadow
+|}
+
+
+===='''God Slayer Armor'''====
+Minimum Santoeril: 215 360
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2, White String x1, Black String x1, Green String x1, Red String x1, Blue String x1, Brown String x1
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table article-table-selected"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|24
+| style="text-align: center;"|SP
+| style="text-align: center;"|38
+| style="text-align: center;"|FS
+| style="text-align: center;"|24
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|5
+| style="text-align: center;"|Str
+| style="text-align: center;"|5
+| style="text-align: center;"|Int
+| style="text-align: center;"|3
+| style="text-align: center;"|Spd
+|10
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|5
+| style="text-align: center;"|Con
+| style="text-align: center;"|5
+| style="text-align: center;"|Res
+| style="text-align: center;"|3
+| style="text-align: center;"|Luk
+|10
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A+
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Red;"|A
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Teleport
+|
+<p style="text-align: center;">Concentrate</p>
+
+<p style="text-align: center;">Tireless</p>
+
+<p style="text-align: center;">Trophy Hunter</p>
+
+<p style="text-align: center;">Undress I</p>
+
+<p style="text-align: center;">Undress II</p>
+
+<p style="text-align: center;">Undress III</p>
+
+<p style="text-align: center;">Flurry I</p>
+
+<p style="text-align: center;">Flurry II</p>
+
+<p style="text-align: center;">Flurry III</p>
+| style="text-align: center;"|Swallow Fist
+| style="text-align: center;"|
+| style="text-align: center;"|Descending Strike
+| style="text-align: center;"|
+|}
+
+
+==='''Emelita's Armor'''===
+===='''Emelita's Robe'''====
+Minimum Santoeril: 153 520
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. I-IV x1
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|14
+| style="text-align: center;"|SP
+| style="text-align: center;"|16
+| style="text-align: center;"|FS
+| style="text-align: center;"|10
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|6
+| style="text-align: center;"|Int
+| style="text-align: center;"|8
+| style="text-align: center;"|Spd
+|5
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|10
+| style="text-align: center;"|Con
+| style="text-align: center;"|6
+| style="text-align: center;"|Res
+| style="text-align: center;"|8
+| style="text-align: center;"|Luk
+|5
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Search
+
+Lockpick
+
+Magic Resist I
+
+Soul Shield I
+
+Preemptive I
+
+Preemptive II
+
+Preemptive III
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Hell Blade
+|}
+
+
+===='''Swan Robe'''====
+Minimum Santoeril: 220 160
+
+Required Items:
+
+: Blue String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. I-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|16
+| style="text-align: center;"|SP
+| style="text-align: center;"|19
+| style="text-align: center;"|FS
+| style="text-align: center;"|13
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|11
+| style="text-align: center;"|Str
+| style="text-align: center;"|2
+| style="text-align: center;"|Int
+| style="text-align: center;"|10
+| style="text-align: center;"|Spd
+|10
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|26
+| style="text-align: center;"|Con
+| style="text-align: center;"|2
+| style="text-align: center;"|Res
+| style="text-align: center;"|10
+| style="text-align: center;"|Luk
+|8
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center;"|B
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Crash Dive
+| style="text-align: center;"|
+Search
+
+Water Blessing
+
+Depth Charge I
+
+Depth Charge II
+
+Depth Charge III
+
+Flash Step I
+
+Flash Step II
+
+Flash Step III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+
+Water Bullet
+
+Water Volley
+
+Tidal Wave
+| style="text-align: center;"|
+| style="text-align: center;"|
+|}
+
+
+===='''Sage Robe'''====
+Minimum Santoeril: 140 720
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III x2
+
+: Fabric Treatment Lv. IV-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|18
+| style="text-align: center;"|SP
+| style="text-align: center;"|18
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|8
+| style="text-align: center;"|Str
+| style="text-align: center;"|7
+| style="text-align: center;"|Int
+| style="text-align: center;"|9
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|8
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|9
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Lockpick
+
+Disruption
+
+Resurrect I
+
+Resurrect II
+
+Resurrect III
+
+Soul Shield I
+
+Soul Shield II
+
+Soul Shield III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Pure Ascension
+|}
+
+
+===='''Blessed Robe'''====
+Minimum Santoeril: 215 780
+
+Required Items:
+
+: White String x5, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III-V x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|26
+| style="text-align: center;"|SP
+| style="text-align: center;"|26
+| style="text-align: center;"|FS
+| style="text-align: center;"|16
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|5
+| style="text-align: center;"|Str
+| style="text-align: center;"|2
+| style="text-align: center;"|Int
+| style="text-align: center;"|14
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|5
+| style="text-align: center;"|Con
+| style="text-align: center;"|4
+| style="text-align: center;"|Res
+| style="text-align: center;"|16
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Blue;"|C
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Blue;"|C
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Blue;"|F-
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Regenerate
+
+Light Blessing
+
+Magic Resist I
+
+Magic Resist II
+
+Magic Resist III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+Healing Breath
+
+Healing Wind
+
+Photon
+
+Sunlight Burst
+| style="text-align: center;"|
+| style="text-align: center;"|Divine Phalanx
+|}
+
+
+===='''Pumpkin Robe'''====
+Minimum Santoeril: 218 240
+
+Required Items:
+
+: Brown String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. IV, VI x1
+
+: Fabric Treatment Lv. V x2
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|24
+| style="text-align: center;"|SP
+| style="text-align: center;"|25
+| style="text-align: center;"|FS
+| style="text-align: center;"|16
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|5
+| style="text-align: center;"|Str
+| style="text-align: center;"|5
+| style="text-align: center;"|Int
+| style="text-align: center;"|15
+| style="text-align: center;"|Spd
+|1
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|10
+| style="text-align: center;"|Con
+| style="text-align: center;"|6
+| style="text-align: center;"|Res
+| style="text-align: center;"|14
+| style="text-align: center;"|Luk
+|1
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Burrow
+| style="text-align: center;"|
+Mine
+
+Earth Blessing
+
+Prevail I
+
+Prevail II
+
+Prevail III
+
+Soul Shield I
+
+Soul Shield II
+
+Soul Shield III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+
+Pellet
+
+Fissure
+
+Aftershock
+| style="text-align: center;"|
+| style="text-align: center;"|Hellquake
+|}
+
+
+===='''Frog Queen Robe'''====
+Minimum Santoeril: 156 860
+
+Required Items:
+
+: Green String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. IV-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|23
+| style="text-align: center;"|SP
+| style="text-align: center;"|20
+| style="text-align: center;"|FS
+| style="text-align: center;"|14
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|4
+| style="text-align: center;"|Str
+| style="text-align: center;"|10
+| style="text-align: center;"|Int
+| style="text-align: center;"|10
+| style="text-align: center;"|Spd
+|0
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"| -1
+| style="text-align: center;"|Con
+| style="text-align: center;"|9
+| style="text-align: center;"|Res
+| style="text-align: center;"|9
+| style="text-align: center;"|Luk
+|2
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center;"|B
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+| style="background-color: Blue;"|F-
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+Dive
+
+Insulated
+| style="text-align: center;"|
+Wind Blessing
+
+Depth Charge I
+
+Depth Charge II
+
+Depth Charge III
+
+Projectile Defense
+
+Wil's Guardian
+
+Yuela's Guardiana
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+
+Static Shock
+
+Thunder Bolt
+
+Lightning Strike
+
+Thunder Carnage
+| style="text-align: center;"|
+| style="text-align: center;"|Forked Lightning
+|}
+
+
+===='''Gothic Rocker Robe'''====
+Minimum Santoeril: 122 900
+
+Required Items:
+
+: Blue String x1, White String x1, Red String x1, Black String x1, Green String x1, Brown String x1, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|10
+| style="text-align: center;"|SP
+| style="text-align: center;"|18
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|8
+| style="text-align: center;"|Str
+| style="text-align: center;"|6
+| style="text-align: center;"|Int
+| style="text-align: center;"|4
+| style="text-align: center;"|Spd
+|6
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|8
+| style="text-align: center;"|Con
+| style="text-align: center;"|6
+| style="text-align: center;"|Res
+| style="text-align: center;"|4
+| style="text-align: center;"|Luk
+|6
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Red;"|A
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+Teleport
+
+Ethereal
+
+Swift
+
+Double Action
+| style="text-align: center;"|
+Reflect I
+
+Reflect II
+
+Reflect III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Serawi's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+
+Sonic Song
+
+Sonic Shout
+
+Sonic Scream
+| style="text-align: center;"|
+| style="text-align: center;"|Divine Chorus
+|}
+
+
+===='''Little Devil Robe'''====
+Minimum Santoeril: 164 620
+
+Required Items:
+
+: Black String x5, Magic Stone + Rainbow Thread x2
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|30
+| style="text-align: center;"|SP
+| style="text-align: center;"|32
+| style="text-align: center;"|FS
+| style="text-align: center;"|24
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|0
+| style="text-align: center;"|Str
+| style="text-align: center;"|0
+| style="text-align: center;"|Int
+| style="text-align: center;"|10
+| style="text-align: center;"|Spd
+|13
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|0
+| style="text-align: center;"|Con
+| style="text-align: center;"|0
+| style="text-align: center;"|Res
+| style="text-align: center;"|10
+| style="text-align: center;"|Luk
+|13
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Red;"|X
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+Flight
+
+Levitation
+| style="text-align: center;"|
+Concentrate
+
+Tireless
+
+Darkness Blessing
+
+Undress I
+
+Undress II
+
+Undress II
+
+Bloodsuck I
+
+Bloodsuck II
+
+Bloodsuck III
+| style="text-align: center;"|
+Cat Punch
+
+Super Cat Punch
+
+Mega Cat Punch
+| style="text-align: center;"|
+
+Seductive Smile
+
+Succubus Kiss
+
+Succubus Entrance
+| style="text-align: center;"|
+| style="text-align: center;"|
+|}
+
+==='''Serawi's Armor'''===
+===='''Serawi's Tunic'''====
+Minimum Santoeril: 124 640
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. I-II x1
+
+: Fabric Treatment Lv. III x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table article-table-selected"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|18
+| style="text-align: center;"|SP
+| style="text-align: center;"|18
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|8
+| style="text-align: center;"|Str
+| style="text-align: center;"|6
+| style="text-align: center;"|Int
+| style="text-align: center;"|6
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|8
+| style="text-align: center;"|Con
+| style="text-align: center;"|7
+| style="text-align: center;"|Res
+| style="text-align: center;"|6
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Wind Blessing
+
+Evasive I
+
+Focus I
+
+Focus II
+
+Preemptive I
+
+Flurry I
+| style="text-align: center;"|
+Targeted Shot
+
+Snipe
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Meyl Ax
+|}
+
+
+===='''Sprite Tunic'''====
+Minimum Santoeril: 189 440
+
+Required Items:
+
+: Green String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. II-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|22
+| style="text-align: center;"|SP
+| style="text-align: center;"|26
+| style="text-align: center;"|FS
+| style="text-align: center;"|19
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|16
+| style="text-align: center;"|Str
+| style="text-align: center;"|4
+| style="text-align: center;"|Int
+| style="text-align: center;"|4
+| style="text-align: center;"|Spd
+|9
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|1
+| style="text-align: center;"|Con
+| style="text-align: center;"|4
+| style="text-align: center;"|Res
+| style="text-align: center;"|3
+| style="text-align: center;"|Luk
+|8
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+| style="background-color: Blue;"|F-
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Wind Blessing
+
+Evasive I
+
+Evasive II
+
+Evasive III
+
+Preemptive I
+
+Preemptive II
+
+Preemptive III
+
+Flurry I
+
+Flurry II
+
+Flurry III
+
+Wi's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+Volley
+
+Twisting Blade
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Leaf Val
+|}
+
+
+===='''Undine Tunic'''====
+Minimum Santoeril: 251 600
+
+Required Items:
+
+: Blue String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III x3
+
+: Fabric Treatment Lv. IV x2
+
+: Fabric Treatment Lv. V-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|25
+| style="text-align: center;"|SP
+| style="text-align: center;"|18
+| style="text-align: center;"|FS
+| style="text-align: center;"|12
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|10
+| style="text-align: center;"|Str
+| style="text-align: center;"|10
+| style="text-align: center;"|Int
+| style="text-align: center;"|4
+| style="text-align: center;"|Spd
+|2
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|10
+| style="text-align: center;"|Con
+| style="text-align: center;"|10
+| style="text-align: center;"|Res
+| style="text-align: center;"|4
+| style="text-align: center;"|Luk
+|2
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Blue;"|F
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Green;"|O
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Crash Dive
+| style="text-align: center;"|
+Water Blessing
+
+Focus I
+
+Focus II
+
+Focus III
+
+Depth Charge I
+
+Depth Charge II
+
+Depth Charge III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+Targeted Shot
+
+Snipe
+
+Critical Snipe
+| style="text-align: center;"|Water Bullet
+| style="text-align: center;"|
+| style="text-align: center;"|Yun Dirai
+|}
+
+
+===='''Shade Tunic'''====
+Minimum Santoeril: 221 900
+
+Required Items:
+
+: Black String x5, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. III-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|18
+| style="text-align: center;"|SP
+| style="text-align: center;"|31
+| style="text-align: center;"|FS
+| style="text-align: center;"|16
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|7
+| style="text-align: center;"|Str
+| style="text-align: center;"|3
+| style="text-align: center;"|Int
+| style="text-align: center;"|12
+| style="text-align: center;"|Spd
+|2
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|7
+| style="text-align: center;"|Con
+| style="text-align: center;"|4
+| style="text-align: center;"|Res
+| style="text-align: center;"|11
+| style="text-align: center;"|Luk
+|3
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|X
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Teleport
+| style="text-align: center;"|
+Darkness Blessing
+
+Focus I
+
+Focus II
+
+Focus III
+
+Ferocity I
+
+Ferocity II
+
+Ferocity III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|
+Hades Blast
+
+Hellfire Cage
+
+Tilwan's Hell
+
+Dark Lance
+| style="text-align: center;"|
+| style="text-align: center;"|Kel Phia
+|}
+
+===='''Ifrit Tunic'''====
+Minimum Santoeril: 230 360
+
+Required Items:
+
+: Red String x4, Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. IV-V x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|31
+| style="text-align: center;"|SP
+| style="text-align: center;"|32
+| style="text-align: center;"|FS
+| style="text-align: center;"|20
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|14
+| style="text-align: center;"|Str
+| style="text-align: center;"|13
+| style="text-align: center;"|Int
+| style="text-align: center;"|2
+| style="text-align: center;"|Spd
+|6
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|14
+| style="text-align: center;"|Con
+| style="text-align: center;"|9
+| style="text-align: center;"|Res
+| style="text-align: center;"|1
+| style="text-align: center;"|Luk
+|4
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Blue;"|F-
+| style="text-align: center;"|Fire
+| style="background-color: Green;"|O
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Flame Blessing
+
+Counterattack I
+
+Counterattack II
+
+Counterattack III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+Enhanced Bombard
+
+Enhanced Battery
+
+Enhanced Shelling
+
+Enhanced Barrage
+| style="text-align: center;"|
+| style="text-align: center;"|
+Covering Fire
+
+Suppressing Fire
+
+Carpet Bomb
+| style="text-align: center;"|Mer Zeth
+|}
+
+
+===='''Harmonic Tunic'''====
+Minimum Santoeril: 133 620
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. IV-VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|14
+| style="text-align: center;"|SP
+| style="text-align: center;"|22
+| style="text-align: center;"|FS
+| style="text-align: center;"|14
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|13
+| style="text-align: center;"|Str
+| style="text-align: center;"|3
+| style="text-align: center;"|Int
+| style="text-align: center;"|1
+| style="text-align: center;"|Spd
+|4
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|13
+| style="text-align: center;"|Con
+| style="text-align: center;"|3
+| style="text-align: center;"|Res
+| style="text-align: center;"|1
+| style="text-align: center;"|Luk
+|3
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|S
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|Interdimensional
+| style="text-align: center;"|
+Search
+
+Lockpick
+
+Relax
+
+Seal
+
+Pierce I
+
+Pierce II
+
+Pierce III
+
+Wil's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+Particle Shot
+
+Particle Stream
+| style="text-align: center;"|
+| style="text-align: center;"|
+| style="text-align: center;"|Run Ahat
+|}
+
+
+===='''Gothic Maid Tunic'''====
+Minimum Santoeril: 165 020
+
+Required Items:
+
+: Magic Stone + Rainbow Thread x2
+
+: Fabric Treatment Lv. VI x1
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|12
+| style="text-align: center;"|SP
+| style="text-align: center;"|28
+| style="text-align: center;"|FS
+| style="text-align: center;"|16
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|12
+| style="text-align: center;"|Str
+| style="text-align: center;"|0
+| style="text-align: center;"|Int
+| style="text-align: center;"|11
+| style="text-align: center;"|Spd
+|12
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|12
+| style="text-align: center;"|Con
+| style="text-align: center;"|0
+| style="text-align: center;"|Res
+| style="text-align: center;"|11
+| style="text-align: center;"|Luk
+|12
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center;"|B
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Ice
+| style="text-align: center;"|B
+| style="text-align: center;"|Fire
+|B
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Holy
+| style="text-align: center;"|B
+| style="text-align: center;"|Dark
+| style="text-align: center;"|B
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+Dive
+
+Ethereal
+
+Double Action
+| style="text-align: center;"|
+Reflect I
+
+Reflect II
+
+Reflect III
+
+Wi's Guardian
+
+Yuela's Guardian
+
+Emelita's Guardian
+| style="text-align: center;"|
+| style="text-align: center;"|Healing Wind
+| style="text-align: center;"|
+| style="text-align: center;"|Stelina Elf
+|}
+
+
+===='''Elf Princess Tunic'''====
+Minimum Santoeril: 162 800
+
+Required Items:
+
+: Green String x1, Brown String x1, Blue String x1, Black String x1, White String x1, Red String x1, Magic Stone + Rainbow Thread x2
+{| border="1" cellpadding="1" cellspacing="1" class="article-table article-table-selected"
+! colspan="8" scope="col" style="text-align: center;"|Stats
+|-
+| style="text-align: center;"|HP
+| style="text-align: center;"|20
+| style="text-align: center;"|SP
+| style="text-align: center;"|30
+| style="text-align: center;"|FS
+| style="text-align: center;"|20
+| colspan="2" rowspan="1" style="text-align: center;"|
+|-
+| style="text-align: center;"|Hit
+| style="text-align: center;"|9
+| style="text-align: center;"|Str
+| style="text-align: center;"|10
+| style="text-align: center;"|Int
+| style="text-align: center;"|4
+| style="text-align: center;"|Spd
+|5
+|-
+| style="text-align: center;"|Evd
+| style="text-align: center;"|9
+| style="text-align: center;"|Con
+| style="text-align: center;"|10
+| style="text-align: center;"|Res
+| style="text-align: center;"|4
+| style="text-align: center;"|Luk
+|5
+|-
+| style="text-align: center;"|Phys
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Erth
+| style="text-align: center; background-color: Red;"|S
+| style="text-align: center;"|Ice
+| style="text-align: center; background-color: Red;"|A+
+| style="text-align: center;"|Fire
+| style="text-align: center; background-color: Red;"|A+
+|-
+| style="text-align: center;"|Wind
+| style="text-align: center; background-color: Red;"|S+
+| style="text-align: center;"|Holy
+| style="text-align: center; background-color: Red;"|A
+| style="text-align: center;"|Dark
+| style="text-align: center; background-color: Red;"|A
+| colspan="2" rowspan="1" style="text-align: center;"|
+|}
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! colspan="6" scope="col" style="text-align: center;"|Learned Skills
+|-
+| style="text-align: center;"|Movement
+| style="text-align: center;"|Support
+| style="text-align: center;"|Attack
+| style="text-align: center;"|Magic
+| style="text-align: center;"|Area
+| style="text-align: center;"|Combo
+|-
+| style="text-align: center;"|
+| style="text-align: center;"|
+Concentrate
+
+Tireless
+
+Prevail I
+
+Prevail II
+
+Prevail III
+
+Undress I
+
+Undress II
+
+Undress III
+| style="text-align: center;"|
+Ball Slam
+
+Ball Throw
+| style="text-align: center;"|
+| style="text-align: center;"|Massacre
+| style="text-align: center;"|
+|}

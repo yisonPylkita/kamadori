@@ -1,0 +1,640 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==Consumables==
+Consumable items can be used either in combat or in any situation. Note that certain maps disallow using any such items.
+
+All items that grant positive status effects (i.e. Might, Aim, HP Regen) stack with each other up to level V.
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! scope="col" style="white-space:nowrap;text-align:center;"|No.
+! scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! scope="col" style="white-space:nowrap;text-align:center;"|Name
+! scope="col" style="white-space:nowrap;text-align:center;"|Effect
+! scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+| style="white-space:nowrap;text-align:center;"|001
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-fruit-hp.png]]
+| style="white-space:nowrap;"|水色の木の実
+| style="white-space:nowrap;"|Azure Fruit
+| style="white-space:nowrap;"|Recovers 10 HP
+| style="white-space: nowrap; text-align: center;"|4
+|-
+| style="white-space:nowrap;text-align:center;"|002
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-fruit-sp.png]]
+| style="white-space:nowrap;"|緑色の木の実
+| style="white-space:nowrap;"|Green Fruit
+| style="white-space:nowrap;"|Recovers 10 SP
+| style="white-space: nowrap; text-align: center;"|4
+|-
+| style="white-space:nowrap;text-align:center;"|003
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-fruit-fs.png]]
+| style="white-space:nowrap;"|黄色の木の実
+| style="white-space:nowrap;"|Yellow Fruit
+| style="white-space:nowrap;"|Recovers 10 FS
+| style="white-space: nowrap; text-align: center;"|4
+|-
+| style="white-space:nowrap;text-align:center;"|004
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-hp-small.png]]
+| style="white-space:nowrap;"|治癒の水・小
+| style="white-space:nowrap;"|Small Potion
+| style="white-space:nowrap;"|Recovers 30 HP
+| style="white-space: nowrap; text-align: center;"|60
+|-
+| style="white-space:nowrap;text-align:center;"|005
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-hp-big.png]]
+| style="white-space:nowrap;"|治癒の水・大
+| style="white-space:nowrap;"|Large Potion
+| style="white-space:nowrap;"|Recovers 100 HP
+| style="white-space: nowrap; text-align: center;"|120
+|-
+| style="white-space:nowrap;text-align:center;"|006
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-hp-giant.png]]
+| style="white-space:nowrap;"|治癒の水・特大
+| style="white-space:nowrap;"|Massive Potion
+| style="white-space:nowrap;"|Recovers 500 HP
+| style="white-space: nowrap; text-align: center;"|
+|-
+| style="white-space:nowrap;text-align:center;"|007
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-sp-small.png]]
+| style="white-space:nowrap;"|闘技の水・小
+| style="white-space:nowrap;"|Small Ether
+| style="white-space:nowrap;"|Recovers 30 SP
+| style="white-space: nowrap; text-align: center;"|60
+|-
+| style="white-space:nowrap;text-align:center;"|008
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-sp-big.png]]
+| style="white-space:nowrap;"|闘技の水・大
+| style="white-space:nowrap;"|Large Ether
+| style="white-space:nowrap;"|Recovers 100 SP
+| style="white-space: nowrap; text-align: center;"|120
+|-
+| style="white-space:nowrap;text-align:center;"|009
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-fs-small.png]]
+| style="white-space:nowrap;"|勇壮の水・小
+| style="white-space:nowrap;"|Small Stimulant
+| style="white-space:nowrap;"|Recovers 30 FS
+| style="white-space: nowrap; text-align: center;"|60
+|-
+| style="white-space:nowrap;text-align:center;"|010
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-fs-big.png]]
+| style="white-space:nowrap;"|勇壮の水・大
+| style="white-space:nowrap;"|Large Stimulant
+| style="white-space:nowrap;"|Recovers 100 FS
+| style="white-space: nowrap; text-align: center;"|120
+|-
+| style="white-space:nowrap;text-align:center;"|011
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-ilyun.png]]
+| style="white-space:nowrap;"|イーリュンの息吹
+| style="white-space:nowrap;"|Breath of Elyun
+| style="white-space:nowrap;"|Fully recovers HP, SP and FS
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|012
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-revival.png]]
+| style="white-space:nowrap;"|血廉の癒手
+| style="white-space:nowrap;"|Blood of Revival
+| style="white-space:nowrap;"|Recovers from Defeated status
+| style="white-space: nowrap; text-align: center;"|600
+|-
+| style="white-space:nowrap;text-align:center;"|013
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-potion-tears.png]]
+| style="white-space:nowrap;"|女神の滴
+| style="white-space:nowrap;"|Goddess Tears
+| style="white-space:nowrap;"|Removes all negative status effects
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|014
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-ofuda.png]]
+| style="white-space:nowrap;"|破術の呪札
+| style="white-space:nowrap;"|Unsealing Charm
+| style="white-space:nowrap;"|Unequips all equipped cursed items
+| style="white-space: nowrap; text-align: center;"|200
+|-
+| style="white-space:nowrap;text-align:center;"|015
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-powder-charm.png]]
+| style="white-space:nowrap;"|解魅の粉
+| style="white-space:nowrap;"|Clarity Powder
+| style="white-space:nowrap;"|Removes Charm status
+| style="white-space: nowrap; text-align: center;"|20
+|-
+| style="white-space:nowrap;text-align:center;"|016
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-powder-confusion.png]]
+| style="white-space:nowrap;"|解乱の粉
+| style="white-space:nowrap;"|Smelling Salts
+| style="white-space:nowrap;"|Removes Confuse status
+| style="white-space: nowrap; text-align: center;"|20
+|-
+| style="white-space:nowrap;text-align:center;"|017
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-powder-shock.png]]
+| style="white-space:nowrap;"|解痺の粉
+| style="white-space:nowrap;"|Rousing Powder
+| style="white-space:nowrap;"|Removes Shock status
+| style="white-space: nowrap; text-align: center;"|20
+|-
+| style="white-space:nowrap;text-align:center;"|018
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-powder-poison.png]]
+| style="white-space:nowrap;"|解毒の粉
+| style="white-space:nowrap;"|Antidote
+| style="white-space:nowrap;"|Removes Poison status
+| style="white-space: nowrap; text-align: center;"|20
+|-
+| style="white-space:nowrap;text-align:center;"|019
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-powder-fear.png]]
+| style="white-space:nowrap;"|解恐の粉
+| style="white-space:nowrap;"|Bravery Powder
+| style="white-space:nowrap;"|Removes Fear status
+| style="white-space: nowrap; text-align: center;"|20
+|-
+| style="white-space:nowrap;text-align:center;"|020
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|クレール印の栄養剤
+| style="white-space:nowrap;"|Plant Supplement
+| style="white-space:nowrap;"|Grants Might I (+1 to Str), Sharp I (+1 to Int) for 5 turns<br />Crayl and Crayanne only
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|021
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|双子の栄養剤
+| style="white-space:nowrap;"|Twin's Supplement
+| style="white-space:nowrap;"|Grants Might II (+2 to Str), Sharp II (+2 to Int) for 5 turns<br />Crayl and Crayanne only
+| style="white-space: nowrap; text-align: center;"|1200
+|-
+| style="white-space:nowrap;text-align:center;"|022
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|双子の栄養剤・改
+| style="white-space:nowrap;"|Supplement λ
+| style="white-space:nowrap;"|Grants Might III (+3 to Str), Sharp III (+3 to Int) for 5 turns<br />Crayl and Crayanne only
+| style="white-space: nowrap; text-align: center;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|023
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|双子の栄養剤・極
+| style="white-space:nowrap;"|Supplement Ω
+| style="white-space:nowrap;"|Grants Might V (+5 to Str), Sharp V (+5 to Int) for 5 turns<br />Crayl and Crayanne only
+| style="white-space: nowrap; text-align: center;"|4000
+|-
+| style="white-space:nowrap;text-align:center;"|024
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement-hp.png]]
+| style="white-space:nowrap;"|活力の栄養剤
+| style="white-space:nowrap;"|HP Supplement
+| style="white-space:nowrap;"|Grants HP Regen I (restores 1 HP/turn) for 5 turns
+| style="white-space: nowrap; text-align: center;"|
+|-
+| style="white-space:nowrap;text-align:center;"|025
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement-sp.png]]
+| style="white-space:nowrap;"|技力の栄養剤
+| style="white-space:nowrap;"|SP Supplement
+| style="white-space:nowrap;"|Grants SP Regen I (restores 1 SP/turn) for 5 turns
+| style="white-space: nowrap; text-align: center;"|
+|-
+| style="white-space:nowrap;text-align:center;"|026
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement-fs.png]]
+| style="white-space:nowrap;"|意気の栄養剤
+| style="white-space:nowrap;"|FS Supplement
+| style="white-space:nowrap;"|Grants FS Regen I (restores 1 FS/turn) for 5 turns
+| style="white-space: nowrap; text-align: center;"|
+|-
+| style="white-space:nowrap;text-align:center;"|027
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-ramen.png]]
+| style="white-space:nowrap;"|ナスラーメン
+| style="white-space:nowrap;"|Eggplant Ramen
+| style="white-space:nowrap;"|Fully recovers HP, SP and FS<br />Inflicts Shock V
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|028
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|命中の栄養剤
+| style="white-space:nowrap;"|Hit Salve
+| style="white-space:nowrap;"|Grants Aim I (+4 to Hit) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|029
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|回避の栄養剤
+| style="white-space:nowrap;"|Evasion Salve
+| style="white-space:nowrap;"|Grants Alert I (+5 to Evd) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|030
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|物攻の栄養剤
+| style="white-space:nowrap;"|Strength Salve
+| style="white-space:nowrap;"|Grants Might I (+1 to Str) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|031
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|物防の栄養剤
+| style="white-space:nowrap;"|Constitution Salve
+| style="white-space:nowrap;"|Grants Tough I (+1 to Con) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|032
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|魔攻の栄養剤
+| style="white-space:nowrap;"|Intelligence Salve
+| style="white-space:nowrap;"|Grants Sharp (+1 to Int) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|033
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|魔防の栄養剤
+| style="white-space:nowrap;"|Resistance Salve
+| style="white-space:nowrap;"|Grants Dampen I (+1 to Res) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|034
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|速度の栄養剤
+| style="white-space:nowrap;"|Speed Salve
+| style="white-space:nowrap;"|Grants Haste I (+1 to Spd) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|035
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-supplement.png]]
+| style="white-space:nowrap;"|痛打の栄養剤
+| style="white-space:nowrap;"|Critical Salve
+| style="white-space:nowrap;"|Grants Lucky I (+2 to Luk) for 5 turns
+| style="white-space: nowrap; text-align: center;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|036
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-stone.png]]
+| style="white-space:nowrap;"|帰還の創石
+| style="white-space:nowrap;"|Egress Stone
+| style="white-space:nowrap;"|Returns target ally to home base
+| style="white-space: nowrap; text-align: center;"| ---
+|-
+| style="white-space:nowrap;text-align:center;"|037
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-stone.png]]
+| style="white-space:nowrap;"|転送の創石
+| style="white-space:nowrap;"|Teleport Stone
+| style="white-space:nowrap;"|Teleports target ally to any controlled square
+| style="white-space: nowrap; text-align: center;"| ---
+|-
+| style="white-space:nowrap;text-align:center;"|038
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-stone.png]]
+| style="white-space:nowrap;"|魔渦封印の創石
+| style="white-space:nowrap;"|Portal Stone
+| style="white-space:nowrap;"|Seals target Monster Portal
+| style="white-space: nowrap; text-align: center;"| ---
+|-
+| style="white-space:nowrap;text-align:center;"|039
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-consumable-stone.png]]
+| style="white-space:nowrap;"|開錠の創石
+| style="white-space:nowrap;"|Door Stone
+| style="white-space:nowrap;"|Opens or closes target door
+| style="white-space: nowrap; text-align: center;"| ---
+|}
+
+==Growth stones==
+Growth stones give permanent boosts to character's stats. They change the stat's base value, so they count towards stat cap, and don't work if the cap is already reached.
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! scope="col" style="white-space:nowrap;text-align:center;"|No.
+! scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! scope="col" style="white-space:nowrap;text-align:center;"|Name
+! scope="col" style="white-space:nowrap;text-align:center;"|Effect
+! scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+| style="white-space:nowrap;text-align:center;"|040
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-growth-hp.png]]
+| style="white-space:nowrap;"|木星石
+| style="white-space:nowrap;"|Jupiter Stone
+| style="white-space:nowrap;"| +1 to max HP
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|041
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-sp.png]]</span>
+| style="white-space:nowrap;"|月星石
+| style="white-space:nowrap;"|Diana Stone
+| style="white-space:nowrap;"| +1 to max SP
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|042
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-fs.png]]</span>
+| style="white-space:nowrap;"|太陽石
+| style="white-space:nowrap;"|Phoebus Stone
+| style="white-space:nowrap;"| +1 to max FS
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|043
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-str.png]]</span>
+| style="white-space:nowrap;"|火星石
+| style="white-space:nowrap;"|Mars Stone
+| style="white-space:nowrap;"| +1 to Str
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|044
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-con.png]]</span>
+| style="white-space:nowrap;"|海王石
+| style="white-space:nowrap;"|Vulcan Stone
+| style="white-space:nowrap;"| +1 to Con
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|045
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-spd.png]]</span>
+| style="white-space:nowrap;"|天王石
+| style="white-space:nowrap;"|Mercury Stone
+| style="white-space:nowrap;"| +1 to Spd
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|046
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-int.png]]</span>
+| style="white-space:nowrap;"|水星石
+| style="white-space:nowrap;"|Minerva Stone
+| style="white-space:nowrap;"| +1 to Int
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|047
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-res.png]]</span>
+| style="white-space:nowrap;"|冥王石
+| style="white-space:nowrap;"|Neptune Stone
+| style="white-space:nowrap;"| +1 to Res
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|048
+| style="white-space:nowrap;text-align:center;"|<span style="white-space:nowrap;">[[File:Kamidori-item-growth-luk.png]]</span>
+| style="white-space:nowrap;"|金星石
+| style="white-space:nowrap;"|Venus Stone
+| style="white-space:nowrap;"| +1 to Luk
+| style="white-space: nowrap; text-align: center;"|640
+|}
+
+==Sales items==
+Most sales items have no practical use, but can be sold in the shop for decent money. Fabric enhancers (#081-086) are also used in armor upgrading.
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! scope="col" style="white-space:nowrap;text-align:center;"|No.
+! scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! scope="col" style="white-space:nowrap;text-align:center;"|Name
+! scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+| style="white-space:nowrap;text-align:center;"|049
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-dye-pink.png]]
+| style="white-space:nowrap;"|薄桃色の染料
+| style="white-space:nowrap;"|Light Pink Dye
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|050
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-dye-blue.png]]
+| style="white-space:nowrap;"|薄水色の染料
+| style="white-space:nowrap;"|Blue Orchid Dye
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|051
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-dye-purple.png]]
+| style="white-space:nowrap;"|薄紫色の染料
+| style="white-space:nowrap;"|Lilac Dye
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|052
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-dye-green.png]]
+| style="white-space:nowrap;"|薄緑色の染料
+| style="white-space:nowrap;"|Mint Dye
+| style="white-space: nowrap; text-align: center;"|160
+|-
+| style="white-space:nowrap;text-align:center;"|053
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-stone-red.png]]
+| style="white-space:nowrap;"|赤く光る石細工
+| style="white-space:nowrap;"|Crimson Stone
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|054
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-stone-blue.png]]
+| style="white-space:nowrap;"|青く光る石細工
+| style="white-space:nowrap;"|Cobalt Stone
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|055
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-stone-purple.png]]
+| style="white-space:nowrap;"|紫に光る石細工
+| style="white-space:nowrap;"|Violet Stone
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|056
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-stone-green.png]]
+| style="white-space:nowrap;"|緑に光る石細工
+| style="white-space:nowrap;"|Beryl Stone
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|057
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-stone-black.png]]
+| style="white-space:nowrap;"|黒く光る石細工
+| style="white-space:nowrap;"|Ebony Stone
+| style="white-space: nowrap; text-align: center;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|058
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-cloth-brown.png]]
+| style="white-space:nowrap;"|茶色の生地
+| style="white-space:nowrap;"|Brown Cloth
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|059
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-cloth-blue.png]]
+| style="white-space:nowrap;"|青色の生地
+| style="white-space:nowrap;"|Blue Cloth
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|060
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-cloth-red.png]]
+| style="white-space:nowrap;"|赤色の生地
+| style="white-space:nowrap;"|Red Cloth
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|061
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-cloth-green.png]]
+| style="white-space:nowrap;"|緑色の生地
+| style="white-space:nowrap;"|Green Cloth
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|062
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-bottle1.png]]
+| style="white-space:nowrap;"|甘い果物の香料
+| style="white-space:nowrap;"|Fruit Spice
+| style="white-space: nowrap; text-align: center;"|192
+|-
+| style="white-space:nowrap;text-align:center;"|063
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-bottle2.png]]
+| style="white-space:nowrap;"|誘惑の香水
+| style="white-space:nowrap;"|Alluring Perfume
+| style="white-space: nowrap; text-align: center;"|288
+|-
+| style="white-space:nowrap;text-align:center;"|064
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-bottle3.png]]
+| style="white-space:nowrap;"|植物成長促進剤
+| style="white-space:nowrap;"|Plant Stimulant
+| style="white-space: nowrap; text-align: center;"|320
+|-
+| style="white-space:nowrap;text-align:center;"|065
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;"|甘蜜樽
+| style="white-space:nowrap;"|Honey Barrel
+| style="white-space: nowrap; text-align: center;"|192
+|-
+| style="white-space:nowrap;text-align:center;"|066
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-ingredient-pumpkin.png]]
+| style="white-space:nowrap;"|南瓜の置物
+| style="white-space:nowrap;"|Pumpkin Ornament
+| style="white-space: nowrap; text-align: center;"|1000
+|-
+| style="white-space:nowrap;text-align:center;"|067
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-vitamin.png]]
+| style="white-space:nowrap;"|活力供給の薬
+| style="white-space:nowrap;"|Energy Vitamin
+| style="white-space: nowrap; text-align: center;"|720
+|-
+| style="white-space:nowrap;text-align:center;"|068
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-antiangel1.png]]
+| style="white-space:nowrap;"|幻惑の投擲物
+| style="white-space:nowrap;"|Dazzling Ball
+| style="white-space: nowrap; text-align: center;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|069
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-antiangel2.png]]
+| style="white-space:nowrap;"|拘束の魔導具
+| style="white-space:nowrap;"|Imp Tail
+| style="white-space: nowrap; text-align: center;"|800
+|-
+| style="white-space:nowrap;text-align:center;"|070
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;"|黴心病の薬
+| style="white-space:nowrap;"|Heartmold Drug
+| style="white-space: nowrap; text-align: center;"|1600
+|-
+| style="white-space:nowrap;text-align:center;"|071
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-medicine2.png]]
+| style="white-space:nowrap;"|茫熱病の薬
+| style="white-space:nowrap;"|Fever Medicine
+| style="white-space: nowrap; text-align: center;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|072
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-bottle4.png]]
+| style="white-space:nowrap;"|痩養病の薬
+| style="white-space:nowrap;"|Withering Medicine
+| style="white-space: nowrap; text-align: center;"|480
+|-
+| style="white-space:nowrap;text-align:center;"|073
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-seal.png]]
+| style="white-space:nowrap;"|霊魔石
+| style="white-space:nowrap;"|Seal Stone
+| style="white-space: nowrap; text-align: center;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|074
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-drug1.png]]
+| style="white-space:nowrap;"|体質改善薬
+| style="white-space:nowrap;"|Pick-Me-Up
+| style="white-space: nowrap; text-align: center;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|075
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-drug2.png]]
+| style="white-space:nowrap;"|抑制の香水
+| style="white-space:nowrap;"|Modesty Perfume
+| style="white-space: nowrap; text-align: center;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|076
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-catalyst.png]]
+| style="white-space:nowrap;"|腐沃泥
+| style="white-space:nowrap;"|Waste Catalyst
+| style="white-space: nowrap; text-align: center;"|1600
+|-
+| style="white-space:nowrap;text-align:center;"|077
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-medicine3.png]]
+| style="white-space:nowrap;"|茫熱病の新薬
+| style="white-space:nowrap;"|New Fever Drug
+| style="white-space: nowrap; text-align: center;"|1600
+|-
+| style="white-space:nowrap;text-align:center;"|078
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-detergent.png]]
+| style="white-space:nowrap;"|究極の洗剤
+| style="white-space:nowrap;"|Detergent Ω
+| style="white-space: nowrap; text-align: center;"|9600
+|-
+| style="white-space:nowrap;text-align:center;"|079
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-ingredient-grass-dried.png]]
+| style="white-space:nowrap;"|暖かい藁
+| style="white-space:nowrap;"|Warm Straw
+| style="white-space: nowrap; text-align: center;"|8000
+|-
+| style="white-space:nowrap;text-align:center;"|080
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-swordkit.png]]
+| style="white-space:nowrap;"|刀剣お手入れセット
+| style="white-space:nowrap;"|Sword Kit
+| style="white-space: nowrap; text-align: center;"|8000
+|-
+| style="white-space:nowrap;text-align:center;"|081
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric1.png]]
+| style="white-space:nowrap;"|衣強化液Ⅰ
+| style="white-space:nowrap;"|Fabric Toughener
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|082
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric2.png]]
+| style="white-space:nowrap;"|衣強化液Ⅱ
+| style="white-space:nowrap;"|Fabric Bracer
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|083
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric3.png]]
+| style="white-space:nowrap;"|衣強化液Ⅲ
+| style="white-space:nowrap;"|Fabric Fortifier
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|084
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric4.png]]
+| style="white-space:nowrap;"|衣強化液Ⅳ
+| style="white-space:nowrap;"|Fabric Enhancer
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|085
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric5.png]]
+| style="white-space:nowrap;"|衣強化液Ⅴ
+| style="white-space:nowrap;"|Fabric Wonder
+| style="white-space: nowrap; text-align: center;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|086
+| style="white-space:nowrap;text-align:center;"|[[File:Kamidori-item-sale-fabric6.png]]
+| style="white-space:nowrap;"|衣強化液Ⅵ
+| style="white-space:nowrap;"|Fabric Miracle
+| style="white-space: nowrap; text-align: center;"|400
+|}
+[[Category:God Catching Alchemy Meister|Consumables]]

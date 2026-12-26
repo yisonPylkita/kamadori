@@ -1,0 +1,122 @@
+Location,Map ,Route,Base,Ha,Ex,Harvest,Excavation,Monsters,Monsters (1st visit only)
+Advent Bay,Pagan Seal,Append 2.0,90,2,2,"Green Grass, Darklight Flower, Dark Grass, Sacred Root","Magic Stone, Black Stone, Philosopher Stone, Bronze Coin","Ascended One, Orphanim, Seraphim, Cherubim, Pale Rider","Slime Swordmaid, Slime Spearmaid, Slime War Princess, Slime Elf, Slime Priestess"
+Amurent Forestland,*Jungle Tribeland*,,20,2,1,"Wood, Good Wood, Ivy, Rainbow Mushroom, Green String","Soil, Good Soil, Animal Bones","Vali Elf, Treasure Putetto, Bekorito, Acidic Bekorito, Segpent",
+Amurent Forestland,Rock Turtle Nest,Yuela,22,3,1,"Wood, Good Wood, Ivy, Darklight Flower, Rainbow Mushroom","Good Soil, Refined Soil, Magic Stone, Green Stone","Vali Elf, Rubin Elf, Bekorito, Acidic Bekorito, Possessed Bekorito",Adamantoise
+Amurent Forestland,Unexplored Ruins,Emelita,26,1,2,"Wood, Good Wood, Ivy, Darklight Flower, Rainbow Mushroom","Good Soil, Refined Soil, Magic Stone, Green Stone","Vali Elf, Rubin Elf, Bekorito, Acidic Bekorito","Mercenary, Archer, Disguised Soldier"
+Chaotic Warground,*Wartorn Ruins*,,26,2,1,"Withered Grass, Dried Grass, Suspicious Stem, Black String","Animal Bones, Skull","Deadwolf, Megaworm, Alkeni, Kankuri, Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri",
+Chaotic Warground,Serpent Road,,28,1,2,"Withered Grass, Dried Grass, Suspicious Stem, Black String","Animal Bones, Skull","Deadwolf, Megaworm, Alkeni, Treasure Putetto, Kankuri, Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri",Zeilritter
+Cliffside Church,*Mountain in the Sky*,,7,2,1,"White Grass, Evening Primrose","Mysterious Doll, Magic Stone, Green Stone, White Stone, Floating Stone","Harpua, Luto Harpua, Will o' Wisp, Fesp, Greyhound",
+Cliffside Church,Trail to the Church,,10,3,1,"White Grass, Evening Primrose","Mysterious Doll, Magic Stone, Green Stone, White Stone, Floating Stone","Harpua, Luto Harpua, Will o' Wisp, Fesp, Greyhound",
+Cliffside Church,Hallowed Ground,,30,3,2,"White Grass, Sunflower","Cactus Figure, Magic Stone, Green Stone, White Stone, Floating Stone","Luto Harpua, Glou Harpua, Greyhound","Ryumil Dragon, Principatus"
+Cliffside Church,Mountain Path,,60,1,2,"White Grass, Evening Primrose, Sunflower","Mysterious Doll, Cactus Figure, Magic Stone","Glou Harpua, Felura, Archangel, Volt Io, L-Volt Io",
+Deadbeat Dungeon,*Deadbeat Door*,,1,0,0,-,-,Deadbeatetto,
+Deadbeat Dungeon,*Deadbeat Graduates*,,12,0,0,-,-,Deadbeatine,
+Deadbeat Dungeon,*Divine Deadbeats*,,20,0,0,-,-,Deadbeatlin,
+Deadbeat Dungeon,*Deadbeat Kings*,,28,0,0,-,-,Deadbeatolf,
+Deadbeat Dungeon,*Deadbeat God*,,70,0,0,-,-,Deadbeatroll,King Putetto
+Dijenel Borderland,*Monster Nest*,,20,2,2,"Ivy, Branches, Quality Branch","Refined Stone, Refined Clay, Rien Stone, Albunea Stone, Electric Bones","Troll, Cave Troll, Gutehound, Gutehound Pup",
+Dijenel Borderland,Troll's Lair,,23,2,1,"Ivy, Branches, Quality Branch","Refined Stone, Refined Clay, Grade A Clay, Magic Stone, Rien Stone, Animal Bones","Zombie Goble, Troll, Cave Troll, Glou Troll",Troll Chief
+Forest of Souls,*Spiritual Woods*,,7,2,1,"Dried Grass, Rainbow Grass, Purple Mushroom","Ore, Purple Stone","Infected Undine, Green Putetto, Red Putetto, Wraith, Wight",
+Forest of Souls,Noxious Woodland,,10,3,1,"Withered Grass, Rainbow Grass, Purple Mushroom","Clay, Purple Stone","Rym Dragon, Zombie Hychuei, Red Putetto, Worm, Wraith",
+Forest of Souls,Polluted Upstream,,10,2,1,"Withered Grass, Rainbow Grass, Purple Mushroom","Clay, Purple Stone","Infected Undine, Zombie Hychuei, Wraith, Wight",
+Forest of Souls,Divergent River,Emelita,23,1,1,"Withered Grass, Rainbow Grass, Purple Mushroom","Clay, Purple Stone","Infected Undine, Lesser Demon, Succubus, Lilith, Banshee Soul",Zaroul Demon
+Forest of Souls,Mare Sisters Lair,,28,2,1,"Withered Grass, Rainbow Grass, Purple Mushroom","Clay, Purple Stone","Zombie Hychuei, Black Putetto, Bird of Prey, Banshee Soul, Fell Spectre",
+Garden Ruins,Mausoleum,Emelita,28,2,1,"White Grass, Darklight Flower, Green String","Ore, Magic Stone, Ramius Stone, Rien Stone","Oil Earthman, Berserk Naiad, Gargoyle, Volt Io, Melkaveil",
+Garden Ruins,Sealed Cave,Emelita,36,2,2,"White Grass, Darklight Flower, Green String","Ore, Magic Stone, Ramius Stone, Rien Stone","Oil Earthman, Berserk Naiad, Gargoyle, Melkaveil",Gun Hellion
+Gushimera Temple,Road to Gefaria,NG+,55,2,2,"Black String, Rainbow Thread","Refined Stone, Grade A Stone, Magic Stone, Black Stone, Dark Bones","Lyriel, Lilith, Lam Protohl","Undead Dragon, Baur Demon"
+Gushimera Temple,Ryugehl,NG+,55,1,1,"Black String, Rainbow Thread","Magic Stone, Black Stone, Rien Stone, Diamond, Dark Bones","Lyriel, Lilith, Lam Protohl, Prola, Protea","Baur Demon, Mylen Ploa"
+Kania Wastelands,*Blockaded Area*,,20,3,1,"Wood, Good Wood, Sunflower, Sacred Root, Sacred Branch","Stone, Good Stone, Skull, Earth Bones","Megaro, Megaworm, Worm, Iron Worm, Sealed Soldier",
+Kania Wastelands,Blitz Moors,Yuela,20,3,4,"Wood, Good Wood, Sunflower, Sacred Root, Sacred Branch","Stone, Good Stone, Animal Bones, Earth Bones","Megaro, Megaworm, Worm, Iron Worm",(none)
+Kania Wastelands,Ominous Portals,NG+,50,0,0,-,-,"Tigress, Lioness, Undead Dragon, Fell Spectre, Banshee Soul, Sei Goble",
+Kania Wastelands,Retreat of Souls,NG+,,0,0,-,-,"Tigress, Fell Spectre, Lioness, Tainted Saerav, Undead Dragon, Queen Of Souls",
+Lake Shisetika,*Western Shore*,,4,3,0,"Green Grass, Ivy, Green String",-,"Harpua, Undine, Hychuei",
+Lake Shisetika,Southern Shore,,5,2,1,"Blue Mushroom, Blue String","Azure Stone, Blue Stone","Greyhound, Bagre, Orange Putetto",Hychuei
+Lake Shisetika,Kalenri River,Serawi,24,1,2,"Green Grass, Ivy, Blue Mushroom, Blue String, Green String","Azure Stone, Blue Stone, Ice Stone, Chunk of Ice","Glou Harpua, Berserk Naiad, Mesaicheui, Mitorunt",
+Lake Shisetika,Central Lake,,28,3,1,"Green Grass, Ivy, Green String","Azure Stone, Blue Stone, Ice Stone, Chunk of Ice","Undine, Mesaichuei, Mitorunt, Roc",Lenia Nui
+Lake Shisetika,Frozen Lake,,30,0,0,-,-,Lacus Lenia,
+Lake Shisetika,Kalenri Floodgates,Serawi,32,1,1,"Green Grass, Ivy, Blue Mushroom, Blue String, Green String","Azure Stone, Blue Stone, Ice Stone, Chunk of Ice","Berserk Naiad, Mesaichuei, Mitorunt","Lilith, Succubus, Lesser Demon, Zaroul Demon"
+Limestone Caverns,Tengu's Abode,Yuela,22,1,2,"Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom","Refined Stone, Grade A Stone, Pearl Stone","Sawbagre, Segpent, Mitorunt","Heatworm, Hellhound, Labrador, Stone Soldier, Stone Tengu"
+Limestone Caverns,*Stream Cave*,,24,1,2,"Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom","Refined Stone, Grade A Stone, Pearl Stone","Bagre, Sawbagre, Dark Bat, Segpent",
+Limestone Caverns,Cave Entrance,Yuela,27,2,1,"Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom","Refined Stone, Grade A Stone, Pearl Stone","Hellhound, Labrador, Bird of Prey, Kankuri",Disnafrody Soldier
+Limestone Caverns,Rogue's Den,,30,2,3,"Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom","White Stone, Pearl Stone, Ramius Stone","Archer, Fighter, Mercenary, Takush",
+Mercy Light Valley,Zihito Pass,NG+,60,2,1,"White Grass, White String, Rainbow Thread","Magic Stone, Floating Stone","Fesp, Felura, Treant",Phinilly
+Mirage Forest,Burning Sands,Append 2.0,90,2,2,"Rien Stone, Green Grass, Sunflower","Fire Bones, Holy Bones, Fresh Mud, Magic Sand, Desert Sand","Erdgeist, Fafnir, Bahamut, Jormungand, Daitengu",
+Misanshel,Illusive Cliff,,26,0,4,"Green Grass, White Grass, Evening Primrose","Refined Stone, White Stone, Floating Stone, Diamond, Holy Bones","Glou Harpua, Angel, Archangel, Hellhound, Labrador",
+Misanshel,Eternal Sanctuary,,70,2,2,"Evening Primrose, Rainbow Grass, Sunflower","Floating Stone, Diamond, Holy Bones","Angel, Archangel, Labrador, L-Volt Io",Guardian Angel
+Morigawa Palace,Cocoon Shrine,Serawi,40,0,0,-,-,"Storm Guardian, Water Guardian, Earth Guardian, Flame Guardian, Rizalis, Lesser Demon, Archangel, Principatus, Baur Demon, Ryumil Dragon, L-Volt Io, Lyriel",
+Phema Mountains,Thunder Peak,Append 2.0,90,2,2,"Sturdy Ivy, Rainbow Grass, Sacred Branch","Floating Stone, Rien Stone, Electric Rock, Electric Bones","Siren, Freki, Thunder Wyrm, Razorwing",
+Phema Sluicegate,Parallel Rivers,Append 2.0,90,2,2,"Aromatic Herbs, Water Plant, Quality Branch, Swan Grass","Blue Stone, Pearl Stone, Ice Stone, Water Bones","Lenia Vei, Devilfish, Quetzalcoatl, Garuda, Abyssal Terror",
+Rosean Mountains,Flame Fox's Den,,10,1,2,"Red Mushroom, Red String","Stone, Good Stone, Flame Stone, Red Stone","Hellhound, Megaro, Red Putetto, Heatworm",
+Rosean Mountains,*Hidden Volcano Path*,,15,1,2,"Red Mushroom, Red String","Stone, Good Stone, Flame Stone, Red Stone","Zel Lamia, Orange Putetto, Heatworm, Rocktoise",
+Rosean Mountains,Baked Clay Foothills,,15,1,1,"Red Mushroom, Red String","Stone, Good Stone, Flame Stone, Fire Bones","Hellhound, Red Putetto, Heatworm",Reaper
+Rosean Mountains,Scorching Caves,,18,2,2,"Red Mushroom, Red String","Stone, Good Stone, Flame Stone, Fire Bones","Hellhound, Labrador, Megaworm, Heatworm",Baisehound
+Rosean Mountains,Giant's Mine,,23,1,2,"Red Mushroom, Red String","Stone, Flame Stone, Red Stone, Fire Bones","Cyclops, Hellhound, Labrador, Heatworm",Cyclops Chief
+Runic Forest Ruins,*Ancient Ruins*,,14,1,1,"Ivy, Branches, Quality Branch, Black String","Black Stone, Corshino Steel, Mithril, Earth Bones","Goble, Goble Shaman, Chamyl Dragon",
+Runic Forest Ruins,Prayer Grounds,Emelita,17,1,1,"Ivy, Branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch","Green Stone, Mithril, Albunea Steel ","Goble, Goble Shaman, Wild Goble",
+Runic Forest Ruins,Scorched Battleground,,17,2,2,"Ivy, Branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch","Green Stone, Mithril, Albunea Steel ","Werewolf, Goble, Goble Shaman, Rym Dragon, Worm, Wight",Reaper
+Runic Forest Ruins,Ancient Village,,30,2,2,"Ivy, Branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch","Green Stone, Mithril, Albunea Steel ","Zombie Goble, Runaway Goble, Rym Dragon, Black Putetto, Banshee Soul",Reaper
+Shigen Palace,Holy Palace,Yuela,40,0,0,-,-,"Wolf Fang Huner, Crusader, Gun Knight, Disnafrody Soldier, Enanced Soldier, Thunder Lord, Wind Lord, Di-Phandao",
+Shipwreck Beach,Beached Shipwreck,NG+,50,0,0,-,-,"Neryil Soldier, Neryil Bishop, Flame Whelk, Sawbagre, Treasure Putetto",
+Shipwreck Beach,Drifting Shores,NG+,50,0,0,-,-,"Possessed Bekorito, Flame Whelk, Roc, Undead Serpent, ",
+Shipwreck Beach,Road to the Coast,NG+,50,0,0,-,-,"Neryil Soldier, Possessed Bekorito, Bekorito Wing, Roc, Oil Earthman",
+Shrine of Flame,Fox Shrine,,30,2,2,"Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String","Ore, Flame Stone, Red Stone, Ramius Stone","Megaworm, Alkeni, Mifu Dragon, Heatworm","Kouki, Zenki"
+Shrine of Flame,Ravaged Area,Yuela,32,1,2,"Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String","Ore, Flame Stone, Red Stone, Ramius Stone","Labrador, Megaworm, Alkeni, Heatworm","Saerav, Suzabu"
+Shrine of Flame,Invaded Volcano,Serawi,38,1,2,"Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String","Ore, Flame Stone, Red Stone, Pearl Steel, Reyshia Steel, Dark Bones","Labrador, Megaworm, Alkeni","Lesser Demon, Succubus, Soulless Demon, Lilith, Baur Demon"
+Valkyrie Falls,Land of Regrets,Append 2.0,90,2,2,"White Grass, Quality Branch, Holy Branch, Rainbow Mushroom","Black Stone, Ramius Stone, Philosopher Stone, Animal Bones, Earth Bones","Valkyrie, Idisi, Norn, Drakaina, Orc, Gigas",
+Yuidora,Illegal Dumping Site,Serawi,,0,0,-,-,Yuidora Alchemist,
+Yuidora,Yuidora,Emelita,,0,0,-,-,"Mikelty Soldier, Mikelty General, Gun Hellion",
+Yuidora,Yuidora Gate,,,0,0,-,-,"Angel, Archangel, L-Volt Io, Elizasleyn",
+Yuidora,Yuidora Gate,Emelita,,0,0,-,-,"Mercenary, Fighter, Mikelty Soldier, Mikelty General, Gun Hellion",
+Yuidora,Yuidora Outskirts,Emelita,,0,0,-,-,"Mercenary, Fighter, Mikelty Soldier, Mikelty General, Gun Hellion, Volt Io, Leguna, Stone Golem, Solgash",
+Yuidora,Yuidora Outskirts,Yuela,,0,0,-,-,"Disnafrody Soldier, Crusader, Warlord, Marauder, Wind Lord",
+Yuidora,Yuidora Sewer,Serawi,,0,0,-,-,"Megaworm, Dark Bat, Infected Undine, Banshee Soul",
+Yuidora Mine,Guild Test Area,,1,1,1,"Green Grass, Brown String","Stone, Ore, Corshino Steel","Greyhound, Fang Bat, Green Putetto",
+Yuidora Mine,Training Ground,,4,2,2,"Green Grass, Brown String","Stone, Fresh Mud, Packed Mud, Magic Sand","Earthman, Fang Bat, Green Putetto, Rocktoise",
+Yuidora Mine,*Sediment Corridor*,,5,2,1,"Green Grass, Brown String","Stone, Fresh Mud, Packed Mud, Magic Sand","Earthman, Green Putetto, Red Putetto, Rocktoise",
+Yuidora Mine,Bat Tunnel,,12,2,1,"Green Grass, Sacred Root, Brown String","Stone, Good Stone, Ore, Corshino Steel, Seton Steel","Infected Undine, Sweetie, Rizalis, Megaworm, Rocktoise, Wraith",Reaper
+Yuidora Mine,*Bottomless Pit*,,20,2,2,"Green Grass, Sacred Root, Brown String","Ore, Corshino Steel, Seton Steel, Reyshia Steel","Earthman, Tainted Earthman, Sweetie, Rizalis, Megaworm",
+Yuidora Mine,*Siege Grounds*,,22,2,2,"Green Grass, Sacred Root, Brown String","Refined Clay, Grade A Clay, Ore, Seton Steel","Tainted Earthman, Corrosive Earthman, Dark Bat, Black Putetto",
+Yuidora Mine,Alchemist Test Grounds,,26,1,1,"Green Grass, Sacred Root, Brown String","Ore, Corshino Steel, Seton Steel, Reyshia Steel","Tainted Earthman, Dark Bat, Gargoyle",
+Yuidora Mine,Dark Cavern,,32,2,2,"Green Grass, Sacred Root, Brown String","Ore, Rien Stone, Corshino Steel, Seton Steel, Reyshia Steel","Lesser Demon, Black Putetto, Possessed Bekorito, Banshee Soul, Fell Spectre, Gargoyle",Reaper
+Yuidora Mine,Hell Corridor,Yuela,35,2,2,"Green Grass, Sacred Root, Brown String","Ore, Corshino Steel, Seton Steel, Reyshia Steel","Alkeni, Megamole, Dark Bat, Black Putetto, Gargoyl",
+Yuidora Mine,Secret Seal,Yuela & Serawi,35,1,1,"Green Grass, Sacred Root, Brown String","Ore, Corshino Steel, Seton Steel, Reyshia Steel","Treant, Alkeni, Magmole, Undead Serpent, Gargoyl",
+Yuidora Mine,Endangered Seal,Serawi,38,0,0,-,-,"Fell Spectre, Undead Serpent, Banshee Soul, Magmole, Alkeni",
+Yuidora Mine,Hidden Passage,Yuela,38,2,2,"Green Grass, Sacred Root, Brown String","Ore, Corshino Steel, Seton Steel, Reyshia Steel","Zombie Soldier, Sweetie, Rizalis, Treasure Putetto, Gargoyl",Disnafrody Soldier
+Yuidora Mine,Sin Gate,NG+,60,2,2,"Grade A Wood, Ebony Flower, Darklight Flower, Suspicious Stem, Rainbow Thread","Grade A Soil, Pearl Steel, Reyshia Steel, Divine Bones","Sei Goble, Spirit Kankuri, Ancient Gargoyle, Stone Slayer",
+Yuidora Mine,Ragena Ruins,NG+,65,0,0,-,-,"Sei Goble, Earth Eater",Giant Devil
+Yuidora Mine,Beshtora Seal,NG+,70,0,0,-,-,"Lindworm, Anansi, Clawbeast, Rusalka, Shambling Mound",Asmodeus
+Yuidora Mine,Blockaded Pit,NG+,70,0,0,-,-,"Sei Goble, Spirit Kankuri, Ghost Princess","Voice of God, Blade of God, Hand of God"
+Yuidora Mine,Dark Road,NG+,70,0,0,-,-,"Tigress, Lioness, Sei Goble, Deva","Copy Servalwi, Copy Yuela, Copy Emelita, Copy Leguna, Lord of Hell"
+Yuidora Mine,Demonic Banquet,NG+,70,0,0,-,-,"Sei Goble, Tainted Saerav",Ogre
+Yuidora Mine,Sealed Ground,NG+,70,0,0,-,-,"Skin-Walker, Lich, Dark Putetto",(none)
+Yuidora Mine,Untouchable Cage,NG+,70,0,0,-,-,"Tigress, Lioness, Deva",Lamia Queen
+Yuidora Mine,Isolated Path,NG+,75,0,0,-,-,"Onyx Guardian, Siren, Heriron Dragon, Skoll, Lenia Virgo",
+Yuidora Mine,Eroding Menace,NG+,80,0,0,-,-,"Lich, Nightshade, Devourer",
+Yuidora Mine,Hinaos Hall,NG+,80,0,0,-,-,"Dark Putetto, Garou, Barghest ",
+Yuidora Mine,Isolated Battlefield,NG+,80,0,0,-,-,"Genbu, Demon Lord, Tainted Angel, Songbird, Furiro Dragon",
+Yuidora Mine,Strange Cavern,NG+,80,0,0,-,-,"Vritra, Hati, Alkonost",
+Yuidora Mine,Suppression Cavity,NG+,80,0,0,-,-,"Rusalka, Shambling Mound, Skin-Walker",Anubis
+Yuidora Mine,Verdant Cave,NG+,80,0,0,-,-,"Ghost Princess, Shambling Mound, Skin-Walker, Anubis, Alkonost, Dark Putetto",
+Yuidora Mine,Closing Space,NG+,90,0,0,-,-,"War Machine, Magna Lenia, Hell Demon, Gorgon Queen, Dark Paladin",
+Yuidora Mine,Corrupt Dungeon,NG+,90,0,0,-,-,"Lindworm, Anansi, Clawbeast","Dragoon, Centurion, Kensei"
+Yuidora Mine,Oppression Corridor,NG+,90,0,0,-,-,"Rusalka, Shambling Mound, Skin-Walker, Anubis, Devourer, Vritra, Hati, Alkonost",
+Yuidora Mine,Devil Bird Nest,NG+,95,0,0,-,-,"Spirit Kankuri, Ghost Princess, Vritra, Hati","Boulder, Halphas, Halphas Child, Enraged Halphas"
+Yuidora Mine,Room of Legensaad,NG+,95,0,0,-,-,"Shambling Mound, Lich, Vritra, Hati, Genbu, Tainted Angel","Stiuri Dragon, War Machine, Regina Lenia, Archdemon, Soul Harvester, War Maiden, Naga Queen, Akquemiakelos"
+Yuidora Woodland,Peaceful Grounds,,2,3 (* 1),0,"Wood, Aromatic Herbs, White Grass, Branches, Red Mushroom, Ripe Apple, White String, Elven Herbs",-,"Will o' Wisp, Green Putetto",
+Yuidora Woodland,Sunlit Clearing,,3,2,1,"Wood, Aromatic Herbs, White Grass, Branches, Red Mushroom, Ripe Apple, White String, Elven Herbs","Clay, Soil, Magic Stone, White Stone","Harpua, Will o' Wisp, Green Putetto",Reaper
+Yuidora Woodland,Wood of Mana,,5,2,1,"Wood, Aromatic Herbs, Branches, Red Mushroom, Elven Herbs","Clay, Soil, Magic Stone, White Stone","Harpua, Will o' Wisp, Fesp, Orange Putetto","Crayl, Crayanne"
+Yuidora Woodland,Fruitful Woods,Serawi,14,2,1,"Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs","Flame Stone, Magic Stone, White Stone, Ramius Stone","Tainted Earthman, Werewolf, Black Putetto, Will o' Wisp, Harpua",
+Yuidora Woodland,Preserved Forest,Serawi,26,3,2,"Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs","Flame Stone, Magic Stone, White Stone, Ramius Stone","Werewolf, Zombie Goble, Black Putetto, Banshee Soul","Troll, Cave Troll, Troll Chief"
+Yuidora Woodland,Dirwong Forest,Serawi,36,2,1,"Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs","Flame Stone, Magic Stone, White Stone, Ramius Stone","Felura, Fesp, Mesaichuei, Treant, Berserk Naiad",
+Yuma Lake,Lake Passage,,14,3,2 (* 1),"Good Wood, Refined Wood, Water Plant, Blue Mushroom","Good Clay, Blue Stone, Pearl Stone","Harpua, Luto Harpua, Greyhound, Segpent",
+Yuma Lake,*Underground Lake*,,16,1,1,"Wood, Good Wood, Pumpkin","Good Clay, Blue Stone, Water Bones","Segpent, Bird of Prey",
+Yuma Lake,Lake of Souls,,20,1,2,"Good Wood, Refined Wood, Water Plant, Blue Mushroom","Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones","Dark Bat, Ankloshell, Grollshell, Segpent, Mitorunt",Massive Creature
+Yuma Lake,Forgotten Caverns,,24,2,2,"Good Wood, Refined Wood, Water Plant, Blue Mushroom","Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones","Guard of the Depths, Treasure Putetto, Ankloshell, Grollshell, Banshee Soul, Fell Spectre",Zeitgeist
+Yuma Lake,Western Shores,Yuela,30,3,1,"Good Wood, Refined Wood, Water Plant, Blue Mushroom","Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones","Sawbagre, Treasure Putetto, Grollshell, Mitorunt, Banshee Soul, Fell Spectre",Avidoseras
+Yusof Riverbed,Riverside Ruins,,28,2,3,"Ivy, Branches, Quality Branch","Azure Stone, Ice Stone","Tribal Soldier, Tribal Archer, Mesaicheui, Mitorunt, Bird of Prey, Kankuri",Battery Kankuri
+Yusof Riverbed,Sealed Darkness,NG+,55,0,0,-,-,"Tainted Saerav, Spirit Envoy, Tartarus Envoy, Niflheim Envoy, Hell Envoy, Gehenna Envoy",
+,Road to Phema Mountains,,,0,0,-,-,"Deadwolf, Glou Harpua, Takush, Thunder Dragon",
+,Road to Zof-Retol,,,0,0,-,-,"Deadwolf, Glou Harpua, Wild Goble, Zombie Goble, Thunder Dragon",
+,Zof-Retol Garrison,Yuela,,0,0,-,-,"Gun Knight, Marauder, Enhanced Soldier, Disnafrody Soldier, Warlord, Dragon Lord, Zombie Soldier",
+,,,,,,,,,
+,,,,,,,* this many points are only available after the first visit.,,

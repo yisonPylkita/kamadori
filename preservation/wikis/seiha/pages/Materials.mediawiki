@@ -1,0 +1,2363 @@
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 001
+|style="width: 13%"| Zeus Gem
+|style="width: 8%"| Gem
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| Brass Knuckles, Gaptahl Fangs
+|style="width: 19%"| Rock Turtle Nest Bonus 3 Reward (All Enemies Defeated)
+|- align="center"
+| 002
+| Artemis Gem
+| Gem
+| 
+| 
+| Zilterry Staff, Age Rod
+| 
+|- align="center"
+| 003
+| Apollo Gem
+| Gem
+| 
+| 
+| Drill Gloves
+| 
+|- align="center"
+| 004
+| Ares Gem
+| Gem
+| 
+| 
+| The Annihilator
+| 
+|- align="center"
+| 005
+| Hephaestus Gem
+| Gem
+| 
+| 
+| Crystal Ball
+| 
+|- align="center"
+| 006
+| Athena Gem
+| Gem
+| 
+| 
+| Conflagration Pipe
+| 
+|- align="center"
+| 007
+| Poseidon Gem
+| Gem
+| 
+| 
+| Seraphic Staff
+| 
+|- align="center"
+| 008
+| Hermes Gem
+| Gem
+| 
+| 
+| Kitchen Knife
+| 
+|- align="center"
+| 009
+| Aphrodite Gem
+| Gem
+| Queen of Souls
+| 
+| B.N.H. Knife
+| 
+|- align="center"
+| 010
+| Demeter Gem
+| Gem
+| Abyss Cocoon, Solgash
+| 
+| Sister's Love, Brother's Love
+| Lake of Souls Bonus 4 (Purchase All Recipes)
+|- align="center"
+| 011
+| Plutus Gem
+| Gem
+| 
+| 
+| Infini Spira, Infini Kettle, Infini Bucket, Infini Fan
+| 
+|- align="center"
+| 012
+| Pan Gem
+| Gem
+| 
+| 
+| Burial Scythe
+| 
+|- align="center"
+| 013
+| Clotho Gem
+| Gem
+| 
+| 
+| Demon Lord Gloves
+| 
+|- align="center"
+| 014
+| Lachesis Gem
+| Gem
+| 
+| 
+| Stasia Lance
+| 
+|- align="center"
+| 015
+| Atropos Gem
+| Gem
+| 
+| 
+| Spirit Lance
+| 
+|- align="center"
+| 016
+| Gorgon Gem
+| Gem
+| Earth Guardian
+| 
+| Diamond Fist
+| 
+|- align="center"
+| 017
+| Siren Gem
+| Gem
+| Lenia Nui, Water Guardian
+| 
+| Shell Battlehammer
+| Lake Passage Bonus 3 (Enter Marsh 3 Times), Lake of Souls Bonus 3 (Map Suppressed Within 8 Turns)
+|- align="center"
+| 018
+| Cerberus Gem
+| Gem
+| Flame Guardian
+| 
+| Saerav Fangs
+| Scorching Caves Bonus 3 (Collect All Treasures and Chests)
+|- align="center"
+| 019
+| Pegasus Gem
+| Gem
+| Storm Guardian
+| 
+| Sylph Parfaite
+| 
+|- align="center"
+| 020
+| Nyx Gem
+| Gem
+| 
+| 
+| Devil's Blue Sky
+| 
+|- align="center"
+| 021
+| Iris Gem
+| Gem
+| 
+| 
+| Marsterria Spear
+| 
+|- align="center"
+| 022
+| Chronos Gem
+| Gem
+| 
+| 
+| Legendary Hammer, Genesis Gloves
+| 
+|- align="center"
+| 023
+| Topaz
+| Treasure
+| [[Monsters#Magaro|Magaro]], [[Monsters#Magaworm|Magaworm]], [[Monsters#Worm|Worm]], [[Monsters#Razorwing|Razorwing]]
+| 
+| 
+| 
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 024
+|style="width: 13%"| Ruby
+|style="width: 8%"| Treasure
+|style="width: 19%"| [[Monsters#Labrador|Labrador]], [[Monsters#Flame Kankuri|Flame Kankuri]], [[Monsters#Skoll|Skoll]], [[Monsters#Hati|Hati]], [[Monsters#Drakaina|Drakaina]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 025
+| Sapphire
+| Treasure
+| [[Monsters#Infected Undine|Infected Undine]], [[Monsters#Frozen Kankuri|Frozen Kankuri]], [[Monsters#Devilfish|Devilfish]], [[Monsters#Thunder Wyrm|Thunder Wyrm]]
+| 
+| 
+| 
+|- align="center"
+| 026
+| Alexandrite
+| Treasure
+| [[Monsters#Werewolf|Werewolf]], [[Monsters#Wolf Fang Hunter|Wolf Fang Hunter]], [[Monsters#Fesp|Fesp]], [[Monsters#Felura|Felura]], [[Monsters#Deva|Deva]], [[Monsters#Acidic Bekorito|Acidic Bekorito]], [[Monsters#Possessed Bekorito|Possessed Bekorito]], [[Monsters#Kankuri|Kankuri]], [[Monsters#Sand Kankuri|Sand Kankuri]], [[Monsters#Spirit Kankuri|Spirit Kankuri]], [[Monsters#Ghost Princess|Ghost Princess]], [[Monsters#Skin-Walker|Skin-Walker]], [[Monsters#Ascended One|Ascended One]]
+| 
+| 
+| 
+|- align="center"
+| 027
+| Emerald
+| Treasure
+| [[Monsters#Static Kankuri|Static Kankuri]], [[Monsters#Freki|Freki]]
+| 
+| 
+| 
+|- align="center"
+| 028
+| Gold Bar
+| Treasure
+| [[Monsters#Spina Protol|Spina Protol]], [[Monsters#Rocktoise|Rocktoise]], [[Monsters#Genbu|Genbu]]
+| 
+| 
+| 
+|- align="center"
+| 029
+| Gold Dust
+| Treasure
+| [[Monsters#Earthman|Earthman]], [[Monsters#Tainted Earthman|Tainted Earthman]], [[Monsters#Corrosive Earthman|Corrosive Earthman]], [[Monsters#Oil Earthman|Oil Earthman]], [[Monsters#Earth Eater|Earth Eater]], [[Monsters#Shambling Mound|Shambling Mound]], [[Monsters#Erdgeist|Erdgeist]]
+| 
+| 
+| 
+|- align="center"
+| 030
+| Golden Egg
+| Treasure
+| [[Monsters#Mesaichuei|Mesaichuei]], [[Monsters#Bird of Prey|Bird of Prey]], [[Monsters#Roc|Roc]]
+| 
+| 
+| 
+|- align="center"
+| 031
+| Gold Scale
+| Treasure
+| [[Monsters#Guard of the Depths|Guard of the Depths]]
+| 
+| 
+| 
+|- align="center"
+| 032
+| Suspicious Mask
+| Treasure
+| [[Monsters#Goble Shaman|Goble Shaman]]
+| 
+| 
+| 
+|- align="center"
+| 033
+| Beautiful Feathers
+| Treasure
+| [[Monsters#Glou Harpua|Glou Harpua]], [[Monsters#Songbird|Songbird]], [[Monsters#Siren|Siren]]
+| 
+| 
+| 
+|- align="center"
+| 034
+| Monster Liver
+| Treasure
+| [[Monsters#Segpent|Segpent]], [[Monsters#Mitorunt|Mitorunt]], [[Monsters#Undead Serpent|Undead Serpent]]
+| 
+| 
+| 
+|- align="center"
+| 035
+| Tempting Honey
+| Treasure
+| [[Monsters#Innocent Mare|Innocent Mare]], [[Monsters#Sweetie|Sweetie]], [[Monsters#Rizalis|Rizalis]], [[Monsters#Lyriel|Lyriel]], [[Monsters#Succubus|Succubus]], [[Monsters#Lilith|Lilith]]
+| 
+| 
+| 
+|- align="center"
+| 036
+| Rainbow Shell
+| Treasure
+| [[Monsters#Ankloshell|Ankloshell]], [[Monsters#Grollshell|Grollshell]], [[Monsters#Avidoseras|Avidoseras]], [[Monsters#Flame Whelk|Flame Whelk]], [[Monsters#Abyssal Terror|Abyssal Terror]]
+| 
+| 
+| 
+|- align="center"
+| 037
+| Bag of Gold Coins
+| Treasure
+| [[Monsters#Treasure Putetto|Treasure Putetto]], [[Monsters#Deadbeatetto|Deadbeatetto]], [[Monsters#Deadbeatine|Deadbeatine]], [[Monsters#Gigas|Gigas]]
+| 
+| 
+| 
+|- align="center"
+| 038
+| Bag of Gems
+| Treasure
+| [[Monsters#Treasure Putetto|Treasure Putetto]], [[Monsters#Deadbeatlin|Deadbeatlin]], [[Monsters#Deadbeatolf|Deadbeatolf]]
+| 
+| Beautiful Jewels
+| 
+|- align="center"
+| 039
+| Treasure Chest
+| Treasure
+| [[Monsters#Treasure Putetto|Treasure Putetto]], [[Monsters#Orange Putetto|Orange Putetto]], [[Monsters#Deadbeatroll|Deadbeatroll]]
+| 
+| 
+| 
+|- align="center"
+| 040
+| Gantz's Treasure
+| Treasure
+| 
+| 
+| 
+| Choose rich merchants
+|- align="center"
+| 041
+| Stone
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Kania Wasteland|Kania Wasteland]]
+| Good Stone
+| For expanding store
+|- align="center"
+| 042
+| Good Stone
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Kania Wasteland|Kania Wasteland]]
+| Refined Stone
+| For expanding store
+|- align="center"
+| 043
+| Refined Stone
+| Material
+| 
+| [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Misanshel|Misanshel]]
+| Grade A Stone
+| For expanding store
+|- align="center"
+| 044
+| Grade A Stone
+| Material
+| 
+| [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Gushimera Temple|Gushimera Temple]]
+| 
+| For expanding store
+|- align="center"
+| 045
+| Clay
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Forest of Souls|Forest of Souls]]
+| Good Clay
+| For expanding workshop
+|- align="center"
+| 046
+| Good Clay
+| Material
+| 
+| [[Locations#Locations#Yuma Lake|Yuma Lake|Yuma Lake]]
+| Refined Clay
+| For expanding workshop
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 047
+|style="width: 13%"| Refined Clay
+|style="width: 8%"| Material
+|style="width: 19%"| 
+|style="width: 19%"| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Dijenel Borderland|Dijenel Borderland]]
+|style="width: 19%"| Grade A Clay
+|style="width: 19%"| For expanding workshop
+|- align="center"
+| 048
+| Grade A Clay
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Dijenel Borderland|Dijenel Borderland]]
+| 
+| For expanding workshop
+|- align="center"
+| 049
+| Wood
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Kania Wasteland|Kania Wasteland]]
+| Good Wood, Particleboard
+| For expanding room
+|- align="center"
+| 050
+| Good Wood
+| Material
+| [[Monsters#Treant|Treant]]
+| [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Kania Wasteland|Kania Wasteland]]
+| Refined Wood, Fiberboard
+| For expanding room
+|- align="center"
+| 051
+| Refined Wood
+| Material
+| 
+| [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Limestone Caverns|Limestone Caverns]]
+| Grade A Wood, Plywood
+| For expanding room
+|- align="center"
+| 052
+| Grade A Wood
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]]
+| Furniture Board
+| For expanding room
+|- align="center"
+| 053
+| Soil
+| Material
+| [[Monsters#Earthman|Earthman]], [[Monsters#Earth Eater|Earth Eater]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Amurent Forestland|Amurent Forestland]]
+| Good Soil
+| For expanding yard
+|- align="center"
+| 054
+| Good Soil
+| Material
+| [[Monsters#Tainted Earthman|Tainted Earthman]]
+| [[Locations#Amurent Forestland|Amurent Forestland]]
+| Refined Soil
+| For expanding yard
+|- align="center"
+| 055
+| Refined Soil
+| Material
+| [[Monsters#Corrosive Earthman|Corrosive Earthman]]
+| [[Locations#Amurent Forestland|Amurent Forestland]]
+| Grade A Soil
+| For expanding yard
+|- align="center"
+| 056
+| Grade A Soil
+| Material
+| [[Monsters#Oil Earthman|Oil Earthman]]
+| [[Locations#Yuidora Mine|Yuidora Mine]]
+| 
+| For expanding yard
+|- align="center"
+| 057
+| Ore
+| Material
+| [[Monsters#Magaro|Magaro]], [[Monsters#Magaworm|Magaworm]], [[Monsters#Gargoyle|Gargoyle]], [[Monsters#Ancient Gargoyle|Ancient Gargoyle]], [[Monsters#Stone Slayer|Stone Slayer]], [[Monsters#Lindworm|Lindworm]], [[Monsters#Onyx Guardian|Onyx Guardian]]
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Forest of Souls|Forest of Souls]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Garden Ruins|Garden Ruins]]
+| Stoneworking Tools, Pumpkin Ornament, Small Bookshelf, Large Bookshelf, Hard Bed, Weights, Barbell, Total Package, Wooden Shelves, Wooden Box, Wooden Boxes, More Wooden Boxes, A Fire Hazard, Iron Weapon Stand, Iron Counter, Box, Blacksmith Tools, Kiln, Lamp, Anvil, Hot Spring, Beginner's Hammer, Enchanted Knife, Sui Iuris, Rock Claws, Wooden Pipe, Iron Buckler, Soldier's Shield
+| 
+|- align="center"
+| 058
+| Flame Stone
+| Material
+| [[Monsters#Heatworm|Heatworm]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Shrine of Flame|Shrine of Flame]]
+| Flare Hunter Armor, Warm Straw, Lamp, Anvil, Flametongue, Magma Bracelet
+| 
+|- align="center"
+| 059
+| Azure Stone
+| Material
+| 
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Yusof Riverbed|Yusof Riverbed]]
+| Blue Fang
+| 
+|- align="center"
+| 060
+| Magic Stone
+| Material
+| [[Monsters#Goble Shaman|Goble Shaman]], [[Monsters#Kankuri|Kankuri]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Mercy Light Valley|Mercy Light Valley]], [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Advent Bay|Advent Bay]]
+| Bronze Key, Silver Key, Gold Key, Portal Stone, Door Stone, Gorgeous Bookshelf, Iron Shelves, Shield Showcase, Initiate's Hammer, Mithril Sword, Naqua Ninja Blade, Tiger Bell, Mithril Staff, Fossil Staff, Slicer Staff, Pumpkin Rod, Rymscale Staff, Mifuscale Staff, Priestess's Staff, Earth Crystal, Prism Crystal, Partisan, Earth Dragon Spear, Tower Necklace, Heaven Necklace, Gnome Necklace, Undine Necklace, Ifrit Necklace, Sprite Necklace, Angel Necklace, Demon Necklace, Knight's Shield
+| 
+|- align="center"
+| 061
+| Red Stone
+| Material
+| [[Monsters#Labrador|Labrador]], [[Monsters#Avidoseras|Avidoseras]], [[Monsters#Flame Whelk|Flame Whelk]], [[Monsters#Flame Kankuri|Flame Kankuri]], [[Monsters#Skoll|Skoll]], [[Monsters#Hati|Hati]], [[Monsters#Abyssal Terror|Abyssal Terror]]
+| [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Shrine of Flame|Shrine of Flame]]
+| Crimson Stone, Suzaku Sword, Flametail, Fire Crystal, Fire Partisan, Senko Pipe, Soldier Ring, Gladiator Ring, Magma Bracelet
+| 
+|- align="center"
+| 062
+| Blue Stone
+| Material
+| [[Monsters#Ankloshell|Ankloshell]], [[Monsters#Frozen Kankuri|Frozen Kankuri]], [[Monsters#Deadbeatine|Deadbeatine]]
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Cobalt Stone, Blue Dragon, Swanwing Staff, Blue Crystal, Glistening Halberd, Chilling Pipe, Fish Bracelet
+| 
+|- align="center"
+| 063
+| Green Stone
+| Material
+| [[Monsters#Static Kankuri|Static Kankuri]], [[Monsters#Deadbeatetto|Deadbeatetto]]
+| [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Cliffside Church|Cliffside Church]]
+| Beryl Stone, Magnetic Crystal, Iron Wall Ring, Fortress Ring, Rubber Bracelet
+| 
+|- align="center"
+| 064
+| Purple Stone
+| Material
+| [[Monsters#Grollshell|Grollshell]], [[Monsters#Spirit Kankuri|Spirit Kankuri]], [[Monsters#Deadbeatroll|Deadbeatroll]]
+| [[Locations#Forest of Souls|Forest of Souls]]
+| Violet Stone, Dark Partisan, Acrid Pipe, Shield Ring, Barrier Ring
+| 
+|- align="center"
+| 065
+| White Stone
+| Material
+| [[Monsters#Ghost Princess|Ghost Princess]], [[Monsters#Deadbeatolf|Deadbeatolf]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Misanshel|Misanshel]]
+| Spirit Vessel, Northern Armor, Sui Iuris, Staff of Light, Halo Staff, Partisan of Light, Mining Bracelet, Mithril Shield
+| 
+|- align="center"
+| 066
+| Black Stone
+| Material
+| [[Monsters#Sand Kankuri|Sand Kankuri]], [[Monsters#Deadbeatlin|Deadbeatlin]]
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Valkyrie Falls|Valkyrie Falls]], [[Locations#Advent Bay|Advent Bay]]
+| Dark Knight Armor, Ebony Stone, Cannon, Obsidian Crystal, Black Pipe, Mole Bracelet
+| 
+|- align="center"
+| 067
+| Floating Stone
+| Material
+| 
+| [[Locations#Mercy Light Valley|Mercy Light Valley]], [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Misanshel|Misanshel]], [[Locations#Phema Mountains|Phema Mountains]]
+| Beautiful Necklace, Egress Stone, Teleport Stone, Chamylfang Staff, Hawkeye Bracelet, Reyshia Shield
+| 
+|- align="center"
+| 068
+| Pearl Stone
+| Material
+| 
+| [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Water Purifier, Purifier Core, Brave Lord Armor, Blessed Robe, Extravagant Shelf, Gold Weapon Stand, Ornate Counter, Lovely Desk, ???, Hot Spring, Bell Staff, Elegant Pipe, Lucky Pipe
+| 
+|- align="center"
+| 069
+| Ramius Stone
+| Material
+| [[Monsters#Melkaveil|Melkaveil]], [[Monsters#Gun Hellion|Gun Hellion]], [[Monsters#Gun Knight|Gun Knight]], [[Monsters#Wall|Wall]], [[Monsters#War Machine|War Machine]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Beautiful Necklace, Pumpkin Robe, Weights, Master's Hammer, Chamyl Hamer, Reyshia Rod, Miracle Rod, Mage's Bell Staff, Soulseal Staff, Temple Staff, Alaina's Staff, Bewitching Pipe
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 070
+|style="width: 13%"| Rien Stone
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Daitengu|Daitengu]]
+|style="width: 19%"| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Phema Mountains|Phema Mountains]], [[Locations#Mirage Forest|Mirage Forest]]
+|style="width: 19%"| Beautiful Ring, Frog Queen Robe, Barbell, Magic Cauldron, G. Master's Hammer, Reyshia Hammer, Mifu Hammer, Corrupt Axe, Carbonel's Hammer, Zaulura, Crescent Moon, Frozen Staff, Promise Staff, ???, One Tone Ball, Ten Ton Ball, Brass Knuckles, Soul Reaver, Gospel Scythe, Beautiful Jewels
+|style="width: 19%"| 
+|- align="center"
+| 071
+| Diamond
+| Material
+| [[Monsters#Mercenary|Mercenary]], [[Monsters#Jormungand|Jormungand]]
+| [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Misanshel|Misanshel]], [[Locations#Garden Ruins|Garden Ruins]]
+| Gold Key, Gothic Robe, Total Package, Meister Hammer, Hammer of Gods, Legendary Hammer, Haishel Sword, Cutting Moon, Queen's Staff, Folter Rod, Silver Crystal, Diamond Fist, Drill Gloves, Karmic Scythe
+| 
+|- align="center"
+| 072
+| Ice Stone
+| Material
+| [[Monsters#Lenia Virgo|Lenia Virgo]], [[Monsters#Magna Lenia|Magna Lenia]], [[Monsters#Regina Lenia|Regina Lenia]]
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Yusof Riverbed|Yusof Riverbed]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Frozen Staff, Princess Crystal, Ice Fangs, Azure Sky Pipe, Eushully Kettle, Ice Bucket
+| 
+|- align="center"
+| 073
+| Corshino Steel
+| Material
+| [[Monsters#Magaro|Magaro]], [[Monsters#Rocktoise|Rocktoise]], [[Monsters#Sealed Soldier|Sealed Soldier]], [[Monsters#Genbu|Genbu]]
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]]
+| Grinding Stone, Beast Master Armor, Iron Shelves, Iron Counter, Ornate Counter, Nice Desk, Weapon Showcase, Shield Showcase, Boxes, Anvil, Battle Axe, Crimson Seal, Suzaku Sword, Blue Dragon, Tiger Bell, One Ton Ball, Mystic Beast Claws, Electric Claws, Earth-Mover Fist, Crab Claw, Iron Pipe, Pinkwing Vaccum, Iron Kettle, Iron Bucket, Iron Fan, Solder Ring, Iron Wall Ring, Tower Necklace, Shield Ring, Soldier's Shield
+| 
+|- align="center"
+| 074
+| Seton Steel
+| Material
+| [[Monsters#Magaworm|Magaworm]], [[Monsters#Rocktoise|Rocktoise]], [[Monsters#Sealed Soldier|Sealed Soldier]], [[Monsters#Volt Io|Volt Io]], [[Monsters#Lindworm|Lindworm]], [[Monsters#Genbu|Genbu]]
+| [[Locations#Yuidora Mine|Yuidora Mine]]
+| Bronze Key, Water Purifier, New Purifier, Dark Knight Armor, More Boxes, Fire Well, Fountain, Initiate's Hammer, Beast Fang, Grazam, Gladiator's Ring, Fortress Ring, Heaven Necklace, Barrier Ring, Knight's Shield
+| 
+|- align="center"
+| 075
+| Mithril
+| Material
+| [[Monsters#Iron Worm|Iron Worm]], [[Monsters#Sealed Soldier|Sealed Soldier]], [[Monsters#Volt Io|Volt Io]], [[Monsters#L-Volt Io|L-Volt Io]], [[Monsters#Jormungand|Jormungand]]
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]]
+| Undine Tunic, Elf Princess Tunic, Northern Armor, Extravagant Shelf, Lovely Desk, Replica Armor, The Mess, Automatic Sewer, Mithril Hammer, Earth Axe, Mithril Sword, Mithril Staff, Ten Ton Ball, Mithril Claws, Flame Fist, Thunder Fist, Mithril Fangs, Holy Fang, Mithril Shield
+| 
+|- align="center"
+| 076
+| Albunea Steel
+| Material
+| [[Monsters#Volt Io|Volt Io]], [[Monsters#L-Volt Io|L-Volt Io]], [[Monsters#Daitengu|Daitengu]]
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Dijenel Borderland|Dijenel Borderland]]
+| Spirit Vessel, Brave Lord Armor, ???, Cannon, Trap, ???, Humane Trap, Master's Hammer, Blue Fang, Naqua Ninja Blade, Insect Claws, Shining Fist, Bagre Fangs, Partisan of Light
+| 
+|- align="center"
+| 076
+| Pearl Steel
+| Material
+| [[Monsters#L-Volt Io|L-Volt Io]], [[Monsters#Stone Golem|Stone Golem]]
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Yuma Lake|Yuma Lake]]
+| Silver Key, Vestal Lord Armor, ???, ???, ???, Loom, Operating Table, G.Master's Hammer, Flametongue, Rym Dragon Sword, Icy Claws, Dark Fist, Flamebeast Fangs, Yatagarasu Spear, Silver Pipe, Maid Bucket
+| 
+|- align="center"
+| 077
+| Reyshia Steel
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Shrine of Flame|Shrine of Flame]]
+| Crimson Aegis, Gothic Doll Armor, God Slayer Armor, ???, ???, ???, ???, ???, ???, Reyshia Hammer, Fairy Hammer, Mifu Dragon Sword, Reyshia Sword, Reyshia Rod, Reyshia Bow, Reyshia Claws, Watcher Claws, Dragon Claws, Reyshia Fangs, Twin Edge Halberd, Reyshia Pipe, Reyshia Scythe, Eushully Bucket, Reyshia Shield
+| 
+|- align="center"
+| 079
+| Electric Rock
+| Material
+| 
+| [[Locations#Phema Mountains|Phema Mountains]]
+| Thunder Fist, Orange Spira, Reaper Bane
+| 
+|- align="center"
+| 080
+| Philosopher Stone
+| Material
+| 
+| [[Locations#Valkyrie Falls|Valkyrie Falls]], [[Locations#Advent Bay|Advent Bay]]
+| Dark Fist, Earth Pipe, Piercing Bracelet
+| 
+|- align="center"
+| 081
+| Bronze Coin
+| Material
+| 
+| [[Locations#Advent Bay|Advent Bay]]
+| Toasty Gloves, Stun Gun Kettle, Animation Stone
+| 
+|- align="center"
+| 082
+| Aromatic Herbs
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Clarity Powder, Fruit Spice, Alluring Perfume, Honey Barrel, Dazzling Ball, Wasting Medicine, Portable Toilet, Carnivorous Plant, Venus Flytrap
+| 
+|- align="center"
+| 083
+| Green Grass
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Misanshel|Misanshel]], [[Locations#Mirage Forest|Mirage Forest]], [[Locations#Advent Bay|Advent Bay]]
+| Alert Powder, Clarity Powder, Smelling Salts, Rousing Powder, Antidote, Bravery Powder, Mint Dye, Cypress Garden, Green Mulberry
+| 
+|- align="center"
+| 084
+| Water Plant
+| Material
+| 
+| [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Rousing Powder, Plant Supplement, Waste Catalyst
+| 
+|- align="center"
+| 085
+| White Grass
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Mercy Light Valley|Mercy Light Valley]], [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Misanshel|Misanshel]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Light Pink Dye, Blue Orchid Dye, Lilac Dye, Mint Dye, Wasting Medicine, White Mulberry
+| 
+|- align="center"
+| 086
+| Withered Grass
+| Material
+| 
+| [[Locations#Forest of Souls|Forest of Souls]], [[Locations#Chaotic Warground|Chaotic Warground]]
+| Antidote, Fruit Box, Fruit Boxes, Fruit Box Stack, Animal Pen, Brown Mulberry
+| 
+|- align="center"
+| 087
+| Dried Grass
+| Material
+| 
+| [[Locations#Forest of Souls|Forest of Souls]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Chaotic Warground|Chaotic Warground]]
+| Warm Straw, Soft Bed, Heavenly Bed, Plain Screen, Designer Screen, Elegant Screen, Clerk's Bed, Cowshed
+| 
+|- align="center"
+| 088
+| Ivy
+| Material
+| 
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Yusof Riverbed|Yusof Riverbed]], [[Locations#Dijenel Borderland|Dijenel Borderland]]
+| Wing Bow, Reinforced Bow, Rapid Bow, Grazam
+| 
+|- align="center"
+| 089
+| Sturdy Ivy
+| Material
+| 
+| [[Locations#Phema Mountains|Phema Mountains]]
+| 
+| 
+|- align="center"
+| 090
+| Branches
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Yusof Riverbed|Yusof Riverbed]], [[Locations#Dijenel Borderland|Dijenel Borderland]]
+| Broom, Staff of Light, Tiger Bell, Mithril Staff, Swanwing Staff, Fossil Staff, Slicer Staff, Priestess Staff, Wing Bow, Reinforced Bow, Rapid Bow, Wooden Pipe, Iron Pipe, Black Pipe, Acrid Pipe, Chilling Pipe, Senko Pipe
+| 
+|- align="center"
+| 091
+| Particleboard
+| Material
+| 
+| 
+| Small Bookshelf, Large Bookshelf, Hard Bed, Soft Bed, Clerk's Bed, Wooden Shelves, Iron Shelves, Extravagant Shelf, Wooden Box, Weapon Stand, Wooden Counter, Simple Desk, Bargain Box, Cannon, Workbench, Box, Barrel, Hot Spring
+| 
+|- align="center"
+| 092
+| Fiberboard
+| Material
+| 
+| 
+| Gorgeous Bookshelf, Heavenly Bed, Wooden Boxes, Chest, Book Shelf, Boxes, Pair of Barrels, Animal Pen, Cowshed, Cypress Garden, Carnivorous Plant, Venus Flytrap
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 093
+|style="width: 13%"| Plywood
+|style="width: 8%"| Material
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| More Wooden Boxes, Treasure Chest, Catalogued Shelf, Portable Toilet, More Boxes, Barrel Pile, Automatic Sewer
+|style="width: 19%"| 
+|- align="center"
+| 094
+| Furniture Board
+| Material
+| 
+| 
+| A Fire Hazard, The Mess, Loom, Ramen Stall
+| 
+|- align="center"
+| 095
+| Quality Branch
+| Material
+| [[Monsters#Treant|Treant]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Yusof Riverbed|Yusof Riverbed]], [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Phema Sluicegate|Phema Sluicegate]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| ???, Charcoal Catalyst, Dragon Saddle, Stoneworking Tools, Halo Staff, Pumpkin Rod, Flametail, Rymscale Staff, Reyshia Rod, Mifuscale Staff, Miracle Rod, Frozen Staff, ???, ???, ???, ???, Soulsteal Staff, Temple Staff, Alaina's Staff, Swanwing Bow, Sacred Bow, Mare Bow, Grazam, Partisan, Glistening Halberd, Fire Partisan, Dark Partisan, Partisan of Light, Earth Dragon Spear, Yatagarasu Spear, Auela Spear, Valkyrie Halberd, Elegant Pipe, Silver Pipe, Reyshia Pipe, Bewitching Pipe, Lucky Pipe, Azure Sky Pipe
+| 
+|- align="center"
+| 096
+| Evening Primrose
+| Material
+| 
+| [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Misanshel|Misanshel]]
+| Sprite Tunic, Twin's Supplement, Plant Stimulant, Blue Mulberry
+| 
+|- align="center"
+| 097
+| Rainbow Grass
+| Material
+| 
+| [[Locations#Forest of Souls|Forest of Souls]], [[Locations#Limestone Caverns|Limestone Caverns]], [[Locations#Misanshel|Misanshel]], [[Locations#Phema Mountains|Phema Mountains]]
+| Alert Powder, Brave Lord Armor, Bravery Powder, Supplement λ, Prism Crystal
+| 
+|- align="center"
+| 098
+| Ebony Flower
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Limestone Caverns|Limestone Caverns]]
+| Twin's Supplement, Black Petal Fan
+| 
+|- align="center"
+| 099
+| Darklight Flower
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Garden Ruins|Garden Ruins]], [[Locations#Advent Bay|Advent Bay]]
+| Alert Powder, Portal Stone, ???, Black Mulberry, Obsidian Crystal
+| 
+|- align="center"
+| 100
+| Sunflower
+| Material
+| 
+| [[Locations#Cliffside Church|Cliffside Church]], [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Kania Wasteland|Kania Wasteland]], [[Locations#Misanshel|Misanshel]], [[Locations#Mirage Forest|Mirage Forest]]
+| Beautiful Ring, Alert Powder, Ifrit Tunic, Door Stone, Detergent Ω
+| 
+|- align="center"
+| 101
+| Dark Grass
+| Material
+| 
+| [[Locations#Advent Bay|Advent Bay]]
+| Carnivorous Plant, Venus Flytrap, Black Knuckle
+| 
+|- align="center"
+| 102
+| Swan Grass
+| Material
+| 
+| [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| Seraph Crystal, Chilly Gloves, Faithful Necklace
+| 
+|- align="center"
+| 103
+| Sacred Root
+| Material
+| [[Monsters#Treant|Treant]]
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Kania Wasteland|Kania Wasteland]], [[Locations#Advent Bay|Advent Bay]]
+| Smelling Salts, Plant Supplement, ???, Bright Gloves
+| 
+|- align="center"
+| 104
+| Sacred Branch
+| Material
+| [[Monsters#Treant|Treant]]
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Kania Wasteland|Kania Wasteland]], [[Locations#Phema Mountains|Phema Mountains]]
+| Impurity Cleanser, Dazzling Ball, Ice Bucket
+| 
+|- align="center"
+| 105
+| Holy Branch
+| Material
+| 
+| [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Flame Fox Hammer, Chamylfang Staff
+| 
+|- align="center"
+| 106
+| Suspicious Stem
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Chaotic Warground|Chaotic Warground]]
+| Supplement λ, Sparking Fan
+| 
+|- align="center"
+| 107
+| Red Mushroom
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Shrine of Flame|Shrine of Flame]]
+| Light Pink Dye, Plant Stimulant, Energy Vitamin, ???, Cheap Pot
+| 
+|- align="center"
+| 108
+| Blue Mushroom
+| Material
+| 
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Yuma Lake|Yuma Lake]]
+| Blue Orchid Dye, ???, Fancy Vase
+| 
+|- align="center"
+| 109
+| Purple Mushroom
+| Material
+| 
+| [[Locations#Forest of Souls|Forest of Souls]], [[Locations#Limestone Caverns|Limestone Caverns]]
+| Lilac Dye, Alluring Perfume, Fever Medicine, New Fever Drug, Exquisite Vase
+| 
+|- align="center"
+| 110
+| Rainbow Mushroom
+| Material
+| 
+| [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Eggplant Ramen
+| 
+|- align="center"
+| 111
+| Ripe Apple
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]]
+| ???, Supplement λ, Fruit Spice, Honey Barrel, Energy Vitamin
+| 
+|- align="center"
+| 112
+| Pumpkin
+| Material
+| 
+| [[Locations#Yuma Lake|Yuma Lake]]
+| Pumpkin Robe, Pumpkin Ornament, Pumpkin Rod
+| 
+|- align="center"
+| 113
+| Red String
+| Material
+| 
+| [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Shrine of Flame|Shrine of Flame]]
+| Ifrit Tunic, Red Cloth, Fancy Scroll, Simple Carpet, Rainbow Thread, Suzaku Sword, Flametongue, Volcano Mana Staff, Hot Blooded Gloves, Flamebeast Fangs, Red Mantle
+| 
+|- align="center"
+| 114
+| Blue String
+| Material
+| 
+| [[Locations#Lake Shisetika|Lake Shisetika]]
+| Blue Cloth, Impressive Scroll, Simple Carpet, Rainbow Thread, Blue Dragon, Blue Fang, Ocean Mana Staff, Icy Fangs, Bagre Fangs
+| 
+|- align="center"
+| 115
+| Green String
+| Material
+| 
+| [[Locations#Lake Shisetika|Lake Shisetika]], [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Garden Ruins|Garden Ruins]]
+| Green Cloth, Hanging Scroll, Rainbow Thread
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 116
+|style="width: 13%"| Brown String
+|style="width: 8%"| Material
+|style="width: 19%"| 
+|style="width: 19%"| [[Locations#Yuidora Mine|Yuidora Mine]]
+|style="width: 19%"| Pumpkin Robe, Brown Cloth, Broom, Simple Carpet, Blacksmith Tools, Small Tent, Camping Tent, Rainbow Thread, Beast Fang, Priestess's Staff, Earth Mana Staff, Rym Bone Bow, Mifu Bone Bow, Ev-Yuichiri, Cat Gloves, Wolf Gloves, Fox Gloves, Cat Maid Gloves, Beast Fangs
+|style="width: 19%"| 
+|- align="center"
+| 117
+| White String
+| Material
+| 
+| [[Locations#Yuidora Woodland|Yuidora Woodland]], [[Locations#Mercy Light Valley|Mercy Light Valley]]
+| ???, Blessed Robe, Sprite Tunic, Crimson Seal, Staff of Light, Sacred Bow, Angel Bow, White Cat Gloves, Special Gloves, Mithril Fangs, Reyshia Fangs
+|
+|- align="center"
+| 118
+| Black String
+| Material
+| 
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Chaotic Warground|Chaotic Warground]], [[Locations#Gushimera Temple|Gushimera Temple]], [[Locations#Garden Ruins|Garden Ruins]]
+| Gothic Doll Armor, Sage Robe, Gothic Rocker Robe, Gothic Maid Tunic, Fallen Angel Bow
+|
+|- align="center"
+| 119
+| Rainbow Thread
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Mercy Light Valley|Mercy Light Valley]], [[Locations#Gushimera Temple|Gushimera Temple]]
+| Beautiful Ring, Sage Robe, Harmonic Tunic, Reyshia Bow, Shiny Gloves
+|Synthesize with 1 Brown String, 1 Green String,1 Blue String,1 Red String (Must have at least 40 knowledge in room)
+|- align="center"
+| 120
+| Animal Bones
+| Material
+| 
+| [[Locations#Amurent Forestland|Amurent Forestland]], [[Locations#Chaotic Warground|Chaotic Warground]], [[Locations#Kania Wasteland|Kania Wasteland]], [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Cowshed, Fossil Staff, Ice Vacuum
+|
+|- align="center"
+| 121
+| Skull
+| Material
+| 
+| [[Locations#Chaotic Warground|Chaotic Warground]], [[Locations#Kania Wasteland|Kania Wasteland]]
+| Obsidian Crystal
+|
+|- align="center"
+| 122
+| Earth Bones
+| Material
+| 
+| [[Locations#Runic Forest Ruins|Runic Forest Ruins]], [[Locations#Kania Wasteland|Kania Wasteland]], [[Locations#Valkyrie Falls|Valkyrie Falls]]
+| Purifier Core, ???, Rocky Gloves, Beast Talon, Sand Vacuum, Mining Bracelet
+|
+|- align="center"
+| 123
+| Water Bones
+| Material
+| 
+| [[Locations#Yuma Lake|Yuma Lake]], [[Locations#Phema Sluicegate|Phema Sluicegate]]
+| New Purifier, Grinding Stone, Frog Queen Robe, ???, Frozen Staff
+|
+|- align="center"
+| 124
+| Fire Bones
+| Material
+| 
+| [[Locations#Rosean Mountains|Rosean Mountains]], [[Locations#Mirage Forest|Mirage Forest]]
+| Ifrit Tunic, ???, Edel Swordbow, Magma Knuckle
+|
+|- align="center"
+| 125
+| Electric Bones
+| Material
+| 
+| [[Locations#Dijenel Borderland|Dijenel Borderland]], [[Locations#Phema Mountains|Phema Mountains]]
+| Water Purifier, Beautiful Necklace, Beautiful Ring, ???, Master's Hammer, ???
+|
+|- align="center"
+| 126
+| Holy Bones
+| Material
+| 
+| [[Locations#Misanshel|Misanshel]], [[Locations#Mirage Forest|Mirage Forest]]
+| Harmonic Tunic, ???, Temple Staff, Maid Vortex, Maid Kettle, Maid Bucket, Maid Fan
+|
+|- align="center"
+| 127
+| Dark Bones
+| Material
+| 
+| [[Locations#Shrine of Flame|Shrine of Flame]], [[Locations#Gushimera Temple|Gushimera Temple]]
+| Little Devil Robe, Magic Cultures, ???, Alaina's Staff, Black Petal Fan
+|
+|- align="center"
+| 128
+| Divine Bones
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]]
+| 
+|
+|- align="center"
+| 129
+| Gallstones
+| Material
+| [[Monsters#Magaro|Magaro]], [[Monsters#Magaworm|Magaworm]], [[Monsters#Fang Bat|Fang Bat]], [[Monsters#Dark Bat|Dark Bat]], [[Monsters#Wraith|Wraith]], [[Monsters#Wight|Wight]], [[Monsters#Banshee Soul|Banshee Soul]], [[Monsters#Fell Spectre|Fell Spectre]], [[Monsters#Lindworm|Lindworm]], [[Monsters#Anansi|Anansi]], [[Monsters#Clawbeast|Clawbeast]], [[Monsters#Lich|Lich]], [[Monsters#Nightshade|Nightshade]], [[Monsters#Devourer|Devourer]]
+| 
+| 
+|
+|- align="center"
+| 130
+| Spirit Stones
+| Material
+| [[Monsters#Wraith|Wraith]], [[Monsters#Wight|Wight]], [[Monsters#Lich|Lich]], [[Monsters#Nightshade|Nightshade]], [[Monsters#Devourer|Devourer]]
+| 
+| 
+|
+|- align="center"
+| 131
+| Charming Stones
+| Material
+| [[Monsters#Banshee Soul|Banshee Soul]], [[Monsters#Feel Spectre|Feel Spectre]]
+| 
+| 
+|
+|- align="center"
+| 132
+| Chunk of Ice
+| Material
+| [[Monsters#Lenia Virgo|Lenia Virgo]], [[Monsters#Magna Lenia|Magna Lenia]], [[Monsters#Regina Lenia|Regina Lenia]]
+| [[Locations#Lake Shisetika|Lake Shisetika]]
+| 
+|
+|- align="center"
+| 133
+| Fresh Mud
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Mirage Forest|Mirage Forest]]
+| 
+|
+|- align="center"
+| 134
+| Packed Mud
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]]
+| 
+|
+|- align="center"
+| 135
+| Magic Sand
+| Material
+| 
+| [[Locations#Yuidora Mine|Yuidora Mine]], [[Locations#Locations#Mirage Forest|Mirage Forest]]
+| 
+|
+|- align="center"
+| 136
+| Desert Sand
+| Material
+| 
+| [[Locations#Locations#Mirage Forest|Mirage Forest]]
+| 
+|
+|- align="center"
+| 137
+| Red Liquid
+| Material
+| [[Monsters#Runaway Goble|Runaway Goble]], [[Monsters#Red Putetto|Red Putetto]]
+| 
+| 
+|
+|- align="center"
+| 138
+| Blue Liquid
+| Material
+| [[Monsters#Undine|Undine]], [[Monsters#Rusalka|Rusalka]]
+| 
+| 
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 139
+|style="width: 13%"| Golden Liquid
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Berserk Naiad|Berserk Naiad]], [[Monsters#Will o' Wisp|Will o' Wisp]], [[Monsters#Fesp|Fesp]], [[Monsters#Felura|Felura]], [[Monsters#Deva|Deva]], [[Monsters#Ascended One|Ascended One]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 140
+| Green Liquid
+| Material
+| [[Monsters#Green Putetto|Green Putetto]]
+| 
+| 
+|
+|- align="center"
+| 141
+| Purple Liquid
+| Material
+| [[Monsters#Infected Undine|Infected Undine]], [[Monsters#Black Putetto|Black Putetto]], [[Monsters#Dark Putetto|Dark Putetto]]
+| 
+| 
+|
+|- align="center"
+| 142
+| Acid
+| Material
+| [[Monsters#Acidic Bekorito|Acidic Bekorito]]
+| 
+| 
+|
+|- align="center"
+| 143
+| Orange Jelly
+| Material
+| [[Monsters#Orange Putetto|Orange Putetto]]
+| 
+| 
+|
+|- align="center"
+| 144
+| Purifying Salt
+| Material
+| 
+| 
+| 
+| Buy from Church
+|- align="center"
+| 145
+| Holy Water
+| Material
+| 
+| 
+| 
+| Buy from Church
+|- align="center"
+| 146
+| Worm Blood
+| Material
+| [[Monsters#Worm|Worm]], [[Monsters#Iron Worm|Iron Worm]]
+| 
+| 
+|
+|- align="center"
+| 147
+| Serpent Blood
+| Material
+| [[Monsters#Segpent|Segpent]], [[Monsters#Mitorunt|Mitorunt]]
+| 
+| 
+|
+|- align="center"
+| 148
+| Lava Blood
+| Material
+| [[Monsters#Hellhound|Hellhound]], [[Monsters#Labrador|Labrador]], [[Monsters#Heatworm|Heatworm]], [[Monsters#Skoll|Skoll]], [[Monsters#Hati|Hati]]
+| 
+| 
+|
+|- align="center"
+| 149
+| Harpua Blood
+| Material
+| [[Monsters#Harpua|Harpua]], [[Monsters#Luto Harpua|Luto Harpua]], [[Monsters#Siren|Siren]], [[Monsters#Alkonost|Alkonost]]
+| 
+| 
+|
+|- align="center"
+| 150
+| Lizard Blood
+| Material
+| [[Monsters#Greyhound|Greyhound]]
+| 
+| 
+|
+|- align="center"
+| 151
+| Werewolf Blood
+| Material
+| [[Monsters#Werewolf|Werewolf]], [[Monsters#Wolf Fang Hunter|Wolf Fang Hunter]], [[Monsters#Skin-Walker|Skin-Walker]]
+| 
+| 
+|
+|- align="center"
+| 152
+| Fox Blood
+| Material
+| [[Monsters#Tainted Saerav|Tainted Saerav]], [[Monsters#Akuko Uya|Akuko Uya]], [[Monsters#Barghest|Barghest]]
+| 
+| 
+|
+|- align="center"
+| 153
+| Snake Blood
+| Material
+| [[Monsters#Takush|Takush]], [[Monsters#Vritra|Vritra]], [[Monsters#Quetzalcoatl|Quetzalcoatl]]
+| 
+| Designer Screen
+|
+|- align="center"
+| 154
+| Rym Blood
+| Material
+| [[Monsters#Rym Dragon|Rym Dragon]], [[Monsters#Heriron Dragon|Heriron Dragon]]
+| 
+| 
+|
+|- align="center"
+| 155
+| Chamyl Blood
+| Material
+| [[Monsters#Chamyl Dragon|Chamyl Dragon]], [[Monsters#Furiro Dragon|Furiro Dragon]], [[Monsters#Stiuri Dragon|Stiuri Dragon]]
+| 
+| Fabric Miracle
+|
+|- align="center"
+| 156
+| Dark Dragon Blood
+| Material
+| [[Monsters#Undead Dragon|Undead Dragon]]
+| 
+| 
+|
+|- align="center"
+| 157
+| Mifu Blood
+| Material
+| [[Monsters#Mifu Dragon|Mifu Dragon]]
+| 
+| 
+|
+|- align="center"
+| 158
+| Discolored Blood
+| Material
+| [[Monsters#Deadwolf|Deadwolf]], [[Monsters#Zombie Hychuei|Zombie Hychuei]], [[Monsters#Guard of the Depths|Guard of the Depths]], [[Monsters#Undead Serpent|Undead Serpent]], [[Monsters#Garou|Garou]]
+| 
+| 
+|
+|- align="center"
+| 159
+| Lizard Skin
+| Material
+| [[Monsters#Greyhound|Greyhound]]
+| 
+| 
+|
+|- align="center"
+| 160
+| Serpent Skin
+| Material
+| [[Monsters#Segpent|Segpent]]
+| 
+| 
+|
+|- align="center"
+| 161
+| Flame Skin
+| Material
+| [[Monsters#Hellhound|Hellhound]]
+| 
+| Flametail,Hot Blooded Gloves
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 162
+|style="width: 13%"| Electric Skin
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Gutehound|Gutehound]], [[Monsters#Gutehound Pup|Gutehound Pup]], [[Monsters#Freki|Freki]]
+|style="width: 19%"| 
+|style="width: 19%"| Frog Queen Robe,Skin Shield
+|style="width: 19%"| 
+|- align="center"
+| 163
+| Waterfowl Skin
+| Material
+| [[Monsters#Hychuei|Hychuei]], [[Monsters#Mesaichuei|Mesaichuei]]
+| 
+| 
+|
+|- align="center"
+| 164
+| Fish Scale
+| Material
+| [[Monsters#Guard of the Depths|Guard of the Depths]], [[Monsters#Mitorunt|Mitorunt]]
+| 
+| 
+|
+|- align="center"
+| 165
+| Werewolf Fur
+| Material
+| [[Monsters#Werewolf|Werewolf]], [[Monsters#Wolf Fang Hunter|Wolf Fang Hunter]], [[Monsters#Skin-Walker|Skin-Walker]]
+| 
+| 
+|
+|- align="center"
+| 166
+| Giant Skin
+| Material
+| [[Monsters#Troll|Troll]], [[Monsters#Ogre|Ogre]]
+| 
+| 
+|
+|- align="center"
+| 167
+| Red Giant Skin
+| Material
+| [[Monsters#Cave Troll|Cave Troll]]
+| 
+| 
+|
+|- align="center"
+| 168
+| Blue Giant Skin
+| Material
+| [[Monsters#Glou Troll|Glou Troll]], [[Monsters#Troll Chief|Troll Chief]]
+| 
+| 
+|
+|- align="center"
+| 169
+| Soft Fur
+| Material
+| [[Monsters#Tribal Soldier|Tribal Soldier]], [[Monsters#Tigress|Tigress]], [[Monsters#Tribal Archer|Tribal Archer]], [[Monsters#Lioness|Lioness]], [[Monsters#Harpua|Harpua]], [[Monsters#Luto Harpua|Luto Harpua]], [[Monsters#Siren|Siren]], [[Monsters#Alkonost|Alkonost]], [[Monsters#War Maiden|War Maiden]]
+| 
+| 
+|
+|- align="center"
+| 170
+| Fox Fur
+| Material
+| [[Monsters#Akuko Uya|Akuko Uya]], [[Monsters#Barghest|Barghest]]
+| 
+| 
+|
+|- align="center"
+| 171
+| Rym Skin
+| Material
+| [[Monsters#Rym Dragon|Rym Dragon]], [[Monsters#Heriron Dragon|Heriron Dragon]]
+| 
+| 
+|
+|- align="center"
+| 172
+| Chamyl Skin
+| Material
+| [[Monsters#Chamyl Dragon|Chamyl Dragon]], [[Monsters#Furiro Dragon|Furiro Dragon]], [[Monsters#Stiuri Dragon|Stiuri Dragon]]
+| 
+| 
+|
+|- align="center"
+| 173
+| Rotted Skin
+| Material
+| [[Monsters#Soulless Demon|Soulless Demon]], [[Monsters#Undead Dragon|Undead Dragon]], [[Monsters#Zombie Hychuei|Zombie Hychuei]], [[Monsters#Undead Serpent|Undead Serpent]]
+| 
+| 
+|
+|- align="center"
+| 174
+| Mifu Skin
+| Material
+| [[Monsters#Mifu Dragon|Mifu Dragon]]
+| 
+| 
+|
+|- align="center"
+| 175
+| Demon Skin
+| Material
+| [[Monsters#Zaroul Demon|Zaroul Demon]], [[Monsters#Baur Demon|Baur Demon]], [[Monsters#Lord of Hell|Lord of Hell]], [[Monsters#Anubis|Anubis]], [[Monsters#Demon Lord|Demon Lord]], [[Monsters#Hell Demon|Hell Demon]], [[Monsters#Archdemon|Archdemon]]
+| 
+| 
+|
+|- align="center"
+| 176
+| Rotted Fur
+| Material
+| [[Monsters#Deadwolf|Deadwolf]], [[Monsters#Garou|Garou]]
+| 
+| 
+|
+|- align="center"
+| 177
+| Feathers
+| Material
+| [[Monsters#Hychuei|Hychuei]]
+| 
+| 
+|
+|- align="center"
+| 178
+| Mesai Feathers
+| Material
+| [[Monsters#Mesaichuei|Mesaichuei]]
+| 
+| 
+|
+|- align="center"
+| 179
+| Insect Wing
+| Material
+| [[Monsters#Magmole|Magmole]], [[Monsters#Clawbeast|Clawbeast]]
+| 
+| 
+|
+|- align="center"
+| 180
+| Angel Feather
+| Material
+| [[Monsters#Principatus|Principatus]], [[Monsters#Voice of God|Voice of God]], [[Monsters#Angel|Angel]], [[Monsters#Hand of God|Hand of God]], [[Monsters#Archangel|Archangel]], [[Monsters#Blade of God|Blade of God]], [[Monsters#Tainted Angel|Tainted Angel]], [[Monsters#Ophanim|Ophanim]]
+| 
+| 
+|
+|- align="center"
+| 181
+| Bat Wing
+| Material
+| [[Monsters#Fang Bat|Fang Bat]]
+| 
+| 
+|
+|- align="center"
+| 182
+| Black Bat Wing
+| Material
+| [[Monsters#Dark Bat|Dark Bat]]
+| 
+| 
+|
+|- align="center"
+| 183
+| Mare Wing
+| Material
+| [[Monsters#Sweetie|Sweetie]], [[Monsters#Rizalis|Rizalis]], [[Monsters#Lyriel|Lyriel]]
+| 
+| 
+|
+|- align="center"
+| 184
+| Bekorito Wing
+| Material
+| [[Monsters#Bekorito|Bekorito]], [[Monsters#Acidic Bekorito|Acidic Bekorito]], [[Monsters#Possessed Bekorito|Possessed Bekorito]]
+| 
+| 
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 185
+|style="width: 13%"| Fairy Wing
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Phinilly|Phinilly]] (fake), [[Monsters#Razorwing]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 186
+| Stone Wing
+| Material
+| [[Monsters#Gargoyle|Gargoyle]], [[Monsters#Ancient Gargoyle|Ancient Gargoyle]], [[Monsters#Stone Slayer|Stone Slayer]], [[Monsters#Onyx Guardian|Onyx Guardian]]
+| 
+| 
+|
+|- align="center"
+| 187
+| Harpua Feather
+| Material
+| [[Monsters#Harpua|Harpua]], [[Monsters#Glou Harpua|Glou Harpua]], [[Monsters#Alkonost|Alkonost]], [[Monsters#Songbird|Songbird]]
+| 
+| 
+|
+|- align="center"
+| 188
+| Animal Fin
+| Material
+| [[Monsters#Hychuei|Hychuei]]
+| 
+| 
+|
+|- align="center"
+| 189
+| Monster Fin
+| Material
+| [[Monsters#Mitorunt|Mitorunt]]
+| 
+| 
+|
+|- align="center"
+| 190
+| Large Fish Fin
+| Material
+| [[Monsters#Bagre|Bagre]]
+| 
+| 
+|
+|- align="center"
+| 191
+| Huge Fish Fin
+| Material
+| [[Monsters#Sawbagre|Sawbagre]]
+| 
+| 
+|
+|- align="center"
+| 192
+| Insect Shell
+| Material
+| [[Monsters#Insect Shell|Insect Shell]], [[Monsters#Magaworm|Magaworm]], [[Monsters#Lindworm|Lindworm]], [[Monsters#Magaro|Magaro]]
+| 
+| Shade Tunic,Imp Tail,Shield Showcase,Carnivorous Plant,Insect Claws,???,Carapace Shield
+|
+|- align="center"
+| 193
+| Giant Husk
+| Material
+| [[Monsters#Alkeni|Alkeni]], [[Monsters#Magmole|Magmole]], [[Monsters#Anansi|Anansi]], [[Monsters#Clawbeast|Clawbeast]]
+| 
+| 
+|
+|- align="center"
+| 194
+| Bekorito Shell
+| Material
+| [[Monsters#Bekorito|Bekorito]], [[Monsters#Acidic Bekorito|Acidic Bekorito]], [[Monsters#Possessed Bekorito|Possessed Bekorito]]
+| 
+| Ramen Stall
+|
+|- align="center"
+| 195
+| Goble Claw
+| Material
+| [[Monsters#Goble Shaman|Goble Shaman]], [[Monsters#Runaway Goble|Runaway Goble]], [[Monsters#Wild Goble|Wild Goble]]
+| 
+| Stoneworking Tools,Wooden Boxes,White Cat Gloves,Iron Pipe,Carapace Shield
+|
+|- align="center"
+| 196
+| Werewolf Claw
+| Material
+| [[Monsters#Werewolf|Werewolf]], [[Monsters#Wolf Fang Hunter|Wolf Fang Hunter]], [[Monsters#Skin-Walker|Skin-Walker]]
+| 
+| 
+|
+|- align="center"
+| 197
+| Lizard Claw
+| Material
+| [[Monsters#Greyhound|Greyhound]]
+| 
+| Dragon Saddle,Imp Tail, Wooden Box,Mystic Beast Claws, Cat Gloves,Wooden Pipe,Leather Buckler 
+|
+|- align="center"
+| 198
+| Fire Claw
+| Material
+| [[Monsters#Hellhound|Hellhound]]
+| 
+| Fabric Wonder,Hot Blooded Gloves,Senko Pipe, Magma Bracelet
+|
+|- align="center"
+| 199
+| Electric Claw
+| Material
+| [[Monsters#Luto Harpua|Luto Harpua]], [[Monsters#Glou Harpua|Glou Harpua]], [[Monsters#Siren|Siren]], [[Monsters#Songbird|Songbird]]
+| 
+| Sui Iris, Electric Claws,Skin Shield
+|
+|- align="center"
+| 200
+| Giant Insect Claw
+| Material
+| [[Monsters#Alkeni|Alkeni]], [[Monsters#Magmole|Magmole]], [[Monsters#Anansi|Anansi]], [[Monsters#Clawbeast|Clawbeast]]
+| 
+| 
+|
+|- align="center"
+| 201
+| Demon Claw
+| Material
+| [[Monsters#Lesser Demon|Lesser Demon]], [[Monsters#Lam Protohl|Lam Protohl]], [[Monsters#Prola|Prola]], [[Monsters#Protea|Protea]]
+| 
+| 
+|
+|- align="center"
+| 202
+| Fox Claw
+| Material
+| [[Monsters#Tainted Saerav|Tainted Saerav]]
+| 
+| 
+|
+|- align="center"
+| 203
+| Snake Claw
+| Material
+| [[Monsters#Takush|Takush]], [[Monsters#Vritra|Vritra]]
+| 
+| 
+|
+|- align="center"
+| 204
+| Rym Claw
+| Material
+| [[Monsters#Rym Dragon|Rym Dragon]], [[Monsters#Heriron Dragon|Heriron Dragon]]
+| 
+| Earth Axe,Rym Dragon Sword
+|
+|- align="center"
+| 205
+| Chamyl Claw
+| Material
+| [[Monsters#Chamyl Dragon|Chamyl Dragon]], [[Monsters#Furiro Dragon|Furiro Dragon]], [[Monsters#Stiuri Dragon|Stiuri Dragon]]
+| 
+| 
+|
+|- align="center"
+| 206
+| Rotted Claw
+| Material
+| [[Monsters#Zombie Goble|Zombie Goble]], [[Monsters#Soulless Demon|Soulless Demon]], [[Monsters#Undead Dragon|Undead Dragon]]
+| 
+| Bewitching Pipe
+|
+|- align="center"
+| 207
+| Mifu Claw
+| Material
+| [[Monsters#Mifu Dragon|Mifu Dragon]]
+| 
+| 
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 208
+|style="width: 13%"| Huge Talon
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Bird of Prey|Bird of Prey]], [[Monsters#Roc|Roc]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 209
+| Divine Claw
+| Material
+| [[Monsters#Halphas|Halphas]], [[Monsters#Enraged Halphas|Enraged Halphas]], [[Monsters#Halphas Child|Halphas Child]], [[Monsters#Storm Dragon|Storm Dragon]]
+| 
+| 
+|
+|- align="center"
+| 210
+| Mesai Fin
+| Material
+| [[Monsters#Mesaichuei|Mesaichuei]]
+| 
+| 
+|
+|- align="center"
+| 211
+| Goble Fang
+| Material
+| [[Monsters#Goble|Goble]], [[Monsters#Goble Shaman|Goble Shaman]], [[Monsters#Runaway Goble|Runaway Goble]], [[Monsters#Wild Goble|Wild Goble]], [[Monsters#Sei Goble|Sei Goble]]
+| 
+| Weapon Showcase,Mithril Claws,Holy Fang,Partisan,Mole Bracelet
+|
+|- align="center"
+| 212
+| Lizard Fang
+| Material
+| [[Monsters#Greyhound|Greyhound]]
+| 
+| Beast Master Armor,Blacksmith Tools,Battle Axe,Beast Fang(Sword),Slicer Staff,???,Beast Fangs
+|
+|- align="center"
+| 213
+| Fire Fang
+| Material
+| [[Monsters#Hellhound|Hellhound]], [[Monsters#Labrador|Labrador]], [[Monsters#Skoll|Skoll]], [[Monsters#Hati|Hati]]
+| 
+| Dark Knight Armor,Flamebeast Fangs,Fire Partisan,???
+|
+|- align="center"
+| 214
+| Electric Fang
+| Material
+| [[Monsters#Deadwolf|Deadwolf]], [[Monsters#Gutehound|Gutehound]], [[Monsters#Gutehound Pup|Gutehound Pup]], [[Monsters#Garou|Garou]]
+| 
+| ???,Rubber Bracelet
+|
+|- align="center"
+| 215
+| Serpent Fang
+| Material
+| [[Monsters#Segpent|Segpent]]
+| 
+| Replica Armor,Icy Claws,Icy Fangs,Glistening Halberd,???,Chilling Pipe,Undine Scythe,Fish Bracelet
+|
+|- align="center"
+| 216
+| Huge Fish Fang
+| Material
+| [[Monsters#Bagre|Bagre]]
+| 
+| ???,Flare Hunter Armor,Mithril Hammer,Mithril Fangs,Bagre Fangs
+|
+|- align="center"
+| 217
+| Massive Fish Fang
+| Material
+| [[Monsters#Sawbagre|Sawbagre]]
+| 
+| 
+|
+|- align="center"
+| 218
+| Bat Fang
+| Material
+| [[Monsters#Fang Bat|Fang Bat]]
+| 
+| Bargain Box,Beginner's Hammer,Enchanted Knife
+|
+|- align="center"
+| 219
+| Black Bat Fang
+| Material
+| [[Monsters#Dark Bat|Dark Bat]]
+| 
+| Chest,Dark Partisan,???
+|
+|- align="center"
+| 220
+| Fox Fang
+| Material
+| [[Monsters#Tainted Saerav|Tainted Saerav]]
+| 
+| 
+|
+|- align="center"
+| 221
+| Snake Fang
+| Material
+| [[Monsters#Takush|Takush]], [[Monsters#Vritra|Vritra]], [[Monsters#Quetzalcoatl|Quetzalcoatl]]
+| 
+| Treasure Chest,???,Reyshia Fangs,Soul Reaver
+|
+|- align="center"
+| 222
+| Rym Fang
+| Material
+| [[Monsters#Rym Dragon|Rym Dragon]], [[Monsters#Heriron Dragon|Heriron Dragon]] 
+| 
+| Bronze Key,Rym Bone Bow,???
+|
+|- align="center"
+| 223
+| Chamyl Fang
+| Material
+| [[Monsters#Chamyl Dragon|Chamyl Dragon]], [[Monsters#Furiro Dragon|Furiro Dragon]], [[Monsters#Stiuri Dragon|Stiuri Dragon]], [[Monsters#Fafnir|Fafnir]]
+| 
+| Chamyl Hammer,Crescent Moon,???
+|
+|- align="center"
+| 224
+| Rotten Fang
+| Material
+| [[Monsters#Deadwolf|Deadwolf]], [[Monsters#Zombie Goble|Zombie Goble]], [[Monsters#Undead Dragon|Undead Dragon]], [[Monsters#Guard of the Depths|Guard of the Depths]], [[Monsters#Undead Serpent|Undead Serpent]], [[Monsters#Garou|Garou]]
+| 
+| Weapon Showcase
+|
+|- align="center"
+| 225
+| Mifu Fang
+| Material
+| [[Monsters#Mifu Dragon|Mifu Dragon]], [[Monsters#Bahamut|Bahamut]]
+| 
+| 
+|
+|- align="center"
+| 226
+| Narwhal Horn
+| Material
+| [[Monsters#Mitorunt|Mitorunt]]
+| 
+| 
+|
+|- align="center"
+| 227
+| Ice Queen Icicle
+| Material
+| [[Monsters#Lacus Lenia|Lacus Lenia]], [[Monsters#Lenia Virgo|Lenia Virgo]], [[Monsters#Magna Lenia|Magna Lenia]], [[Monsters#Regina Lenia|Regina Lenia]], [[Monsters#Lenia Vea|Lenia Vea]]
+| 
+| 
+|
+|- align="center"
+| 228
+| Giant Fish Eye
+| Material
+| [[Monsters#Bagre|Bagre]]
+| 
+| 
+|
+|- align="center"
+| 229
+| Enormous Fish Eye
+| Material
+| [[Monsters#Sawbagre|Sawbagre]]
+| 
+| 
+|
+|- align="center"
+| 230
+| Venemous Stinger
+| Material
+| [[Monsters#Alkeni|Alkeni]], [[Monsters#Magmole|Magmole]]
+| 
+| 
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 231
+|style="width: 13%"| Massive Stinger
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Alkeni|Alkeni]], [[Monsters#Magmole|Magmole]], [[Monsters#Anansi|Anansi]], [[Monsters#Clawbeast|Clawbeast]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 232
+| Mare Tail
+| Material
+| [[Monsters#Sweetie|Sweetie]], [[Monsters#Rizalis|Rizalis]], [[Monsters#Lyriel|Lyriel]], [[Monsters#Succubus|Succubus]], [[Monsters#Lilith|Lilith]]
+| 
+| 
+|
+|- align="center"
+| 233
+| Silver Hair
+| Material
+| [[Monsters#Vali Elf|Vali Elf]], [[Monsters#Rubin Elf|Rubin Elf]], [[Monsters#Neryil Soldier|Neryil Soldier]], [[Monsters#Zel Lamia|Zel Lamia]], [[Monsters#Lamia Queen|Lamia Queen]], [[Monsters#Gorgon Queen|Gorgon Queen]], [[Monsters#Naga Queen|Naga Queen]], [[Monsters#Drakaina|Drakaina]]
+| 
+| 
+|
+|- align="center"
+| 234
+| Bushy Hair
+| Material
+| [[Monsters#Glou Harpua|Glou Harpua]], [[Monsters#Songbird|Songbird]]
+| 
+| 
+|
+|- align="center"
+| 235
+| Angel Halo
+| Material
+| [[Monsters#Principatus|Principatus]], [[Monsters#Voice of God|Voice of God]], [[Monsters#Angel|Angel]], [[Monsters#Hand of God|Hand of God]], [[Monsters#Archangel|Archangel]], [[Monsters#Blade of God|Blade of God]], [[Monsters#Tainted Angel|Tainted Angel]], [[Monsters#Cherubim|Cherubim]]
+| 
+| 
+|
+|- align="center"
+| 236
+| Gnome Essence
+| Material
+| [[Monsters#Earthman|Earthman]], [[Monsters#Tainted Earthman|Tainted Earthman]], [[Monsters#Corrosive Earthman|Corrosive Earthman]], [[Monsters#Oil Earthman|Oil Earthman]], [[Monsters#Earth Eater|Earth Eater]], [[Monsters#Shambling Mound|Shambling Mound]], [[Monsters#Erdgeist|Erdgeist]]
+| 
+| 
+|
+|- align="center"
+| 237
+| Undine Essence
+| Material
+| [[Monsters#Undine|Undine]], [[Monsters#Infected Undine|Infected Undine]], [[Monsters#Berserk Naiad|Berserk Naiad]], [[Monsters#Rusalka|Rusalka]]
+| 
+| 
+|
+|- align="center"
+| 238
+| Ifrit Essence
+| Material
+| [[Monsters#Hellhound|Hellhound]], [[Monsters#Labrador|Labrador]], [[Monsters#Baisehound|Baisehound]], [[Monsters#Heatworm|Heatworm]], [[Monsters#Skoll|Skoll]], [[Monsters#Hati|Hati]]
+| 
+| 
+|
+|- align="center"
+| 239
+| Sprite Essence
+| Material
+| [[Monsters#Harpua|Harpua]], [[Monsters#Luto Harpua|Luto Harpua]], [[Monsters#Glou Harpua|Glou Harpua]], [[Monsters#Gutehound|Gutehound]], [[Monsters#Gutehound Pup|Gutehound Pup]], [[Monsters#Siren|Siren]], [[Monsters#Alkonost|Alkonost]], [[Monsters#Songbird|Songbird]], [[Monsters#Siren|Siren]], [[Monsters#Thunder Wyrm|Thunder Wyrm]]
+| 
+| 
+|
+|- align="center"
+| 240
+| Soul Essence
+| Material
+| [[Monsters#Wraith|Wraith]], [[Monsters#Wight|Wight]], [[Monsters#Lich|Lich]], [[Monsters#Nightshade|Nightshade]], [[Monsters#Devourer|Devourer]], [[Monsters#Pale Rider|Pale Rider]]
+| 
+| 
+|
+|- align="center"
+| 241
+| Ghost Essence
+| Material
+| [[Monsters#Banshee Soul|Banshee Soul]], [[Monsters#Fell Spectre|Fell Spectre]]
+| 
+| 
+|
+|- align="center"
+| 242
+| Angel Essence
+| Material
+| [[Monsters#Principatus|Principatus]], [[Monsters#Voice of God|Voice of God]], [[Monsters#Angel|Angel]], [[Monsters#Hand of God|Hand of God]], [[Monsters#Archangel|Archangel]], [[Monsters#Blade of God|Blade of God]], [[Monsters#Tainted Angel|Tainted Angel]], [[Monsters#Seraphim|Seraphim]]
+| 
+| 
+|
+|- align="center"
+| 243
+| Mare Essence
+| Material
+| [[Monsters#Sweetie|Sweetie]], [[Monsters#Rizalis|Rizalis]], [[Monsters#Lyriel|Lyriel]], [[Monsters#Succubus|Succubus]], [[Monsters#Lilith|Lilith]]
+| 
+| 
+|
+|- align="center"
+| 244
+| Demon Essence
+| Material
+| [[Monsters#Goble|Goble]], [[Monsters#Goble Shaman|Goble Shaman]], [[Monsters#Sei Goble|Sei Goble]], [[Monsters#Lesser Demon|Lesser Demon]], [[Monsters#Sweetie|Sweetie]], [[Monsters#Rizalis|Rizalis]], [[Monsters#Lyriel|Lyriel]], [[Monsters#Succubus|Succubus]], [[Monsters#Lilith|Lilith]], [[Monsters#Zaroul Demon|Zaroul Demon]], [[Monsters#Soulless Demon|Soulless Demon]], [[Monsters#Baur Demon|Baur Demon]], [[Monsters#Lam Protohl|Lam Protohl]], [[Monsters#Prola|Prola]], [[Monsters#Protea|Protea]], [[Monsters#Lord of Hell|Lord of Hell]], [[Monsters#Anubis|Anubis]], [[Monsters#Demon Lord|Demon Lord]], [[Monsters#Hell Demon|Hell Demon]], [[Monsters#Archdemon|Archdemon]]
+| 
+| 
+|
+|- align="center"
+| 245
+| Elemental Essence
+| Material
+| 
+| 
+| 
+|
+|- align="center"
+| 246
+| Amazon's Herbs
+| Material
+| [[Monsters#Tribal Soldier|Tribal Soldier]], [[Monsters#Tribal Archer|Tribal Archer]], [[Monsters#Lioness|Lioness]], [[Monsters#Valkyrie|Valkyrie]], [[Monsters#Idisi|Idisi]], [[Monsters#Norn|Norn]]
+| 
+| 
+|
+|- align="center"
+| 247
+| Elven Herbs
+| Material
+| [[Monsters#Vali Elf|Vali Elf]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]]
+| 
+|
+|- align="center"
+| 248
+| Secret Herbs
+| Material
+| [[Monsters#Rubin Elf|Rubin Elf]], [[Monsters#Neryil Soldier|Neryil Soldier]]
+| [[Locations#Yuidora Woodland|Yuidora Woodland]]
+| 
+|
+|- align="center"
+| 249
+| Yuichiri Honey
+| Material
+| [[Monsters#Crayanne|Crayanne]]
+| 
+| 
+|
+|- align="center"
+| 250
+| Yuichiri Nectar
+| Material
+| [[Monsters#Crayl|Crayl]]
+| 
+| 
+|
+|- align="center"
+| 251
+| Undine Tear
+| Material
+| [[Monsters#Undine|Undine]], [[Monsters#Rusalka|Rusalka]]
+| 
+| 
+|
+|- align="center"
+| 252
+| Kankuri Fragments
+| Material
+| [[Monsters#Kankuri|Kankuri]]
+| 
+| 
+|
+|- align="center"
+| 253
+| Sand Fragments
+| Material
+| [[Monsters#Sand Kankuri|Sand Kankuri]]
+| 
+| 
+|
+|}
+
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| #
+!| Item
+!| Type
+!| Loot
+!| Collect
+!| Synth
+!| Notes
+|- align="center"
+|style="width: 3%"| 254
+|style="width: 13%"| Frozen Fragments
+|style="width: 8%"| Material
+|style="width: 19%"| [[Monsters#Frozen Kankuri|Frozen Kankuri]]
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| 
+|- align="center"
+| 255
+| Flame Fragments
+| Material
+| [[Monsters#Flame Kankuri|Flame Kankuri]]
+| 
+| 
+|
+|- align="center"
+| 256
+| Static Fragments
+| Material
+| [[Monsters#Static Kankuri|Static Kankuri]], [[Monsters#Battery Kankuri|Battery Kankuri]]
+| 
+| 
+|
+|- align="center"
+| 257
+| Red Crystal
+| Material
+| [[Monsters#Heatworm|Heatworm]], [[Monsters#Avidoseras|Avidoseras]], [[Monsters#Flame Whelk|Flame Whelk]]
+| 
+| 
+|
+|- align="center"
+| 258
+| Blue Crystal
+| Material
+| [[Monsters#Undine|Undine]], [[Monsters#Akloshell|Akloshell]], [[Monsters#Rusalka|Rusalka]]
+| 
+| 
+|
+|- align="center"
+| 259
+| Golden Crystal
+| Material
+| [[Monsters#Berserk Naiad|Berserk Naiad]], [[Monsters#Will o' Wisp|Will o' Wisp]], [[Monsters#Fesp|Fesp]], [[Monsters#Felura|Felura]], [[Monsters#Deva|Deva]]
+| 
+| 
+|
+|- align="center"
+| 260
+| Purple Crystal
+| Material
+| [[Monsters#Infected Undine|Infected Undine]], [[Monsters#Grollshell|Grollshell]]
+| 
+| 
+|
+|- align="center"
+| 261
+| Fairy Beads
+| Material
+| [[Monsters#Phinilly|Phinilly]]
+| 
+| 
+|
+|- align="center"
+| 262
+| Angel Beads
+| Material
+| [[Monsters#Elizasleyn|Elizasleyn]], [[Monsters#Principatus|Principatus]], [[Monsters#Voice of God|Voice of God]], [[Monsters#Tainted Angel|Tainted Angel]]
+| 
+| 
+|
+|- align="center"
+| 263
+| Fiend Beads
+| Material
+| [[Monsters#Mylen Ploa|Mylen Ploa]]
+| 
+| 
+|
+|- align="center"
+| 264
+| Devil Beads
+| Material
+| [[Monsters#Giant Devil|Giant Devil]], [[Monsters#Asmodeus|Asmodeus]]
+| 
+| 
+| Chest in Deadbeat Dungeon
+|- align="center"
+| 265
+| Dragon Beads
+| Material
+| [[Monsters#Ryumil Dragon|Ryumil Dragon]]
+| 
+| 
+| Chest in Deadbeat Dungeon
+|- align="center"
+| 266
+| Sacred Charm
+| Material
+| 
+| 
+| 
+| Buy from Church
+|- align="center"
+| 267
+| Angel's Charm
+| Material
+| 
+| 
+| 
+| Buy from Church
+|- align="center"
+| 268
+| Pink Maid Feather
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 269
+| Dark Maid Feather
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 270
+| Purple Maid Feather
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 271
+| Gold Maid Feather
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 272
+| Silky Powder
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 273
+| Dried Noodles
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 274
+| Fluffy Straw
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 275
+| Golden Rod
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 276
+| Pink Steel
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 277
+| Black Steel
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 278
+| Purple Steel
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|- align="center"
+| 279
+| Golden Steel
+| Material
+| 
+| 
+| 
+| Obtained via Eu Cards
+|}

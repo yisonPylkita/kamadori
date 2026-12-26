@@ -1,0 +1,2632 @@
+{| class="wikitable collapsible collapsed floatright"
+![[Kamidori Alchemy Meister|Kamidori]]
+|-
+|{{God Catching Alchemy Meister nav}}
+|}
+==Hammers==
+{| border="1" class="article-table"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|- style="white-space: nowrap;"
+! 001
+| Beginner's Hammer
+| Ore x1
+| Bat Fang x1
+|
+|
+|
+|
+|
+|- style="white-space: nowrap;"
+! 002
+| Battle Axe
+| Corshino Steel x1
+| Lizard Fang x1
+|
+|
+|
+| 2
+|
+|- style="white-space: nowrap;"
+! 003
+| Initiate's Hammer
+| Seton Steel x1
+| Magic Stone x1
+|
+|
+|
+| 2
+| Workshop Lv 3
+|- style="white-space: nowrap;"
+! 004
+| Mithril Hammer
+| Mithril x1
+| Huge Fish Fang x1
+|
+|
+| D
+| 3
+|
+|- style="white-space: nowrap;"
+! 005
+| Earth Axe
+| Mithril x1
+| Rym Claw x1
+|
+|
+| D
+| 3
+| Aht friendship<br />Workshop Lv 4<br />Knowledge 40
+|- style="white-space: nowrap;"
+! 006
+| Crimson Seal
+| Corshino Steel x1
+| White String x1
+|
+|
+|
+|
+| Monster capture event (Western Shores)
+|- style="white-space: nowrap;"
+! 007
+| Master's Hammer
+| Albunea Steel x1
+| Ramius Stone x1
+| Electric Bones x2
+|
+| B
+| 8
+|
+|- style="white-space: nowrap;"
+! 008
+| G. Master's Hammer
+| Pearl Steel x1
+| Rien Stone x1
+| Narwhal Horn x2
+|
+| A
+| 9
+|
+|- style="white-space: nowrap;"
+! 009
+| Chamyl Hammer
+| Ramius Stone x1
+| Chamyl Fang x1
+|
+|
+| B
+| 6
+|
+|- style="white-space: nowrap;"
+! 010
+| Reyshia Hammer
+| Reyshia Steel x1
+| Rien Stone x1
+| Elemental Essence x1
+|
+| S
+| 9
+|
+|- style="white-space: nowrap;"
+! 011
+| Mifu Hammer
+| Rien Stone x1
+| Mifu Fang x1
+|
+|
+| A
+| 7
+| "Fox Shrine" dungeon cleared
+|-
+! 012
+| Corrupt Axe
+| Rien Stone x1
+| Fiend Beads x1
+|
+|
+|
+|
+| Mylen joined
+|- style="white-space: nowrap;"
+! 013
+| Fairy Hammer
+| Reyshia Steel x1
+| Fairy Beads x1
+|
+|
+|
+|
+| Phinilly joined
+|- style="white-space: nowrap;"
+! 014
+| Meister Hammer
+| Diamond x1
+| Divine Claw x1
+| Elemental Essence x1
+|
+|
+| 10
+| New Game+
+|- style="white-space: nowrap;"
+! 015
+| Carbonel's Hammer
+| Rien Stone x1
+| Divine Bones x1
+| Devil Beads x1
+|
+|
+|
+| Asmodeus joined
+|- style="white-space: nowrap;"
+! 016
+| Hammer of Gods
+| Diamond x1
+| Dragon Beads x1
+|
+|
+|
+| 10
+| New Game+<br />Knowledge 200<br />Sense 200
+|- style="white-space: nowrap;"
+!017
+| Flame Fox Hammer
+| Crimson Seal x1
+| Senko Pipe x2
+| Red Crystal x4
+| Holy Branch x4
+|
+|
+| "Thunder Peak" dungeon cleared
+|- style="white-space: nowrap;"
+! 018
+| Legendary Hammer
+| Hammer of Gods x1
+| Hero Necklace x1
+| Chronos Gem x1
+| Diamond x5
+| M
+| 10
+| "Ultimate Recipe" obtained
+|- style="white-space: nowrap;"
+! 019
+| Shell Battlehammer
+| Carbonel's Hammer x1
+| Ful's Mill x1
+| Siren Gem x1
+| Fairy Beads x1
+| M
+| 10
+| "Ultimate Recipe" obtained
+|- style="white-space: nowrap;"
+! 020
+| The Annihilator
+| Carbonel's Hammer x1
+| Nightmare Necklace x2
+| Ares Gem x1
+| Devil Beads x1
+| M
+| 10
+| "Ultimate Recipe" obtained
+|}
+
+==Swords==
+{| border="1" class="article-table"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|021
+| style="white-space: nowrap;"|Enchanted Knife
+| style="white-space: nowrap;"|Ore x1
+| style="white-space: nowrap;"|Bat Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|022
+| style="white-space: nowrap;"|Suzaku Sword
+| style="white-space: nowrap;"|Corshino Steel x1
+| style="white-space: nowrap;"|Red Stone x1
+| style="white-space: nowrap;"|Red String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|"Flame Fox's Den" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|023
+| style="white-space: nowrap;"|Sui Iuris
+| style="white-space: nowrap;"|Ore x1
+| style="white-space: nowrap;"|White Stone x1
+| style="white-space: nowrap;"|Electric Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|Workshop Lv 3
+|-
+! scope="row" style="white-space: nowrap;"|024
+| style="white-space: nowrap;"|Blue Dragon
+| style="white-space: nowrap;"|Corshino Steel x1
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Blue String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|Workshop Lv 3<br />Knowledge 30
+|-
+! scope="row" style="white-space: nowrap;"|025
+| style="white-space: nowrap;"|Beast Fang
+| style="white-space: nowrap;"|Seton Steel x1
+| style="white-space: nowrap;"|Lizard Fang x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Uya joined
+|-
+! scope="row" style="white-space: nowrap;"|026
+| style="white-space: nowrap;"|Blue Fang
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|Azure Stone x1
+| style="white-space: nowrap;"|Blue String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|027
+| style="white-space: nowrap;"|Flametongue
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Flame Stone x1
+| style="white-space: nowrap;"|Red String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|Uya friendship
+|-
+! scope="row" style="white-space: nowrap;"|028
+| style="white-space: nowrap;"|Mithril Sword
+| style="white-space: nowrap;"|Mithril x1
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Workshop Lv 4
+|-
+! scope="row" style="white-space: nowrap;"|029
+| style="white-space: nowrap;"|Naqua Ninja Blade
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Research northern techniques
+|-
+! scope="row" style="white-space: nowrap;"|030
+| style="white-space: nowrap;"|Rym Dragon Sword
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Rym Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|031
+| style="white-space: nowrap;"|Mifu Dragon Sword
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Mifu Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|"Fox Shrine" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|032
+| style="white-space: nowrap;"|Reyshia Sword
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|Huge Talon x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|033
+| style="white-space: nowrap;"|Zaulura
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Demon Claw x1
+| style="white-space: nowrap;"|Black Bat Wing x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Asmodeus friendship
+|-
+! scope="row" style="white-space: nowrap;"|034
+| style="white-space: nowrap;"|Haishel Sword
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Devil Beads x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|035
+| style="white-space: nowrap;"|Crescent Moon
+| style="white-space: nowrap;"|Eastern Moon x1
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Chamyl Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|Eastern Moon leveled
+|-
+! scope="row" style="white-space: nowrap;"|036
+| style="white-space: nowrap;"|Cutting Moon
+| style="white-space: nowrap;"|Crescent Moon x1
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Mifu Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|Crescent Moon leveled<br />Knowledge 200<br />Sense 200
+|-
+! scope="row" style="white-space: nowrap;"|037
+| style="white-space: nowrap;"|Kitchen Knife
+| style="white-space: nowrap;"|Disna x1
+| style="white-space: nowrap;"|Gladiator Ring x3
+| style="white-space: nowrap;"|Hermes Gem x1
+| style="white-space: nowrap;"|Angel Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Cutting Moon leveled
+|-
+! scope="row" style="white-space: nowrap;"|038
+| style="white-space: nowrap;"|B. N. H. Knife
+| style="white-space: nowrap;"|Persoa's Blade x1
+| style="white-space: nowrap;"|Berserker's Charm x2
+| style="white-space: nowrap;"|Aphrodite Gem x1
+| style="white-space: nowrap;"|Fiend Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Staves==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|039
+| style="white-space: nowrap;"|Staff of Light
+| style="white-space: nowrap;"|White Stone x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Training Ground" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|040
+| style="white-space: nowrap;"|Tiger Bell
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Corshino Steel x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|041
+| style="white-space: nowrap;"|Mithril Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Mithril x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|042
+| style="white-space: nowrap;"|Swanwing Staff
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Feathers x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|043
+| style="white-space: nowrap;"|Fossil Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Animal Bones x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|044
+| style="white-space: nowrap;"|Slicer Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Lizard Fang x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|045
+| style="white-space: nowrap;"|Halo Staff
+| style="white-space: nowrap;"|White Stone x1
+| style="white-space: nowrap;"|Angel Halo x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|"Misanshel's Trial" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|046
+| style="white-space: nowrap;"|Pumpkin Rod
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Pumpkin x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Crayanne friendship
+|-
+! scope="row" style="white-space: nowrap;"|047
+| style="white-space: nowrap;"|Flametail
+| style="white-space: nowrap;"|Red Stone x1
+| style="white-space: nowrap;"|Flame Skin x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Uya friendship
+|-
+! scope="row" style="white-space: nowrap;"|048
+| style="white-space: nowrap;"|Rymscale Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Rym Skin x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|049
+| style="white-space: nowrap;"|Reyshia Rod
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|050
+| style="white-space: nowrap;"|Mifuscale Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Mifu Skin x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|"Fox Shrine" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|051
+| style="white-space: nowrap;"|Miracle Rod
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Angel Beads x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|052
+| style="white-space: nowrap;"|Frozen Staff
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Water Bones x1
+| style="white-space: nowrap;"|Ice Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|053
+| style="white-space: nowrap;"|Bell Staff
+| style="white-space: nowrap;"|Pearl Stone x1
+| style="white-space: nowrap;"|Electric Bones x1
+| style="white-space: nowrap;"|Sprite Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Relationship with Emelita
+|-
+! scope="row" style="white-space: nowrap;"|054
+| style="white-space: nowrap;"|Mage's Bell Staff
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Dark Bones x1
+| style="white-space: nowrap;"|Mare Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Bell Staff leveled
+|-
+! scope="row" style="white-space: nowrap;"|055
+| style="white-space: nowrap;"|Promise Staff
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|Mage's Bell Staff leveled
+|-
+! scope="row" style="white-space: nowrap;"|056
+| style="white-space: nowrap;"|Queen's Staff
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|Promise Staff leveled<br />Knowledge 200<br />Sense 200
+|-
+! scope="row" style="white-space: nowrap;"|057
+| style="white-space: nowrap;"|Soulseal Staff
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Angel Beads x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Soulseal Staff" quest started
+|-
+! scope="row" style="white-space: nowrap;"|058
+| style="white-space: nowrap;"|Priestess's Staff
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Brown String x2
+| style="white-space: nowrap;"|Branches x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|059
+| style="white-space: nowrap;"|Earth Mana Staff
+| style="white-space: nowrap;"|Priestess's Staff x1
+| style="white-space: nowrap;"|Gnome Essence x2
+| style="white-space: nowrap;"|Brown String x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|060
+| style="white-space: nowrap;"|Ocean Mana Staff
+| style="white-space: nowrap;"|Priestess's Staff x1
+| style="white-space: nowrap;"|Undine Essence x2
+| style="white-space: nowrap;"|Blue String x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|061
+| style="white-space: nowrap;"|Volcano Mana Staff
+| style="white-space: nowrap;"|Priestess's Staff x1
+| style="white-space: nowrap;"|Ifrit Essence x2
+| style="white-space: nowrap;"|Red String x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|062
+| style="white-space: nowrap;"|Temple Staff
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Angel Essence x2
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|063
+| style="white-space: nowrap;"|Alaina's Staff
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Demon Essence x2
+| style="white-space: nowrap;"|Dark Bones x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|"Misanshel Escort" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|064
+| style="white-space: nowrap;"|Chamylfang Staff
+| style="white-space: nowrap;"|Reyshia Rod x1
+| style="white-space: nowrap;"|Chamyl Skin x2
+| style="white-space: nowrap;"|Floating Stone x3
+| style="white-space: nowrap;"|Holy Branch x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|065
+| style="white-space: nowrap;"|Zilterry Staff
+| style="white-space: nowrap;"|Queen's Staff x1
+| style="white-space: nowrap;"|Royal Necklace x1
+| style="white-space: nowrap;"|Artemis Gem x1
+| style="white-space: nowrap;"|Rien Stone x6
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;" |"Ultimate Recipe" obtained, Queen's Staff leveled.
+|-
+! scope="row" style="white-space: nowrap;"|066
+| style="white-space: nowrap;"|Seraphic Staff
+| style="white-space: nowrap;"|Karmic Staff x1
+| style="white-space: nowrap;"|Sage Proof x1
+| style="white-space: nowrap;"|Poseidon Gem x1
+| style="white-space: nowrap;"|Angel's Charm x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|067
+| style="white-space: nowrap;"|Age Rod
+| style="white-space: nowrap;"|Miracle Rod x1
+| style="white-space: nowrap;"|Marwen's Ring x1
+| style="white-space: nowrap;"|Artemis Gem x1
+| style="white-space: nowrap;"|Devil Beads x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|068
+| style="white-space: nowrap;"|Folter Rod
+| style="white-space: nowrap;"|Sky Mana Staff x1
+| style="white-space: nowrap;"|Temple Staff x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Diamond x2
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Bows==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|069
+| style="white-space: nowrap;"|Wing Bow
+| style="white-space: nowrap;"|Feathers x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Ivy x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Training Ground" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|070
+| style="white-space: nowrap;"|Reinforced Bow
+| style="white-space: nowrap;"|Waterfowl Skin x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Ivy x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|071
+| style="white-space: nowrap;"|Rapid Bow
+| style="white-space: nowrap;"|Serpent Skin x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Ivy x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|072
+| style="white-space: nowrap;"|Swanwing Bow
+| style="white-space: nowrap;"|Feathers x1
+| style="white-space: nowrap;"|Undine Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|073
+| style="white-space: nowrap;"|Sacred Bow
+| style="white-space: nowrap;"|Sacred Charm x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Melodiana friendship
+|-
+! scope="row" style="white-space: nowrap;"|074
+| style="white-space: nowrap;"|Mare Bow
+| style="white-space: nowrap;"|Feathers x1
+| style="white-space: nowrap;"|Mare Tail x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Sharty friendship
+|-
+! scope="row" style="white-space: nowrap;"|075
+| style="white-space: nowrap;"|Grazam
+| style="white-space: nowrap;"|Seton Steel x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Ivy x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Research northern techniques
+|-
+! scope="row" style="white-space: nowrap;"|076
+| style="white-space: nowrap;"|Rym Bone Bow
+| style="white-space: nowrap;"|Rym Fang x1
+| style="white-space: nowrap;"|Gnome Essence x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|077
+| style="white-space: nowrap;"|Reyshia Bow
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|Rainbow Thread x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|078
+| style="white-space: nowrap;"|Mifu Bone Bow
+| style="white-space: nowrap;"|Mifu Fang x1
+| style="white-space: nowrap;"|Gnome Essence x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|"Fox Shrine" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|079
+| style="white-space: nowrap;"|Angel Bow
+| style="white-space: nowrap;"|Angel Feather x1
+| style="white-space: nowrap;"|Angel Halo x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|Melodiana friendship
+|-
+! scope="row" style="white-space: nowrap;"|080
+| style="white-space: nowrap;"|Fallen Angel Bow
+| style="white-space: nowrap;"|Angel Bow x1
+| style="white-space: nowrap;"|Angel Halo x1
+| style="white-space: nowrap;"|Demon Essence x1
+| style="white-space: nowrap;"|Black String x1
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|Character friendship
+|-
+! scope="row" style="white-space: nowrap;"|081
+| style="white-space: nowrap;"|Ev-Yuichiri
+| style="white-space: nowrap;"|Divine Claw x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|Yuichiri Nectar x1
+| style="white-space: nowrap;"|Yuichiri Honey x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|Crayanne friendship
+|-
+! scope="row" style="white-space: nowrap;"|082
+| style="white-space: nowrap;"|Archer Retel
+| style="white-space: nowrap;"|Mesai Feathers x1
+| style="white-space: nowrap;"|Animal Fin x1
+| style="white-space: nowrap;"|Lizard Fang x1
+| style="white-space: nowrap;"|Sprite Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Relationship with Serawi
+|-
+! scope="row" style="white-space: nowrap;"|083
+| style="white-space: nowrap;"|Alsel Retel
+| style="white-space: nowrap;"|Insect Wing x1
+| style="white-space: nowrap;"|Monster Fin x1
+| style="white-space: nowrap;"|Venomous Stinger x1
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Archer Retel leveled
+|-
+! scope="row" style="white-space: nowrap;"|084
+| style="white-space: nowrap;"|Tortel Retel
+| style="white-space: nowrap;"|Bekorito Wing x1
+| style="white-space: nowrap;"|Large Fish Fin x1
+| style="white-space: nowrap;"|Massive Stinger x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|Alsel Retel leveled
+|-
+! scope="row" style="white-space: nowrap;"|085
+| style="white-space: nowrap;"|Kinolas Retel
+| style="white-space: nowrap;"|Fairy Wing x1
+| style="white-space: nowrap;"|Huge Fish Fin x1
+| style="white-space: nowrap;"|Massive Fish Fang x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|Tortel Retel leveled<br />Knowledge 200<br />Sense 200
+|-
+! scope="row" style="white-space: nowrap;"|086
+| style="white-space: nowrap;"|One Ton Ball
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Corshino Steel x1
+| style="white-space: nowrap;"|Amazon's Herbs x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Shipwreck Coast" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|087
+| style="white-space: nowrap;"|Edel Swordbow
+| style="white-space: nowrap;"|Morph Bow x1
+| style="white-space: nowrap;"|Fire Bones x4
+| style="white-space: nowrap;"|Secret Herbs x10
+| style="white-space: nowrap;"|Sturdy Ivy x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|088
+| style="white-space: nowrap;"|Sylph Parfaite
+| style="white-space: nowrap;"|Herse Parfaite x1
+| style="white-space: nowrap;"|Heaven Necklace x3
+| style="white-space: nowrap;"|Pegasus Gem x1
+| style="white-space: nowrap;"|Secret Herbs x15
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Kinolas Retel leveled
+|-
+! scope="row" style="white-space: nowrap;"|089
+| style="white-space: nowrap;"|Sister's Love
+| style="white-space: nowrap;"|Ev-Yuichiri x1
+| style="white-space: nowrap;"|Typhoon Necklace x2
+| style="white-space: nowrap;"|Demeter Gem x1
+| style="white-space: nowrap;"|Yuichiri Nectar x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|090
+| style="white-space: nowrap;"|Brother's Love
+| style="white-space: nowrap;"|Ev-Yuichiri x1
+| style="white-space: nowrap;"|Mountain Necklace x2
+| style="white-space: nowrap;"|Demeter Gem x1
+| style="white-space: nowrap;"|Yuichiri Honey x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|091
+| style="white-space: nowrap;"|Devil's Blue Sky
+| style="white-space: nowrap;"|Fallen Angel Bow x1
+| style="white-space: nowrap;"|Grotina x2
+| style="white-space: nowrap;"|Nyx Gem x1
+| style="white-space: nowrap;"|Devil Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Orbs==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|092
+| style="white-space: nowrap;"|Blue Crystal
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Blue Crystal x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|093
+| style="white-space: nowrap;"|Earth Crystal
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Packed Mud x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|Aht joined
+|-
+! scope="row" style="white-space: nowrap;"|094
+| style="white-space: nowrap;"|Prism Crystal
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Rainbow Grass x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|095
+| style="white-space: nowrap;"|Fire Crystal
+| style="white-space: nowrap;"|Red Stone x1
+| style="white-space: nowrap;"|Red Crystal x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Uya friendship
+|-
+! scope="row" style="white-space: nowrap;"|096
+| style="white-space: nowrap;"|Obsidian Crystal
+| style="white-space: nowrap;"|Black Stone x1
+| style="white-space: nowrap;"|Skull x1
+| style="white-space: nowrap;"|Darklight Flower x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|097
+| style="white-space: nowrap;"|Magnetic Crystal
+| style="white-space: nowrap;"|Green Stone x1
+| style="white-space: nowrap;"|Golden Crystal x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|098
+| style="white-space: nowrap;"|Princess Crystal
+| style="white-space: nowrap;"|Ice Stone x1
+| style="white-space: nowrap;"|Chunk of Ice x1
+| style="white-space: nowrap;"|Undine Tear x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|099
+| style="white-space: nowrap;"|Ten Ton Ball
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Mithril x1
+| style="white-space: nowrap;"|Amazon's Herbs x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|100
+| style="white-space: nowrap;"|Silver Crystal
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Silver Hair x1
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />Knowledge 200<br />Sense 200
+|-
+! scope="row" style="white-space: nowrap;"|101
+| style="white-space: nowrap;"|Seraph Crystal
+| style="white-space: nowrap;"|Prism Crystal x5
+| style="white-space: nowrap;"|Charming Stones x5
+| style="white-space: nowrap;"|Undine Tear x3
+| style="white-space: nowrap;"|Swan Grass x8
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|102
+| style="white-space: nowrap;"|Crystal Ball
+| style="white-space: nowrap;"|Princess Crystal x1
+| style="white-space: nowrap;"|Blizzard Necklace x2
+| style="white-space: nowrap;"|Hephaestus Gem x1
+| style="white-space: nowrap;"|Holy Water x20
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Claws==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|103
+| style="white-space: nowrap;"|Rock Claws
+| style="white-space: nowrap;"|Ore x5
+| style="white-space: nowrap;"|Packed Mud x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|104
+| style="white-space: nowrap;"|Mystic Beast Claws
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Lizard Claw x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|105
+| style="white-space: nowrap;"|Electric Claws
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Electric Claw x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|Crayl friendship
+|-
+! scope="row" style="white-space: nowrap;"|106
+| style="white-space: nowrap;"|Mithril Claws
+| style="white-space: nowrap;"|Mithril x2
+| style="white-space: nowrap;"|Goble Fang x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Workshop Lv 4<br />45 Knowledge
+|-
+! scope="row" style="white-space: nowrap;"|107
+| style="white-space: nowrap;"|Insect Claws
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|Insect Shell x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|108
+| style="white-space: nowrap;"|Icy Claws
+| style="white-space: nowrap;"|Pearl Steel x2
+| style="white-space: nowrap;"|Serpent Fang x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|109
+| style="white-space: nowrap;"|Reyshia Claws
+| style="white-space: nowrap;"|Reyshia Steel x2
+| style="white-space: nowrap;"|Packed Mud x1
+| style="white-space: nowrap;"|Giant Insect Claw x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|110
+| style="white-space: nowrap;"|Watcher Claws
+| style="white-space: nowrap;"|Reyshia Steel x2
+| style="white-space: nowrap;"|Kankuri Fragments x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|111
+| style="white-space: nowrap;"|Dragon Claws
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Mifu Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />200 Knowledge<br />100 Sense
+|-
+! scope="row" style="white-space: nowrap;"|112
+| style="white-space: nowrap;"|Magma Knuckle
+| style="white-space: nowrap;"|Hot Blooded Gloves x1
+| style="white-space: nowrap;"|Chamyl Claw x3
+| style="white-space: nowrap;"|Fire Bones x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|113
+| style="white-space: nowrap;"|Cygnus Claw
+| style="white-space: nowrap;"|Icy Claws x1
+| style="white-space: nowrap;"|Snake Claw x3
+| style="white-space: nowrap;"|Waterfowl Skin x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|114
+| style="white-space: nowrap;"|Black Knuckle
+| style="white-space: nowrap;"|Watcher Claws x1
+| style="white-space: nowrap;"|Huge Talon x1
+| style="white-space: nowrap;"|Dark Grass x10
+| style="white-space: nowrap;"|Purifying Salt x6
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|115
+| style="white-space: nowrap;"|Brass Knuckles
+| style="white-space: nowrap;"|Auela Claws x1
+| style="white-space: nowrap;"|Sunora x2
+| style="white-space: nowrap;"|Zeus Gem x1
+| style="white-space: nowrap;"|Rien Stone x4
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Gauntlets==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|116
+| style="white-space: nowrap;"|Earth-mover Fist
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Werewolf Claw x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|117
+| style="white-space: nowrap;"|Crab Claw
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Mesai Beak x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|118
+| style="white-space: nowrap;"|Flame Fist
+| style="white-space: nowrap;"|Mithril x2
+| style="white-space: nowrap;"|Fox Fang x3
+| style="white-space: nowrap;"|Spirit Stones x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|119
+| style="white-space: nowrap;"|Thunder Fist
+| style="white-space: nowrap;"|Mithril x2
+| style="white-space: nowrap;"|Electric Rock x5
+| style="white-space: nowrap;"|Charming Stones x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|120
+| style="white-space: nowrap;"|Shining Fist
+| style="white-space: nowrap;"|Albunea Steel x2
+| style="white-space: nowrap;"|Huge Talon x5
+| style="white-space: nowrap;"|Giant Husk x8
+| style="white-space: nowrap;"|Amazon's Herbs x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|121
+| style="white-space: nowrap;"|Dark Fist
+| style="white-space: nowrap;"|Pearl Steel x2
+| style="white-space: nowrap;"|Demon Claw x5
+| style="white-space: nowrap;"|Philosopher Stone x6
+| style="white-space: nowrap;"|Venomous Stinger x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|122
+| style="white-space: nowrap;"|Diamond Fist
+| style="white-space: nowrap;"|Dragon Claws x1
+| style="white-space: nowrap;"|Knight Proof x1
+| style="white-space: nowrap;"|Gorgon Gem x1
+| style="white-space: nowrap;"|Diamond x10
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Gloves==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|123
+| style="white-space: nowrap;"|Cat Gloves
+| style="white-space: nowrap;"|Soft Fur x1
+| style="white-space: nowrap;"|Lizard Claw x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|124
+| style="white-space: nowrap;"|White Cat Gloves
+| style="white-space: nowrap;"|Soft Fur x1
+| style="white-space: nowrap;"|Goble Claw x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|125
+| style="white-space: nowrap;"|Hot Blooded Gloves
+| style="white-space: nowrap;"|Flame Skin x1
+| style="white-space: nowrap;"|Fire Claw x1
+| style="white-space: nowrap;"|Red String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Uya friendship
+|-
+! scope="row" style="white-space: nowrap;"|126
+| style="white-space: nowrap;"|Wolf Gloves
+| style="white-space: nowrap;"|Werewolf Fur x1
+| style="white-space: nowrap;"|Werewolf Claw x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Uya joined
+|-
+! scope="row" style="white-space: nowrap;"|127
+| style="white-space: nowrap;"|Fox Gloves
+| style="white-space: nowrap;"|Fox Fur x1
+| style="white-space: nowrap;"|Fox Claw x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|128
+| style="white-space: nowrap;"|Special Gloves
+| style="white-space: nowrap;"|Rym Skin x1
+| style="white-space: nowrap;"|Snake Claw x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Character friendship
+|-
+! scope="row" style="white-space: nowrap;"|129
+| style="white-space: nowrap;"|Cat Maid Gloves
+| style="white-space: nowrap;"|Mifu Skin x1
+| style="white-space: nowrap;"|Huge Talon x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Automatic Broom" quest cleared<br />200 Sense
+|-
+! scope="row" style="white-space: nowrap;"|130
+| style="white-space: nowrap;"|Drill Gloves
+| style="white-space: nowrap;"|Rocket Punch x1
+| style="white-space: nowrap;"|Barrier Ring x2
+| style="white-space: nowrap;"|Apollo Gem x3
+| style="white-space: nowrap;"|Diamond x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Evil Gloves==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|131
+| style="white-space: nowrap;"|Rocky Gloves
+| style="white-space: nowrap;"|Lizard Skin x3
+| style="white-space: nowrap;"|Earth Bones x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|132
+| style="white-space: nowrap;"|Chilly Gloves
+| style="white-space: nowrap;"|Serpent Skin x3
+| style="white-space: nowrap;"|Giant Fish Eye x5
+| style="white-space: nowrap;"|Swan Grass x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|133
+| style="white-space: nowrap;"|Toasty Gloves
+| style="white-space: nowrap;"|Fox Fur x3
+| style="white-space: nowrap;"|Enormous Fish Eye x5
+| style="white-space: nowrap;"|Bronze Coin x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|134
+| style="white-space: nowrap;"|Shocky Gloves
+| style="white-space: nowrap;"|Giant Skin x3
+| style="white-space: nowrap;"|Massive Stinger x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|135
+| style="white-space: nowrap;"|Shiny Gloves
+| style="white-space: nowrap;"|Soft Fur x5
+| style="white-space: nowrap;"|Bushy Hair x10
+| style="white-space: nowrap;"|Angel's Charm x5
+| style="white-space: nowrap;"|Rainbow Thread x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|136
+| style="white-space: nowrap;"|Gloomy Gloves
+| style="white-space: nowrap;"|Rotted Skin x5
+| style="white-space: nowrap;"|Silver Hair x10
+| style="white-space: nowrap;"|Mare Essence x5
+| style="white-space: nowrap;"|Discolored Blood x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dugeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|137
+| style="white-space: nowrap;"|Demon Lord Gloves
+| style="white-space: nowrap;"|Cat Maid Gloves x1
+| style="white-space: nowrap;"|Sage Proof x1
+| style="white-space: nowrap;"|Clotho Gem x1
+| style="white-space: nowrap;"|Devil Beads x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Magic Gloves==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! 138
+| style="white-space: nowrap;"|Mole Gloves
+| style="white-space: nowrap;"|Werewolf Fur x3
+| style="white-space: nowrap;"|Stone Wing x5
+| style="white-space: nowrap;"|Gnome Essence x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! 139
+| style="white-space: nowrap;"|Jellyfish Gloves
+| style="white-space: nowrap;"|Feathers x3
+| style="white-space: nowrap;"|Black Bat Wing x5
+| style="white-space: nowrap;"|Undine Essence x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! 140
+| style="white-space: nowrap;"|Salamander Gloves
+| style="white-space: nowrap;"|Red Giant Skin x3
+| style="white-space: nowrap;"|Bat Wing x5
+| style="white-space: nowrap;"|Ifrit Essence x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! 141
+| style="white-space: nowrap;"|Electrode Gloves
+| style="white-space: nowrap;"|Blue Giant Skin x3
+| style="white-space: nowrap;"|Harpua Feather x5
+| style="white-space: nowrap;"|Sprite Essence x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! 142
+| style="white-space: nowrap;"|Bright Gloves
+| style="white-space: nowrap;"|Mesai Feathers x3
+| style="white-space: nowrap;"|Angel Feathers x5
+| style="white-space: nowrap;"|Angel Essence x3
+| style="white-space: nowrap;"|Sacred Root x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! 143
+| style="white-space: nowrap;"|Darkflame Gloves
+| style="white-space: nowrap;"|Demon Skin x3
+| style="white-space: nowrap;"|Mare Wing x5
+| style="white-space: nowrap;"|Demon Essence x3
+| style="white-space: nowrap;"|Mare Tail x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! 144
+| style="white-space: nowrap;"|Genesis Gloves
+| style="white-space: nowrap;"|Miracle Gloves x1
+| style="white-space: nowrap;"|Maria's Heart x1
+| style="white-space: nowrap;"|Chronos Gem x1
+| style="white-space: nowrap;"|Fabric Miracle x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Fangs==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! 145
+| style="white-space: nowrap;"|Beast Fangs
+| style="white-space: nowrap;"|Lizard Fang x1
+| style="white-space: nowrap;"|Lizard Skin x1
+| style="white-space: nowrap;"|Brown String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Uya joined
+|-
+! 146
+| style="white-space: nowrap;"|Icy Fangs
+| style="white-space: nowrap;"|Serpent Fang x1
+| style="white-space: nowrap;"|Serpent Skin x1
+| style="white-space: nowrap;"|Blue String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Suina friendship<br />Uya joined
+|-
+! 147
+| style="white-space: nowrap;"|Mithril Fangs
+| style="white-space: nowrap;"|Huge Fish Fang x1
+| style="white-space: nowrap;"|Mithril x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Workshop Lv 4<br />45 Knowledge<br />Uya joined
+|-
+! 148
+| style="white-space: nowrap;"|Bagre Fangs
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|Huge Fish Fang x1
+| style="white-space: nowrap;"|Blue String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Suina friendship<br />Uya joined
+|-
+! 149
+| style="white-space: nowrap;"|Flamebeast Fangs
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Fire Fang x1
+| style="white-space: nowrap;"|Red String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Character friendship
+|-
+! 150
+| style="white-space: nowrap;"|Holy Fang
+| style="white-space: nowrap;"|Mithril x1
+| style="white-space: nowrap;"|Goble Fang x1
+| style="white-space: nowrap;"|Sacred Charm x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Melodiana frienship<br />Uya joined
+|-
+! 151
+| style="white-space: nowrap;"|Reyshia Fangs
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Snake Fang x1
+| style="white-space: nowrap;"|White String x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|Uya joined
+|-
+! 152
+| style="white-space: nowrap;"|Earth Fangs
+| style="white-space: nowrap;"|Reyshia Fang x1
+| style="white-space: nowrap;"|Mifu Fang x2
+| style="white-space: nowrap;"|Sand Frangments x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! 153
+| style="white-space: nowrap;"|Ice Fangs
+| style="white-space: nowrap;"|Bagre Fang x1
+| style="white-space: nowrap;"|Bagre Eyeball x2
+| style="white-space: nowrap;"|Ice Stone x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! 154
+| style="white-space: nowrap;"|Flame Fangs
+| style="white-space: nowrap;"|Holy Fang x1
+| style="white-space: nowrap;"|Fox Fang x2
+| style="white-space: nowrap;"|Red Crystal x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! 155
+| style="white-space: nowrap;"|Gaptahl Fangs
+| style="white-space: nowrap;"|Thunder Bite x1
+| style="white-space: nowrap;"|Hawkeye Bracelet x3
+| style="white-space: nowrap;"|Zeus Gem x1
+| style="white-space: nowrap;"|Dragon Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! 156
+| style="white-space: nowrap;"|Saerav Fangs
+| style="white-space: nowrap;"|Flamebeast Fangs x1
+| style="white-space: nowrap;"|Inferno Necklace x2
+| style="white-space: nowrap;"|Cerberus Gem x1
+| style="white-space: nowrap;"|Mifu Fang x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Spears==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|157
+| style="white-space: nowrap;"|Partisan
+| style="white-space: nowrap;"|Goble Fang x1
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|158
+| style="white-space: nowrap;"|Glistening Halberd
+| style="white-space: nowrap;"|Serpent Fang x1
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|Suina friendship<br />Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|159
+| style="white-space: nowrap;"|Fire Partisan
+| style="white-space: nowrap;"|Fire Fang x1
+| style="white-space: nowrap;"|Red Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Uya friendship
+|-
+! scope="row" style="white-space: nowrap;"|160
+| style="white-space: nowrap;"|Dark Partisan
+| style="white-space: nowrap;"|Black Bat Fang x1
+| style="white-space: nowrap;"|Purple Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|Sharty friendship<br />Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|161
+| style="white-space: nowrap;"|Partisan of Light
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|White Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|162
+| style="white-space: nowrap;"|Earth Dragon Spear
+| style="white-space: nowrap;"|Chamyl Claw x1
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|163
+| style="white-space: nowrap;"|Yatagarasu Spear
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Demon Claw x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Sharty friendship
+|-
+! scope="row" style="white-space: nowrap;"|164
+| style="white-space: nowrap;"|Auela Spear
+| style="white-space: nowrap;"|Divine Claw x1
+| style="white-space: nowrap;"|Elemental Essence x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|165
+| style="white-space: nowrap;"|Valkyrie Halberd
+| style="white-space: nowrap;"|Ice Queen Icicle x1
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />200 Knowledge<br />100 Sense<br />Melodiana joined
+|-
+! scope="row" style="white-space: nowrap;"|166
+| style="white-space: nowrap;"|Twin Edge Halberd
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Fire Fang x1
+| style="white-space: nowrap;"|Serpent Fang x1
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />180 Knowledge
+|-
+! scope="row" style="white-space: nowrap;"|167
+| style="white-space: nowrap;"|Stasia Lance
+| style="white-space: nowrap;"|Persoa's Lance x1
+| style="white-space: nowrap;"|Sanctified Necklace x1
+| style="white-space: nowrap;"|Lachesis Gem x1
+| style="white-space: nowrap;"|Angel's Charm x5
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|168
+| style="white-space: nowrap;"|Spirit Lance
+| style="white-space: nowrap;"|Yatagarasu Spear x1
+| style="white-space: nowrap;"|Marwen's Necklace x1
+| style="white-space: nowrap;"|Atropos Gem x1
+| style="white-space: nowrap;"|Fairy Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+! scope="row" style="white-space: nowrap;"|169
+| style="white-space: nowrap;"|Marsterria Spear
+| style="white-space: nowrap;"|Auela Spear x1
+| style="white-space: nowrap;"|Tear of Mars x1
+| style="white-space: nowrap;"|Iris Gem x1
+| style="white-space: nowrap;"|Angel Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Pipes==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|170
+| style="white-space: nowrap;"|Wooden Pipe
+| style="white-space: nowrap;"|Ore x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Lizard Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|171
+| style="white-space: nowrap;"|Iron Pipe
+| style="white-space: nowrap;"|Corshino Steel x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Goble Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|172
+| style="white-space: nowrap;"|Black Pipe
+| style="white-space: nowrap;"|Black Stone x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Demon Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Meet Sharty's Sister" quest cleared
+|-
+! scope="row" style="white-space: nowrap;"|173
+| style="white-space: nowrap;"|Acrid Pipe
+| style="white-space: nowrap;"|Purple Stone x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Werewolf Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|C
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|174
+| style="white-space: nowrap;"|Chilling Pipe
+| style="white-space: nowrap;"|Blue Stone x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Serpent Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|175
+| style="white-space: nowrap;"|Senko Pipe
+| style="white-space: nowrap;"|Red Stone x1
+| style="white-space: nowrap;"|Branches x1
+| style="white-space: nowrap;"|Fire Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|B
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|100 Knowledge<br />100 Sense
+|-
+! scope="row" style="white-space: nowrap;"|176
+| style="white-space: nowrap;"|Elegant Pipe
+| style="white-space: nowrap;"|Pearl Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Snake Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|120 Knowledge<br />120 Sense
+|-
+! scope="row" style="white-space: nowrap;"|177
+| style="white-space: nowrap;"|Silver Pipe
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Angel Feather x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|150 Knowledge<br />150 Sense
+|-
+! scope="row" style="white-space: nowrap;"|178
+| style="white-space: nowrap;"|Reyshia Pipe
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Huge Talon x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|179
+| style="white-space: nowrap;"|Bewitching Pipe
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Rotted Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|Sharty friendship
+|-
+! scope="row" style="white-space: nowrap;"|180
+| style="white-space: nowrap;"|Lucky Pipe
+| style="white-space: nowrap;"|Pearl Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Mifu Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|181
+| style="white-space: nowrap;"|Azure Sky Pipe
+| style="white-space: nowrap;"|Ice Stone x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Huge Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|182
+| style="white-space: nowrap;"|Earth Pipe
+| style="white-space: nowrap;"|Lucky Pipe x1
+| style="white-space: nowrap;"|Philosopher Stone x5
+| style="white-space: nowrap;"|Elven Herbs x10
+| style="white-space: nowrap;"|Sunflower x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|183
+| style="white-space: nowrap;"|Conflagration Pipe
+| style="white-space: nowrap;"|Goddess Pipe x1
+| style="white-space: nowrap;"|Teleport Bracelet x1
+| style="white-space: nowrap;"|Athena Gem x1
+| style="white-space: nowrap;"|Fiend Beads x1
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Scythes==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|184
+| style="white-space: nowrap;"|Beast Talon
+| style="white-space: nowrap;"|Earth Bones x1
+| style="white-space: nowrap;"|Werewolf Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|185
+| style="white-space: nowrap;"|Soul Reaver
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Charming Stones x1
+| style="white-space: nowrap;"|Snake Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Character friendship
+|-
+! scope="row" style="white-space: nowrap;"|186
+| style="white-space: nowrap;"|Undine Scythe
+| style="white-space: nowrap;"|Chunk of Ice x1
+| style="white-space: nowrap;"|Serpent Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|Suina friendship
+|-
+! scope="row" style="white-space: nowrap;"|187
+| style="white-space: nowrap;"|Reyshia Scythe
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Snake Claw x1
+| style="white-space: nowrap;"|Demon Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|188
+| style="white-space: nowrap;"|Gospel Scythe
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Chamyl Fang x1
+| style="white-space: nowrap;"|Angel Beads x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|189
+| style="white-space: nowrap;"|Karmic Scythe
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Mifu Fang x1
+| style="white-space: nowrap;"|Dragon Beads x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+<br />200 Knowledge<br />100 Sense
+|-
+! scope="row" style="white-space: nowrap;"|190
+| style="white-space: nowrap;"|Earth Scythe
+| style="white-space: nowrap;"|Beast Talon x1
+| style="white-space: nowrap;"|Black Bat Fang x8
+| style="white-space: nowrap;"|Purple Crystal x10
+| style="white-space: nowrap;"|Werewolf Blood x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|191
+| style="white-space: nowrap;"|Burial Scythe
+| style="white-space: nowrap;"|Karmic Scythe x1
+| style="white-space: nowrap;"|Maria's Heart x1
+| style="white-space: nowrap;"|Pan Gem x1
+| style="white-space: nowrap;"|Amazon's Herbs x15
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|}
+
+==Vacuums==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|192
+| style="white-space: nowrap;"|Pinkwing Vacuum
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Pink Maid Feather x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Pinkwing Vaccum" quest started
+|-
+! scope="row" style="white-space: nowrap;"|193
+| style="white-space: nowrap;"|Maid Vortex
+| style="white-space: nowrap;"|Pinkwing Vacuum x1
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Insect Shell x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Pinkwing Vacuum" quest cleared<br />Pinkwing Vacuum leveled
+|-
+! scope="row" style="white-space: nowrap;"|194
+| style="white-space: nowrap;"|Eushully Vortex
+| style="white-space: nowrap;"|Maid Vortex x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Giant Husk x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Pinkwing Vacuum" quest cleared<br />Maid Vortex leveled
+|-
+! scope="row" style="white-space: nowrap;"|195
+| style="white-space: nowrap;"|Stia Vortex
+| style="white-space: nowrap;"|Eushully Vortex x1
+| style="white-space: nowrap;"|Pink Steel x2
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Stia Vortex" quest started
+|-
+! scope="row" style="white-space: nowrap;"|196
+| style="white-space: nowrap;"|Sand Vacuum
+| style="white-space: nowrap;"|Eushully Vortex x1
+| style="white-space: nowrap;"|Earth Bones x1
+| style="white-space: nowrap;"|Mesai Beak x3
+| style="white-space: nowrap;"|Desert Sand x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|197
+| style="white-space: nowrap;"|Ice Vacuum
+| style="white-space: nowrap;"|Eushully Vortex x1
+| style="white-space: nowrap;"|Animal Bones x3
+| style="white-space: nowrap;"|Frozen Fragments x10
+| style="white-space: nowrap;"|Ice Queen Icicle x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|198
+| style="white-space: nowrap;"|Orange Spira
+| style="white-space: nowrap;"|Eushully Vortex x1
+| style="white-space: nowrap;"|Electric Rock x4
+| style="white-space: nowrap;"|Kankuri Fragments x20
+| style="white-space: nowrap;"|Charming Stones x15
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|199
+| style="white-space: nowrap;"|Industrial Vacuum
+| style="white-space: nowrap;"|Eushully Vortex x1
+| style="white-space: nowrap;"|Narwhal Horn x5
+| style="white-space: nowrap;"|Golden Crystal x5
+| style="white-space: nowrap;"|Giant Skin x20
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|200
+| style="white-space: nowrap;"|Infini Spira
+| style="white-space: nowrap;"|Stia Vortex x1
+| style="white-space: nowrap;"|Stynia x1
+| style="white-space: nowrap;"|Plutus Gem x1
+| style="white-space: nowrap;"|Pink Steel x2
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Stia Vortex leveled
+|}
+
+==Kettles==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|201
+| style="white-space: nowrap;"|Iron Kettle
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Black Maid Feather x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Kettle" quest started
+|-
+! scope="row" style="white-space: nowrap;"|202
+| style="white-space: nowrap;"|Maid Kettle
+| style="white-space: nowrap;"|Iron Kettle x1
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Chunk of Ice x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Kettle" quest cleared<br />Iron Kettle leveled
+|-
+! scope="row" style="white-space: nowrap;"|203
+| style="white-space: nowrap;"|Eushully Kettle
+| style="white-space: nowrap;"|Maid Kettle x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Ice Stone x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Kettle" quest cleared<br />Maid Kettle leveled
+|-
+! scope="row" style="white-space: nowrap;"|204
+| style="white-space: nowrap;"|Jiden Kettle
+| style="white-space: nowrap;"|Eushully Kettle x1
+| style="white-space: nowrap;"|Black Steel x2
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Jiden Kettle" quest started
+|-
+! scope="row" style="white-space: nowrap;"|205
+| style="white-space: nowrap;"|Muddy Kettle
+| style="white-space: nowrap;"|Eushully Kettle x1
+| style="white-space: nowrap;"|Mesai Beak x5
+| style="white-space: nowrap;"|Insect Wing x5
+| style="white-space: nowrap;"|Fresh Mud x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|206
+| style="white-space: nowrap;"|Ice Water Kettle
+| style="white-space: nowrap;"|Eushully Kettle x1
+| style="white-space: nowrap;"|Fish Scale x5
+| style="white-space: nowrap;"|Black Bat Wing x8
+| style="white-space: nowrap;"|Chunk of Ice x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|207
+| style="white-space: nowrap;"|Hot Water Kettle
+| style="white-space: nowrap;"|Eushully Kettle x1
+| style="white-space: nowrap;"|Massive Fish Fang x6
+| style="white-space: nowrap;"|Bekorito Wing x10
+| style="white-space: nowrap;"|Flame Fragments x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|208
+| style="white-space: nowrap;"|Stun Gun Kettle
+| style="white-space: nowrap;"|Eushully Kettle x1
+| style="white-space: nowrap;"|Bronze Coin x8
+| style="white-space: nowrap;"|Bat Wing x20
+| style="white-space: nowrap;"|Harpy Blood x5
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|209
+| style="white-space: nowrap;"|Infini Kettle
+| style="white-space: nowrap;"|Jiden Kettle x1
+| style="white-space: nowrap;"|Stynia x1
+| style="white-space: nowrap;"|Plutus Gem x1
+| style="white-space: nowrap;"|Black Steel x2
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Jiden Kettle leveled
+|}
+
+==Buckets==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|210
+| style="white-space: nowrap;"|Iron Bucket
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Purple Maid Wing x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Bucket" quest started
+|-
+! scope="row" style="white-space: nowrap;"|211
+| style="white-space: nowrap;"|Maid Bucket
+| style="white-space: nowrap;"|Iron Bucket x1
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Bucket" quest cleared<br />Iron Bucket leveled
+|-
+! scope="row" style="white-space: nowrap;"|212
+| style="white-space: nowrap;"|Eushully Bucket
+| style="white-space: nowrap;"|Maid Bucket x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Bucket" quest cleared<br />Maid Bucket leveled
+|-
+! scope="row" style="white-space: nowrap;"|213
+| style="white-space: nowrap;"|Balt Bucket
+| style="white-space: nowrap;"|Eushully Bucket x1
+| style="white-space: nowrap;"|Purple Steel x2
+| style="white-space: nowrap;"|Demon Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Balt Bucket" quest started
+|-
+! scope="row" style="white-space: nowrap;"|214
+| style="white-space: nowrap;"|Sand Bucket
+| style="white-space: nowrap;"|Eushully Bucket x1
+| style="white-space: nowrap;"|Giant Husk x4
+| style="white-space: nowrap;"|Large Fish Fin x6
+| style="white-space: nowrap;"|Packed Mud x10
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|215
+| style="white-space: nowrap;"|Ice Bucket
+| style="white-space: nowrap;"|Eushully Bucket x1
+| style="white-space: nowrap;"|Ice Stone x3
+| style="white-space: nowrap;"|Mesai Feathers x1
+| style="white-space: nowrap;"|Sacred Branch x12
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|216
+| style="white-space: nowrap;"|Charcoal Bucket
+| style="white-space: nowrap;"|Eushully Bucket x1
+| style="white-space: nowrap;"|Spirit Stones x24
+| style="white-space: nowrap;"|Huge Fish Fin x8
+| style="white-space: nowrap;"|Mare Tail x4
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|217
+| style="white-space: nowrap;"|Stun Gun Bucket
+| style="white-space: nowrap;"|Eushully Bucket x1
+| style="white-space: nowrap;"|Electric Fang x8
+| style="white-space: nowrap;"|Stone Wing x10
+| style="white-space: nowrap;"|Acid x12
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|218
+| style="white-space: nowrap;"|Infini Bucket
+| style="white-space: nowrap;"|Balt Bucket x1
+| style="white-space: nowrap;"|Stynia x1
+| style="white-space: nowrap;"|Plutus Gem x1
+| style="white-space: nowrap;"|Purple Steel x2
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Balt Bucket leveled
+|}
+
+==Fans==
+{| border="1" class="article-table article-table-selected"
+! rowspan="2" style="white-space: nowrap; text-align: center;"|No.
+! rowspan="2" style="white-space: nowrap; text-align: center;"|Name
+! colspan="4" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! style="white-space: nowrap; text-align: center;"|1
+! style="white-space: nowrap; text-align: center;"|2
+! style="white-space: nowrap; text-align: center;"|3
+! style="white-space: nowrap; text-align: center;"|4
+! style="white-space: nowrap; text-align: center;"|Synth
+! style="white-space: nowrap; text-align: center;"|Guild
+! style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|219
+| style="white-space: nowrap;"|Iron Fan
+| style="white-space: nowrap;"|Corshino Steel x2
+| style="white-space: nowrap;"|Gold Maid Feather x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Fan" quest started
+|-
+! scope="row" style="white-space: nowrap;"|220
+| style="white-space: nowrap;"|Maid Fan
+| style="white-space: nowrap;"|Iron Fan x1
+| style="white-space: nowrap;"|Holy Bones x1
+| style="white-space: nowrap;"|Fairy Wings x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Fan" Quest Cleared<br />Iron Fan leveled
+|-
+! scope="row" style="white-space: nowrap;"|221
+| style="white-space: nowrap;"|Eushully Fan
+| style="white-space: nowrap;"|Maid Fan x1
+| style="white-space: nowrap;"|Divine Bones x1
+| style="white-space: nowrap;"|Stone Wing x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Iron Fan" quest cleared<br />Maid Fan leveled
+|-
+! scope="row" style="white-space: nowrap;"|222
+| style="white-space: nowrap;"|Rail Fan
+| style="white-space: nowrap;"|Eushully Fan x1
+| style="white-space: nowrap;"|Golden Steel x2
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Rail Fan" quest started
+|-
+! scope="row" style="white-space: nowrap;"|223
+| style="white-space: nowrap;"|Erde Fan
+| style="white-space: nowrap;"|Eushully Fan x1
+| style="white-space: nowrap;"|Static Fragments x6
+| style="white-space: nowrap;"|Rym Fang x4
+| style="white-space: nowrap;"|Mare Wing x8
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|224
+| style="white-space: nowrap;"|Cold Wind Fan
+| style="white-space: nowrap;"|Eushully Fan x1
+| style="white-space: nowrap;"|Fox Fang x6
+| style="white-space: nowrap;"|Giant Insect Claw x8
+| style="white-space: nowrap;"|Large Fish Fin x12
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|225
+| style="white-space: nowrap;"|Sparking Fan
+| style="white-space: nowrap;"|Eushully Fan x1
+| style="white-space: nowrap;"|Bekorito Shell x10
+| style="white-space: nowrap;"|Demon Skin x10
+| style="white-space: nowrap;"|Suspicious Stem x30
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|226
+| style="white-space: nowrap;"|Black Petal Fan
+| style="white-space: nowrap;"|Eushully Fan x1
+| style="white-space: nowrap;"|Dark Bones x5
+| style="white-space: nowrap;"|Purple Crystal x10
+| style="white-space: nowrap;"|Ebony Flower x14
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+! scope="row" style="white-space: nowrap;"|227
+| style="white-space: nowrap;"|Infini Fan
+| style="white-space: nowrap;"|Rail Fan x1
+| style="white-space: nowrap;"|Stynia x1
+| style="white-space: nowrap;"|Plutus Gem x1
+| style="white-space: nowrap;"|Golden Steel x2
+| style="white-space: nowrap;"|M
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained<br />Rail Fan leveled
+|}
+
+==Weapon Mutations==
+{| border="1" class="article-table" style="white-space: nowrap;"
+! No.
+! style="text-align: center;"|Name
+! style="text-align: center;"|Mutation
+! style="text-align: center;"|Additional requirement for mutation
+|-
+! 024
+| Blue Dragon
+| Sea Dragon
+|
+|-
+! 039
+| Staff of Light
+| Magi Staff
+| Melodiana joined
+|-
+! 069
+| <s>Wing Bow</s>
+| <s>Morph Bow</s>
+|
+|-
+! 070
+| Reinforced Bow
+| Morph Bow
+| rowspan="5" |Chapter 4 onwards
+|-
+! 071
+| Rapid Bow
+| Morph Bow
+|-
+! 072
+| Swanwing Bow
+| Morph Bow
+|-
+! 073
+| Sacred Bow
+| Morph Bow
+|-
+! 074
+| Mare Bow
+| Morph Bow
+|-
+! 087
+| Edel Swordbow
+| Ryugna Swordbow
+|
+|-
+! 198
+| Orange Spira
+| Purple Spira
+|
+|-
+! 205
+| Muddy Kettle
+| Black Putettle
+|
+|-
+! 216
+| Charcoal Bucket
+| Dark Gate Bucket
+|
+|-
+! 224
+| Cold Wind Fan
+| Hot Air Fan
+|
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Weapons)]]

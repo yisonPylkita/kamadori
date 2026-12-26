@@ -1,0 +1,450 @@
+{{God Catching Alchemy Meister nav}}
+'''Work in progress. Planned: mission list.'''
+
+==Route conditions==
+Route split begins near the end of chapter 3 when the boy asks you to find his chisel. Once that quest is finished, the route is fixed. The priority goes Yuela > Serawi > Emelita. If you don't fulfill any route requirements, you automatically default to Emelita.
+
+'''Yuela route:'''
+* Uya joined
+* Melodiana guest or joined
+* View Yuela's measurement scene (requires Aht lvl.6 or Sharty lvl.12)
+* View Yuela's event when given the option in chapter 2 or 3
+
+'''Serawi route:'''
+* Aht joined
+* Suina joined
+* Crayl joined
+* View Serawi's event when given the option in chapter 2 or 3
+
+==Common route==
+===Prologue===
+'''Become an alchemist!'''<br />
+Clear Yuidora Mine - Guild Test Area.
+
+'''Collect information!'''<br />
+See all town events.
+
+'''Make Light Pink Dye!'''<br />Clear Yuidora Woodland - Peaceful Grounds.<br />
+Synthesize Light Pink Dye and deliver it to Tian.
+
+'''Make Fruit Spice!'''<br />Clear Yuidora Woodland - Sunlit Clearing.<br />
+Synthesize Fruit Spice and deliver it to Tian.
+
+===Chapter 1 - Growing Up===
+'''Get promoted to the next rank!'''<br />
+Upgrade your Store to level 2.<br />
+Upgrade your Workshop to level 2.<br />
+Raise your Evaluation above 450.
+
+===Chapter 2 - Finding Your Way===
+'''Get promoted to the next rank!'''<br />
+Upgrade your Store to level 3.<br />
+Upgrade your Workshop to level 3.<br />
+Raise your Evaluation above 800.
+
+'''Clean up the pollution!'''<br />Clear Forest of Souls - Polluted Upstream.
+
+'''Test your strength!'''<br />Clear Yuidora Mine - Bat Tunnel.
+
+===Chapter 3 - The Swordsman's Fate===
+'''Get promoted to the next rank!'''<br />
+Upgrade your Store to level 4.<br />
+Upgrade your Workshop to level 4.<br />
+Raise your Evaluation above 1700.
+
+'''Underground Lake'''<br />
+Clear Yuma Lake - Lake Passage.
+
+'''Find the missing alchemist!'''<br />Clear Rosean Mountains - Baked Clay Foothills.
+
+'''Fulfill the boy's request!'''<br />
+Visit Yuidora Woodland - Peaceful Grounds and get the event.
+
+'''Defeat the reaper!'''<br />Clear Runic Forest Ruins - Scorched Battleground.
+
+==Yuela route==
+===Chapter 4 - Winds from Home===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 5.<br />
+Upgrade you Workshop to level 5.<br />
+Raise your Evaluation above 2800.
+
+'''The last search?'''<br />
+Clear Kania Wastelands - Blitz Moors.
+
+'''Research flame elementals!'''<br />
+Complete quest 59 "Clear the Saerav".
+
+'''Research holy elementals!'''<br />
+Complete quest 51 "Plant Stimulant" (Melodiana joins your party).
+
+'''Reforge Yuela's sword!'''<br />
+Yuela reaches level 15.<br />
+Clear Amurent Forestland - Rock Turtle Nest.<br />
+Synthesize Eastern Moon.
+
+===Chapter 5 - The Moon and the Owl===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 6.<br />
+Upgrade you Workshop to level 6.<br />
+Raise your Evaluation above 3500.
+
+'''Talk to your friends!'''<br />
+Start quest 75 "Misanshel's Trial".
+
+'''Go to Misanshel!'''<br />
+Complete quest 75 "Misanshel's Trial".<br />
+Will reaches level 22.<br />
+Acquire 5000 Santoeril, and 5 of Large Potion, Large Ether, and Large Stimulant.<br />
+Clear Misanshel - Illusive Cliff.
+
+'''Help Raka village!'''<br />
+Clear Limestone Caverns - Tengu's Lair.
+
+===Chapter 6 - Fleeting Happiness===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 7.<br />
+Upgrade you Workshop to level 7.<br />
+Raise your Evaluation above 4500.
+
+'''Deal with Misanshel!'''<br />
+View events with Tian in the bar and with Elizasleyn near Yuidora gate.<br />
+Complete quest 76 "Anti-Angel Measures".
+
+'''Pass the promotion exam!'''<br />
+Clear Yuidora Mine - Alchemist Test Grounds.
+
+===Chapter 7 - Shadow of the East===
+'''Get promoted to the next rank!'''<br />
+Raise your Store to Level 8.<br />
+Raise your Workshop to Level 8.<br />
+Raise your Evaluation above 5000.
+
+'''Help Raka Village!'''<br />
+Go to the Cave Entrance of the Limestone Cavers.
+
+'''Defend Yuidora from Misanshel!'''<br />
+Misanshel has delcared war.<br />
+Prepare for battle and protect Yuidora.
+
+'''Reconcile with Misanshel!'''<br />
+Go to Misanshel and Reconcile with Elizasleyn.
+
+===Chapter 8 - The Weasel and the Lion===
+'''Get promoted to the next rank!'''<br />
+Raise your Store to Level 9.<br />
+Raise your Workshop to Level 9.<br />
+Raise your Evaluation above 6000.
+
+'''Make a Crimson Seal!'''<br />
+Make a Crimson Seal to fulfill the nobleman's request.
+
+'''Capture the rare monster!'''<br />
+Go to the Western Shore of Yuma Lake and capture the Avidoseras.
+
+'''Search for information!'''<br />
+Go to the Zof-Retol to find the latest information on Disnafrody's movements.
+
+'''Investigate the Shrine!'''<br />
+The Shrine of Flame was vandalized.  Go to the Ravaged Area and investigate what happened.
+
+===Chapter 9 - The Empty Moon Awakens===
+'''Act as Yuidora's lord!'''<br />
+Fulfill your duties as Yuidora's lord.
+
+'''Discover the past!'''<br />
+Go to the Secret Seal in the Yuidora Mine to learn about what happened a year ago.
+
+'''Search for Yuela!'''<br />
+Look for the missing Yuela.
+
+'''Scout the Disnafrody army!'''<br />
+Go to Zof-Retol to investigate the Disnafrody army.
+
+'''Engage the Disnafrody army!'''<br />
+Disnafrody has attacked.  Engage their forces as they approach.
+
+'''Carry out the surprise attack!'''<br />
+Ambush the army to break through the siege.  Go to the Lord's Manor once you're ready.
+
+'''End the war!'''<br />
+Go to Shigen Palace to meet Emperor Disna and bring an end to the war.
+
+==Serawi route==
+''Note: several mission names could not be filled because they may be skipped over. If you know those names, please add them.''
+===Chapter 4 - Timeless Vow===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 5.<br />
+Upgrade you Workshop to level 5.<br />
+Raise your Evaluation above 2800.
+
+'''Go to the Rosean Mountains!'''<br />
+Complete quest 54 "Flame Foxes".<br />
+''(mission does not appear if the quest is done beforehand)''
+
+'''Research flame elementals!'''<br />
+Complete quest 57 "A Good Drink 2".<br />
+Uya joined.<br />
+''(mission does not appear if the quest is done beforehand)''
+
+'''Make a Charcoal Catalyst!'''<br />
+Complete quest 31 "Charcoal Catalyst".
+
+'''Repair the purifier!'''<br />
+View an event in the manor.<br />
+Clear Yuidora Sewer special map.
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+'''(mission about Lake Shisetika)'''<br />
+Start quest 29 "Clean Lake Shisetika".<br />
+''(mission does not appear if the quest is started beforehand)''
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+'''Go to the forest with Serawi!'''<br />
+Clear Yuidora Woodland - Fruitful Woods.
+
+===Chapter 5 - The Forest's Child===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 6.<br />
+Upgrade you Workshop to level 6.<br />
+Raise your Evaluation above 3500.
+
+'''Protect the Merchants!'''<br />
+Complete quest 71 "Escort the Merchants".
+
+'''Learn about the dragon!'''<br />
+View an event with Gantz on the city streets.<!-- Unsure -->
+
+'''Make fever medicine!'''<br />
+Clear quest 14 "Fever Medicine".
+
+'''Research flame elementals!'''<br />
+Complete quest 60 "Collect Shadowfire Gems".
+
+'''Make Fertilizer!'''<br />
+Clear quest 17 "Waste Catalyst".
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.<br />
+''(may appear in chapter 6 instead)''
+
+===Chapter 6 - Herald of the Dark===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 7.<br />
+Upgrade you Workshop to level 7.<br />
+Raise your Evaluation above 4500.
+
+'''Clean Lake Shisetika!'''<br />
+Complete quest 30 "Lake Shisetika Project".
+
+'''Prevent further pollution!'''<br />
+Complete quest 29 "Clean Lake Shisetika".
+
+'''Join the hunting team!'''<br />
+View an event in the bar.
+
+'''Hunt the thunder dragon!'''<br />
+Complete quest 72 "Dragon Hunt".
+
+'''Survey Kalenri River!'''<br />
+Clear Lake Shisetika - Kalenri River.
+
+'''Yuichiri twins!'''<br />
+Complete quest 42 "Rescue Crayanne" and quest 43 "Twin's Supplement".<br />
+''(mission does not appear if the quests are done beforehand)''
+
+'''Request from the twins!'''<br />
+Clear Yuidora Woodland - Preserved Forest.
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+'''Make Fever Medicine!'''<br />
+Visit Reyshiamael.<br />
+Synthesize Fever Medicine.
+
+'''Pass the promotion exam!'''<br />
+Clear Yuidora Mine - Alchemist Test Grounds.
+
+===Chapter 7 - Ties of a Promise===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 8.<br />
+Upgrade you Workshop to level 8.<br />
+Raise your Evaluation above 5000.
+
+'''Search for Gantz!'''<br />
+Complete quest 73 "Search for Gantz".
+
+'''Talk to the Merchants!'''<br />
+If you chose the rich merchant, view an event in the workshop.<br />
+If you chose the cute merchant, view an event on the plaza.
+
+'''Capture Gantz!'''<br />
+Clear Limestone Caverns - Rogue's Den.
+
+'''Research a new purifier!'''<br />
+View events in the bar and in the manor.<br />
+Visit Reyshiamael.
+
+'''Research mana!'''<br />
+View an event with Aht and Suina in the workshop.
+
+'''Create the core!'''<br />
+Complete quest 32 "Purifier Core".
+
+'''Ask for the mana's help!'''<br />
+View events with Aht in Yuidora Mine and with Suina in Lake Shisetika.
+
+'''Research flame elementals!'''<br />
+Complete quest 61 "Akuko".<br />
+''(mission does not appear if the quest is done beforehand)''
+
+'''Make the new purifier!'''<br />
+Complete quest 33 "New Purifier".
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+===Chapter 8 - Walking a Narrow Path===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 9.<br />
+Upgrade you Workshop to level 9.<br />
+Raise your Evaluation above 6000.
+
+'''Talk to the thunder dragon!'''<br />
+View an event with Gaptahl outside the city gates.
+
+'''Research the epidemic!'''<br />
+View events in Yuidora.
+
+<u>Tian's Invention 1-3 quest can block required event on NG+</u>
+
+'''Mass produce medicine!'''<br />
+Manor event
+
+'''Develop new medicine!'''<br />
+Clear quest 15 "New Fever Drug".
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+'''Rescue the sluicegate!'''<br />
+Clear Lake Shisetika - Kalenri Floodgates.
+
+'''Be Rosanna's representative!'''<br />
+View events in the workshop.
+
+===Chapter 9 - The Burning Forest===
+'''Act as Yuidora's lord!'''
+
+'''Learn from Rosanna!'''<br />
+Clear Yuidora Mine - Secret Seal.
+
+'''Break through the barrier!'''<br />
+Clear Yuidora Woodland - Dirwong Forest.
+
+'''Help the border forces!'''<br />
+View an event in the manor.
+
+'''Defend the Shrine of Flame!'''<br />
+Clear Shrine of Flame - Invaded Volcano.
+
+'''Go to Reyshiamael!'''<br />
+Visit Reyshiamael.
+
+'''Eliminate the miasma!'''<br />
+Clear Yuidora Mine - Endangered Seal.
+
+'''Go to Morigawa Palace!'''<br />
+Clear Morigawa Palace - Cocoon Shrine.
+
+==Emelita route==
+===Chapter 4 - Taking Flight===
+''Note: several mission names could not be filled because they may be skipped over (Some missions may be missing entirely as well). If you know those names, please add them.''
+
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 5.<br />
+Upgrade you Workshop to level 5.<br />
+Raise your Evaluation above 2800.
+
+'''Make Pick-Me-Up!'''<br />
+Complete quest 9 "Pick-Me-Up"
+
+'''Make Modesty Perfume!'''<br />
+Complete quest 10 "Modesty Perfume"
+
+'''Train with Emilita!'''<br />
+Clear Runic Forest Ruins - Prayer Grounds
+
+===Chapter 5 - The Owl and the Mouse===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 6.<br />
+Upgrade you Workshop to level 6.<br />
+Raise your Evaluation above 3500.
+
+'''Make a Great Drink!'''<br />
+Complete quest 11 "Present"
+
+'''Investigate the forest!'''<br />
+Clear Forest of Souls - Divergent River
+
+===Chapter 6 - Oath to the Sky===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 7.<br />
+Upgrade you Workshop to level 7.<br />
+Raise your Evaluation above 4500.
+
+'''Make a Wedding Dress!'''<br />
+Complete quest 12 "Wedding Dress"
+
+'''Win the arena tournament!'''<br />
+Complete the tounament matches in the arena (on the first tab)
+
+'''Pass the promotion exam!'''<br />
+Clear Yuidora Mine - Alchemist Test Grounds
+
+===Chapter 7 - Royalty's Return===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 8.<br />
+Upgrade you Workshop to level 8.<br />
+Raise your Evaluation above 5000.
+
+'''Rescue Lady Rosanna!'''<br />
+Go to Santaria<br />
+Clear Amurent Forestland - Unexplored Ruins
+
+'''Discover the truth!'''<br />
+Go to Santaria<br />
+Clear Garden Ruins - Mausoleum<br />
+
+===Chapter 8 - Remnants of the King===
+'''Get promoted to the next rank!'''<br />
+Upgrade you Store to level 9.<br />
+Upgrade you Workshop to level 9.<br />
+Raise your Evaluation above 6000.
+
+===Chapter 9 - Where Dreams Become One===
+'''Act as Yuidora's lord!'''<br />
+
+'''Emilita's Decision!'''<br />
+Go to Santaria
+
+'''To Santaria!'''<br />
+Go to Santaria
+
+'''Discover their true motive!'''<br />
+Clear Garden Ruins - Sealed Cave
+
+'''Defend Yuidora!'''<br />
+Manor event
+
+'''Break through the seige!'''<br />
+Manor event
+
+'''Defeat Solgash!'''<br />
+Manor event
+[[Category:God Catching Alchemy Meister]]

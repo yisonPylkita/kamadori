@@ -1,0 +1,250 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==Important items==
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="row" style="white-space: nowrap; text-align: center;"|
+! scope="col" style="white-space: nowrap; text-align: center;"|
+! colspan="4" rowspan="1" scope="col" style="white-space: nowrap; text-align: center;"|Reagents
+! colspan="3" rowspan="1" scope="col" style="white-space: nowrap; text-align: center;"|Requirements
+|-
+! scope="row" style="white-space: nowrap; text-align: center;"|No.
+! scope="col" style="white-space: nowrap; text-align: center;"|Name
+! scope="col" style="white-space: nowrap; text-align: center;"|1
+! scope="col" style="white-space: nowrap; text-align: center;"|2
+! scope="col" style="white-space: nowrap; text-align: center;"|3
+! scope="col" style="white-space: nowrap; text-align: center;"|4
+! scope="col" style="white-space: nowrap; text-align: center;"|Synth
+! scope="col" style="white-space: nowrap; text-align: center;"|Guild
+! scope="col" style="white-space: nowrap; text-align: center;"|Other
+|-
+! scope="row" style="white-space: nowrap;"|001
+| style="white-space: nowrap;"|Bronze Key
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Seton Steel x1
+| style="white-space: nowrap;"|Rym Fang x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|D
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|002
+| style="white-space: nowrap;"|Silver Key
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Pearl Steel x1
+| style="white-space: nowrap;"|Angel Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|A
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|003
+| style="white-space: nowrap;"|Gold Key
+| style="white-space: nowrap;"|Magic Stone x1
+| style="white-space: nowrap;"|Diamond x1
+| style="white-space: nowrap;"|Angel Halo x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|S
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|New Game+
+|-
+! scope="row" style="white-space: nowrap;"|004
+| style="white-space: nowrap;"|Gnome Stone
+| style="white-space: nowrap;"|Fresh Mud x3
+| style="white-space: nowrap;"|Packed Mud x1
+| style="white-space: nowrap;"|Magic Sand x3
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Create an Earthman" Quest
+|-
+! scope="row" style="white-space: nowrap;"|005
+| style="white-space: nowrap;"|Water Purifier
+| style="white-space: nowrap;"|Seton STeel x1
+| style="white-space: nowrap;"|Magic Sand x4
+| style="white-space: nowrap;"|Pearl Stone x1
+| style="white-space: nowrap;"|Electric Bones x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Lake Shisetika Project" Quest
+|-
+! scope="row" style="white-space: nowrap;"|006
+| style="white-space: nowrap;"|Impurity Cleanser
+| style="white-space: nowrap;"|Rotted Skin x1
+| style="white-space: nowrap;"|Purple Crystal x3
+| style="white-space: nowrap;"|Sacred Branch x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Ath's Impurities" Quest
+|-
+! scope="row" style="white-space: nowrap;"|007
+| style="white-space: nowrap;"|Beautiful Necklace
+| style="white-space: nowrap;"|Ramius Stone x1
+| style="white-space: nowrap;"|Electric Bones x1
+| style="white-space: nowrap;"|Spirit Stones x1
+| style="white-space: nowrap;"|Floating Stone x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Beautiful Necklace" Quest
+|-
+! scope="row" style="white-space: nowrap;"|008
+| style="white-space: nowrap;"|Beautiful Ring
+| style="white-space: nowrap;"|Rien Stone x1
+| style="white-space: nowrap;"|Electric Bones x1
+| style="white-space: nowrap;"|Sunflower x1
+| style="white-space: nowrap;"|Rainbow Thread x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Beautiful Ring" Quest
+|-
+! scope="row" style="white-space: nowrap;"|009
+| style="white-space: nowrap;"|Gift Wine
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Undine Tear x1
+| style="white-space: nowrap;"|Riple Apple x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Present" Quest (Emilita Route)
+|-
+! scope="row" style="white-space: nowrap;"|010
+| style="white-space: nowrap;"|Wedding Dress
+| style="white-space: nowrap;"|White String x2
+| style="white-space: nowrap;"|Bushy Hair x1
+| style="white-space: nowrap;"|Silver Hair x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Wedding Dress" Quest (Emilita Route)
+|-
+! scope="row" style="white-space: nowrap;"|011
+| style="white-space: nowrap;"|Charcoal Catalyst
+| style="white-space: nowrap;"|Blue Crystal x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Discolored Blood x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Charcoal Catalyst" Quest (Seralwi Route)
+|-
+! scope="row" style="white-space: nowrap;"|012
+| style="white-space: nowrap;"|Purifier Core
+| style="white-space: nowrap;"|Pearl Stone x1
+| style="white-space: nowrap;"|Earth Bones x1
+| style="white-space: nowrap;"|Undine Essence x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Purifier Core" Quest (Seralwi Route)
+|-
+! scope="row" style="white-space: nowrap;"|013
+| style="white-space: nowrap;"|New Purifier
+| style="white-space: nowrap;"|Seton Steel x1
+| style="white-space: nowrap;"|Huge Fish Fang x1
+| style="white-space: nowrap;"|Water Bones x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"New Purifier" Quest (Seralwi Route)
+|-
+! scope="row" style="white-space: nowrap;"|014
+| style="white-space: nowrap;"|Dragon Saddle
+| style="white-space: nowrap;"|Chamyl Skin x1
+| style="white-space: nowrap;"|Lizard Claw x1
+| style="white-space: nowrap;"|Ivy x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Saddle Making" Quest
+|-
+! scope="row" style="white-space: nowrap;"|015
+| style="white-space: nowrap;"|Spirit Vessel
+| style="white-space: nowrap;"|Albunea Steel x1
+| style="white-space: nowrap;"|White Stone x1
+| style="white-space: nowrap;"|Purple Crystal x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Prepare Substitue" Quest
+|-
+! scope="row" style="white-space: nowrap;"|016
+| style="white-space: nowrap;"|Stoneworking Tools
+| style="white-space: nowrap;"|Ore x1
+| style="white-space: nowrap;"|Quality Branch x1
+| style="white-space: nowrap;"|Goble Claw x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Stone Working" Quest
+|-
+! scope="row" style="white-space: nowrap;"|017
+| style="white-space: nowrap;"|Grinding Stone
+| style="white-space: nowrap;"|Coroshino Steel x1
+| style="white-space: nowrap;"|Water Bones x1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Stone Working" Quest
+|-
+! scope="row" style="white-space: nowrap;"|018
+| style="white-space: nowrap;"|Alert Powder
+| style="white-space: nowrap;"|Sunflower x5
+| style="white-space: nowrap;"|Darklight Flower x5
+| style="white-space: nowrap;"|Rainbow Grass x5
+| style="white-space: nowrap;"|Green Grass x20
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|"Alert Powder" Quest (New Game+ only)
+|-
+! scope="row" style="white-space: nowrap;"|019
+| style="white-space: nowrap;" |Crimson Aegis
+| style="white-space: nowrap;"|Reyshia Steel x1
+| style="white-space: nowrap;"|Kankuri Fragments x2
+| style="white-space: nowrap;"|Angel Halo x1
+| style="white-space: nowrap;"|Red Crystal x2
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;" |"Crimson Aegis" Quest (New Game+ only)
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Important)]]

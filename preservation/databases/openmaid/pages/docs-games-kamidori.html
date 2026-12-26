@@ -1,0 +1,817 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Modding Kamidori | Open Maid</title><link rel="canonical" href="https://openmaid.org/docs/games/kamidori/"/><link rel="sitemap" href="/sitemap-index.xml"/><script>try{if(localStorage.getItem('ome-age-confirmed')==='1')document.documentElement.setAttribute('data-ome-age-confirmed','');if(localStorage.getItem('ome-modder-mode')==='1')document.documentElement.setAttribute('data-ome-modder','');if(localStorage.getItem('ome-show-explicit')==='1')document.documentElement.setAttribute('data-ome-explicit','');const l=localStorage.getItem('ome-game-language');if(l)document.documentElement.setAttribute('data-ome-lang',l);}catch{}</script><script src="/scroll-edges.js" defer></script><link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.1"/><meta property="og:title" content="Modding Kamidori"/><meta property="og:type" content="article"/><meta property="og:url" content="https://openmaid.org/docs/games/kamidori/"/><meta property="og:locale" content="en"/><meta property="og:site_name" content="Open Maid"/><meta name="twitter:card" content="summary_large_image"/><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/middleware.un13xfSJ.css"><script type="module" src="/_astro/page.cNngjUgL.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><dialog id="ome-age-notice" open aria-labelledby="ome-age-notice-title"><form method="dialog"><h2 id="ome-age-notice-title">Adult titles</h2><p>The games this site covers are adult titles. Their data, pictures and text include sexual content.</p><p>Continue only if you are an adult where you live.</p><button value="confirm" autofocus>I am an adult: continue</button></form></dialog><script>
+	(() => {
+		const notice = document.getElementById('ome-age-notice');
+		if (document.documentElement.hasAttribute('data-ome-age-confirmed')) {
+			notice.remove();
+			return;
+		}
+		notice.close();
+		notice.showModal();
+		// Only the button confirms. Chrome closes a dialog on Escape before the visitor has touched the page, whatever a
+		// `cancel` handler does, so a notice closed any other way opens again.
+		notice.addEventListener('cancel', (event) => event.preventDefault());
+		notice.addEventListener('close', () => {
+			if (notice.returnValue !== 'confirm') {
+				notice.showModal();
+				return;
+			}
+			try {
+				localStorage.setItem('ome-age-confirmed', '1');
+			} catch {}
+			document.documentElement.setAttribute('data-ome-age-confirmed', '');
+			notice.remove();
+		});
+	})();
+</script><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><div class="ome-site-title" data-astro-cid-hen6hmfb><a href="/" class="site-title sl-flex" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>Open Maid</span></a><nav aria-label="Sections" class="ome-sections" data-astro-cid-hen6hmfb><a href="/docs/" aria-current="true" data-astro-cid-hen6hmfb>Modding guide</a><details class="ome-menu" data-ome-menu data-astro-cid-hen6hmfb><summary data-astro-cid-hen6hmfb>Game databases</summary><ul data-astro-cid-hen6hmfb><li data-astro-cid-hen6hmfb><a href="/databases/" data-astro-cid-hen6hmfb>All databases</a></li><li data-astro-cid-hen6hmfb><a href="/kamidori/" data-astro-cid-hen6hmfb>Kamidori Alchemy Meister</a></li><li data-astro-cid-hen6hmfb><a href="/arterial/" data-astro-cid-hen6hmfb>Soukoku no Arterial</a></li><li data-astro-cid-hen6hmfb><a href="/himegari/" data-astro-cid-hen6hmfb>Himegari Dungeon Meister</a></li><li data-astro-cid-hen6hmfb><a href="/verita/" data-astro-cid-hen6hmfb>Ikusa Megami VERITA</a></li><li data-astro-cid-hen6hmfb><a href="/bg0/" data-astro-cid-hen6hmfb>Ikusa Megami ZERO</a></li><li data-astro-cid-hen6hmfb><a href="/koukaku/" data-astro-cid-hen6hmfb>Madou Koukaku</a></li><li data-astro-cid-hen6hmfb><a href="/ladea/" data-astro-cid-hen6hmfb>Tenbin no La DEA</a></li><li data-astro-cid-hen6hmfb><a href="/rhapsody/" data-astro-cid-hen6hmfb>Kami no Rhapsody</a></li><li data-astro-cid-hen6hmfb><a href="/sankai/" data-astro-cid-hen6hmfb>Sankaiou no Yubiwa</a></li><li data-astro-cid-hen6hmfb><a href="/amayui/" data-astro-cid-hen6hmfb>Amayui Castle Meister</a></li><li data-astro-cid-hen6hmfb><a href="/fuukan/" data-astro-cid-hen6hmfb>Fuukan no Grasesta</a></li><li data-astro-cid-hen6hmfb><a href="/tenmei/" data-astro-cid-hen6hmfb>Tenmei no Conquista</a></li><li data-astro-cid-hen6hmfb><a href="/labyrinth/" data-astro-cid-hen6hmfb>Amayui Labyrinth Meister</a></li></ul></details></nav></div><script type="module">for(let e of document.querySelectorAll(`details[data-ome-menu]`))document.addEventListener(`click`,t=>{e.contains(t.target)||(e.open=!1)}),e.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.open&&(e.open=!1,e.querySelector(`summary`)?.focus())}),e.addEventListener(`focusout`,t=>{e.contains(t.relatedTarget)||(e.open=!1)});</script></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/_astro/Search.astro_astro_type_script_index_0_lang.CibB10mu.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj><a href="https://github.com/OpenMaid/OpenMaidEngine" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><nav class="ome-sidebar-sections" aria-label="Sections" data-astro-cid-wv7whodv><a href="/docs/" aria-current="page" data-astro-cid-wv7whodv>Modding guide</a><span class="ome-sidebar-heading" data-astro-cid-wv7whodv>Game databases</span><ul data-astro-cid-wv7whodv><li data-astro-cid-wv7whodv><a href="/databases/" data-astro-cid-wv7whodv>All databases</a></li><li data-astro-cid-wv7whodv><a href="/kamidori/" data-astro-cid-wv7whodv>Kamidori Alchemy Meister</a></li><li data-astro-cid-wv7whodv><a href="/arterial/" data-astro-cid-wv7whodv>Soukoku no Arterial</a></li><li data-astro-cid-wv7whodv><a href="/himegari/" data-astro-cid-wv7whodv>Himegari Dungeon Meister</a></li><li data-astro-cid-wv7whodv><a href="/verita/" data-astro-cid-wv7whodv>Ikusa Megami VERITA</a></li><li data-astro-cid-wv7whodv><a href="/bg0/" data-astro-cid-wv7whodv>Ikusa Megami ZERO</a></li><li data-astro-cid-wv7whodv><a href="/koukaku/" data-astro-cid-wv7whodv>Madou Koukaku</a></li><li data-astro-cid-wv7whodv><a href="/ladea/" data-astro-cid-wv7whodv>Tenbin no La DEA</a></li><li data-astro-cid-wv7whodv><a href="/rhapsody/" data-astro-cid-wv7whodv>Kami no Rhapsody</a></li><li data-astro-cid-wv7whodv><a href="/sankai/" data-astro-cid-wv7whodv>Sankaiou no Yubiwa</a></li><li data-astro-cid-wv7whodv><a href="/amayui/" data-astro-cid-wv7whodv>Amayui Castle Meister</a></li><li data-astro-cid-wv7whodv><a href="/fuukan/" data-astro-cid-wv7whodv>Fuukan no Grasesta</a></li><li data-astro-cid-wv7whodv><a href="/tenmei/" data-astro-cid-wv7whodv>Tenmei no Conquista</a></li><li data-astro-cid-wv7whodv><a href="/labyrinth/" data-astro-cid-wv7whodv>Amayui Labyrinth Meister</a></li></ul></nav><sl-sidebar-state-persist data-hash="140304p" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Modding guide</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/first-mod/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Your first mod</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/packages/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Packages (Open Maid Pack)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/oms-language/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Open Maid Script for modders</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/patching/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patching original scripts</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/new-scenes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>New scripts, scenes and assets</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/translating/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Translating a game</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/languages/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Language packages</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/lua/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Lua mods</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/data-files/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Data files</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/cli/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Commands and installing mods</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/troubleshooting/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Troubleshooting</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Games</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/games/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Supported games</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/amayui/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Amayui Castle Meister</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/labyrinth/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Amayui Labyrinth Meister</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/arterial/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Arterial</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/fuukan/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Fuukan no Grasesta</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/himegari/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Himegari</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/verita/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Ikusa Megami VERITA</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/bg0/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Ikusa Megami ZERO</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/rhapsody/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Kami no Rhapsody</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/kamidori/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Kamidori</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/koukaku/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Madou Koukaku</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/sankai/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Sankaiou no Yubiwa</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/ladea/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Tenbin no La DEA</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/games/tenmei/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modding Tenmei no Conquista</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Reference</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/reference/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/reference/opcodes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Opcodes</span></a></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Amayui Castle Meister</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/amayui/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Amayui Labyrinth Meister</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/labyrinth/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Fuukan no Grasesta</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="5"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/fuukan/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Himegari Dungeon Meister</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="6"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/himegari/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Ikusa Megami VERITA</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="7"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/verita/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/verita/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/verita/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/verita/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/verita/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/verita/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Ikusa Megami ZERO</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="8"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/bg0/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Kami no Rhapsody</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="9"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rhapsody/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Kamidori Alchemy Meister</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="10"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/kamidori/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Madou Koukaku</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="11"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/koukaku/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Sankaiou no Yubiwa</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="12"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/sankai/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Soukoku no Arterial</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="13"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/arterial/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Tenbin no La DEA</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="14"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/ladea/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Tenmei no Conquista</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="15"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/globals/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Globals</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/tables/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Record tables</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/patch-points/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Patch points</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/events/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Events</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/tenmei/scripts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Scripts</span></a></li></ul></details></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><a href="https://github.com/OpenMaid/OpenMaidEngine" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#install-and-options" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Install and options</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-translation-is-a-different-base" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The translation is a different base</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-translation-as-a-language-package" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The translation as a language package</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#first-mod-values" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>First mod values</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#dialogue-lines" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Dialogue lines</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#data-edits" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Data edits</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#patch-points" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Patch points</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#catalogs-scenes-and-saves" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Catalogs, scenes and saves</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#examples" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Examples</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#install-and-options" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Install and options</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-translation-is-a-different-base" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The translation is a different base</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-translation-as-a-language-package" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The translation as a language package</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#first-mod-values" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>First mod values</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#dialogue-lines" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Dialogue lines</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#data-edits" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Data edits</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#patch-points" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Patch points</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#catalogs-scenes-and-saves" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Catalogs, scenes and saves</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#examples" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Examples</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Modding Kamidori</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Kamidori-specific facts for the generic guides. The identity block (game id, engine ABI, modules, tables,
+patch points) is generated on <a href="/docs/games/#kamidori-alchemy-meister">the games page</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="install-and-options">Install and options</h2><a class="sl-anchor-link" href="#install-and-options"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Install and options”</span></a></div>
+<p>The game is the install with its official updates applied. The English fan translation is a separate install, with
+its overlay in <code dir="auto">patch/</code>. Make a profile for each install you mod: on the translated one, the launcher offers <code dir="auto">patch/</code>
+as an overlay and switches on its BMP pictures (<code dir="auto">allow_bmp_as_agf</code>), since they are BMP files under AGF names. With a
+profile, the guides’ commands take <code dir="auto">--profile &lt;profile&gt;</code> alone. Without one, they take the game’s options:</p>
+<table>
+<thead>
+<tr>
+<th>Install</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>untranslated</td>
+<td><code dir="auto">--game kamidori --game-root DIR</code></td>
+</tr>
+<tr>
+<td>translated</td>
+<td><code dir="auto">--game kamidori --game-root DIR --overlay-root patch</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>From source:</strong> the conventional installs are <code dir="auto">games/kamidori/</code> and <code dir="auto">games/kamidori-translated/</code> beside the
+repository, so <code dir="auto">--game-root ../games/kamidori</code> (or <code dir="auto">../games/kamidori-translated</code>) from <code dir="auto">age-reimpl/</code>. The port is
+<code dir="auto">.\run-godot.cmd -Kamidori</code>, or <code dir="auto">.\run-godot.cmd -Kamidori -TranslationPatch</code> for the translated install, with
+<code dir="auto">-Mod PATH</code> for a mod. The driver, translated:</p>
+<div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.w36nc.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">py -3.11 -X utf8 tools/drive.py --game kamidori --game-root ../games/kamidori-translated port start --mod PATH --port-arg=--overlay-root --port-arg=&lt;absolute path to games\kamidori-translated\patch&gt; --port-arg=--allow-bmp-as-agf</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="py -3.11 -X utf8 tools/drive.py --game kamidori --game-root ../games/kamidori-translated port start --mod PATH --port-arg=--overlay-root --port-arg=<absolute path to games\kamidori-translated\patch> --port-arg=--allow-bmp-as-agf"><div></div></button></div></figure></div>
+<p>The driver’s points for the game include <code dir="auto">title.start</code> (Game Start on the title screen) and <code dir="auto">newgame.begin</code> (Begin
+Game on the next screen); define others with <code dir="auto">point NAME X Y</code>. The game’s dialogs and options, as the driver sees
+them:</p>
+<ul>
+<li>Native AGE on the untranslated install shows Japanese dialogs, so <code dir="auto">dialogs</code> and <code dir="auto">answer</code> use Japanese labels:
+the close dialog is 終了, with <code dir="auto">プログラムを終了する(&amp;E)</code>, <code dir="auto">タイトルに戻る(&amp;T)</code>, <code dir="auto">OK</code> and <code dir="auto">ｷｬﾝｾﾙ</code>.</li>
+<li>The menu bar, the fullscreen strip and the 終了 dialog are the port’s own, so both installs have them. The driver
+reads and answers 終了 by its Japanese texts on the port, whatever language it shows. On native AGE, the translated
+install’s <code dir="auto">agerc.dll</code> shows 終了 in English: Quit, with <code dir="auto">Exit(&amp;E)</code>, <code dir="auto">'Return to title(&amp;T)'</code>, <code dir="auto">OK</code> and <code dir="auto">Cancel</code>.</li>
+<li>設定, ﾊﾞｰｼﾞｮﾝ情報 and 動作環境 are the port’s own options panel, so both installs have them, although the untranslated
+install’s <code dir="auto">AGERC.DLL</code> is packed. While CONFIG runs (op <code dir="auto">0x142</code>’s gate is 0) its ﾒｯｾｰｼﾞ, ｻｳﾝﾄﾞ and その他 sections are
+read-only, as native’s 設定 cannot open then. The port’s shell is Japanese unless <code dir="auto">OME.INI</code>’s <code dir="auto">ui:Language</code> or
+<code dir="auto">--language en</code> picks English; native AGE on the translated install shows its <code dir="auto">agerc.dll</code>’s English. The driver’s
+<code dir="auto">option</code> and <code dir="auto">options</code> steps set and list them on both targets without labels, and the
+<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/tools/drive/scenarios/kamidori-shell.steps">kamidori-shell</a> scenario checks 終了 and three options on the
+clean install.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="the-translation-is-a-different-base">The translation is a different base</h2><a class="sl-anchor-link" href="#the-translation-is-a-different-base"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The translation is a different base”</span></a></div>
+<p>The translation replaces scripts such as <code dir="auto">SC0000.bin</code> with translated ones, which have different bytes and
+offsets. A fragment matches one of them only. Print fingerprints and decompile with the same options you play
+with, and ship two fragments if the mod should work on both.</p>
+<table>
+<thead>
+<tr>
+<th><code dir="auto">SC0000.BIN</code></th>
+<th>Fingerprint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>translated</td>
+<td><code dir="auto">sha256:54d6bc4d8cf85e32903808979d16ff851f10e62f06dcb8ab87bc8076a31c1e30</code></td>
+</tr>
+<tr>
+<td>untranslated</td>
+<td><code dir="auto">sha256:e8db06e1287c557533e93380084358dbc28beb684b3344f3890852514ad97f58</code></td>
+</tr>
+</tbody>
+</table>
+<p>Both installs hold loose <code dir="auto">$n$*.BIN</code> append records in their root. AGE loads a root-loose <code dir="auto">$n$</code> file in place of the
+append catalog’s record of that name, and so does the port, with or without <code dir="auto">--overlay-root patch</code>. The untranslated
+install has 17 of them, its official data updates (ITINIT, SKINIT, SCJUMP and others); fingerprint and decompile those
+records from the root file. The translated install replaces 11 of the 17 and adds 75 more, so append content shows in
+English there with or without the overlay (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/asset-resolution-re.md">the asset resolution notes</a>). The translated
+records’ strings are partly damaged, so do not copy code from them.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="the-translation-as-a-language-package">The translation as a language package</h2><a class="sl-anchor-link" href="#the-translation-as-a-language-package"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The translation as a language package”</span></a></div>
+<p>One command turns the translated install into a package that shows the untranslated install in English in the port
+(<a href="/docs/languages/">language packages</a>, “From a translation made in place”). The profile is one made on the
+untranslated install, and <code dir="auto">--from</code> names the translated one:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">OME-Tool omp text import-scripts --profile &lt;profile&gt; --from &lt;the translated install&gt; --from-overlay-root patch --from-allow-bmp-as-agf --output import-en --package --verify</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="OME-Tool omp text import-scripts --profile <profile> --from <the translated install> --from-overlay-root patch --from-allow-bmp-as-agf --output import-en --package --verify"><div></div></button></div></figure></div>
+<ul>
+<li>The package holds 48,586 entries in 217 catalog files and 232 images: 207 from <code dir="auto">patch/</code>, and the 25 <code dir="auto">$n$</code>
+append images from the translated root. All of them are BMPs under AGF names, written as PNG.</li>
+<li>The manifest’s <code dir="auto">glyph_delay_scale</code> comes out at 0.48.</li>
+<li>Play it with <code dir="auto">OME-Tool start --profile &lt;profile&gt; --mod import-en -- --language en</code>, or add it on the profile’s
+Mods page and choose English on its Settings page or in the options panel’s OME section.</li>
+<li>Keep it on your own machine. It is the translators’ work, for playing there only.</li>
+<li>Kamidori’s text font is the player’s choice in its config screen (<code dir="auto">CONFIG2</code>: メイリオ, ＭＳ ゴシック or
+ＭＳ 明朝), kept in <code dir="auto">SAVE.DAT</code>. The clean install starts with メイリオ, a proportional face (ＭＳ 明朝 where it is
+missing). The translated install’s <code dir="auto">INITCONFIG</code> and <code dir="auto">CHECKCONFIG</code> settle on ＭＳ ゴシック instead. Those are face
+names, not text, so the importer reports them and carries none: to play in the translated install’s face, choose
+ＭＳ ゴシック in the config screen.</li>
+<li><code dir="auto">SYSTEM4</code> selects aspect mode at boot, so the port lays English out on the cells native AGE gives the same characters
+(<a href="/docs/languages/">language packages</a>, “Fonts”). On the pages localization gate 12 compares, every name plate and
+every run of text starts within a pixel of native AGE on the translated install (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/localization-import-test.md">the localization import
+test</a>). Stat boxes and item tables are not compared yet (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/backlog.md">the
+backlog</a>).</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="first-mod-values">First mod values</h2><a class="sl-anchor-link" href="#first-mod-values"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “First mod values”</span></a></div>
+<p>The values for <a href="/docs/first-mod/">your first mod</a>, on the translated opening scene, with a profile made on the
+translated install:</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page</td>
+<td>The prologue’s first page.</td>
+</tr>
+<tr>
+<td>Site</td>
+<td><code dir="auto">0xd0a</code></td>
+</tr>
+<tr>
+<td>Fingerprint</td>
+<td>the translated one above</td>
+</tr>
+</tbody>
+</table>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">oms 1</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">patch "SC0000.BIN" fingerprint "sha256:54d6bc4d8cf85e32903808979d16ff851f10e62f06dcb8ab87bc8076a31c1e30"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">use kamidori.globals</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">use kamidori.adv</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">before site 0xd0a {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#d6deeb;--1:#403f53">    </span></span><span style="--0:#d6deeb;--1:#403f53">"[MOD] Hello from my first mod."</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="oms 1patch &quot;SC0000.BIN&quot; fingerprint &quot;sha256:54d6bc4d8cf85e32903808979d16ff851f10e62f06dcb8ab87bc8076a31c1e30&quot;use kamidori.globalsuse kamidori.advbefore site 0xd0a {    &quot;[MOD] Hello from my first mod.&quot;}"><div></div></button></div></figure></div>
+<p>The finished mod is <a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-prologue-line">example.kamidori-prologue-line</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="dialogue-lines">Dialogue lines</h2><a class="sl-anchor-link" href="#dialogue-lines"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Dialogue lines”</span></a></div>
+<p>The prelude’s template is <code dir="auto">line(text, speaker = none, voice = none, form = form_name)</code>:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">"[MOD] A narration line."</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">水那 "「…………」" (voice: 0x1be, form: form_descriptor)</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="&quot;[MOD] A narration line.&quot;水那 &quot;「…………」&quot; (voice: 0x1be, form: form_descriptor)"><div></div></button></div></figure></div>
+<p><code dir="auto">form</code> picks what the nameplate shows:</p>
+<ul>
+<li><code dir="auto">form_name</code>, the default (leave it out);</li>
+<li><code dir="auto">form_alternate</code>;</li>
+<li><code dir="auto">form_descriptor</code>, a description shown before the character is introduced;</li>
+<li><code dir="auto">form_unknown</code>, <code dir="auto">？？？？</code>.</li>
+</ul>
+<p>Speakers come from <code dir="auto">unit_speaker_names</code> (<code dir="auto">enum speaker</code> in <a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/mods/kamidori-base/oms/adv.oms"><code dir="auto">kamidori.adv</code></a>).</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="data-edits">Data edits</h2><a class="sl-anchor-link" href="#data-edits"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Data edits”</span></a></div>
+<p>A data file (<a href="/docs/data-files/">data files</a>) changes the unit, item and skill tables, the quests, recipes,
+conditions, stage list, dig tables, character profiles, objectives and glossary, and each floor’s enemies, with no
+Lua and no script. <code dir="auto">kamidori-base</code> accepts the kind <code dir="auto">kamidori.tables</code>. It applies each file’s boot
+tables at <code dir="auto">kamidori.data.layered</code>, after every layer has written them and before INIT2’s own work reads them, and a
+stage’s part each time the floor’s loaders have run: at <code dir="auto">kamidori.stage.loaded</code> for the floor being played, and at
+<code dir="auto">kamidori.stage.previewed</code> for the stage list’s preview. This one changes the enemy unit 761
+(緑プテテット), which appears in the first stage; the comments give the game’s own values:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="toml"><code><div class="ec-line"><div class="code"><span style="--0:#919F9F;--1:#5F636F"># data/slimes.toml; the manifest names it with [[data]] kind = "kamidori.tables", file = "slimes.toml"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">[unit.761]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C5E478;--1:#3B61B0">stats.max_hp</span><span style="--0:#D6DEEB;--1:#403F53"> = </span><span style="--0:#F78C6C;--1:#AA0982">150</span><span style="--0:#D6DEEB;--1:#403F53">         </span><span style="--0:#919F9F;--1:#5F636F"># 12</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C5E478;--1:#3B61B0">experience_reward</span><span style="--0:#D6DEEB;--1:#403F53"> = </span><span style="--0:#F78C6C;--1:#AA0982">999</span><span style="--0:#D6DEEB;--1:#403F53">    </span><span style="--0:#919F9F;--1:#5F636F"># 10</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C5E478;--1:#3B61B0">drop_chance.drop_1</span><span style="--0:#D6DEEB;--1:#403F53"> = </span><span style="--0:#F78C6C;--1:#AA0982">100</span><span style="--0:#D6DEEB;--1:#403F53">   </span><span style="--0:#919F9F;--1:#5F636F"># 30</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="# data/slimes.toml; the manifest names it with [[data]] kind = &quot;kamidori.tables&quot;, file = &quot;slimes.toml&quot;[unit.761]stats.max_hp = 150         # 12experience_reward = 999    # 10drop_chance.drop_1 = 100   # 30"><div></div></button></div></figure></div>
+<ul>
+<li>
+<p><strong>Tables and fields</strong> are those of <a href="/docs/kamidori/globals/">the global reference</a>, “Tables”, by the names
+in its <code dir="auto">field</code> column. Each table has room for the records below, by id, and the game writes some of them:</p>
+<table>
+<thead>
+<tr>
+<th>Table</th>
+<th>What it holds</th>
+<th>Records</th>
+<th>The game writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">unit</code></td>
+<td>units: characters and enemies</td>
+<td>0 to 999</td>
+<td>445</td>
+</tr>
+<tr>
+<td><code dir="auto">item</code></td>
+<td>items</td>
+<td>0 to 1999</td>
+<td>1,318</td>
+</tr>
+<tr>
+<td><code dir="auto">skill</code></td>
+<td>skills</td>
+<td>0 to 999</td>
+<td>452</td>
+</tr>
+<tr>
+<td><code dir="auto">quest</code></td>
+<td>the quest board (QUINIT)</td>
+<td>0 to 1999</td>
+<td>187, 20 of them <code dir="auto">仮</code> placeholders</td>
+</tr>
+<tr>
+<td><code dir="auto">recipe</code></td>
+<td>alchemy recipes (ALINIT)</td>
+<td>0 to 1999</td>
+<td>492</td>
+</tr>
+<tr>
+<td><code dir="auto">condition</code></td>
+<td>conditions such as poison, five levels each (ILINIT)</td>
+<td>0 to 29</td>
+<td>28</td>
+</tr>
+<tr>
+<td><code dir="auto">stage_catalog</code></td>
+<td>the stage list: names, gates, rewards (STINIT2)</td>
+<td>0 to 999</td>
+<td>209</td>
+</tr>
+<tr>
+<td><code dir="auto">dig_table</code></td>
+<td>what a dig point yields (DIINIT)</td>
+<td>0 to 199</td>
+<td>93</td>
+</tr>
+<tr>
+<td><code dir="auto">world_area</code></td>
+<td>the world map’s areas: labyrinths, towns and facilities (AMINIT2)</td>
+<td>0 to 99</td>
+<td>33</td>
+</tr>
+<tr>
+<td><code dir="auto">character_profile</code></td>
+<td>the character profiles (CIINIT)</td>
+<td>0 to 199</td>
+<td>43</td>
+</tr>
+<tr>
+<td><code dir="auto">objective</code></td>
+<td>the chapter objectives (FAINIT)</td>
+<td>0 to 1999</td>
+<td>126</td>
+</tr>
+<tr>
+<td><code dir="auto">glossary_entry</code></td>
+<td>the glossary (VIINIT)</td>
+<td>0 to 999</td>
+<td>163</td>
+</tr>
+<tr>
+<td><code dir="auto">element</code></td>
+<td>the elements’ names (INIT2)</td>
+<td>0 to 7</td>
+<td>8</td>
+</tr>
+<tr>
+<td><code dir="auto">terrain</code></td>
+<td>the ground of a floor’s tiles (LAINIT)</td>
+<td>0 to 39</td>
+<td>31</td>
+</tr>
+<tr>
+<td><code dir="auto">object_type</code></td>
+<td>the map objects a floor places (OBINIT)</td>
+<td>0 to 99</td>
+<td>50</td>
+</tr>
+<tr>
+<td><code dir="auto">card</code></td>
+<td>the cards a floor’s card points deal (CDINIT2)</td>
+<td>0 to 99</td>
+<td>85</td>
+</tr>
+</tbody>
+</table>
+<p>The stage list’s table is <code dir="auto">stage_catalog</code>, since <code dir="auto">stage</code> names a floor’s enemies and objective texts (below). A
+field with a row takes its columns by the names the reference gives (<code dir="auto">stats.max_hp</code>, <code dir="auto">level_names.level_1</code>), and by
+number only where a column has no name. The reference’s <code dir="auto">class_change</code> table, the block the title-change rules
+fill, is not one a file writes: <code dir="auto">kamidori.tables</code> does not edit it, and the shape refuses it.</p>
+</li>
+<li>
+<p><strong>The field’s tables are not saved.</strong> <code dir="auto">element</code>, <code dir="auto">terrain</code>, <code dir="auto">object_type</code> and <code dir="auto">card</code> lie past the saved prefix, and no
+script copies their values into a save: an edit holds while the mod is on and is gone when it is removed. One field
+decides what a save keeps: a map object type whose <code dir="auto">state_mode</code> is 1 has FIELD seed the saved
+<code dir="auto">stage_object_persistent_state</code> of each such object from its <code dir="auto">primary_param</code> on the floor’s first visit (below). A map
+object’s <code dir="auto">battle_stat_deltas</code> has the columns of a skill’s <code dir="auto">combat_stat_deltas</code> up to <code dir="auto">agility</code>; a card’s
+<code dir="auto">visual_asset_id</code> is a movie, the animation FIELD plays when the card is dealt.</p>
+</li>
+<li>
+<p><strong>Saved fields are refused:</strong> <code dir="auto">item.inventory_count</code>, <code dir="auto">item.growth_exp</code>, <code dir="auto">item.growth_level</code>,
+<code dir="auto">item.costume_enhancement_grid</code> and <code dir="auto">item.costume_gem_sockets</code>. They lie below the saved prefix, so a load would
+bring the saved value back over the edit.</p>
+</li>
+<li>
+<p><strong>The shape.</strong> <code dir="auto">kamidori-base</code> ships the kind’s shape, <code dir="auto">shapes/tables.schema.json</code>, generated from the same record
+map as the tables above (<a href="/docs/data-files/">data files</a>, “Shapes”). So the link, <code dir="auto">omp check</code> and <code dir="auto">omp build</code>
+refuse a table, field or column the reference does not name, a saved field, an id or a column out of range and a
+value of the wrong kind, with the file’s line, before the game starts. <code dir="auto">omp lua-stubs --game kamidori</code> writes a
+copy, <code dir="auto">kamidori.tables.schema.json</code>, and prints the <code dir="auto">#:schema</code> line that points an editor at it. Text that code page
+932 cannot encode passes the shape; <code dir="auto">kamidori-base</code> refuses it at the file’s first delivery.</p>
+</li>
+<li>
+<p><strong>A floor’s enemies</strong> are the <code dir="auto">stage_enemy</code> table, which a file names through the stage: <code dir="auto">stage.51.enemy.3</code> is
+stage 51’s enemy slot 3 (stage ids 1 to 999, of which STINIT writes 1 to 968 and the appends up to 977; slots 0 to
+29, of which FIELD reads 1 to 29). Its fields are the reference’s: <code dir="auto">unit_id</code> (0 for an empty slot), <code dir="auto">min_level</code>,
+<code dir="auto">max_level</code>, <code dir="auto">auto_level_scale_divisor</code>, the spawn (<code dir="auto">spawn_tile_x</code> and <code dir="auto">spawn_tile_y</code>, or <code dir="auto">spawn_object_slot</code>),
+<code dir="auto">faction_id</code>, <code dir="auto">difficulty_mask</code>, <code dir="auto">first_visit_only</code>, <code dir="auto">random_selection_weight</code>, and four rows whose columns have no
+names and are given by number: <code dir="auto">movement_routine_set_ids</code> and <code dir="auto">battle_routine_set_ids</code> (columns 0 to 2),
+<code dir="auto">required_story_flags</code> (0 to 6) and <code dir="auto">forbidden_story_flags</code> (0 to 4). None of them is saved.</p>
+</li>
+<li>
+<p><strong>Which slots the floor places.</strong> At a floor’s start FIELD goes through slots 1 to 29 (<code dir="auto">FIELD@0xaa5</code>) and skips a
+slot whose gates fail: an empty <code dir="auto">unit_id</code>, a <code dir="auto">difficulty_mask</code> without the current difficulty, <code dir="auto">first_visit_only</code> 2
+on a cleared floor, a required story flag not set or a forbidden one set (<code dir="auto">FIELD@0x49a6</code>). A slot whose
+<code dir="auto">random_selection_weight</code> is 0 is placed there and then. One whose weight is not 0 joins the pool of the spawner
+its <code dir="auto">spawn_object_slot</code> names; spawners place from their pools at the floor’s start (<code dir="auto">FIELD@0xc8a</code>) and send
+reinforcements from them later (<code dir="auto">FIELD@0xa040</code>). So an edit shows at the start only on a slot placed then: at
+◆開けた涼風西湖畔◆ (stage 51), when シセティカ湖 has just opened (before the first visit to 蒼月の南湖畔), only
+slot 1, ハルピュア, whose spawner places it. This file puts 緑プテテット there:</p>
+<div class="expressive-code"><figure class="frame has-title not-content"><figcaption class="header"><span class="title">data/stages.toml</span></figcaption><pre data-language="toml"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">[stage.51.enemy.1]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C5E478;--1:#3B61B0">unit_id</span><span style="--0:#D6DEEB;--1:#403F53"> = </span><span style="--0:#F78C6C;--1:#AA0982">761</span><span style="--0:#D6DEEB;--1:#403F53">              </span><span style="--0:#919F9F;--1:#5F636F"># 331, ハルピュア; 761 is 緑プテテット</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="[stage.51.enemy.1]unit_id = 761              # 331, ハルピュア; 761 is 緑プテテット"><div></div></button></div></figure></div>
+</li>
+<li>
+<p><strong>The stage part holds through the floor.</strong> FIELD runs the floor’s loaders at its start, before it places the
+units, and again each time it is entered again during the floor; INFO’s third tab, アイテム情報, runs them again
+too when its 獲得地点 view is opened on the floor (below, “FIELD runs the layers more than once a floor”). The part
+is applied after each run, so the edit changes what the floor places, and the reinforcements a spawner sends later
+follow it. A save made on the floor keeps the units placed (<code dir="auto">battle_unit_unit_ids</code>): loaded without the mod, the
+table is the floor’s own again, and a unit the edit placed is still on the field.</p>
+</li>
+<li>
+<p><strong>The stage list’s preview shows the edit.</strong> The stage list (SELSTAGE) runs the loaders of the stage under its
+cursor for its preview, which lists the enemies whose gates pass, and <code dir="auto">stage.previewed</code> is raised after them, so
+the preview shows a file’s edit. That stage is not being played: nothing is placed, and the list runs them again
+each time the cursor moves onto another stage. On an install whose SELSTAGE the point does not name,
+<code dir="auto">stage.previewed</code> is not raised: the report says so in a note, the part is still applied where the floor is played,
+and the preview lists the floor’s own enemies.</p>
+</li>
+<li>
+<p><strong>INFO’s 獲得地点 view reads no enemy.</strong> To find the floors whose dig points yield an item, it runs every stage’s
+loaders and reads the stages’ objects; it raises no event for those stages, so it reads each floor’s own objects,
+not a file’s edit of them. Off a floor (INFO opened from the town or the workshop) it raises no event at all and
+leaves <code dir="auto">current_stage_id</code> at 1000.</p>
+</li>
+<li>
+<p><strong>A floor’s map objects</strong> are the <code dir="auto">stage_object</code> table, named through the stage as its enemies are:
+<code dir="auto">stage.51.object.4</code> is stage 51’s object slot 4 (slots 0 to 49, of which SETOBJ and SELSTAGE read 1 to 49). Its
+fields are the reference’s: <code dir="auto">type_id</code> (an OBINIT object type, 0 for an empty slot), <code dir="auto">tile_x</code> and <code dir="auto">tile_y</code>,
+<code dir="auto">primary_param</code>, <code dir="auto">secondary_param</code>, <code dir="auto">base_value</code>, <code dir="auto">reinforcement_interval_turns</code>, <code dir="auto">reinforcement_spawn_limit</code>,
+<code dir="auto">difficulty_mask</code>, and three rows given by number: <code dir="auto">required_story_flags</code> (columns 0 to 6),
+<code dir="auto">forbidden_story_flags</code> (0 to 4) and <code dir="auto">use_story_flags_by_faction</code> (0 to 4). A 採取 point (type 32) or 発掘 point
+(type 33) gathers from dig table (type - 32) × 100 + <code dir="auto">primary_param</code>, rolling <code dir="auto">secondary_param</code> materials a use
+(FIELD@<code dir="auto">0x897e</code>, <code dir="auto">0x899f</code>). The part is applied with the stage’s enemies, each time its loaders run, and none of the
+table is saved; what a save keeps of an object is apart from it, its uses (<code dir="auto">stage_object_use_counts</code>) and its state
+(<code dir="auto">stage_object_persistent_state</code>, which FIELD@<code dir="auto">0x83e</code> seeds from <code dir="auto">primary_param</code> on a floor’s first visit).</p>
+</li>
+<li>
+<p><strong>A stage’s objective texts</strong> are the <code dir="auto">stage_reward</code> table, named through the stage as its enemies are:
+<code dir="auto">stage.51.reward.2.condition_text</code> names the condition of stage 51’s objective reward 2, in the order of
+<code dir="auto">stage_catalog</code>’s <code dir="auto">objective_money_rewards</code> and the other reward rows (records 0 to 3). STINIT writes records 1 to
+3 for each stage and leaves record 0 empty: AIM@<code dir="auto">0x5b4</code> and STAGECLEAR@<code dir="auto">0x8be</code> draw a fixed 占有率１００％ in its
+place, so a text for record 0 shows nowhere. The part is applied with the stage’s enemies, each time its loaders
+run, and none of it is saved.</p>
+</li>
+<li>
+<p><strong>A character keeps a copy of its definition.</strong> When a unit joins, UNITECH copies part of its definition into the
+character’s saved state (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/kamidori-data-tables.md">Kamidori’s data tables</a>, “Runtime character state”), which
+the game uses from then on. An edit to these fields reaches a character who joins after it, not one who has joined,
+and what was copied while the mod was on stays in the save when the mod is removed. UNITECH takes the character
+through <code dir="auto">unit.canonical_character_id</code>, refuses one of 100 or more (<code dir="auto">UNITECH@0x6d</code>), and makes the first join’s copies
+when the character’s <code dir="auto">character_levels</code> is 0 (<code dir="auto">UNITECH@0x13a</code>). <code dir="auto">example.kamidori-unit-stats</code> raises ウィル’s maximum HP:
+the <a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/tools/drive/scenarios/port/kamidori-unit-stats.steps">kamidori-unit-stats</a> scenario loads a save made
+after he joined with it (below, “Examples”), where his definition holds the edit and his saved stats the save’s own.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Saved value</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">unit.default_costume_item_id</code></td>
+<td><code dir="auto">character_costume_item_id</code>, and the costume itself</td>
+<td>each join of a character with no costume yet or at level 0 (<code dir="auto">UNITECH@0xf7</code>); the costume, through ADDITEM, when the inventory has none (<code dir="auto">UNITECH@0x129</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_party_capacity</code></td>
+<td><code dir="auto">party_cost_capacity</code></td>
+<td>character 1’s first join (<code dir="auto">UNITECH@0x156</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.party_cost</code></td>
+<td><code dir="auto">character_party_cost</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x169</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_affinity_tenths</code></td>
+<td><code dir="auto">character_affinity</code>, times 10</td>
+<td>the first join (<code dir="auto">UNITECH@0x17c</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.starting_level</code></td>
+<td><code dir="auto">character_levels</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x191</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_weapon_level</code></td>
+<td><code dir="auto">character_weapon_level</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x1b0</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.stats</code></td>
+<td><code dir="auto">character_stats</code>, all 14 columns</td>
+<td>the first join (<code dir="auto">UNITECH@0x1e1</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_stat_caps</code></td>
+<td><code dir="auto">character_stat_caps</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x208</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.element_resistance</code></td>
+<td><code dir="auto">character_resistances</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x22f</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.skill</code></td>
+<td><code dir="auto">character_skill_list</code>, with <code dir="auto">character_learned_skill_flags</code> set for each, and the first four in the roster slot’s <code dir="auto">roster_equipped_skill_ids</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x256</code>, <code dir="auto">0x2a7</code>); the roster’s copy at the character’s first place in the roster (<code dir="auto">UNITECH@0x4fe</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_class_title</code></td>
+<td><code dir="auto">character_class_titles</code></td>
+<td>the first join (<code dir="auto">UNITECH@0x3ac</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.initial_equipment</code></td>
+<td>the roster slot’s <code dir="auto">roster_equipment_item_ids</code></td>
+<td>the character’s first place in the roster (<code dir="auto">character_join_flags</code> bit 0 clear, <code dir="auto">UNITECH@0x417</code>; the copy at <code dir="auto">0x4ac</code>), and a new game’s first party (<code dir="auto">GAMESTART@0xb0d</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">unit.stat_growth</code></td>
+<td><code dir="auto">character_stats</code> and <code dir="auto">character_stat_growth_fractions</code></td>
+<td>the first join, for each level it adds past the starting level (<code dir="auto">UNITECH@0x325</code>), and each level up (<code dir="auto">ADDEXP@0x2a5</code>). The rate is read each time, so an edit changes later levels’ growth, and the growth already added stays</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>The battle units are copies too.</strong> When FIELD places a unit, SETEN (an enemy) or SETCH (a character) writes its
+battle slot (the <code dir="auto">battle_unit_*</code> arrays) from the tables: an enemy’s level from its slot’s <code dir="auto">min_level</code>,
+<code dir="auto">max_level</code> and <code dir="auto">auto_level_scale_divisor</code> and the unit’s <code dir="auto">starting_level</code>, <code dir="auto">level_cap</code> and
+<code dir="auto">auto_level_scale_divisor</code>, and its <code dir="auto">stats</code>, <code dir="auto">element_resistance</code>, <code dir="auto">skill</code>, <code dir="auto">initial_equipment</code>, <code dir="auto">party_cost</code>,
+<code dir="auto">graphic</code> and <code dir="auto">initial_class_title</code>, with the slot’s <code dir="auto">movement_routine_set_ids</code> and <code dir="auto">battle_routine_set_ids</code>; a
+character’s from its saved state above, with <code dir="auto">unit.graphic</code> and its costume’s <code dir="auto">item.costume_graphic_asset_ids</code>.
+CALCREVISE works out the effective values from the equipment and skills (<code dir="auto">item.stat_modifiers</code>, <code dir="auto">min_range</code>,
+<code dir="auto">max_range</code>, <code dir="auto">critical_rate_bonus</code>, <code dir="auto">affinity_level_deltas</code>, <code dir="auto">costume_battle_variant</code> and <code dir="auto">granted_skill_id</code>, the
+skills’ ranges, <code dir="auto">unit.cutin_element</code>), and EQUIP the condition floors (<code dir="auto">item.equipped_condition_levels</code>, into
+<code dir="auto">unit_condition_baseline_levels</code>). The battle units are saved, so a save made on a floor keeps them as they were
+placed and worked out, with the mod or without it.</p>
+</li>
+<li>
+<p><strong>Play keeps its results,</strong> as it does without a mod: while the mod is on, an edit changes what an action gives or
+costs, and the result is saved. <code dir="auto">item.price</code> is paid from <code dir="auto">player_money</code> when an item is bought (SHOP), and its
+<code dir="auto">sell</code> column is added to it when one is sold (SALE, <code dir="auto">CHANGEARM@0x103</code>, <code dir="auto">USEITEM@0x20d</code>) and for the part of a
+stock past 999 when an item is added (<code dir="auto">ADDITEM@0x8d</code>); <code dir="auto">unit.bestiary_knowledge_gain</code> is added to
+<code dir="auto">bestiary_knowledge_percent</code> for each unit beaten (<code dir="auto">COMMITBTL@0x50e</code>); <code dir="auto">item.rank</code> is added to a saved tally in
+the shop’s settlement (<code dir="auto">G[0x63c89]</code>, unnamed, <code dir="auto">CALCSETTLE@0x4ac</code>), and the settlement’s sales, which CALCSETTLE
+works out from each item sold’s <code dir="auto">price.retail_base</code> (<code dir="auto">CALCSETTLE@0x4de</code>), to a saved cell (<code dir="auto">G[0x3698]</code>, unnamed,
+<code dir="auto">SHOWSETTLE@0x2b</code>); <code dir="auto">unit.experience_reward</code> sets the experience a battle awards (<code dir="auto">COMMITBTL@0x3f9</code>, which
+ADDEXP adds through <code dir="auto">shared_scratch_value</code>), and the levels and stats that follow are saved; and
+<code dir="auto">item.growth_mastery_reward_items</code> names the item added to the inventory when an item’s growth is mastered
+(<code dir="auto">CHECKIMPROVE@0x139</code>, through ADDITEM).</p>
+</li>
+<li>
+<p><strong>The quest, recipe, condition, stage list, world area and dig tables</strong> are read where the game uses them, with
+these copies into saved state:</p>
+<ul>
+<li><code dir="auto">condition.duration_turns</code> gives a condition’s turns when it is applied (<code dir="auto">unit_condition_remaining_turns</code>,
+<code dir="auto">ADDILLSUB@0x193</code> and <code dir="auto">0x1b1</code>), so a save made on a floor keeps the turns it gave. <code dir="auto">condition.stat_deltas</code> and
+<code dir="auto">critical_rate_delta</code> are worked into the battle units’ stats too, but CALCREVISE rebuilds those from scratch
+each time, so an edit holds from the next recompute.</li>
+<li><code dir="auto">stage_catalog.labyrinth_id</code> and <code dir="auto">floor_number</code> become <code dir="auto">current_labyrinth_id</code> and <code dir="auto">current_floor_no</code> when a
+floor is entered (<code dir="auto">FIELD@0x7</code>, <code dir="auto">ORGANIZE@0xa2e</code>), and the labyrinth becomes <code dir="auto">current_world_area_id</code> when an
+expedition starts (<code dir="auto">FIELD@0x265</code>).</li>
+<li><code dir="auto">stage_catalog.name</code> becomes the location title (<code dir="auto">GS[0x278]</code>, <code dir="auto">FIELD@0x52e</code>), which a save copies into its
+slot’s label (<code dir="auto">SAVE@0xd53</code>): the save list shows the name the stage had when the save was made.</li>
+<li><code dir="auto">world_area.name</code> becomes the location title too, when a town is entered (<code dir="auto">TOWN@0xc</code>).</li>
+<li><code dir="auto">world_area.travel_days</code> is added to <code dir="auto">expedition_elapsed_days</code> on entering an area (<code dir="auto">SELSTAGE@0xc00</code>,
+<code dir="auto">TOWN@0x7b</code>, and <code dir="auto">FIELD@0x271</code> on a fresh labyrinth entry), which a save keeps and the settlement consumes.</li>
+</ul>
+<p>Play keeps its results here as well:</p>
+<ul>
+<li>A quest’s appear, clear and failure flags, prerequisite and deadline set its state bits (CHECKCONTRACT), and its
+<code dir="auto">failure_result_flag</code> a story flag. Its rewards are paid once, when it is settled (RECEIPT): reputation into
+<code dir="auto">player_evaluation_points</code>, <code dir="auto">reward_money</code> into <code dir="auto">player_money</code>, and its items into the inventory.</li>
+<li>A recipe’s unlock fields decide when it is learned (<code dir="auto">CHECKRECIPE@0x1da</code>). The learned flags are never cleared,
+and <code dir="auto">alchemy_recipe_ever_learned_flags</code> is written to the shared profile too, which outlives every save, so a
+recipe an edit made learnable stays learned without the mod. Crafting takes the ingredients and their
+quantities and adds the output and mutation items (<code dir="auto">ALCHEMY@0xaad</code>), with synthesis experience and the
+<code dir="auto">evaluation_reward</code> (<code dir="auto">ALCHEMY@0xba6</code>).</li>
+<li>A condition’s susceptibility group, immunity skill and <code dir="auto">can_affect_bosses</code> decide whether it takes hold, and its
+<code dir="auto">resource_deltas</code> change HP, SP and FS each turn (<code dir="auto">FIELD@0x9775</code>).</li>
+<li>A stage’s flags, prerequisite and labyrinth decide when it is open (<code dir="auto">stage_availability_flags</code>,
+<code dir="auto">CHECKSTAGE@0x1d</code>, whose bit 0, once set, is never cleared), and its objective rewards are paid at the clear
+(<code dir="auto">STAGECLEAR@0xcf9</code>).</li>
+<li>A dig table decides what a dig point yields, added to the inventory after the floor (<code dir="auto">REWARD@0x944</code>).</li>
+</ul>
+<p>The character profiles, objectives and glossary are only shown: nothing of them is copied.</p>
+</li>
+<li>
+<p><strong>Every other field</strong> is read where the game uses it, so an edit reaches a save made before it. These lists come
+from a scan of the installed scripts that follows each field’s value through a script’s locals and block copies
+into a cell the save keeps, and into a global it leaves for a script it calls or takes back from one, and from
+reading each cell it found. The scan does not follow a value left in a global for a script that runs later without
+being called there (another screen), so a copy made that way can be missing.</p>
+</li>
+<li>
+<p><strong>Old names.</strong> No table or field has been renamed yet. When one is, the old name keeps working until
+<code dir="auto">kamidori-base</code>’s next major version, and <code dir="auto">diagnostics/lua.log</code> names each old name a file uses.</p>
+</li>
+</ul>
+<p>A boot script does the same with OMS (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/kamidori-gate6/OMSAUTO.oms">the kamidori-gate6 example’s
+OMSAUTO.oms</a>), and writes the same three cells:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">with unit[761] {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#d6deeb;--1:#403f53">    </span></span><span style="--0:#d6deeb;--1:#403f53">.stats.max_hp = 150</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#d6deeb;--1:#403f53">    </span></span><span style="--0:#d6deeb;--1:#403f53">.experience_reward = 999</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#d6deeb;--1:#403f53">    </span></span><span style="--0:#d6deeb;--1:#403f53">.drop_chance.drop_1 = 100</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="with unit[761] {    .stats.max_hp = 150    .experience_reward = 999    .drop_chance.drop_1 = 100}"><div></div></button></div></figure></div>
+<p>The unit tables sit above the saved range, so boot rebuilds them with the edit on every start, and the edit holds after
+loading a save. Saves made before the edit pick it up too. <a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/kamidori-data-tables.md">Kamidori’s data tables</a>
+explains how the init scripts fill each table.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="patch-points">Patch points</h2><a class="sl-anchor-link" href="#patch-points"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Patch points”</span></a></div>
+<p><code dir="auto">kamidori.experience.after_calculation</code> (<code dir="auto">ADDEXP.BIN</code>) is reached once per experience award, after the costume
+bonus. <code dir="auto">L[0x1]</code> holds the amount the character receives: the amount the caller passes, times 100 plus 25 for each
+experience gem (<code dir="auto">0x118</code>) in the character’s costume sockets, over 100. The point lists both installs’ ADDEXP, which
+differ only in two strings:</p>
+<table>
+<thead>
+<tr>
+<th><code dir="auto">ADDEXP.BIN</code></th>
+<th>Fingerprint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>untranslated</td>
+<td><code dir="auto">sha256:606b83e952a3ce45ee406a2383710734f1ea707288f5751b5614be50e3edd7b6</code></td>
+</tr>
+<tr>
+<td>translated</td>
+<td><code dir="auto">sha256:23bb6ac1e1aa83ef248bbacba4cadd71801fa07188aed3938c4768034f52b40b</code></td>
+</tr>
+</tbody>
+</table>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="text"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">oms 1</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">patch "ADDEXP.BIN" fingerprint "sha256:606b83e952a3ce45ee406a2383710734f1ea707288f5751b5614be50e3edd7b6"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">use kamidori.globals</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">local int exp @ 0x1</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">before site kamidori.experience.after_calculation {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#d6deeb;--1:#403f53">    </span></span><span style="--0:#d6deeb;--1:#403f53">exp = exp * 2</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="oms 1patch &quot;ADDEXP.BIN&quot; fingerprint &quot;sha256:606b83e952a3ce45ee406a2383710734f1ea707288f5751b5614be50e3edd7b6&quot;use kamidori.globalslocal int exp @ 0x1before site kamidori.experience.after_calculation {    exp = exp * 2}"><div></div></button></div></figure></div>
+<p>A fragment names one fingerprint, so this one patches the untranslated install; put the translated fingerprint in a
+second fragment for the other. A Lua hook or event subscriber names no fingerprint and links on both.</p>
+<p>In Lua (<a href="/docs/lua/">the Lua guide</a>, “Game names”), <code dir="auto">kamidori-base</code> gives the game’s tables by name.
+<code dir="auto">require("kamidori-base").table("unit_condition_levels")[unit].charm</code> reads a battle unit’s charm level. The table
+has 50 rows, which end where <code dir="auto">unit_condition_remaining_turns</code> starts. The names are those of
+<a href="/docs/kamidori/globals/">the global reference</a>. Levels and experience belong to the character, not the unit:
+<code dir="auto">character_levels</code> and <code dir="auto">character_experience</code> are indexed by <code dir="auto">current_character_id</code>, the unit’s canonical
+character.</p>
+<p><code dir="auto">kamidori-base</code> declares seven game events (<a href="/docs/lua/">the Lua guide</a>, “Game events”). The experience award is raised
+at the experience point:</p>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Field</th>
+<th>Type</th>
+<th>Access</th>
+<th>Cell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">kamidori.experience.award</code></td>
+<td><code dir="auto">amount</code></td>
+<td>int</td>
+<td>rw</td>
+<td><code dir="auto">L[0x1]</code>, the experience the character receives</td>
+</tr>
+<tr>
+<td></td>
+<td><code dir="auto">unit</code></td>
+<td>int</td>
+<td>r</td>
+<td><code dir="auto">current_unit_id</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code dir="auto">character</code></td>
+<td>int</td>
+<td>r</td>
+<td><code dir="auto">current_character_id</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code dir="auto">level</code></td>
+<td>int</td>
+<td>r</td>
+<td><code dir="auto">character_levels[current_character_id]</code></td>
+</tr>
+</tbody>
+</table>
+<p>A subscriber needs no <code dir="auto">vm</code>.
+<a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-double-exp-event">example.kamidori-double-exp-event</a> doubles every award
+with <code dir="auto">event.amount = event.amount * 2</code>, and leaves the same state as the patch above. An amount of 0 or less, or a
+character at the level cap, gains no experience. Weapon experience is awarded after the point and does not read the
+amount.</p>
+<p>The other seven follow the boot, each floor and the stage list. Each is raised where INIT2, FIELD, INFO3 or SELSTAGE has
+walked the chains the appends register their handlers in (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/kamidori-data-tables.md">Kamidori’s data tables</a>, “Hook
+chains”), so a handler runs after the base game’s and every append’s. Each point lists both installs’ scripts, which put
+it at the same site. Their fields are read-only:</p>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Raised</th>
+<th>Fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">kamidori.data.layered</code></td>
+<td><code dir="auto">kamidori.boot.data_layered</code> (INIT2, after op <code dir="auto">0x143</code>): every layer has written its tables, the appends’ included, and the boot has not used them yet</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.data.ready</code></td>
+<td><code dir="auto">kamidori.boot.data_ready</code> (INIT2’s exit): every data table is built, and INIT2’s own work on them is done</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.stage.loaded</code></td>
+<td><code dir="auto">kamidori.stage.after_loader</code> (FIELD): every layer’s MPINIT and STINIT have run; <code dir="auto">kamidori.stage.after_info_reload</code> (INFO3): INFO’s third tab, アイテム情報, has run them again for its 獲得地点 view on the floor. A data file’s stage part is applied there</td>
+<td><code dir="auto">stage</code> (<code dir="auto">current_stage_id</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.stage.previewed</code></td>
+<td><code dir="auto">kamidori.stage.after_list_preview</code> (SELSTAGE): the stage list has run every layer’s MPINIT and STINIT for its preview of the stage under its cursor, which is not being played. A data file’s stage part is applied there too</td>
+<td><code dir="auto">stage</code></td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.stage.ready</code></td>
+<td><code dir="auto">kamidori.stage.after_ready_handlers</code>: once per floor, at its start, with the units placed</td>
+<td><code dir="auto">stage</code></td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.stage.round</code></td>
+<td><code dir="auto">kamidori.stage.after_round_handlers</code>: each player turn after the first</td>
+<td><code dir="auto">stage</code>, <code dir="auto">turn</code> (<code dir="auto">current_stage_turn</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">kamidori.stage.close</code></td>
+<td><code dir="auto">kamidori.stage.after_close_handlers</code>: the floor ends</td>
+<td><code dir="auto">stage</code>, <code dir="auto">result</code> (<code dir="auto">stage_result</code>: 1 won, 2 lost), <code dir="auto">turn</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Edit the boot’s tables at <code dir="auto">data.layered</code>.</strong> An edit there lands where an append’s edit lands. INIT2’s own work
+after it writes no record table and reads the edited fields: at the load of a save made on a floor it rebuilds the
+field, and SETMAPTEX and READICON read <code dir="auto">unit_canonical_character_id</code>, <code dir="auto">unit_graphic_asset_ids</code> and
+<code dir="auto">item_costume_graphic_asset_ids</code>. An edit at <code dir="auto">data.ready</code> comes after that rebuild.</li>
+<li><strong>Data files are applied at <code dir="auto">data.layered</code>,</strong> among its handlers in load order. A handler at <code dir="auto">data.ready</code> runs
+after every data file, whatever the load order; one that should take its place among them by load order
+subscribes to <code dir="auto">data.layered</code>.</li>
+<li><strong>A load builds the data tables again</strong> and raises <code dir="auto">data.layered</code> and <code dir="auto">data.ready</code> again while it restores
+(<code dir="auto">maid.session.restoring</code> is true), so a handler that edits them makes its edit again.</li>
+<li><strong>FIELD runs the layers more than once a floor.</strong> At a floor’s start (<code dir="auto">field_map_continue_mode</code> 0) it runs them,
+places the units and walks the ready chain. When FIELD is entered again during the floor (at the load of a save made
+on it, for one) it runs them again and raises <code dir="auto">stage.loaded</code> again, but places nothing and raises no <code dir="auto">stage.ready</code>.
+INFO’s third tab, アイテム情報 (FIELD’s menu, then INFO), runs every stage’s loaders when its 獲得地点 view is
+opened for an item, to find the floors whose dig points yield it, then the floor’s again, and <code dir="auto">stage.loaded</code> is
+raised after that second run (<code dir="auto">kamidori.stage.after_info_reload</code>, <code dir="auto">INFO3@0xd20</code>). A handler that rewrites the
+layers’ tables makes the same change each time.</li>
+<li><strong>The stage list raises <code dir="auto">stage.previewed</code>, not <code dir="auto">stage.loaded</code>.</strong> For its preview it runs the loaders of the stage
+under its cursor (<code dir="auto">SELSTAGE@0x13d0</code> to <code dir="auto">0x1405</code>), when it opens, each time the pointer moves onto another stage’s
+panel or a key moves the cursor, and when the party screen comes back to it without setting out; <code dir="auto">stage.previewed</code>
+is raised after each run (<code dir="auto">kamidori.stage.after_list_preview</code>, <code dir="auto">SELSTAGE@0x1408</code>), and <code dir="auto">stage</code> is the stage under
+the cursor. That stage is not being played, so a handler on <code dir="auto">stage.loaded</code> does not run there. A handler that
+rewrites the stage’s enemy slots and should change the preview too subscribes to both events, as <code dir="auto">kamidori-base</code>
+does for data files. Work that belongs once to a played floor goes to <code dir="auto">stage.ready</code>.</li>
+<li><strong><code dir="auto">result</code>.</strong> Withdrawing from a free floor (撤退, 探索を終了しますか？) closes it with 1, as winning does, and the
+floor’s clear screen follows; forfeiting an arena match (試合を放棄しますか？) closes it with 2.</li>
+</ul>
+<p><code dir="auto">kamidori-base</code>’s helpers (<a href="/docs/lua/">the Lua guide</a>, “Game names”):</p>
+<table>
+<thead>
+<tr>
+<th>Helper</th>
+<th>Calls</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">give_item(item, count)</code></td>
+<td><code dir="auto">ADDITEM.BIN</code></td>
+<td>adds <code dir="auto">count</code> (-999 to 999, 1 when nil) of item <code dir="auto">item</code> (1 to 1999) as the game does: the count stays at 0 or more, a count past 999 is paid out as money at the item’s price, the item is marked obtained, the skills it grants are learned, and a key item (<code dir="auto">item_category</code> 1 or 2) sets its story flag. It puts back <code dir="auto">current_item_id</code>, <code dir="auto">current_item_count_change</code>, and the <code dir="auto">shared_loop_index</code> and <code dir="auto">shared_scratch_value</code> ADDITEM uses, and returns <code dir="auto">item_inventory_counts[item]</code>.</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="catalogs-scenes-and-saves">Catalogs, scenes and saves</h2><a class="sl-anchor-link" href="#catalogs-scenes-and-saves"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Catalogs, scenes and saves”</span></a></div>
+<ul>
+<li><strong>Selectors.</strong> The install ships three append catalogs (<code dir="auto">APPEND01</code>–<code dir="auto">03</code>), so a first mod’s catalog normally gets
+selector 4.</li>
+<li><strong>Scene registry.</strong> SCJUMP decision 0 already maps to SC0000. Writing a mod scene into
+<code dir="auto">scjump_scene_script_resource_ids[0x0]</code> replaces the opening instead of preceding it. Pick the decision your
+scene belongs to.</li>
+<li><strong>Untested.</strong> No Kamidori save-capable scene mod has been tested yet (<a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/docs/backlog.md">the backlog</a>). Copy the
+skeleton from one of Kamidori’s own append scenes, and test saving on native AGE as well as in the port.</li>
+<li><strong>Free cells.</strong> The examples use the string cells <code dir="auto">GS[0x9000]</code> and <code dir="auto">GS[0x9001]</code> (<a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/kamidori-gate6">the kamidori-gate6
+example</a>).</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="examples">Examples</h2><a class="sl-anchor-link" href="#examples"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Examples”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-prologue-line">example.kamidori-prologue-line</a></td>
+<td>a patch against the translated opening</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/kamidori-gate6">the kamidori-gate6 example</a></td>
+<td>a boot-time data edit and a script called by packed id</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-double-exp-event">example.kamidori-double-exp-event</a></td>
+<td>a Lua subscriber of <code dir="auto">kamidori.experience.award</code>, without <code dir="auto">vm</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-stage-enemies">example.kamidori-stage-enemies</a></td>
+<td>a data file that edits two floors’ enemy slots, applied at <code dir="auto">kamidori.stage.loaded</code> and <code dir="auto">kamidori.stage.previewed</code>; <code dir="auto">example.kamidori-stage-enemies-mistake</code> is its twin with a mistake no shape can say (a unit name code page 932 cannot encode), which the link takes and the boot reports; the driver’s <a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/tools/drive/scenarios/port">port scenarios</a> <code dir="auto">kamidori-stage-enemies*</code> drive both through the stage list’s preview, INFO’s 獲得地点 view, a floor save and its load with the mod and without</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OpenMaid/OpenMaidEngine/tree/8338af863bee55cadf4afb3525f4c562aecd6c94/oms/examples/mods/example.kamidori-unit-stats">example.kamidori-unit-stats</a></td>
+<td>a data file that raises ウィル’s maximum HP, which reaches only a character who joins after it; the <a href="https://github.com/OpenMaid/OpenMaidEngine/blob/8338af863bee55cadf4afb3525f4c562aecd6c94/tools/drive/scenarios/port/kamidori-unit-stats.steps">kamidori-unit-stats</a> scenario loads a save with it</td>
+</tr>
+</tbody>
+</table>
+<p>The Kamidori scenarios start from saves in the clean install’s story: one in ウィルの工房 (the workshop) when
+シセティカ湖 has just opened, before the first visit to 蒼月の南湖畔, and two on 蒼月の南湖畔 (turns 1 and 5). Each
+scenario’s header names the save slots it loads. The repository does not ship them: make saves at those places, or
+change the slots in the scenario.</p>
+</div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/docs/games/rhapsody/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Previous<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Modding Kami no Rhapsody</span></span></a><a href="/docs/games/koukaku/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Next<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Modding Madou Koukaku</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>

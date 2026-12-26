@@ -1,0 +1,615 @@
+{{Template:God Catching Alchemy Meister nav}}
+==Arena==
+===Arena basics===
+The Arena is a place where you can fight enemies far tougher than you might find in the main game, with plentiful rewards to match. There are four types of matches: Normal (3 vs 3), Special (1 vs 5), Elemental (3 vs 3, with irregular terrain), and the Gauntlet. The Arena does not consume any time, so you can battle as much as you wish without having to worry about your workshop dues. To participate in a match, you need to pay some gold up front, varying depending on the level and type of challenge, and have enough available units to meet the requirement, but the reward is thrice the gold you bet and an item - usually an upgrade jewel, but sometimes you might find something else. Once you clear a match, you may freely replay the match without expending any more gold (though you do not recieve further rewards for more completions), which is a godsend if you're after more XP. The first three types of matches are ranked E, D, C, B, A, S, and M, while Gauntlet has a separate challenge for each character. For first-timers to the game, matches will be unlocked as you progress through the chapters, while repeat players will find that while they do need to wait until the right chapter to challenge the other match types, individual ranks in each type will already be unlocked - as long as you beat the previous rank first - as soon as you have the type available.
+
+===Normal (3 vs 3)===
+In these challenges you can select a group of 3 characters to fight against a group of three enemies. Starting owned zone of control becomes smaller with each battle. While in E Rank, the enemies are the only enemy-controlled squares, in M, your characters are the only ally-controlled squares.
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Fee
+! scope="col"|Level
+! scope="col"|Reward gold
+! scope="col"|Reward item
+! scope="col"|Evaluation
+|-
+! scope="row"|1
+|E
+|400
+|5
+|1200
+|Diana Stone
+|30
+|-
+! scope="row"|2
+|D
+|800
+|10
+|2400
+|Vulcan Stone
+|40
+|-
+! scope="row"|3
+|C
+|1200
+|15
+|3600
+|Purple Garden
+|50
+|-
+! scope="row"|4
+|B
+|1600
+|20
+|4800
+|Magic Shelf
+|60
+|-
+! scope="row"|5
+|A
+|2000
+|25
+|6000
+|Warrior Statue
+|70
+|-
+! scope="row"|6
+|S
+|4000
+|30
+|12000
+|Goddess Statue
+|80
+|-
+! scope="row"|7
+|M
+|8000
+|35
+|24000
+|God Slayer Statue
+|90
+|}
+
+===Special (1 vs 5)===
+In these challenges you can select a single character to fight against a group of five enemies. Starting owned zone of control becomes smaller with each battle. While in E Rank, the enemies are the only enemy-controlled squares, in M, your character has the only ally-controlled square.
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Fee
+! scope="col"|Level
+! scope="col"|Reward gold
+! scope="col"|Reward item
+! scope="col"|Evaluation
+|-
+! scope="row"|1
+|E
+|800
+|15
+|2400
+|Zeus Gem
+|50
+|-
+! scope="row"|2
+|D
+|1600
+|15
+|4800
+|Artemis Gem
+|60
+|-
+! scope="row"|3
+|C
+|2400
+|20
+|7200
+|Apollo Gem
+|70
+|-
+! scope="row"|4
+|B
+|3200
+|25
+|9600
+|Ares Gem
+|80
+|-
+! scope="row"|5
+|A
+|4000
+|30
+|12000
+|Hephaestus Gem
+|90
+|-
+! scope="row"|6
+|S
+|8000
+|35
+|24000
+|Hermes Gem
+|100
+|-
+! scope="row"|7
+|M
+|16000
+|35
+|32000
+|Punching Bag
+|110
+|}
+
+===Element (3 vs 3)===
+In these challenges you can select a group of 3 characters to fight against a group of three enemies. Each battlefield has an elemental zone in the middle with entrances on the top and bottom, and your characters will need some ability to be able to walk there (or you have an attack that can strike in the zone from outside) in order to engage the enemies. Ranks S and M have a field that changes elemental properties every two turns, so you will need to change skills/accessories according to current element.
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Fee
+! scope="col"|Level
+! scope="col"|Reward gold
+! scope="col"|Reward item
+! scope="col"|Field type
+! scope="col"|Evaluation
+|-
+! scope="row"|1
+|E
+|500
+|12
+|1500
+|Plutus Gem
+|Shallow Water
+|70
+|-
+! scope="row"|2
+|D
+|1000
+|18
+|3000
+|Siren Gem
+|Deep Water
+|80
+|-
+! scope="row"|3
+|C
+|1500
+|24
+|4500
+|Gorgon Gem
+|Mud
+|90
+|-
+! scope="row"|4
+|B
+|2000
+|30
+|6000
+|Cerberus Gem
+|Lava
+|100
+|-
+! scope="row"|5
+|A
+|2500
+|36
+|7500
+|Pegasus Gem
+|Electricity
+|110
+|-
+! scope="row"|6
+|S
+|5000
+|42
+|15000
+|Nyx Gem
+|Deep Water / Electricity
+|120
+|-
+! scope="row"|7
+|M
+|10000
+|48
+|30000
+|Iris Gem
+|Lava / Mud
+|130
+|}
+
+===Gauntlet===
+Gauntlet battles become available in chapter 9, and each one requires respective character reach certain level.
+
+In these battles you control only one of your characters and fight through a number of enemies (which varies depending on the character - melee characters have five, most ranged characters have three) one after another. The entire Items tab is forbidden, but there is a single-use restoration point available at the bottom of the map. For finishing each challenge characters will get unique weapons.
+
+WARNING: Use of the single-use restoration potion will cause it not to spawn again later on. Keep this in mind should you lose or wish to attempt the challenge again.
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Character
+! scope="col"|Fee
+! scope="col"|Level
+! scope="col"|Reward gold
+! scope="col"|Reward item
+|-
+! scope="row"|1
+|Wil
+|10000
+|35
+|30000
+|Baroque Hammer
+|-
+! scope="row"|2
+|Yuela
+|10000
+|35
+|30000
+|Divine Blue Fang
+|-
+! scope="row"|3
+|Emelita
+|10000
+|35
+|30000
+|Archmage Staff
+|-
+! scope="row"|4
+|Serawi
+|10000
+|35
+|30000
+|Herse Parfaite
+|-
+! scope="row"|5
+|Suina
+|10000
+|35
+|30000
+|Soul Crystal
+|-
+! scope="row"|6
+|Aht
+|10000
+|35
+|30000
+|Soulfire Claws
+|-
+! scope="row"|7
+|Crayl
+|10000
+|35
+|30000
+|Dryad Flatbow
+|-
+! scope="row"|8
+|Uya
+|10000
+|35
+|30000
+|Hilfe Fang
+|-
+! scope="row"|9
+|Melodiana
+|10000
+|35
+|30000
+|Qualfyr
+|-
+! scope="row"|10
+|Sharty
+|10000
+|35
+|30000
+|Tiger Gloves
+|-
+! scope="row"|11
+|Crayanne
+|10000
+|35
+|30000
+|Dryad Shortbow
+|-
+! scope="row"|12
+|Kohakuren
+|10000
+|35
+|30000
+|Golden Pipe
+|-
+! scope="row"|13
+|Elizasleyn
+|10000
+|35
+|30000
+|Seal Staff
+|-
+! scope="row"|14
+|Ragsmuena
+|10000
+|35
+|30000
+|Guilty Scythe
+|}
+
+==Arena monsters==
+WARNING: In the following tables the monsters are defined that will appear in the arena's, if you do not desire the knowledge beforehand then do not read this section
+
+
+===Weakness and strength info===
+All the tables contain the monsters weakness and strength points and should be exploited when fighting them, while most monsters are vulnerable to physical damage it should be noted that the most effective should be used during the fight.
+
+When a monster has no weakness or strength then text none is defined. Furthermore weakness can vary from reduced damage, no damage and healing the enemy.
+===Extra awareness===
+The extra awareness column defines information that can result complete different outcome of the fight when not taken into account, for example harpua's might charm you for several turns which will result in up to five monsters having several turns to attack you while you can only defend.
+
+
+===Normal (3 vs 3)===
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Monster
+! scope="col"|Weakness
+! scope="col"|Strength
+! scope="col"|Extra awareness
+|-
+! scope="row"|1
+|E
+|Apprentice Warrior x2<br />Apprentice Archer
+|
+|
+|
+|-
+! scope="row"|2
+|D
+|Swift Archer x2<br />Bounty Hunter
+|
+|
+|
+|-
+! scope="row"|3
+|C
+|Gladiator Wolf x2<br />Hired Blade
+|Wolf - Wind
+|Wolf - Earth
+|
+|-
+! scope="row"|4
+|B
+|Hired Archer x2<br />Hired Soldier
+|
+|
+|
+|-
+! scope="row"|5
+|A
+|Amazon x2<br />Amazon Archer
+|All - Fire
+|All - Wind
+|Heavy melee
+|-
+! scope="row"|6
+|S
+|Whimsical Soldier x2<br />Whimsical Tengu
+|All - Wind
+|All - Earth, Ice, Fire, Holy, Dark
+|Instant death possible
+|-
+! scope="row"|7
+|M
+|Arena Guard x2<br />Arena Protector
+|All - Wind
+|All - Earth, Ice, Fire, Holy, Dark
+|
+|}
+
+===Special (1 vs 5)===
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Monster
+! scope="col"|Weakness
+! scope="col"|Strength
+! scope="col"|Extra awareness
+|-
+! scope="row"|1
+|E
+|Goble x3<br />Sei Goble x2
+|
+|
+|
+|-
+! scope="row"|2
+|D
+|Harpua x3<br />Luto Harpua x2
+|All - Fire
+|All - Wind
+|All - Charm<br />Luto Harpua - range 3 Charm
+|-
+! scope="row"|3
+|C
+|Werewolf x3<br />Deadwolf x2
+|Werewolf - Wind<br />Deadwolf - Fire, Holy
+|All - Earth<br />Deadwolf - Physical, Dark
+|
+|-
+! scope="row"|4
+|B
+|Cave Troll x3<br />Glou Troll x2
+|
+|
+|Prevail (reduced damage after 50% HP)
+|-
+! scope="row"|5
+|A
+|Gutehound Pup x3<br />Gutehound x2
+|All - Ice
+|All - Fire, Wind
+|Gutehound Pup - range 2 Shock<br />Gutehound - range 3 Shock
+|-
+! scope="row"|6
+|S
+|Cyclops x3<br />Cyclops Chief x2
+|All - Ice
+|All - Fire
+|Prevail (reduced damage after 50% HP)
+|-
+! scope="row"|7
+|M
+|Melkaveil x4<br />Zielritter x1
+|Melkaveil - Wind<br />Zielritter - Earth, Ice, Fire, Wind
+|Melkaveil - Earth, Ice, Fire, Holy, Dark<br />Zielritter - Physical, Holy, Dark
+|
+|}
+
+===Elemental (3 vs 3)===
+{| border="1" style="border-collapse: collapse;"
+! scope="row"|
+! scope="col"|Rank
+! scope="col"|Monster
+! scope="col"|Weakness
+! scope="col"|Strength
+! scope="col"|Extra awareness
+|-
+! scope="row"|1
+|E
+|Greyhound x2<br />Iron Worm x1
+|Iron Worm - Wind
+|Iron Worm - Earth
+|Shallow Water
+|-
+! scope="row"|2
+|D
+|Undine x2<br />Infected Undine x1
+|All - Earth
+|All - Ice<br />Infected Undine - Dark
+|Deep Water
+|-
+! scope="row"|3
+|C
+|Earthman x2<br />Tainted Earthman x1
+|All - Wind<br />Tainted Earthman - Fire, Holy
+|All - Earth<br />Tainted Earthman - Physical, Dark
+|Underground
+|-
+! scope="row"|4
+|B
+|Hellhound x2<br />Labrador x1
+|All - Ice
+|All - Fire
+|
+Magma
+
+Labrador - range 3 Fire
+|-
+! scope="row"|5
+|A
+|Takush x2<br />Bird of Prey x1
+|
+|
+|Electrified
+|-
+! scope="row"|6
+|S
+|Glou Harpua x2<br />Berserk Naiad x1
+|All - Fire
+|All - Wind<br />Berserk Naiad - Ice
+|Deep Water, Electrified
+Swaps in intervals
+
+Glou Harpua - range 3 Charm
+|-
+! scope="row"|7
+|M
+|Chamyl Dragon x2<br />Zel Lamia x1
+|Chamyl Dragon - Wind<br />Zel Lamia - Ice
+|Chamyl Dragon - Earth<br />Zel Lamia - Fire
+|Magma, Underground
+Swaps in intervals
+|}
+
+===Gauntlets===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table"
+! style="white-space: nowrap; text-align: center"|Wil
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Mifu Dragon
+|-
+! style="white-space: nowrap; text-align: center"|Yuela
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Stone Tengu
+|-
+! style="white-space: nowrap; text-align: center"|Emelita
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Serawi
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Suina
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Aht
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Sealed Soldier
+|-
+! style="white-space: nowrap; text-align: center"|Crayl
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Sealed Soldier
+|-
+! style="white-space: nowrap; text-align: center"|Uya
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Sealed Soldier
+|-
+! style="white-space: nowrap; text-align: center"|Melodiana
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Rizalis
+|-
+! style="white-space: nowrap; text-align: center"|Sharty
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|L-Volt Io
+|-
+! style="white-space: nowrap; text-align: center"|Crayanne
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Kohakuren
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Elizasleyn
+| style="white-space: nowrap;"|Glou Harpua
+| style="white-space: nowrap;"|Gargoyle
+| style="white-space: nowrap;"|Felura
+|-
+! style="white-space: nowrap; text-align: center"|Ragsmuena
+| style="white-space: nowrap;"|Oil Earthman
+| style="white-space: nowrap;"|Treant
+| style="white-space: nowrap;"|Undead Serpent
+| style="white-space: nowrap;"|Ryumil Dragon
+| style="white-space: nowrap;"|Zielritter
+|}
+[[Category:God Catching Alchemy Meister|Arena]]

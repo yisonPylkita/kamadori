@@ -1,0 +1,130 @@
+Location,Map ,Route,Base,Bonus 1,Bonus 2,Bonus 3,Bonus 4,Santoeril,Evaluation,Reward 3,Reward 4,Notes
+Advent Bay,Pagan Seal,Append 2.0,90,100% Control,Stage Clear,Capture All Rally Points,Map Suppressed Within 7 Turns,30000,200,Fountain of Youth,Sakura Tree,
+Amurent Forestland,*Jungle Tribeland*,,20,100% Control,-,-,-,2000,-,-,-,Treasure Putetto spawns randomly when map begins.
+Amurent Forestland,Rock Turtle Nest,Yuela,22,100% Control,Stage Clear,All Enemies Defeated ,-,2200,30,Zeus Gem,-,"Requires Yuela, Serawi and Emilita on first visit."
+Amurent Forestland,Unexplored Ruins,Emelita,26,100% Control,Stage Clear,Collect All Treasures,-,6000,80,Wind Circle,-,
+Chaotic Warground,*Wartorn Ruins*,,26,100% Control,-,-,-,2600,-,-,-,Chest is NG+ only.
+Chaotic Warground,Serpent Road,,28,100% Control,Stage Clear,Collect All Treasure Chests,-,3800,20,Demon Hammer,-,
+Cliffside Church,*Mountain in the Sky*,,7,100% Control,-,-,-,700,-,-,-,
+Cliffside Church,Trail to the Church,,10,100% Control,Stage Clear,All Enemies Defeated ,-,1000,35,Grotina,-,Hidden area open at turn 15.
+Cliffside Church,Hallowed Ground,,30,100% Control,Stage Clear,Close All Green Boxes,-,2600,30,Iris Gem,-,Open top 2 chests.
+Cliffside Church,Mountain Path,,60,100% Control,Stage Clear,Collect All Treasures and Chests,Use All Teleport Gates,10000,80,Dampener Bracelet,Goddess Sculpture,
+Deadbeat Dungeon,*Deadbeat Door*,,1,100% Control,-,-,-,5000,-,-,-,"Doing anything adds Deadbeat title. (No effect, only shame)"
+Deadbeat Dungeon,*Deadbeat Graduates*,,12,100% Control,-,-,-,8000,-,-,-,
+Deadbeat Dungeon,*Divine Deadbeats*,,20,100% Control,-,-,-,10000,-,-,-,
+Deadbeat Dungeon,*Deadbeat Kings*,,28,100% Control,-,-,-,15000,-,-,-,
+Deadbeat Dungeon,*Deadbeat God*,,70,100% Control,-,-,-,30000,-,-,-,Defeating the King Putetto removes Deadbeat title.
+Dijenel Borderland,*Monster Nest*,,20,100% Control,-,-,-,2400,-,-,-,Help Gutehound Pup to event point.
+Dijenel Borderland,Troll's Lair,,23,100% Control,Stage Clear,Zombie Goble Appears,-,2600,30,Mercury Stone,-,Capture all portals but northern < 20 turns to make zombie spawn.
+Forest of Souls,*Spiritual Woods*,,7,100% Control,-,-,-,700,-,-,-,
+Forest of Souls,Noxious Woodland,,10,100% Control,Stage Clear,Suppress The Northwestern Base,-,1000,20,Vulcan Stone,-,
+Forest of Souls,Polluted Upstream,,10,100% Control,Stage Clear,Claim Island Collection Point,-,1000,40,Purple Crystal,-,
+Forest of Souls,Divergent River,Emelita,23,100% Control,Stage Clear,Collect All Cards,-,2800,40,Pegasus Gem,-,
+Forest of Souls,Mare Sisters Lair,,28,100% Control,Stage Clear,Suppress The Isolated Portal,Enter A Swamp,3000,20,Missing Link,Nyx Gem,Spina Protol appears after 35 turns until killed once.
+Garden Ruins,Mausoleum,Emelita,28,100% Control,Stage Clear,Enter Electricity 3 Times ,-,4800,40,Athena Gem,-,
+Garden Ruins,Sealed Cave,Emelita,36,100% Control,Stage Clear,Claim All Collection Points,Enter Electricity 5 Times ,7000,30,Aphrodite Gem,Ancient Cannon,Start of Emelita final sequence.
+Gushimera Temple,Road to Gefaria,NG+,55,100% Control,Stage Clear,Use All Teleport Gates ,-,15000,30,Bacteria Cultures,-,Immediately proceed to next map after completion first time.
+Gushimera Temple,Ryugehl,NG+,55,100% Control,Stage Clear,All Doors Opened,Map Suppressed Within 9 Turns,15000,30,Aquarium,CADD Desk,
+Kania Wastelands,*Blockaded Area*,,20,100% Control,-,-,-,2000,-,-,-,Seal Stone well.
+Kania Wastelands,Blitz Moors,Yuela,20,100% Control,Stage Clear,Units on All Four Corners,-,2000,10,Earth Circle,-,Enemies spawn after clearing.
+Kania Wastelands,Ominous Portals,NG+,50,-,-,-,-,-,-,-,-,Can only enter map once
+Kania Wastelands,Retreat of Souls,NG+,,-,-,-,-,-,-,-,-,"Part 2 of Kania Wastelands - Ominous Portals. 
+Can only enter map once."
+Lake Shisetika,*Western Shore*,,4,100% Control,-,-,-,400,-,-,-,
+Lake Shisetika,Southern Shore,,5,100% Control,Stage Clear,All Monster Portals Suppressed,-,500,30,Undine Necklace,-,Orange Putetto spawns here.
+Lake Shisetika,Kalenri River,Serawi,24,100% Control,Stage Clear,All Monster Portals Suppressed,Map Suppressed Within 9 turns,6000,80,Zeus Gem,Fabulous Carpet,"On first visit, 10 Excavation and 0 Harvest locations"
+Lake Shisetika,Central Lake,,28,100% Control,Stage Clear,All Enemies Defeated ,-,2800,25,Tear of Mars,-,
+Lake Shisetika,Frozen Lake,,30,-,-,-,-,-,-,-,-,Can only enter map once.
+Lake Shisetika,Kalenri Floodgates,Serawi,32,100% Control,Stage Clear,All Enemies Defeated ,-,8000,100,Hephaestus Gem,-,
+Limestone Caverns,Tengu's Abode,Yuela,22,100% Control,Stage Clear,Suppress the Underwater Portal,40 Turns Pass,3000,30,Sword Cane,Aquarium,"Requires Yuela, Serawi and Emilita on first visit."
+Limestone Caverns,*Stream Cave*,,24,100% Control,-,-,-,2400,-,-,-,
+Limestone Caverns,Cave Entrance,Yuela,27,100% Control,Stage Clear,Claim All Collection Points,Collect Treasure Chest,1500,20,Psychic Skeleton,Siren Gem,"Requires Yuela, Serawi and Emilita on first visit."
+Limestone Caverns,Rogue's Den,,30,100% Control,Stage Clear,Collect All Treasure Chests,All Flags Taken Within 9 Turns,8000,50,Crimson Bow,Huge Aquarium,Choose Rich Merchants for 2x Gantz's Treasures to spawn.
+Mercy Light Valley,Zihito Pass,NG+,60,100% Control,Stage Clear,Collect The Hidden Treasure,Control Deployment Gate,30000,30,Double Bed,Private Shelves,
+Mirage Forest,Burning Sands,Append 2.0,90,100% Control,Stage Clear,Discover All Collection Points,> 70% Control Within 6 Turns,30000,150,Solgash Replica,Tower of Babel,Non-earth aligned units drained each turn.
+Misanshel,Illusive Cliff,,26,100% Control,Stage Clear,Enter Barriers  5 Times,Exactly 60% Control,2600,30,Poseidon Gem,Pan Gem,Barriers means delpetion fields.
+Misanshel,Eternal Sanctuary,,70,100% Control,Stage Clear,Suppress All Deployment Points,Enter All Barrier Fields,15000,80,Resistance Bracelet,Sky Mana Staff,Only Holy aligned units immune to drain effect
+Morigawa Palace,Cocoon Shrine,Serawi,40,-,-,-,-,-,-,-,-,Final location of Serawi route.
+Phema Mountains,Thunder Peak,Append 2.0,90,100% Control,Stage Clear,Collect All Treasures and Chests,100% Control Within 8 Turns,30000,180,A Certain Railgun,Dragon Roost,"Requires Gaptahl on first visit. 
+Random lightning strikes"
+Phema Sluicegate,Parallel Rivers,Append 2.0,90,100% Control,Stage Clear,All Monster Portals Suppressed,Collect All Treasure Chests,30000,160,Snow Garden,Water Tunnel,"Requires Ragsmuena on first visit.
+Hidden area NE of bottom base. Requires Teleport."
+Rosean Mountains,Flame Fox's Den,,10,100% Control,Stage Clear,Enter Flame Pit ,-,1000,30,Ifrit Necklace,-,
+Rosean Mountains,*Hidden Volcano Path*,,15,100% Control,-,-,-,1500,-,-,-,Orange Putetto spawns here.
+Rosean Mountains,Baked Clay Foothills,,15,100% Control,Stage Clear,Collect All Treasures ,-,1500,25,Darksun Bow,-,
+Rosean Mountains,Scorching Caves,,18,100% Control,Stage Clear,Collect All Treasures and Chests,-,1800,30,Cerberus Gem,-,
+Rosean Mountains,Giant's Mine,,23,100% Control,Stage Clear,Collect All Cards,< 3 Enemes Left Within 5 Turns,2800,30,Clotho Gem,Fire Circle,
+Runic Forest Ruins,*Ancient Ruins*,,14,100% Control,-,-,-,1400,-,-,-,Fairy Candlestick opens Mercy Light Valley.
+Runic Forest Ruins,Prayer Grounds,Emelita,17,100% Control,Stage Clear,All Monster Portals Suppressed,Map Suppressed Within 6 Turns,2200,10,Stuffed Polar Bear,Plutus Gem,
+Runic Forest Ruins,Scorched Battleground,,17,100% Control,Stage Clear,All Doors Opened,Exactly 50% Control,1700,60,Warrior Proof,Tear of Mars,
+Runic Forest Ruins,Ancient Village,,30,100% Control,Stage Clear,Capture Northern Deployment Gate,Collect All Treasures and Chests ,3100,20,Tiger Skin,Stuffed Bear,
+Shigen Palace,Holy Palace,Yuela,40,-,-,-,-,-,-,-,-,"Yuela final sequence, part 5. Can only enter map once."
+Shipwreck Beach,Beached Shipwreck,NG+,50,-,-,-,-,-,-,-,-,Can only enter map once.
+Shipwreck Beach,Drifting Shores,NG+,50,-,-,-,-,-,-,-,-,Can only enter map once.
+Shipwreck Beach,Road to the Coast,NG+,50,-,-,-,-,-,-,-,-,Can only enter map once. Unlocks Roka for new games.
+Shrine of Flame,Fox Shrine,,30,100% Control,Stage Clear,Collect Hidden Card,Map Suppressed Within 9 Turns,4000,30,Fire Crystal,Cerberus Gem,
+Shrine of Flame,Ravaged Area,Yuela,32,100% Control,Stage Clear,Collect Hidden Treasure,Map Suppressed Within 9 Turns,5600,20,Lime Kiln,Shrine,"Requires Wil, Yuela, Emelita, Serawi and Kohakuren on first visit."
+Shrine of Flame,Invaded Volcano,Serawi,38,100% Control,Stage Clear,All Monster Portals Suppressed,Map Suppressed Within 8 Turns,5600,50,Clotho Gem,Mat,"Requires Yuela, Emelita, Serawi and Kohakuren on first visit.
+Game over if Control less than 50%"
+Valkyrie Falls,Land of Regrets,Append 2.0,90,100% Control,Stage Clear,Collect All Cards,NW Base Captured Within 5 Turns,30000,170,Floating Garden,Devil's Bath,Requires Kohakuren on first visit.
+Yuidora,Illegal Dumping Site,Serawi,,-,-,-,-,-,-,-,-,Can only enter map once
+Yuidora,Yuidora,Emelita,,-,-,-,-,-,-,-,-,"Emilita final sequence, part 2. Can only enter map once."
+Yuidora,Yuidora Gate,,,-,-,-,-,-,-,-,-,Elizasleyn battle.
+Yuidora,Yuidora Gate,Emelita,,-,-,-,-,-,-,-,-,"Emilita final sequence, part 3. Can only enter map once."
+Yuidora,Yuidora Outskirts,Emelita,,-,-,-,-,-,-,-,-,"Emilita final sequence, part 4. Can only enter map once."
+Yuidora,Yuidora Outskirts,Yuela,,-,-,-,-,-,-,-,-,"Yuela final sequence, part 1 & 2. Can only enter map twice."
+Yuidora,Yuidora Sewer,Serawi,,-,-,-,-,-,-,-,-,Can only enter map once.
+Yuidora Mine,Guild Test Area,,1,100% Control,Stage Clear,Control All Deployment Gates ,-,100,10,Jupiter Stone,-,
+Yuidora Mine,Training Ground,,4,100% Control,Stage Clear,Defeat the Rocktoise ,-,400,20,Gnome Necklace,-,"Rocktoise appears at turn 15. 
+Spina Protol appears after 35 turns until killed once."
+Yuidora Mine,*Sediment Corridor*,,5,100% Control,-,-,-,500,-,-,-,
+Yuidora Mine,Bat Tunnel,,12,100% Control,Stage Clear,Claim All Collection Points ,-,1200,40,Demon Necklace,-,
+Yuidora Mine,*Bottomless Pit*,,20,100% Control,-,-,-,2000,-,-,-,Spina Protol appears after 35 turns until killed once.
+Yuidora Mine,*Siege Grounds*,,22,100% Control,-,-,-,2400,-,-,-,
+Yuidora Mine,Alchemist Test Grounds,,26,100% Control,Stage Clear,All Green Chests Open ,-,4000,60,Heaven Necklace,-,Top left and bottom middle chests.
+Yuidora Mine,Dark Cavern,,32,100% Control,Stage Clear,Control All Deployment Gates ,-,3200,25,Haniwa Statue,-,
+Yuidora Mine,Hell Corridor,Yuela,35,100% Control,Stage Clear,Collect All Cards ,-,2000,10,Chronos Gem,-,
+Yuidora Mine,Secret Seal,Yuela & Serawi,35,100% Control,Stage Clear,All Monster Portals Suppressed,Trigger A Spike Trap Three Times,5000,70,Tanuki,Lachesis Gem,"Requires Yuela, Serawi and Emilita on first visit."
+Yuidora Mine,Endangered Seal,Serawi,38,-,-,-,-,-,-,-,-,"Requires Yuela, Emelita and Serawi. 
+Can only enter map once."
+Yuidora Mine,Hidden Passage,Yuela,38,100% Control,Stage Clear,Close All Doors ,-,4600,15,Atropos Gem,-,"Yuela final sequence, part 3."
+Yuidora Mine,Sin Gate,NG+,60,100% Control,Stage Clear,Collect The Locked Up Cards,Map Suppressed Within 8 turns,8000,30,Western Aquarium,Seal Tank,"Requires Yuela, Serawi and Emilita on first visit."
+Yuidora Mine,Ragena Ruins,NG+,65,100% Control,Stage Clear,Trigger A Spike Trap,Open All Doors,10000,40,Chronos Gem,Cell Cultures,Costumes available after clear.
+Yuidora Mine,Beshtora Seal,NG+,70,100% Control,Stage Clear,Open All Treasure Chests,Use All Hidden Teleport Gates,10000,40,Wonder Cauldron,Sultan's Bed,"Costumes available after clear.
+Asmodeus' Lair. Complete all other level 70 maps to open."
+Yuidora Mine,Blockaded Pit,NG+,70,100% Control,Stage Clear,Open The Treasure Chest,All Monster Portals Suppressed,10000,40,Decorative Armor,Ornamental Armor,
+Yuidora Mine,Dark Road,NG+,70,100% Control,Stage Clear,Enter Electricity,Enter Flame Pit,10000,40,Clay Statue,Handsome Statue,"Only Wil, Yuela, Serawi and Emelita on first visit."
+Yuidora Mine,Demonic Banquet,NG+,70,100% Control,Stage Clear,All Enemies Defeated,All Monster Portals Suppressed,10000,40,Eggy,Outdoor Grill,
+Yuidora Mine,Sealed Ground,NG+,70,100% Control,Stage Clear,Control All Deployment Gates,Collect The Hidden Chest,10000,40,Heirloom,Children's Slide,Enemies spawn after clearing.
+Yuidora Mine,Untouchable Cage,NG+,70,100% Control,Stage Clear,Trigger a Spike Across The Water,Collect All Treasures And Chests,10000,40,Pan Gem,Honeymoon Bed,Unlocks Blockaded Pit and Dark Road.
+Yuidora Mine,Isolated Path,NG+,75,100% Control,Stage Clear,Collect Card In Centre Passage,Enter A Marsh 5 Times,10000,40,Animal Pelt,Black Bear Pelt,"Only Wil, Aht, Suina, Uya and Crayl on first visit."
+Yuidora Mine,Eroding Menace,NG+,80,100% Control,Stage Clear,Enter A Swamp,Exactly 80% Control,10000,40,Azure Dragon,Red Cauldron,
+Yuidora Mine,Hinaos Hall,NG+,80,100% Control,Stage Clear,Open The Hidden Chest,Open All Doors,10000,40,Soldier Armor,Putetto Shelf,
+Yuidora Mine,Isolated Battlefield,NG+,80,100% Control,Stage Clear,Open The Hidden Chest,Trigger A Hazard 10 Times,10000,40,Ram Mount,Wooden Swing,"Wil, Melodiana, Sharty, Crayanne and Paraskevas on first visit."
+Yuidora Mine,Strange Cavern,NG+,80,100% Control,Stage Clear,Control All Deployment Gates,Collect The Hidden Card,10000,40,Bull Mount,Stable,
+Yuidora Mine,Suppression Cavity,NG+,80,100% Control,Stage Clear,All Enemies Defeated,All Treasure Obtained,10000,40,Plain Kimono,Djinn Bottle,
+Yuidora Mine,Verdant Cave,NG+,80,100% Control,Stage Clear,Open All Treasure Chests,Collect All Cards,10000,40,Koi Pond,Food Stall,Open by completing all level 70 except Dark Road.
+Yuidora Mine,Closing Space,NG+,90,100% Control,Stage Clear,Open The Hidden Chest,Collect the Hidden Treasure ,10000,40,Deer Mount,Water Wheel,"Only Wil, Kohakuren, Gaptahl, Elizasleyn and Ragsmuena on first visit."
+Yuidora Mine,Corrupt Dungeon,NG+,90,100% Control,Stage Clear,Control All Deployment Gates,Collect All Treasures,10000,40,Alluring Statue,Wooden Horse,"Yuela, Serawi and Emelita trapped on first visit."
+Yuidora Mine,Oppression Corridor,NG+,90,100% Control,Stage Clear,Collect All Cards,All Enemies Defeated,10000,40,Vending Machine,Mermaid Tank,
+Yuidora Mine,Devil Bird Nest,NG+,95,100% Control,Stage Clear,All Monster Portals Suppressed,Collect The Devil's Treasure,10000,40,Insect Garden,Fire Extinguisher,
+Yuidora Mine,Room of Legensaad,NG+,95,100% Control,Stage Clear,Use The Teleport Gate,Collect The Card In The Center,10000,100,Light Circle,Dark Circle,
+Yuidora Woodland,Peaceful Grounds,,2,100% Control,Stage Clear,All Enemies Defeated,-,200,10,Diana Stone,-,1 Harvest point available after first visit.
+Yuidora Woodland,Sunlit Clearing,,3,100% Control,Stage Clear,Collect the Treasure ,-,300,20,Phoebus Stone,-,
+Yuidora Woodland,Wood of Mana,,5,100% Control,Stage Clear,Fesp Appears ,-,500,30,Sprite Necklace,-,Orange Putetto spawns here.
+Yuidora Woodland,Fruitful Woods,Serawi,14,100% Control,Stage Clear,Collect All Cards ,-,3200,20,Hephaestus Gem,-,Spina Protol appears after 35 turns until killed once.
+Yuidora Woodland,Preserved Forest,Serawi,26,100% Control,Stage Clear,Claim all Collection Points,Claim the Hidden Treasure ,4000,30,Ares Gem,Beautiful Carpet,
+Yuidora Woodland,Dirwong Forest,Serawi,36,100% Control,Stage Clear,Collect All Cards,Collect the Hidden Treasure ,4400,40,Artemis Gem,Goat Mount,
+Yuma Lake,Lake Passage,,14,100% Control,Stage Clear,Enter Marsh 3 Times,-,1400,25,Siren Gem,-,1 Excavation point available after first visit.
+Yuma Lake,*Underground Lake*,,16,100% Control,-,-,-,1600,-,-,-,
+Yuma Lake,Lake of Souls,,20,100% Control,Stage Clear,Map Suppressed Within 8 Turns,Purchase All Recipes,2000,35,Siren Gem,Demeter Gem,Secret recipe store in SW corner.
+Yuma Lake,Forgotten Caverns,,24,100% Control,Stage Clear,All Monster Portals Suppressed,Suppress Fish Room < 5 Turns,4000,30,Scale Shield,Hermes Gem,"HP, SP and FS decrease each turn. 
+Treasure Putetto spawns randomly when map begins."
+Yuma Lake,Western Shores,Yuela,30,100% Control,Stage Clear,Claim Locked-up Collection Point,Treasure Putetto Appears,3900,30,Apollo Gem,Water Circle,"Requires Yuela, Serawi and Emilita on first visit. 
+Treasure Putetto spawns randomly when map begins."
+Yusof Riverbed,Riverside Ruins,,28,100% Control,Stage Clear,Use The Hidden Teleport Gate,River Suppressed Within 3 Turns,5000,20,Barrier Ring,Barrier Staff,Hidden Teleport appears every 10th turn.
+Yusof Riverbed,Sealed Darkness,NG+,55,-,-,-,-,-,-,-,-,"Test Soulseal Staff For Lyphia. Can only enter map once. 
+Unlocks Lyphia and Evelyn for new games."
+,Road to Phema Mountains,,,-,-,-,-,-,-,-,-,Can only enter map once.
+,Road to Zof-Retol,,,-,-,-,-,-,-,-,-,Can only enter map once.
+,Zof-Retol Garrison,Yuela,,-,-,-,-,-,-,-,-,"Yuela final sequence, part 4. Can only enter map once."

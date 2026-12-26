@@ -1,0 +1,201 @@
+
+{{God Catching Alchemy Meister nav}}
+
+==Workshop==
+Workshop has four parts: store (place for selling items), room (place for learning new recipes and living), workplace (place for items creation), garden (place for rest). Each place has two common parameters (number of free slots for furniture and cost of upkeep for each day) and several unique.
+===Store===
+If you leave someone to sell items, their figures will be displayed in this part of workshop. Placing furniture here helps improve your income.
+{| border="1" cellpadding="1" cellspacing="1" style="width: 650px"
+! scope="row"|
+店舗 (Store)
+! scope="col"|LV1
+! scope="col"|LV2
+! scope="col"|木製の商品棚
+! scope="col"|木製の武器立て
+! scope="col"|木製の受付
+|-
+! scope="row"|Free place
+|1
+|2
+|
+|
+|
+|-
+! scope="row"|Upkeep cost
+|3
+|5
+|
+|
+|
+|-
+! scope="row"|Number of sales
+|4
+|5
+| +2
+|
+|
+|-
+! scope="row"|Purchase desire
+|60%
+|70%
+|
+| +2%
+|
+|-
+! scope="row"|Rate of coming to store
+|60%
+|70%
+|
+|
+|
+|-
+! scope="row"|Price increase
+|100%
+|105%
+|
+|
+| +2%
+|}
+To set your characters as shop keepers you need to enter Items section and there will be two three buttons under the list of characters: Check status, Set as explorer, Set as shop keeper. Different characters perform differently in shop (Yuera is the worst, even worse than Ato - mud golem, so don't leave her in a shop). You can check how well character will perform in shop by checking his status screen (接客 - how good he is in serving his clients).
+
+
+{| border="1" cellpadding="1" cellspacing="1" style="width: 650px"
+! scope="row"|
+! scope="col" style="width: 80px"|Default shopkeeper
+! scope="col"|ユエラ
+! scope="col"|エミリッタ
+! scope="col"|セラヴァルウィ
+! scope="col"|アト
+! scope="col"|水那
+|-
+! scope="row"|接客
+|10
+|4
+|42
+|26
+|12
+|16
+|}
+===Room===
+'''Knowledge '''helps in unlocking new recipes (you need around 22 knowledge to unlock recipe 7-colored thread, that you will need for upgrading your clothes)
+
+'''Number of shop keepers''' - maximum number of people you can leave in a store.
+{| border="1" cellpadding="1" cellspacing="1" style="width: 650px"
+! scope="row"|部屋 (Room)
+! scope="col"|LV1
+! scope="col"|LV2
+! scope="col"|小さな本棚
+! scope="col"|硬いベッド
+! scope="col"|飾り刀
+|-
+! scope="row"|Free place
+|2
+|3
+|
+|
+|
+|-
+! scope="row"|Upkeep cost
+|2
+|4
+|
+|
+|
+|-
+! scope="row"|Knowledge (知識)
+|0
+|10
+| +4
+|
+| +2
+|-
+! scope="row"|Number of shop keepers (店員数)
+|1
+|1
+|
+| +1
+|
+|}
+
+===Workplace===
+{| border="1" cellpadding="1" cellspacing="1" style="width: 650px"
+! scope="row"|工房 (Workplace)
+! scope="col"|LV1
+! scope="col"|LV2
+! scope="col"|合成壺
+! scope="col"|作業台
+! scope="col"|素材箱Ⅰ
+! scope="col"|溶炉
+|-
+! scope="row"|Free place
+|1
+|3
+|
+|
+|
+|
+|-
+! scope="row"|Upkeep cost
+|2
+|4
+|
+|
+|
+|
+|-
+! scope="row"|Equipment (設備)
+|0
+|1
+| +1
+|
+| +1
+| +2
+|-
+! scope="row"|Information (情報)
+|0
+|10
+|
+| +2
+|
+|
+|-
+! scope="row"|Variation (変異)
+|100%
+|104%
+| +5%
+|
+|
+| +5%
+|}
+*Can't understand what these parameters influence. Maybe someone else will add more info.
+
+===Garden===
+It seems you will be able to open some event if you decorate your garden with good sense, but now there are only 2 items there (巨大豆の畑 and 地衣野菜の畑), that both raise by 2 in any combination.
+
+
+{| border="1" cellpadding="1" cellspacing="1" style="width: 650px"
+! scope="row"|
+庭園 (Garden)
+! scope="col"|LV1
+! scope="col"|LV2
+! scope="col"|巨大豆の畑
+! scope="col"|地衣野菜の畑
+|-
+! scope="row"|Free place
+|1
+|2
+|
+|
+|-
+! scope="row"|Upkeep cost
+|2
+|3
+|
+|
+|-
+! scope="row"|Sense (センス)
+|0
+|10
+| +2
+| +2
+|}

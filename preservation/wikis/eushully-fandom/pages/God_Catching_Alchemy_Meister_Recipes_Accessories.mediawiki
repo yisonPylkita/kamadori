@@ -1,0 +1,337 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+===装飾 (Accessories)===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! rowspan="2" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" style="white-space:nowrap;text-align:center;"|Name
+! rowspan="2" style="white-space:nowrap;text-align:center;"|Recipe
+! colspan="3" style="white-space:nowrap;text-align:center;"|Requirements
+|-
+! style="white-space:nowrap;text-align:center;"|Guild
+! style="white-space:nowrap;text-align:center;"|Synth
+! style="white-space:nowrap;text-align:center;"|Other
+|-
+| scope="row"|001
+| style="white-space: nowrap;"|Soldier Ring
+| style="white-space: nowrap;"|Corshino Steel x1<br />Red Stone x1<br />Red Liquid x1
+|
+|
+| style="white-space: nowrap;"|Soldier Ring leveled
+|-
+| scope="row"|002
+| style="white-space: nowrap;"|Gladiator Ring
+| style="white-space: nowrap;"|Seton Steel x1<br />Red Stone x1<br />Red Liquid x1
+|
+| D
+| style="white-space: nowrap;"|Gladiator Ring leveled
+|-
+| scope="row"|003
+| style="white-space: nowrap;"|Iron Wall Ring
+| style="white-space: nowrap;"|Corshino Steel x1<br />Green Stone x1<br />Green Liquid x1
+|
+|
+| style="white-space: nowrap;"|Iron Wall Ring leveled
+|-
+| scope="row"|004
+| style="white-space: nowrap;"|Fortress Ring
+| style="white-space: nowrap;"|Seton Steel x1<br />Green Stone x1<br />Green Liquid x1
+|
+| D
+| style="white-space: nowrap;"|Fortress Ring leveled
+|-
+| scope="row"|005
+| style="white-space: nowrap;"|Tower Necklace
+| style="white-space: nowrap;"|Corshino Steel x1<br />Magic Stone x1<br />Golden Liquid x1
+|
+|
+| style="white-space: nowrap;"|Tower Necklace leveled
+|-
+| scope="row"|006
+| style="white-space: nowrap;"|Heaven Necklace
+| style="white-space: nowrap;"|Seton Steel x1<br />Magic Stone x1<br />Golden Liquid x1
+|
+| D
+| style="white-space: nowrap;"|Heaven Necklace leveled
+|-
+| scope="row"|007
+| style="white-space: nowrap;"|Shield Ring
+| style="white-space: nowrap;"|Corshino Steel x1<br />Purple Stone x1<br />Purple Liquid x1
+|
+| style="white-space: nowrap;"|
+| Shield Ring leveled
+|-
+| scope="row"|008
+| style="white-space: nowrap;"|Barrier Ring
+| style="white-space: nowrap;"|Seton Steel x1<br />Purple Stone x1<br />Purple Liquid x1
+|
+| D
+| style="white-space: nowrap;"|Barrier Ring leveled
+|-
+| scope="row"|009
+| style="white-space: nowrap;"|Mining Bracelet
+| style="white-space: nowrap;"|Earth Bones x2<br />Worm Blood x2<br />White Stone
+|
+|
+| style="white-space: nowrap;"|"Kalenri's Floodgates" quest started<br />(Serawi route only)
+|-
+| scope="row"|010
+| style="white-space: nowrap;"|Fish Bracelet
+| style="white-space: nowrap;"|Serpent Fang x1<br />Fish Scale x1<br />Blue Stone x1
+| 3
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|011
+| style="white-space: nowrap;"|Magma Bracelet
+| style="white-space: nowrap;"|Flame Stone x1<br />Fire Claw x1<br />Red Stone x1
+| 4
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|012
+| style="white-space: nowrap;"|Mole Bracelet
+| style="white-space: nowrap;"|Magic Sand x1<br />Goble Fang x1<br />Black Stone x1
+| 5
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|013
+| style="white-space: nowrap;"|Rubber Bracelet
+| style="white-space: nowrap;"|Gallstones x1<br />Electric Fang x1<br />Green Stone x1
+| 6
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|014
+| style="white-space: nowrap;"|Hawkeye Bracelet
+| style="white-space: nowrap;"|Huge Talon x1<br />Floating Stone x1
+| 7
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|015
+| style="white-space: nowrap;"|Canceller Bracelet
+| style="white-space: nowrap;"|Dampener Bracelet x1<br />Resistance Bracelet x1
+|
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|016
+| style="white-space: nowrap;"|Gnome Necklace
+| style="white-space: nowrap;"|Gnome Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Aht friendship
+|-
+| scope="row"|017
+| style="white-space: nowrap;"|Undine Necklace
+| style="white-space: nowrap;"|Undine Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Suina friendship
+|-
+| scope="row"|018
+| style="white-space: nowrap;"|Ifrit Necklace
+| style="white-space: nowrap;"|Ifrit Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Uya friendship
+|-
+| scope="row"|019
+| style="white-space: nowrap;"|Sprite Necklace
+| style="white-space: nowrap;"|Sprite Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Crayl friendship
+|-
+| scope="row"|020
+| style="white-space: nowrap;"|Angel Necklace
+| style="white-space: nowrap;"|Angel Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Melodiana friendship
+|-
+| scope="row"|021
+| style="white-space: nowrap;"|Demon Necklace
+| style="white-space: nowrap;"|Demon Essence x1<br />Magic Stone x1
+|
+|
+| style="white-space: nowrap;"|Sharty friendship
+|-
+| scope="row"|022
+| style="white-space: nowrap;"|Iron Buckler
+| style="white-space: nowrap;"|Ore x2
+| 1
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|023
+| style="white-space: nowrap;"|Soldier's Shield
+| style="white-space: nowrap;"|Corshino Steel x1<br />Ore x1
+| 2
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|024
+| style="white-space: nowrap;"|Knight's Shield
+| style="white-space: nowrap;"|Seton Steel x1<br />Magic Stone x1
+| 3
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|025
+| style="white-space: nowrap;"|Mithril Shield
+| style="white-space: nowrap;"|Mithril x1<br />White Stone x1
+| 4
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|026
+| style="white-space: nowrap;"|Reyshia Shield
+| style="white-space: nowrap;"|Reyshia Steel x1<br />Floating Stone x1
+| 8
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|027
+| style="white-space: nowrap;"|Leather Buckler
+| style="white-space: nowrap;"|Lizard Skin x1<br />Lizard Claw x1
+| 2
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|028
+| style="white-space: nowrap;"|Skin Shield
+| style="white-space: nowrap;"|Electric Skin x1<br />Electric Claw x1
+| 3
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|029
+| style="white-space: nowrap;"|Carapace Shield
+| style="white-space: nowrap;"|Insect Shell x1<br />Goble Claw x1
+| 4
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|030
+| style="white-space: nowrap;"|Dragon Shield
+| style="white-space: nowrap;"|Chamyl Skin x1<br />Chamyl Claw x1
+| 5
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|031
+| style="white-space: nowrap;"|Angelwing Shield
+| style="white-space: nowrap;"|Angel Feather x1<br />Angel Halo x1<br />Angel Essence x1<br />Angel Beads x1
+| 7
+|
+| style="white-space: nowrap;"|
+|-
+| scope="row"|032
+| style="white-space: nowrap;"|Reaper Bane
+| style="white-space: nowrap;"|Mole Bracelet x1<br />Electric Rock x3<br />Ghost Essence x5
+|
+|
+| style="white-space: nowrap;"|"Thunder Peak" dungeon cleared
+|-
+| scope="row"|033
+| style="white-space: nowrap;"|Faithful Necklace
+| style="white-space: nowrap;"|Fish Bracelet x1<br />Swan Grass x4<br />Ghost Essence x5
+|
+|
+| style="white-space: nowrap;"|"Parallel Rivers" dungeon cleared
+|-
+| scope="row"|034
+| style="white-space: nowrap;"|Bullseye Bracelet
+| style="white-space: nowrap;"|Rubber Bracelet x1<br />Desert Sand x6<br />Ghost Essence x5
+|
+|
+| style="white-space: nowrap;"|"Burning Sands" dungeon cleared
+|-
+| scope="row"|035
+| style="white-space: nowrap;"|Piercing Bracelet
+| style="white-space: nowrap;"|Magma bracelet x1<br />Philosopher Stone x3<br />Ghost Essence x5
+|
+|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+| scope="row"|036
+| scope="row" style="white-space: nowrap;"|Desperation Bracelet
+| style="white-space: nowrap;"|Hawkeye Bracelet x1<br />Angel's Charm x4<br />Ghost Essence x5
+|
+|
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared
+|-
+| scope="row"|037
+| scope="row" style="white-space: nowrap;"|Beautiful Jewels
+| style="white-space: nowrap;"|Nightmare Necklace x3<br />Lucky Bracelet x2<br />Rien Stone x5<br />Bag of Gems x5
+| 10
+| M
+| style="white-space: nowrap;"|"Land of Regrets" dungeon cleared<br />250 Sense
+|-
+| scope="row"|038
+| style="white-space: nowrap;"|Saint's Necklace
+| style="white-space: nowrap;"|Goddess Sculpture x1<br />Sacred Charm x1<br />Angel Beads x1
+| 10
+| M
+| style="white-space: nowrap;"|"Ultimate Recipe" obtained
+|-
+| scope="row"|039
+| style="white-space: nowrap;"|Red Mantle
+| style="white-space: nowrap;"|Red String x15<br />Bushy Hair x10<br />Elemental Essence x2
+|
+|
+| style="white-space: nowrap;"|250 Sense<br />Leguna joined
+|-
+| scope="row"|040
+| style="white-space: nowrap;"|Animation Stone
+| style="white-space: nowrap;"|Bronze Coin x5<br />Magic Sand x5<br />Elemental Essence x2
+|
+|
+| style="white-space: nowrap;"|250 Knowledge<br />Stone Golem joined
+|}
+
+==Mutations==
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! style="white-space:nowrap;text-align:center;"|No.
+! style="white-space:nowrap;text-align:center;"|Name
+! style="white-space:nowrap;text-align:center;"|Mutation
+|-
+| scope="row"|009
+| style="white-space: nowrap;"|Mining Bracelet
+| style="white-space: nowrap;"|Master Key
+|-
+| scope="row"|016
+| style="white-space: nowrap;"|Gnome Necklace
+| style="white-space: nowrap;"|Mountain Necklace
+|-
+| scope="row"|017
+| style="white-space: nowrap;"|Undine Necklace
+| style="white-space: nowrap;"|Blizzard Necklace
+|-
+| scope="row"|018
+| style="white-space: nowrap;"|Ifrit Necklace
+| style="white-space: nowrap;"|Inferno Necklace
+|-
+| scope="row"|019
+| style="white-space: nowrap;"|Sprite Necklace
+| style="white-space: nowrap;"|Typhoon Necklace
+|-
+| scope="row"|020
+| style="white-space: nowrap;"|Angel Necklace
+| style="white-space: nowrap;"|Sanctified Necklace
+|-
+| scope="row"|021
+| style="white-space: nowrap;"|Demon Necklace
+| style="white-space: nowrap;"|Nightmare Necklace
+|-
+| scope="row"|039
+| style="white-space: nowrap;"|Red Mantle
+| style="white-space: nowrap;"|Pompous Mantle
+|-
+| scope="row"|040
+| style="white-space: nowrap;"|Animation Stone
+| style="white-space: nowrap;"|Almighty Stone
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Accessories)]]

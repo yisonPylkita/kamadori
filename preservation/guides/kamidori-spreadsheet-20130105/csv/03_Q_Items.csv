@@ -1,0 +1,38 @@
+Quest,Begin,Santoeril,Money requirements for sidequests,,Quest,Route,Begin,Item
+56,Ch 2,2000,A Good Drink,,92,NG+,Ch 1,"Automatic Broom in inventory, deliver to Eushully's House"
+57,Ch 2,5000,A Good Drink 2,,93,NG+,,"Pinking Vacuum in inventory, deliver to Eushully's House"
+29,Ch 4,20000,Clean Lake Shisetika,,94,NG+,,"Iron Kettle in inventory, deliver to Eushully's House"
+58,Ch 2,20000,A Good Drink 3,,95,NG+,,"Iron Bucket in inventory, deliver to Eushully's House"
+65,Ch 5,10000,Northern Book,,96,NG+,,"Iron Fan in inventory, deliver to Eushully's House"
+* 73,Ch 6,30000,Search for Gantz,,97,NG+,,"Ultimate Cleaner in inventory, deliver to Eushully's House"
+111,NG+,5000,Orange Jellies,,98,NG+,,"Eggplant Ramen in inventory, deliver to Eushully's House"
+112,NG+,10000,Church Escort,,99,NG+,,"Warm Straw in inventory, deliver to Eushully's House"
+113,NG+,80000,Escort to Misanshel,,100,NG+,,"Blade Upkeep Kit in inventory, deliver to Eushully's House"
+122,Append 2.0,100000,Tian's Invention,,101,NG+,,Synthesize Stia Vortex
+123,Append 2.0,500000,Tian's Invention 2,,102,NG+,,Synthesize a Jiden Kettle
+124,Append 2.0,1000000,Tian's Invention 3,,103,NG+,,Synthesize a Balt Bucket
+149,Append 2.0,500000,Mining Development,,104,NG+,,Synthesize a Rail Fan
+150,Append 2.0,800000,Magic Mining,,107,NG+,Ch 5,Install Hot Spring in Yard
+151,Append 2.0,1000000,Magic Mining 2,,109,NG+,Ch 3,Go to Shipwreck Coast
+152,Append 2.0,1500000,Liquid Collecting,,110,NG+,Ch 6,Synthesize Crimson Aegis
+153,Append 2.0,2000000,Liquid Collecting 2,,111,NG+,Ch 2,"Orange Jelly x5 in inventory, deliver to Hannah"
+,Total,7582000,,,118,Append 2.0,Ch 3,"Wood x20, Good Wood x20 in inventory. Go to Forest of Souls and step on event square"
+,,,,,119,Append 2.0,Ch 7,Fruit Spice x50 in inventory
+,,,,,120,Append 2.0,Ch 7,"50 Azure, Green and Yellow Fruit in inventory"
+,,,,,121,Append 2.0,Ch 7,"10 Barrels, Pair of Barrels and Barrel Piles in inventory"
+,,,,,125,Append 2.0,Ch 8,"Topaz x5, Sapphire x5, Emerald x5 in inventory"
+* Quest 73,,,,,126,Append 2.0,Ch 8,"Angel Feathers x20, Angel Halos x20, Angel Essences x20 in inventory"
+Cute Merchants cost less initially.,,,,,127,Append 2.0,Ch 8,Blue Liquid x20 in inventory
+Rich Merchants pay off better later.,,,,,128,Append 2.0,Ch 8,"Pearl Stones x10, Undine Tears x10, Chunks of Ice x10, Magic Sand x10 in inventory"
+,,,,,133,Append 2.0,Ch 9,Rainbow Shell x5 in inventory
+,,,,,134,Append 2.0,Ch 7,Partisan x10 in inventory
+,,,,,135,Append 2.0,Ch 7,Knight Shield x10 in inventory
+,,,,,136,Append 2.0,Ch 8,Pumpkin Rod in inventory
+,,,,,137,Append 2.0,Ch 8,Magic Broom in inventory
+,,,,,138,Append 2.0,Ch 8,"Mysterious Doll x3, Cactus Figure x3 in inventory"
+,,,,,139,Append 2.0,Ch 8,Rainbow Thread x10 in inventory
+,,,,,140,Append 2.0,Ch 7,Blue/Brown/Red/Green Cloth x10 in inventory
+,,,,,143,Append 2.0,Ch 7,Sanctified Necklace in inventory
+,,,,,144,Append 2.0,Ch 7,Ammonite Fossil x50 in inventory
+,,,,,146,Append 2.0,Ch 7,"Elegant Screen x3, Exquisite Vase x3, Impressive Scroll x3 in inventory"
+,,,,,147,Append 2.0,Ch 7,Plant Supplement Ω x10 in inventory

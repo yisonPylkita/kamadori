@@ -1,0 +1,7089 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+==Stages==
+
+===Stages basics===
+Each location on global map can contain several stages, that are unlocked as you gather/complete quests or progress further into the story. Some maps are restricted to specific story lines, while others are Free Maps, which do not have any bearing on the story. The character and map type is noted under Type.
+
+You can replay most maps as many times as you want to gather items/resources. Maps that are not replayable are those with no global location and those with no home base available.
+
+Each stage has several spots where you can get resources. Gathering spots are shown when they are in a zone of moving of any character, mining spots only shown if they are in a zone of moving of characters that have Mining skill.
+
+The levels of enemies in stages are the average level of your 5 highest level characters that are not at working at your shop. Enemies have a minimum level of the stage level and a maximum level of the stage level +10, there are some exceptions. The enemy level cap can be removed on a second and subsequent playthroughs.
+
+Experience rewarded for fighting is determined by the level difference of the combatants and the base level and exp rewarded of the enemy. The base stats of enemies can be viewed in the monster information tab in the information screen.
+
+Most stages have whirlpools that spawn monsters after a specified amount of time. In tables this is shown as '''Q1'''+'''Loc1'''('''T1''')+'''Loc2'''(x'''T2'''). '''Q1''' - starting amount of monsters when you enter the map. If several types of monsters spawn from the same portal, then this value can be different each time when you start battle. This is shown in the table as 0.5 for monsters sharing single portal, 0.25 for monsters sharing 2 portals, 0125 for 3 portal. '''Loc1''', '''Loc2''' - describe location of portals, for easier identifying (w - west, s - south, c - central, ne - north east). '''T1''' - amount of time before monster spawns from the portal (only once for battle, notice that there is no "x" before '''T1'''). x'''T2''' - amount of time, before monster spawns from this portal. You get new monster each '''T2''' turn (exception is turn 1 that is treated as turn 0). Examples:
+
+1. Scorching Caves (Rosean Mountains):
+
+Hellhound: 3.25+ne(x4)+s(x3)
+
+Labrador: 0.25+ne(x4)+s(x3)
+
+Means: when you start battle you can see 3 "Hellhound" and there will be 2 "Hellhound" or "Labrador" standing on two whirlpools located in the ne and s parts of the map. At turns 3, 6, 9, ... south whirlpool and at turns 4, 8, 12, 16, ... northeast whirlpool will spawn any of those two monsters
+
+2. Training Ground (Yuidora Mine)
+
+Rocktoise: nw(15)
+
+Means: when you start battle nw whirlpool will be empty, but in 15 turns it will spawn "Rocktoise", but won't spawn it again at turn 30.
+
+3. Troll's Lair (Dijenel Borderland)
+
+Troll: 4.125+w(x2)+e(x2)+c(x2)
+
+Cave Troll: 0.25+w(x2)+e(x2)
+
+Glou Troll: 0.5+c(x2)
+
+Means: .125 means that this monsters shares three whirlpools with other monsters. So the result is - when we start battle we see 4 "Troll" and have 3 whirlpools with any of those three giants on top of them. At turns 2, 4, 6, 8, ... new giants will spawn - "Troll" or "Cave Troll" on west and east whirlpools and "Troll" or "Glou Troll" on central whirlpool
+
+===Yuidora Mine (ユイドラ鉱脈) (1 day)===
+{| border="1" style="border-collapse: collapse; width:1100px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|[[God Catching Alchemy Meister: Sediment Corridor|Sediment Corridor]]
+|5
+|Free map
+|Stone
+|Green Grass
+|Earthman
+|4+se(x4)
+|100% Control
+|Santoeril (500)
+|Tear of Mars (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+Fresh Mud
+|Brown String
+|Green Putetto
+|2
+|
+|
+|Iron Buckler (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+Packed Mud
+|
+|Red Putetto
+|2+n(x5)
+|
+|
+|Small Ether (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+Magic Sand
+|
+|Rocktoise
+|w(20)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Bottomless Pit
+|20
+|Free map
+|Ore
+|Green Grass
+|Earthman
+|5.5+nw(x6)
+|100% Control
+|Santoeril (2000)
+|Devil Claws (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Sacred Root
+|Tainted Earthman
+|1.5+nw(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|Brown String
+|Sweetie
+|5+ne(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Rizalis
+|4
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Magaworm
+|1+s(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Siege Grounds
+|22
+|Free map
+|Refined Clay
+|Green Grass
+|Tainted Earthman
+|
+|100% Control
+|Santoeril (2400)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Clay
+|Sacred Root
+|Corrosive Earthman
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ore
+|Brown String
+|Dark Bat
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|
+|Black Putetto
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|[[God Catching Alchemy Meister: Guild Test Area|Guild Test Area]]
+|1
+|
+|Stone
+|Green Grass
+|Greyhound
+|1
+|100% Control
+|Santoeril (100)
+|Small Potion x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Ore
+|Brown String
+|Fang Bat
+|2
+|Stage Clear
+|Evaluation (10)
+|Soldier Ring (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|
+|Green Putetto
+|2+w(x6)
+|Capture all Deploy Gates
+|Jupiter Stone (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|[[God_Catching_Alchemy_Meister:_Training_Ground|Training Ground]]
+|4
+|
+|Stone
+|Green Grass
+|Earthman
+|3+sw(x6)
+|100% Control
+|Santoeril (400)
+|Bag of Gold (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Fresh Mud
+|Brown String
+|Fang Bat
+|3+n(x6)
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Packed Mud
+|
+|Green Putetto
+|3+se(x5)
+|Defeat The Rocktoise
+|Gnome Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Sand
+|
+|Rocktoise
+|nw(15)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |6
+|Bat Tunnel
+|12
+|
+|Stone
+|Green Grass
+|Infected Undine
+|2
+|100% Control
+|Santoeril (1200)
+|Wing Bracelet (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Sacred Root
+|Sweetie
+|2+w(x5)
+|Stage Clear
+|Evaluation (40)
+|White Cat Gloves (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Ore
+|Brown String
+|Rizalis
+|4
+|Claim All Collection Points
+|Demon Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|
+|Magaworm
+|2+n(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|
+|Rocktoise
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Wraith
+|2+s(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |7
+|[[Alchemist Test Grounds]]
+|26
+|
+|Ore
+|Green Grass
+|Tainted Earthman
+|2+csw(x3)+cse(x3)
+|100% Control
+|Santoeril (4000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Sacred Root
+|Dark Bat
+|2+cnw(x2)+cne(x2)
+|Stage Clear
+|Evaluation (60)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|Brown String
+|Gargoyle
+|6+w(x4)+e(x4)
+|All Green Chests Open
+|Heaven Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |8
+|Dark Cavern
+|32
+|
+|Ore
+|Green Grass
+|Lesser Demon
+|
+|100% Control
+|Santoeril (3200)
+|Knight Proof (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Rien Stone
+|Sacred Root
+|Black Putetto
+|
+|Stage Clear
+|Evaluation (25)
+|Diamond (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Brown String
+|Possessed Bekorito
+|
+|Capture all Deploy Gates
+|Haniwa Statue (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|
+|Banshee Soul
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|
+|Fell Spectre
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Gargoyle
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |9
+|Secret Seal
+|35
+|Yuela
+|Ore
+|Green Grass
+|Treant
+|
+|100% Control
+|Santoeril (5000)
+|Marwen's Ring (treasure)
+|-
+! scope="row" |
+|
+|
+|Serawi
+|Corshino Steel
+|Sacred Root
+|Alkeni
+|
+|Stage Clear
+|Evaluation (70)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|Brown String
+|Magmole
+|
+|Suppress all Portals
+|Tanuki (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|
+|Undead Serpent
+|
+|Hit Spike Traps Three Times
+|Lachesis Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Gargoyle
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |10
+|Hell Corridor
+|35
+|Yuela
+|Ore
+|Green Grass
+|Alkeni
+|
+|100% Control
+|Santoeril (2000)
+|Soul Robber (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Sacred Root
+|Magmole
+|
+|Stage Clear
+|Evaluation (10)
+|Neptune Stone (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|Brown String
+|Dark Bat
+|
+|Collect All Cards
+|Chronos Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|
+|Black Putetto
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Gargoyle
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |11
+|Hidden Passage
+|38
+|Yuela
+|Ore
+|Green Grass
+|Zombie Soldier
+|3
+|100% Control
+|Santoeril (4600)
+|Stynia (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Sacred Root
+|Sweetie
+|3+se(x4)
+|Stage Clear
+|Evaluation (15)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Seton Steel
+|Brown String
+|Rizalis
+|3+w(x4)+ne(x3)
+|Close All Doors
+|Atropos Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|
+|Treasure Putetto
+|1 (nw room)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Gargoyle
+|2+nw(x3)
+|
+|
+|
+|}
+
+===Yuidora Mine - EX Map (ユイドラ鉱脈-EX) (1 day)===
+{| border="1" style="border-collapse: collapse; width: 1100px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Sin Gate
+|60
+|EX map
+|Grade A Soil
+|Grade A Wood
+|Sei Goble
+|
+|100% Control
+|Santoeril (8000)
+|Demon Gloves (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Steel
+|Ebony Flower
+|Spirit Kankuri
+|
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|Darklight Flower
+|Ancient Gargoyle
+|
+|Collect the Locked Up Cards
+|Western Aquarium (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Divine Bones
+|Suspicious Stem
+|Stone Slayer
+|
+|Map Supressed In 8 turns
+|Seal Tank (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Rainbow Thread
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Ragena Ruins
+|65
+|EX map
+| -
+| -
+|Sei Goble
+|
+|100% Control
+|Santoeril (10000)
+|Teleport Bracelet (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Earth Eater
+|
+|Stage Clear
+|Evaluation (40)
+|Marwen's Necklace (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Trigger a Spike Trap
+|Chronos Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Open All Doors
+|Cell Cultures (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Demonic Banquet
+|70
+|EX map
+| -
+| -
+|Sei Goble (Sei Goble)
+|
+|100% Control
+|Santoeril (10000)
+|Hero Shield (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Tainted Saerav (Tainted Saerav)
+|4
+|Stage Clear
+|Evaluation (40)
+|Hero Necklace (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Ogre*
+|2
+|All Enemies Defeated
+|Eggy (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|All Monster Portals Supressed
+|Outdoor Grill (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Untouchable Cage
+|70
+|EX map
+| -
+| -
+|Tigress
+|
+|100% Control
+|Santoeril (10000)
+|Ful's Tears (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Lioness
+|
+|Stage Clear
+|Evaluation (40)
+|Medias (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Deva
+|
+|Trigger A Spike Across the Water
+|Pan Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Collect All Treasures and Chests
+|Honeymoon Bed (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Blockaded Pit
+|70
+|EX map
+| -
+| -
+|Sei Goble
+|
+|100% Control
+|Santoeril (10000)
+|Breath of Elyun (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Spirit Kankuri
+|
+|Stage Clear
+|Evaluation (40)
+|Thunder Clap (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Ghost Princess
+|
+|Open the Treasure Chest
+|Decorative Armor (1)
+|Diana Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|All Monster Portals Supressed
+|Ornamental Armor (1)
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |6
+|Dark Road
+|70
+|EX map
+| -
+| -
+|Tigress
+|
+|100% Control
+|Santoeril (10000)
+|Ares Gem (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Lioness
+|
+|Stage Clear
+|Evaluation (40)
+|Blood of Revival (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Sei Goble
+|
+|Enter Electricty
+|Clay Statue (1)
+|Venus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Deva
+|
+|Enter Flame Pit
+|Handsome Statue (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |7
+|Beshtora Seal
+|70
+|EX map
+| -
+| -
+|Lindworm
+|
+|100% Control
+|Santoeril (10000)
+|Demon Necklace (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Anansi
+|
+|Stage Clear
+|Evaluation (40)
+|Ful's Mill (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Clawbeast
+|
+|Open all Teasure Chests
+|Wonder Cauldron (1)
+|Phoebus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Rusalka
+|
+|Use All Hidden Teleport Gates
+|Sultan's Bed (1)
+|Persoa's Blade (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Shambling Mound
+|
+|
+|
+|Silver Crystal (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |8
+|Suppression Cavity
+|80
+|EX map
+| -
+| -
+|Rusalka
+|
+|100% Control
+|Santoeril (10000)
+|Lun-Stelina (chest)
+|-
+! scope="row" style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Shambling Mound
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Miracle Gloves (chest)
+|-
+! scope="row" style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Skin-Walker
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |All Enemies Defeated
+| style="vertical-align: top;" |Plain Kimono (1)
+| style="vertical-align: top;" |Mercury Stone (treasure)
+|-
+! scope="row" style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |All Treasure Obtained
+| style="vertical-align: top;" |Djinn Bottle (1)
+| style="vertical-align: top;" |Barrier Ring (treasure)
+|-
+! scope="row" style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! scope="row" style="vertical-align: top;" |9
+| style="vertical-align: top;" |Eroding Menace
+| style="vertical-align: top;" |80
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Lich
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Neptune Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Nightshade
+|
+|Stage Clear
+|Evaluation (40)
+|Stynia (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Devourer
+|
+|Enter a Swamp
+|Azure Dragon (1)
+|Hermes Gem (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Exactly 80% Control
+|Red Cauldron (1)
+|Ares Gem (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |10
+|Isolated Path
+|75
+|EX map
+| -
+| -
+|Onyx Gaurdian
+|
+|100% Control
+|Santoeril (10000)
+|
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Siren
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Heriron Dragon
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Collect Card in Central passage
+| style="vertical-align: top;" |Animal Pelt (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Skoll
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Enter a Marsh 5 times
+| style="vertical-align: top;" |Black Bear Pelt (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Lenia Virgo
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |11
+| style="vertical-align: top;" |Strange Cavern
+| style="vertical-align: top;" |80
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Vritra
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Persoa's Lance (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Hati
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Venus Stone (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Alkonost
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Capture all Deploy Gates
+| style="vertical-align: top;" |Bull Mount (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Collect the hidden card
+| style="vertical-align: top;" |Stable (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |12
+| style="vertical-align: top;" |Hinaos Hall
+| style="vertical-align: top;" |80
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Dark Putetto
+| style="vertical-align: top;" |6
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Atropos (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Garou
+| style="vertical-align: top;" |3+w(x1)+c(x1)+e(x1)
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Wing Bracelet (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Barghest
+| style="vertical-align: top;" |3
+| style="vertical-align: top;" |Open the Hidden Chest
+| style="vertical-align: top;" |Soldier Armor (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Open All Doors
+| style="vertical-align: top;" |Putetto Shelf (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |13
+| style="vertical-align: top;" |Isolated Battlefield
+| style="vertical-align: top;" |80
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Genbu
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Thunder Slash (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Demon Lord
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Tainted Angel
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Open the Hidden Chest
+| style="vertical-align: top;" |Ram Mount (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Songbird
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Trigger a Hazard 10 times
+| style="vertical-align: top;" |Wooden Swing (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Furiro Dragon
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |14
+| style="vertical-align: top;" |Corrupt Dungeon
+| style="vertical-align: top;" |90
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Lindworm
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Mars Stone (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Anansi
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Sunora (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Clawbeast
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Capture all Deploy Gates
+| style="vertical-align: top;" |Alluring Statue (1)
+| style="vertical-align: top;" |Nyx Gem (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Collect All Treasures
+| style="vertical-align: top;" |Wooden Horse (1)
+| style="vertical-align: top;" |Devil Pipe (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |15
+| style="vertical-align: top;" |Oppression Corridor
+| style="vertical-align: top;" |90
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |Rusalka
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Minerva Stone (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Shambling Mound
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Small Ether (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Skin-Walker
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Collect All Cards
+| style="vertical-align: top;" |Vending Machine (1)
+| style="vertical-align: top;" |Dragon Gloves (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Anubis
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |All Enemies Defeated
+| style="vertical-align: top;" |Mermaid Tank (1)
+| style="vertical-align: top;" |Karmic Staff (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Devourer
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Vritra
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Hati
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Alkonost
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |16
+| style="vertical-align: top;" |Closing Space
+| style="vertical-align: top;" |90
+| style="vertical-align: top;" |EX map
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" | -
+| style="vertical-align: top;" |War Machine
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |100% Control
+| style="vertical-align: top;" |Santoeril (10000)
+| style="vertical-align: top;" |Breath of Elyun (treasure)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Magna Lenia
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Stage Clear
+| style="vertical-align: top;" |Evaluation (40)
+| style="vertical-align: top;" |Rebirth Scythe (chest)
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Hell Demon
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Open the Hidden Chest
+| style="vertical-align: top;" |Deer Mount (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Gorgon Queen
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Collect the Hidden Treasure
+| style="vertical-align: top;" |Water Wheel (1)
+| style="vertical-align: top;" |
+|-
+! style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |Dark Paladin
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+| style="vertical-align: top;" |
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |17
+|Sealed Ground
+|70
+|EX map
+| -
+| -
+|Skin-Walker
+|
+|100% Control
+|Santoeril (10000)
+|Tear of Mars (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Lich
+|
+|Stage Clear
+|Evaluation (40)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Dark Putetto
+|
+|Capture all Deploy Gates
+|Heirloom (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Open the Hidden Chest
+|Children's Slide (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |18
+|Verdant Cave
+|80
+|EX map
+| -
+| -
+|Ghost Princess
+|
+|100% Control
+|Santoeril (10000)
+|Teleport Bracelet (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Shambling Mound
+|
+|Stage Clear
+|Evaluation (40)
+|Thunder Bite (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Skin-Walker
+|
+|Collect All Treasure
+|Koi Pond (1)
+|Treasure Chest (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Anubis
+|
+|Collect All Cards
+|Food Stall (1)
+|Mercury Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Alkonost
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Dark Putetto
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |19
+|Devil Bird Nest
+|95
+|EX map
+| -
+| -
+|Spirit Kankuri
+|
+|100% Control
+|Santoeril (10000)
+|Reflector (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Ghost Princess
+|
+|Stage Clear
+|Evaluation (40)
+|Breath of Elyun (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Vritra
+|
+|All monster portals supressed
+|Insect Garden (1)
+|Blood of Revival (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Hati
+|
+|Collect the Devil's Treasure
+|Fire Extinguisher (1)
+|Diana Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Vulcan Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Goddess Pipe (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Auela Claws (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Chronos Gem (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |20
+|Room of Legensaad
+|95
+|EX map
+| -
+| -
+|Shambling Mound
+|
+|100% Control
+|Santoeril (10000)
+|Blood of Revival x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Lich
+|
+|Stage Clear
+|Evaluation (40)
+|God King Hammer (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Vritra
+|
+|Use the Transfer Gate
+|Light Circle (1)
+|Breath of Elyun x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Hati
+|
+|Collect the Card in the Center
+|Dark Circle (1)
+|Soulking Sword (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Genbu
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Tainted Angel
+|
+|
+|
+|
+|}
+Note: * Ogre only appears the first time this map is explored.
+
+===Yuidora Woodland (エルフ領域の森) (2 days)===
+{| border="1" style="border-collapse: collapse; width: 1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|[[God Catching Alchemy Meister: Peaceful Grounds|Peaceful Grounds]]
+|2
+|
+| -
+|Wood
+|Will o' Wisp
+|3.5+n(x4)
+|100% Control
+|Santoeril (200)
+|Small Stimulant x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|Aromatic Herbs
+|Green Putetto
+|2.5+n(x4)
+|Stage Clear
+|Evaluation (10)
+|Iron Wall Ring (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|White Grass
+|
+|
+|All Enemies Defeated
+|Diana Stone (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Branches
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Red Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ripe Apple
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|White String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|[[God Catching Alchemy Meister: Sunlit Clearing|Sunlit Clearing]]
+|3
+|
+|Clay
+|Wood
+|Harpua
+|3+sw(x4)
+|100% Control
+|Santoeril (300)
+|Tower Necklace (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Soil
+|Aromatic Herbs
+|Will o' Wisp
+|2+w(x4)
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|White Grass
+|Green Putetto
+|8+e(x4)+ne(x5)
+|Collect the Treasure
+|Phoebus Stone (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|Branches
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Red Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ripe Apple
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|White String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Wood of Mana
+|5
+|
+|Clay
+|Wood
+|Harpua
+|2+s(x6)
+|100% Control
+|Santoeril (500)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Soil
+|Aromatic Herbs
+|Will o' Wisp
+|3.5+n(x5)
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Branches
+|Fesp
+|0.5+n(x5)
+|Fesp Appears
+|Sprite Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|Red Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Fruitful Woods
+|14
+|Serawi
+|Flame Stone
+|Aromatic Herbs
+|Werewolf
+|2.5+s(x4)
+|100% Control
+|Santoeril (3200)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|White Grass
+|Deadwolf
+|1.5+s(x4)
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|Quality Branch
+|Tainted Earthman
+|1
+|Collect all Cards
+|Hephaestus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|White String
+|Black Putetto
+|3+ne(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|Banshee Soul
+|3+nw(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Secret Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Preserved Forest
+|26
+|Serawi
+|Flame Stone
+|Aromatic Herbs
+|Werewolf
+|
+|100% Control
+|Santoeril (4000)
+|Stynia (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|White Grass
+|Zombie Goble
+|
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|Quality Branch
+|Black Putetto
+|
+|Claim all Collection Points
+|Ares Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|White String
+|Banshee Soul
+|
+|Claim the Hidden Treasure
+|Beautiful Carpet (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Secret Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |6
+|Dirwong Forest
+|36
+|Serawi
+|Flame Stone
+|Aromatic Herbs
+|Berserk Naiad
+|
+|100% Control
+|Santoeril (4400)
+|Lightning Bolt (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|White Grass
+|Fesp
+|
+|Stage Clear
+|Evaluation (40)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|Quality Branch
+|Treant
+|
+|Collect all Cards
+|Artemis Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|White String
+|Mesaichuei
+|
+|Collect the Hidden Treasure
+|Goat Mount (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Elven Herbs
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Secret Herbs
+|
+|
+|
+|
+|
+|}
+
+===Lake Shisetika (シセティカ湖) (2 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Western Shore
+|4
+|Free map
+| -
+|Green Grass
+|Harpua
+|1+nw(x5)
+|100% Control
+|Santoeril (400)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ivy
+|Undine
+|2+e(x9)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Green String
+|Hychuei
+|2+s(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Southern Shore
+|5
+|
+|Azure Stone
+|Blue Mushroom
+|Greyhound
+|3
+|100% Control
+|Santoeril (500)
+|Fish Bracelet (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Blue String
+|Bagre
+|4+w(x5)+e(x5)
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Orange Putetto
+|1
+|All Monster Portals Supressed
+|Undine Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Kalenri River
+|24
+|Serawi
+|Azure Stone
+|Green Grass
+|Glou Harpua
+|
+|100% Control
+|Santoeril (6000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Ivy
+|Berserk Naiad
+|
+|Stage Clear
+|Evaluation (80)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ice Stone
+|Blue Mushroom
+|Mesaichuei
+|
+|All Monster Portals Supressed
+|Zeus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Chunk of Ice
+|Blue String
+|Mitorunt
+|
+|Map Supressed within 9 Turns
+|Fabulous Carpet (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Green String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Central Lake
+|28
+|Suina
+|Azure Stone
+|Green Grass
+|Undine
+|1+nw(x4)+ne(x4)
+|100% Control
+|Santoeril (2800)
+|Blood of Revival x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Ivy
+|Mesaichuei
+|3+sw(x3)+s(x3)
+|Stage Clear
+|Evaluation (25)
+|Swift Anklet (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Ice Stone
+|Green String
+|Mitorunt
+|4+se(x5)
+|All Enemies Defeated
+|Tear of Mars (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Chunk of Ice
+|
+|Roc
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Frozen Lake
+|30
+|Only once
+| -
+| -
+| -
+|
+| -
+| -
+|
+|-
+! scope="row" |
+|
+|
+|Suina
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |6
+|Kalenri Floodgates
+|32
+|Serawi
+|Azure Stone
+|Green Grass
+|Berserk Naiad
+|
+|100% Control
+|Santoeril (8000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Ivy
+|Mesaichuei
+|
+|Stage Clear
+|Evaluation (100)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ice Stone
+|Blue Mushroom
+|Mitorunt
+|
+|All Enemies Defeated
+|Hephaestus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Chunk of Ice
+|Blue String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Green String
+|
+|
+|
+|
+|
+|}
+
+===Forest of Souls (霊悔の森) (2 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Spiritual Woods
+|7
+|Free map
+|Ore
+|Dried Grass
+|Infected Undine
+|2
+|100% Control
+|Santoeril (700)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Purple Stone
+|Rainbow Grass
+|Green Putetto
+|2
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|Red Putetto
+|3.5+ne(x4)+w(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Wraith
+|3
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Wight
+|0.5+w(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Noxious Woodland
+|10
+|
+|Clay
+|Withered Grass
+|Rym Dragon
+|1
+|100% Control
+|Santoeril (1000)
+|Demon Shield (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Purple Stone
+|Rainbow Grass
+|Zombie Hychuei
+|2.5+n(x5) (?)
+|Stage Clear
+|Evaluation (20)
+|Hermit's Monocle (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|Red Putetto
+|3.5+s(x4)
+|Suppress the Northwestern Base
+|Vulcan Stone (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Worm
+|2+nw(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Wraith
+|6.5+s(x4)+n(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Polluted Upstream
+|10
+|
+|Clay
+|Withered Grass
+|Infected Undine
+|5+w(x5)
+|100% Control
+|Santoeril (1000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Purple Stone
+|Rainbow Grass
+|Zombie Hychuei
+|2
+|Stage Clear
+|Evaluation (40)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|Wraith
+|1.5+e(x3)
+|Claim Island Collection Point
+|Purple Crystal (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Wight
+|1.5+e(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Divergen River
+|23
+|Emelita
+|Ore
+|Withered Grass
+|Infected Undine
+|
+|100% Control
+|Santoeril (2800)
+|One-Two Gloves (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Purple Stone
+|Rainbow Grass
+|Lesser Demon
+|
+|Stage Clear
+|Evaluation (40)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|Succubus
+|
+|Collect All Cards
+|Pegasus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Lilith
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Banshee Soul
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Mare Sisters Lair
+|28
+|Sharty
+|Ore
+|Withered Grass
+|Zombie Hychuei
+|
+|100% Control
+|Santoeril (3000)
+|Calico Cat Gloves (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Purple Stone
+|Rainbow Grass
+|Black Putetto
+|
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|Bird of Prey
+|
+|Suprress the Isolated Portal
+|Missing Link (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Banshee Soul
+|
+|Enter a Swamp
+|Nyx Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Fell Spectre
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+
+===Runic Forest Ruins (言霊の樹跡) (2 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Ancient Ruins
+|14
+|Free map
+|Black Stone
+|Ivy
+|Werewolf
+|2
+|100% Control
+|Santoeril (1400)
+|Lucky(chest)
+|-
+! scope="row" |
+|
+|
+|
+|Corshino Steel
+|Branches
+|Goble
+|4
+|
+|
+|Shield Ring(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Mithril
+|Quality Branch
+|Goble Shaman
+|4
+|
+|
+|Fairy Candlestick(chest)*
+|-
+! scope="row" |
+|
+|
+|
+|Earth Bones
+|Black String
+|Chamyl Dragon
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Scorched Battleground
+|17
+|
+|Green Stone
+|Ivy
+|Werewolf
+|2
+|100% Control
+|Santoeril (1700)
+|Sunora(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Mithril
+|Branches
+|Goble
+|3+c(x6)
+|Stage Clear
+|Evaluation (60)
+|Reflector(chest)
+|-
+! scope="row" |
+|
+|
+|
+|Albunea Steel
+|Quality Branch
+|Goble Shaman
+|3+nw(x8)
+|All Doors Opened
+|Warrior Proof(1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|Rym Dragon
+|1
+|Exactly 50% Control
+|Tears of Mars(1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Darklight Flower
+|Worm
+|6+n(x7)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Sacred Branch
+|Wight
+|3+e(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Prayer Grounds
+|17
+|Emelita
+|Green Stone
+|Ivy
+|Goble
+|
+|100% Control
+|Santoeril (2200)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Mithril
+|Branches
+|Goble Shaman
+|
+|Stage Clear
+|Evaluation (10)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Albunea Steel
+|Quality Branch
+|Wild Goble
+|
+|All Monster Portals Supressed
+|Stuffed Polar Bear (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|
+|
+|Map Suppressed Within 6 Turns
+|Plutus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Darklight Flower
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Sacred Branch
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Ancient Village
+|30
+|
+|Green Stone
+|Ivy
+|Zombie Goble
+|3+nw(x4)
+|100% Control
+|Santoeril (3100)
+|Bag of Gold (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Mithril
+|Branches
+|Runaway Goble
+|3+ne(x4)
+|Stage Clear
+|Evaluation (20)
+|Mithril Shield (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Albunea Steel
+|Quality Branch
+|Rym Dragon
+|1
+|Capture Northern Deployment Gate
+|Tiger Skin (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|Black Putetto
+|3+s(x3)
+|Collect all Treasures and Chests
+|Stuffed Bear (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Darklight Flower
+|Banshee Soul
+|7
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Sacred Branch
+|
+|
+|
+|
+|
+|}
+Note: * You can get Fairy Candlestick only on second playthrough if you turned Ex-events on (it leads a way to Phinilly's place)
+
+===Cliffside Church (絶壁の教会跡) (2 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|[[God Catching Alchemy Meister: Mountain In The Sky|Mountain in the Sky]]
+|7
+|Free map
+|Mysterious doll
+|White Grass
+|Harpua
+|2.5+n(x3)
+|100% Control
+|Santoeril (700)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Evening Primrose
+|Luto Harpua
+|0.5+n(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Green Stone
+|
+|Will o' Wisp
+|1.5+w(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|
+|Fesp
+|1.5+w(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Floating Stone
+|
+|Greyhound
+|4+s(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Trail to the Church
+|10
+|
+|Mysterious Doll
+|White Grass
+|Harpua
+|3
+|100% Control
+|Santoeril (1000)
+|大鉄槌 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Evening Primrose
+|Luto Harpua
+|1
+|Stage Clear
+|Evaluation (35)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Green Stone
+|
+|
+Will o' Wisp
+|5.5+s(x6)+w(x8)
+|All Enemies Defeated
+|Grotina (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|
+|Fesp
+|1.5+w(x8)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Floating Stone
+|
+|Greyhound
+|3+n(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Hallowed Ground
+|30
+|Melodiana
+|Cactus Figure
+|White Grass
+|Luto Harpua
+|0.25+w(x5)+e(x5)
+|100% Control
+|Santoeril (2600)
+|Large Potion (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Sunflower
+|Glou Harpua
+|0.25+w(x5)+e(x5)
+|Stage Clear
+|Evaluation (30)
+|Shizu Javelin (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Green Stone
+|
+|Fesp
+|7+n(x5)
+|Close All Green Boxes
+|Iris Gem (1)
+|Bag of Gems x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Floating Stone
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Mountain Path
+|60
+|Hannah
+|Mysterious Doll
+|White Grass
+|Glou Harpua
+|
+|100% Control
+|Santoeril (10000)
+|Angel Necklace (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Cactus Figure
+|Evening Primrose
+|Felura
+|
+|Stage Clear
+|Evaluation (80)
+|Blood of Revival (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Sunflower
+|Archangel
+|
+|Collect all Treasures and Chests
+|Dampener Bracelet (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Volt Io
+|
+|Use All Teleport Gates
+|Goddess Sculpture (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|L-Volt Io
+|
+|
+|
+|
+|}
+
+===Rosean Mountains (ロセアン山脈) (3 days)===
+{| border="1" style="border-collapse: collapse; width: 1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Hidden Volcano Path
+|15
+|Free map
+|Stone
+|Red Mushroom
+|Zel Lamia
+|1
+|100% Control
+|Santoeril (1500)
+|Magma Bracelet(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Red String
+|Heatworm
+|2+e(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|
+|Rocktoise
+|2
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Flame Fox's Den
+|10
+|
+|Stone
+|Red Mushroom
+|Hellhound
+|3+e(x5)
+|100% Control
+|Santoeril (1000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Red String
+|Magaro
+|4
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|
+|Red Putetto
+|6
+|Enter Flame Pit
+|Ifrit Necklace (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone
+|
+|Heatworm
+|4+w(x7)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Baked Clay Foothills
+|15
+|
+|Stone
+|Red Mushroom
+|Hellhound
+|3+e(x4)
+|100% Control
+|Santoeril (1500)
+|Bag of Gold (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Red String
+|Red Putetto
+|3
+|Stage Clear
+|Evaluation (25)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|
+|Heatworm
+|3+w(x5)+nw(x5)
+|Collect all Treasures
+|Darksun Bow (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Fire Bones
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Scorching Caves
+|18
+|Uya
+|Stone
+|Red Mushroom
+|Hellhound
+|3.25+ne(x4)+s(x3)
+|100% Control
+|Santoeril (1800)
+|Blood of Revival x2 (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Red String
+|Labrador
+|0.25+ne(x4)+s(x3)
+|Stage Clear
+|Evaluation (30)
+|Devil Fangs (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|
+|Magaworm
+|3+nw(x5)
+|Collect All Treasures and Chests
+|Cerberus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Fire Bones
+|
+|Heatworm
+|3+se(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Giant's Mine
+|23
+|Kohakuren
+|Stone
+|Red Mushroom
+|Cyclops
+|0.5+n(x4)
+|100% Control
+|Santoeril (2800)
+|Mage Proof (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|Red String
+|Hellhound
+|5+sw(x2)+se(x3)+nw(x5)
+|Stage Clear
+|Evaluation (30)
+|Black Sword (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone
+|
+|Labrador
+|2.5+n(x4)
+|Collect All Cards
+|Clotho Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Fire Bones
+|
+|Heatworm
+|3+w(x5)
+|< 3 Enemies left within 5 Turns
+|Fire Circle (1)
+|
+|}
+
+===Yuma Lake (ユマ湖) (3 days)===
+{| border="1" style="border-collapse: collapse; width:1100px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Underground Lake
+|16
+|Free map
+|Good Clay
+|Wood
+|Segpent
+|3+s(x5)
+|100% Control
+|Santoeril (1600)
+|Sword Cane (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Good Wood
+|Bird of Prey
+|1
+|
+|
+|Ful's Mill (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Water Bones
+|Pumpkin
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Lake Passage
+|14
+|
+|Good Clay
+|Good Wood
+|Harpua
+|2.5+ne(x6)
+|100% Control
+|Santoeril (1400)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Refined Wood
+|Luto Harpua
+|1.5+ne(x6)
+|Stage Clear
+|Evaluation (25)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Water Plant
+|Greyhound
+|4+nw(x4)
+|Enter Marsh 3 Times
+|Siren Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Blue Mushroom
+|Segpent
+|1+s(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Lake of Souls
+|20
+|
+|Refined Clay
+|Good Wood
+|Dark Bat
+|8
+|100% Control
+|Santoeril (2000)
+|Rubber Bracelet (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Refined Wood
+|Ankloshell
+|3.5+w(x4)
+|Stage Clear
+|Evaluation (35)
+|Frozen Crystal (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Water Plant
+|Grollshell
+|0.5+w(x4)
+|Map Suppressed Within 8 Turns
+|Siren Gem (1)
+|Recipe 1: Mysterious seeds (500)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Steel
+|Blue Mushroom
+|Segpent
+|3.5+e(x4)
+|Purchase All Recipes
+|Demeter Gem (1)
+|Recipe 2: Earth Kiln (1000)
+|-
+! scope="row" |
+|
+|
+|
+|Water Bones
+|
+|Mitorunt
+|0.5+e(x4)
+|
+|
+|Recipe 3: Fountain (5000)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Recipe 4: Hot Spring (10000)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Recipe 5: Ramen Stall (30000)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Forgotten Caverns
+|24
+|Paraskevas
+|Refined Clay
+|Good Wood
+|Guard of the Depths
+|10+ce(x4)
+|100% Control
+|Santoeril (4000)
+|Soul Maul (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Refined Wood
+|Treasure Putetto
+|1*
+|Stage Clear
+|Evaluation (30)
+|Bag of Gems (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Water Plant
+|Ankloshell
+|4.25+se(x4)+cw(x4)
+|All Monster Portals Suppressed
+|Scale Shield (1)
+|Mercury Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Steel
+|Blue Mushroom
+|Grollshell
+|0.25+se(x4)+cw(x4)
+|Suppress Fish Room < 5 Turns
+|Hermes Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Water Bones
+|
+|Banshee Soul
+|6.5+sw(x3)+nw(x3)+w(x2)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Fell Spectre
+|1.5+w(x2)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |5
+|Western Shores
+|30
+|   Yuela
+|Refined Clay
+|Good Wood
+|Sawbagre
+| +2*se(x3)
+|100% Control
+|Santoeril (3900)
+|Maria's Heart (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Blue Stone
+|Refined Wood
+|Treasure Putetto
+|1
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Water Plant
+|Grollshell
+| +nne(x4)
+|Collect Locked-Up Collection Point
+|Apollo Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Steel
+|Blue Mushroom
+|Mitorunt
+| +ne(x4)
+|Treasure Putetto Appears
+|Water Circle (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Water Bones
+|
+|Banshee Soul
+|.5+w(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Fell Spectre
+|.5+w(x4)
+|
+|
+|
+|}
+Note: * Treasure Putetto is not always present on the map. If not killed, it disappears at turn 5.
+
+===Amurent Forestland (アムレントの樹海) (3 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Jungle Tribeland
+|20
+|Free map
+|Soil
+|Wood
+|Vali Elf
+|1.5+c(x6)
+|100% Control
+|Santoeril (2000)
+|Elven Bow (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Good Soil
+|Refined Wood
+|Treasure Putetto
+|1*
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Animal Bones
+|Ivy
+|Bekorito
+|2.125+c(x6)+w(x4)+e(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Rainbow Mushroom
+|Acidic Bekorito
+|1.25+w(x4)+e(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Green String
+|Segpent
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Rock Turtle Nest
+|22
+|Yuela
+|Good Soil
+|Wood
+|Vali Elf
+|2.5+s(x6)
+|100% Control
+|Santoeril (2200)
+|Mercury Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Refined Soil
+|Refined Wood
+|Rubin Elf
+|0.5+s(x6)
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Ivy
+|Bekorito
+|5.5+nw(x6)+ne(x5)
+|All Enemies Defeated
+|Zeus Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Green Stone
+|Darklight Flower
+|Acidic Bekorito
+|2+ne(x5)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Rainbow Mushroom
+|Possessed Bekorito
+|0.5+nw(x6)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Unexplored Ruins
+|26
+|Emelita
+|Good Soil
+|Wood
+|Vali Elf
+|
+|100% Control
+|Santoeril (6000)
+|Bag of Gems (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Refined Soil
+|Refined Wood
+|Rubin Elf
+|
+|Stage Clear
+|Evaluation (80)
+|Fortress Ring (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Ivy
+|Bekorito
+|
+|Collect All Treasure & Chest
+|Wind Circle (1)
+|Breath of Elyun (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Green Stone
+|Darklight Flower
+|Acidic Bekorito
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Rainbow Mushroom
+|
+|
+|
+|
+|
+|}
+Note: * Treasure Putetto is not allways present on the map. If not killed, it disappears at turn 5.
+
+===Kania Wastelands (カニア荒地) (5 days)===
+{| border="1" style="border-collapse: collapse; width:1100px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Blockaded Area
+|20
+|Free map
+|Stone
+|Wood
+|Magaro
+|1.5+e(x3)
+|100% Control
+|Santoeril (2000)
+|Seal Stones (recipe)*
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Good Wood
+|Magaworm
+|1.5+e(x3)
+|
+|
+|Gorgon Gem (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Skull
+|Sunflower
+|Worm
+|1.5+w(x3)
+|
+|
+|Black Cat Gloves (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Earth Bones
+|Sacred Root
+|Iron Worm
+|1.5+w(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Sacred Branch
+|Sealed Soldier
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Blitz Moors
+|20
+|Yuela
+|Stone
+|Wood
+|Magaro
+|3.25+w(x4)+ne(x3)
+|100% Control
+|Santoeril (2000)
+|Gladiator Ring (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Good Stone
+|Good Wood
+|Magaworm
+|2.25+w(x4)+ne(x3)
+|Stage Clear
+|Evaluation (10)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Animal Bones
+|Sunflower
+|Worm
+|3.25+se(x4)+e(x3)
+|
+Units on all 4 corners
+|Earth Circle (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Earth Bones
+|Sacred Root
+|Iron Worm
+|2.25+se(x4)+e(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Sacred Branch
+|
+|
+|
+|
+|
+|}
+Note: * The event square will provide you with a recipe for Seal Stones. If five of these stones are brought to this location and thrown in, the rest of the map will open up. Allowing the rest of the extra rewards to be found.
+
+===Limestone Caverns (蒸発の鍾乳洞) (6 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Stream Cave
+|24
+|Free map
+|Refined Stone
+|Refined Wood
+|Bagre
+|
+|100% Control
+|Santoeril (2400)
+|Bag of Gold(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Stone
+|White Grass
+|Sawbagre
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Rainbow Grass
+|Dark Bat
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|Segpent
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Tengu's Abode
+|22
+|Yuela
+|Refined Stone
+|Refined Wood
+|Sawbagre
+|
+|100% Control
+|Santoeril (3000)
+|Southern Armor(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Stone
+|White Grass
+|Segpent
+|
+|Stage Clear
+|Evaluation (30)
+|Fortress Ring(treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Rainbow Grass
+|Hellhound
+|
+|Supress the Underwater Portal
+|Sword Cane (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|
+|
+|40 Turns Pass
+|Aquarium (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Cave Entrance
+|27
+|Yuela
+|Refined Stone
+|Refined Wood
+|Hellhound
+|
+|100% Control
+|Santoeril (1500)
+|One-Two Gloves (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Stone
+|White Grass
+|Labrador
+|
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Rainbow Grass
+|Bird of Prey
+|
+|Claim All Collection Points
+|Psychic Skeleton (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|Kankuri
+|
+|Collect Treasure Chest
+|Siren Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |4
+|Rogue's Den
+|30
+|Gaptahl
+|White Stone
+|Refined Wood
+|Archer
+|9+wn(x4)+ws(x4)+es(x4)+ess(x4)
+|100% Control
+|Santoeril (8000)
+|Witch's Wand (chest)+
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|White Grass
+|Fighter
+|3
+|Stage Clear
+|Evaluation (50)
+|Ful's Mill (chest)*
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|Rainbow Grass
+|Mercenary
+|11+ne(x4)+nW+Nw
+|Collect All Treasure Chest
+|Crimson Bow (1)
+|Gantz's Treasure (treasure)*
+|-
+! scope="row" |
+|
+|
+|
+|
+|Ebony Flower
+|Takush
+|3
+|Capture All Rally Points in 9 Turns
+|Huge Aquarium (1)
+|Gantz's Treasure (treasure)*
+|-
+! scope="row" |
+|
+|
+|
+|
+|Purple Mushroom
+|
+|
+|
+|
+|
+|}
+Notes: * Ful's Mill and two Gantz's Treasures can only be found if you paid 30000 gold instead of 5000 to the merchant who promised to find Gantz.<br>+ Requires Gold Key
+
+===Dijenel Borderland (ディジェネール丘陵地) (6 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Monster Nest
+|22
+|Free map
+|Refined Stone
+|Ivy
+|Troll
+|4.25+ne(x3)+nw(x3)
+|100% Control
+|Santoeril (2400)
+|Anfal (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Refined Clay
+|Branches
+|Gutehound
+|2
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Albunea Steel
+|Quality Branch
+|Gutehound Pup
+|1
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Electric Bones
+|
+|Cave Troll
+|1.25+ne(x3)+nw(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Troll's Lair
+|23
+|Crayl
+|Refined Stone
+|Ivy
+|Zombie Goble
+|n(20)*
+|100% Control
+|Santoeril (2600)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Refined Clay
+|Branches
+|Troll
+|4.125+w(x2)+e(x2)+c(x2)
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Clay
+|Quality Branch
+|Cave Troll
+|0.25+w(x2)+e(x2)
+|Zombie Goble Appears
+|Mercury Stone (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|
+|Glou Troll
+|0.5+c(x2)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Animal Bones
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+Note: * Zombie Goble does not always appear. It appears if and only if all other portals on the map are sealed by the end of turn 19.
+
+===Misanshel (ミサンシェル) (9 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Illusive Cliff
+|26
+|
+|Refined Stone
+|Green Grass
+|Glou Harpua
+|
+|100% Control
+|Santoeril (2600)
+|
+|-
+! scope="row" |
+|
+|
+|
+|White Stone
+|White Grass
+|Archangel
+|
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Floating Stone
+|Evening Primrose
+|Angel
+|
+|Enter Barrier 5 times
+|Poseidon Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Holy Bones
+|
+|Hellhound
+|
+|Exactly 60% Control
+|Pan Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Labrador
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Eternal Sanctuary
+|70
+|Hannah
+|Floating Stone
+|Evening Primrose
+|Angel
+|???
+|100% Control
+|Santoeril (15000)
+|
+|-
+! scope="row" |
+|
+|
+|(new game +)
+|Diamond
+|Rainbow Grass
+|Archangel
+|???
+|Stage Clear
+|Evaluation (80)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Holy Bones
+|Sunflower
+|Labrador
+|???
+|Suppress All Deployment Points
+|Resistance Bracelet (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|L-Volt Io
+|???
+|Enter All Barrier Fields
+|Sky Mana Staff (1)
+|
+|}
+
+===Chaotic Warground (種の死闘地) (5 days)===
+{| border="1" style="border-collapse: collapse; width: 1100px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Wartorn Ruins
+|26
+|Free map
+|Animal Bones
+|Withered Grass
+|Deadwolf
+|2
+|100% Control
+|Santoeril (2600)
+|Breath of Elyun (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Skull
+|Dried Grass
+|Magaworm
+|2
+|
+|
+|Ebony Pearl (chest)**
+|-
+! scope="row" |
+|
+|
+|
+|
+|Suspicious Stem
+|Alkeni
+|2
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Black String
+|Kankuri
+|4.0625*+nww(x4)+nwe(x3)+ses(x4)+sen(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Sand Kankuri
+|0.5+nww(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Frozen Kankuri
+|0.5+nwe(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+Flame Kankuri
+|0.5+sen(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Static Kankuri
+|0.5+ses(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Serpent Road
+|28
+|
+|Animal Bones
+|Withered Grass
+|Deadwolf
+|5+ses(x3)+sen(x3)
+|100% Control
+|Santoeril (3800)
+|Sage Proof (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Skull
+|Dried Grass
+|Magaworm
+|2
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Suspicious Stem
+|Alkeni
+|4
+|
+Collect all Treasures
+|Demon Hammer (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Black String
+|Treasure Putetto
+|1***
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Kankuri
+|6.0625+sw(x4)+nw(x4)+nes(x4)+nen(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Sand Kankuri
+|0.5+nen(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Frozen Kankuri
+|0.5+nes(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Flame Kankuri
+|0.5+nw(x4)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Static Kankuri
+|0.5+sw(x4)
+|
+|
+|
+|}
+Note: *4.0625 - this weird number means that when you start a battle there are 4 "Kankuri" monsters in the middle of the room, and there are 0-4 of them on whirlpools around north (nww and nwe) and east (sen and ses) walls. The rest of whirlpools are taken by one of the other 4 monsters (Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri).
+
+Note: ** Ebony Pearl can be found only at second and later playthroughs if you turned Ex-events on when starting a game.
+
+Note: *** Treasure Putetto escapes after 1 round.
+
+===Yusof Riverbed (ユソフ川の像土) (7 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Riverside Ruins
+|28
+|Paraskevas
+|Azure Stone
+|Ivy
+|Tribal Soldier
+|4
+|100% Control
+|Santoeril (5000)
+|Pent Lance (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Ice Stone
+|Branches
+|Tribal Archer
+|2
+|Stage Clear
+|Evaluation (20)
+|Venus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|Quality Branches
+|Mesaichuei
+|4.5+nw(x3)
+|Use the Hidden Teleportation Gate*
+|Barrier Ring (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Mitorunt
+|2+sw(x3)
+|Suppress River Within 3 Turns
+|Barrier Staff (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Bird of Prey
+|1.5+nw(x3)
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Kankuri
+|7+ne(x3)+se(x3)
+|
+|
+|
+|}
+Note: *Hidden Teleport appears every 10 turn
+
+===Shrine of Flame (焔の祭殿) (6 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Fox Shrine
+|30
+|Kohakuren
+|Ore<br />
+|Green Grass<br />
+|Magaworm<br />
+|6+ne(x4)+se(x5)
+|100% Control
+|Santoeril (4000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone<br />
+|Dried Grass<br />
+|Alkeni<br />
+|3+nw(x5)
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone<br />
+|Sunflower<br />
+|Mifu Dragon<br />
+|1
+|Collect Hidden Card
+|Fire Crystal(1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone<br />
+|Red Mushroom<br />
+|Heat Worm<br />
+|2+sw(x3)
+|Map Suppressed Within 9 Turns
+|Cerberus Gem(1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Red String<br />
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Ravaged Area
+|32
+|Yuela
+|Ore
+|Green Grass
+|Labrador
+|4+new(x3)
+|100% Control
+|Santoeril (5600)
+|Lion Gloves (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|Dried Grass
+|Magaworm
+|5+nw(x4)+se(x4)
+|Stage Clear
+|Evaluation (20)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone
+|Sunflower
+|Alkeni
+|4+sw(x5)
+|Collect Hidden Treasure
+|Lime Kiln (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|Red Mushroom
+|Heatworm
+|3+nee(x3)
+|Map Suppressed Within 9 Turns
+|Shrine (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|Red String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |3
+|Invaded Volcano
+|38
+|Serawi
+|Ore
+|Green Grass
+|Labrador
+|
+|100% Control
+|Santoeril (5600)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Flame Stone
+|Dried Grass
+|Magaworm
+|
+|Stage Clear
+|Evaluation (50)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Red Stone
+|Sunflower
+|Alkeni
+|
+|All Monster Portals Suppressed
+|Clotho Gem
+|
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Steel
+|Red Mushroom
+|
+|
+|Map Suppressed Within 8 Turns
+|Mat
+|
+|-
+! scope="row" |
+|
+|
+|
+|Reyshia Steel
+|Red String
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+
+===Mercy Light Valley (光憐の谷) (4 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Zihito Pass
+|60
+|EX map
+|Magic Stone<br />
+|White Grass<br />
+|Fesp<br />
+|
+|100% Control
+|Santoeril (3000)
+|Wing Bracelet (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Floating Stone<br />
+|White String
+|Felura<br />
+|
+|Stage Clear
+|Evaluation (30)
+|Demon Soul Spear (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|Rainbow Thread
+|Treant
+|
+|Collect the Hidden Treasure
+|Double Bed (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|Control Deployment Gate
+|Private Shelves (1)
+|
+|}
+
+===Gushimera Temple (グシメラの魔宮) (10 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Road To Gefaria
+|55
+|EX map
+|Refined Stone
+|Black String
+|Lyriel
+|
+|100% Control
+|Santoeril (3000)
+|Zorn Battle Axe (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Grade A Stone
+|Rainbow Thread
+|Lilith
+|
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|
+|Lam Protohl
+|
+|Use All Teleportation Gates
+|Bacteria Culture (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Black Stone
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|Dark Bones
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|<br />
+|<br />
+|<br />
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Ryugehl
+|55
+|EX map
+|Magic Stone
+|Black String
+|Lyriel
+|2
+|100% Control
+|Santoeril (15000)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Black Stone
+|Rainbow Thread
+|Lilith
+|2
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Rien Stone
+|
+|Lam Protohl
+|8+cnw(x4)+csw(x5)+cse(x5)+cne(x4)
+|All Doors Opened
+|Aquarium (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Diamond
+|
+|Prola
+|2.25+ne(x5)+nw(x5)
+|Map Suppressed Within 9 Turns
+|CADD Desk (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Dark Bones
+|
+|Protea
+|2.25+ne(x5)+nw(x5)
+|
+|
+|
+|}
+
+===Garden Ruins (碧王の庭園遺跡群) (4 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Mausoleum
+|28
+|Emelita
+|Ore
+|White Grass
+|Oil Earthman
+|
+|100% Control
+|Santoeril (4800)
+|Heirloom Staff (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Green String
+|Berserk Naiad
+|
+|Stage Clear
+|Evaluation (40)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|Darklight Flower
+|Gargoyle
+|
+|Enter Electricity 3 Times
+|Athena Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Rien Stone
+|<br />
+|L-Volt Io<br />
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Melkaveil
+|
+|
+|
+|
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row" |2
+|Sealed Cave
+|36
+|Emelita
+|
+Ore
+|Aromatic Herbs
+|Oil Earthman
+|
+|100% Control
+|Santoeril (7000)
+|Stynia (chest)*
+|-
+! scope="row" |
+|
+|
+|
+|Magic Stone
+|Darklight Flower
+|Berserk Naiad
+|
+|Stage Clear
+|Evaluation (30)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|Green String
+|Gargoyle
+|
+|Claim All Collection Points
+|Aphrodite Gem (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Rien Stone
+|Black String
+|Melkaveil
+|
+|Enter Electricity 5 Times
+|Ancient Cannon (1)
+|
+|-
+! scope="row" |
+|
+|
+|
+|Diamond
+|
+|
+|
+|
+|
+|}
+Note: *The Stynia chest only appears on a subsequent visit.
+===Phema Mountains (10 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Thunder Peak
+|90
+| style="text-align:center;" |v2
+|Floating Stone
+|Sturdy Ivy
+|Siren
+|
+|100% Control
+|Santoeril (30000)
+|Neptune Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Rien Stone
+|Rainbow Grass
+|Freki
+|
+|Stage Clear
+|Evaluation (180)
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Electric Rock
+|Sacred Branch
+|Thunder Wyrm
+|
+|Collect All Treasures and Chests
+|A Certain Railgun (1)
+|Phoebus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Electric Bones
+|
+|Razorwing
+|
+|100% Control Within 8 Turns
+|Dragon Roost (1)
+|Machspeed Hammer (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Dragonbreath Staff (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Kankuri Heart (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Eushully Tiara (chest)
+|}
+
+===Phema Sluicegate (8 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Parallel Rivers
+|90
+| style="text-align:center;" |v2
+|Blue Stone
+|Aromatic Grass
+|Lenia Vea
+|
+|100% Control
+|Santoeril (30000)
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Pearl Stone
+|Water Plant
+|Devilfish
+|
+|Stage Clear
+|Evaluation (160)
+|Diana Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Ice Stone
+|Quality Branch
+|Quetzalcoatl
+|
+|All Monster Portals Suppressed
+|Snow Garden
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Water Bones
+|Swan Grass
+|Garuda
+|
+|Collect All Treasure Chests
+|Water Tunnel
+|Venus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Abyssal Terror
+|
+|
+|
+|Frozen Pipe (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Oyuki Claws (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Suzaku (chest)
+|}
+
+===Mirage Forest (9 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Burning Sands<br />
+|90
+| style="text-align: center; " |v2
+|Fire Bones
+|Rien Stone
+|Erdgeist
+|
+|100% Control
+|Santoeril (30000)
+|Minerva Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Holy Bones
+|Green Grass
+|Fafnir
+|
+|Stage Clear
+|Evaluation (150)
+|Warm Stone Gloves (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Fresh Mud
+|Sunflower
+|Bahamut
+|
+|Discover All Collection Points
+|Solgash Replica (1)
+|Mars Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Magic Sand
+|
+|Jormungand
+|
+|> 70% Control Within 6 Turns
+|Tower of Babel (1)
+|Shovel (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Desert Sand
+|
+|Daitengu
+|
+|
+|
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Seiryuu (chest)
+|}
+
+===Valkyrie Falls (9 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Land of Regrets
+|90
+| style="text-align:center;" |v2
+|Black Stone
+|White Grass
+|Valkyrie
+|
+|100% Control
+|Santoeril (30000)
+|Vulcan Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Ramius Stone
+|Quality Branch
+|Idisi
+|
+|Stage Clear
+|Evaluation (170)
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Philosopher Stone
+|Holy Branch
+|Norn
+|
+|Collect All Cards
+|Floating garden (1)
+|Mercury Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Animal Bones
+|Rainbow Mushroom
+|Drakaina
+|
+|NW Base Captured Within 5 Turns
+|Devil's Bath
+|Bamboo Spear (chest)
+|-
+! scope="row" |
+|
+|
+|
+|Earth Bones
+|
+|Orc
+|
+|
+|
+|Phoenix Bow (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Gigas
+|
+|
+|
+|Genbu (chest)
+|}
+
+===Advent Bay (7 days)===
+{| border="1" style="border-collapse: collapse; width:1000px;"
+! scope="row" |N
+! scope="row" |Name
+! scope="col" |LV
+! scope="col" |Type
+! scope="col" |Mining
+! scope="col" |Gathering
+! scope="col" |Monsters
+! scope="col" |Amount
+! scope="col" |Stars
+! scope="col" |Reward
+! scope="col" |Extra
+|-
+! scope="row" |1
+|Pagan Seal<br />
+|90
+| style="text-align: center; " |v2
+|Magic Stone
+|Green Grass
+|Ascended One
+|
+|100% Control
+|Santoeril (30000)
+|Jupiter Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Black Stone
+|Darklight Flower
+|Ophanim
+|
+|Stage Clear
+|Evaluation (200)
+|Diana Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Philosopher Stone
+|Dark Grass
+|Seraphim
+|
+|Capture All Rally Points
+|Fountain of Youth (1)
+|Venus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|Bronze Coin
+|Sacred Root
+|Cherubim
+|
+|Map Suppressed Within 7 Turns
+|Sakura Tree (1)
+|Venus Stone (treasure)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|Pale Rider
+|
+|
+|
+|Hellcage Scythe (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Vampire Fangs (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Meteorite (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Demon Lord Doll (chest)
+|-
+! scope="row" |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|Demon Lord Shard (chest)
+|}
+
+===Additional maps===
+You can visit them only once during a playthrough, so all items you leave there are missed until you start from the beginning again.
+{| border="1" cellpadding="1" cellspacing="1" style="border-collapse: collapse;"
+! scope="row" |Level name
+! scope="col" |Extra
+|-
+! scope="row" |Caravan defense
+|Dragon Skeleton (chest)
+|-
+! scope="row" |Dragon hunt
+|Pegasus Gem (chest)
+|-
+! scope="row" |
+|Neptune's Stone (treasure)
+|-
+! scope="row" |Zof-Retol Garrison (Yuela route)
+|Reyshia Sword (chest)
+|-
+! scope="row" |
+|Reyshia Bow (chest)
+|-
+! scope="row" |
+|Reyshia Rod (chest)
+|-
+! scope="row" |
+|Reyshia Hammer (chest)
+|}
+[[Category:God Catching Alchemy Meister|Stages]]
+[[uk:Місця Майстра алхімії]]

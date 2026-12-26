@@ -1,0 +1,298 @@
+{{God Catching Alchemy Meister nav}}
+
+This page lists all monsters that are available in trial version. Also loot that you can get is listed. Enemies 13 and 14 have the same name, but they are different in game. First one appears normally when you play the game at certain stage. After you meet her, enemy 14 will appear on some maps when you replay them at turn 35. She also have better stats and bonus to evasion and accuracy.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==Monsters==
+{| border="1" cellpadding="1" cellspacing="1"
+! scope="row"|
+! scope="col"|Name
+! scope="col"|Drop 1
+! scope="col"|Drop 2
+! scope="col"|Drop 3
+! scope="col"|Drop 4
+! scope="col"|Drop 5
+|-
+! scope="row"|1
+|
+ハルピュア
+
+Harpy
+|
+柔らかい毛皮
+
+Soft fur
+|
+ハルピュアの羽
+
+Harpy wing
+|
+雷獣の爪
+
+Claw of thunder beast
+|フサフサの毛
+|
+雷精魂片
+
+Piece of thunder spirit's soul
+|-
+! scope="row"|2
+|
+水精
+
+Water spirit
+|
+緑色の木の実
+
+Green nut
+|
+青の液
+
+Blue liquid
+|
+水精魂片
+
+Piece of water spirit's soul
+|
+水精の涙
+
+Water spirit's tear
+|
+青い水晶片
+
+Piece of blue crystal
+|-
+! scope="row"|3
+|
+アースマン
+
+Earthman
+|
+橙色の木の実
+
+Orange nut
+|
+地精魂片
+
+Piece of earth spirit's soul
+| -
+| -
+| -
+|-
+! scope="row"|4
+|
+ウェスプ
+
+Wisp
+|
+黄色の木の実
+
+Yellow nut
+|
+黄の液
+
+Yellow liquid
+| -
+| -
+| -
+|-
+! scope="row"|5
+|
+フェスプ
+
+Fesp
+|
+黄色の木の実
+
+Yellow nut
+|
+黄の液
+
+Yellow liquid
+| -
+| -
+| -
+|-
+! scope="row"|6
+|
+ハイチュエ
+
+Haichue
+|
+緑色の木の実
+
+Green nut
+|
+水鳥の白皮
+
+Water bird's white skin
+|
+水鳥の羽毛
+
+Water bird's feather
+|
+水鳥のヒレ
+
+Water bird's fillet
+| -
+|-
+! scope="row"|7
+|
+グレイハウンド
+
+Grey Howd
+|
+蜥蜴の血液
+
+Lizard's blood
+|
+蜥蜴の皮
+
+Lizard's skin
+|
+蜥蜴の爪
+
+Lizard's claw
+|
+蜥蜴の牙
+
+Lizard's fang
+| -
+|-
+! scope="row"|8
+|
+バギル
+
+Bagir
+|
+黄色の木の実
+
+Yellow nut
+|
+巨大魚のヒレ
+
+Fillet of giant fish
+|
+巨大魚の牙
+
+Fang of giant fish
+|
+巨大魚の眼球
+
+Eyeball of giant fish
+|
+バギルの眼球
+
+Eyeball of Bagir
+|-
+! scope="row"|9
+|
+牙コウモリ
+
+Fang bat
+|
+黄色の木の実
+
+Yellow nut
+|
+胆石
+
+Gallstone
+|
+蝙蝠の羽
+
+Bat's wing
+|
+蝙蝠の牙
+
+Bat's fang
+| -
+|-
+! scope="row"|10
+|
+捕石亀
+
+Snatching turtle
+|
+コルシノ鋼
+
+Corsino steel
+|
+セトン鋼
+
+Seton steel
+| -
+| -
+| -
+|-
+! scope="row"|11
+|
+緑プテテット
+
+Green putetetto
+|
+橙色の木の実
+
+Orange nut
+|
+緑の液
+
+Green liquid
+| -
+| -
+| -
+|-
+! scope="row"|12
+|
+赤プテテット
+
+Red putetetto
+|
+緑色の木の実
+
+Green nut
+|
+赤の液
+
+Red liquid
+| -
+| -
+| -
+|-
+! scope="row"|13
+|
+死神
+
+Shinigami
+| -
+| -
+| -
+| -
+| -
+|-
+! scope="row"|14
+|
+死神
+
+Shinigami
+| -
+| -
+| -
+| -
+| -
+|}

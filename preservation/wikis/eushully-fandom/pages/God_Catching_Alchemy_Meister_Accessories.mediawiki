@@ -1,0 +1,3530 @@
+{{Template:God Catching Alchemy Meister nav}}
+==Accessories basics==
+Accessories can be created via synthesis or synthesis mutations; they are also commonly acquired from quest rewards, map clear conditions, treasures, and enemy drops.
+
+Elemental resistance bonuses and penalties will be listed as +/- #, corresponding with the following table.
+{| border="1" cellpadding="0" cellspacing="0" class="article-table"
+| style="text-align:center;"|'''<font color=red>F-</font>'''
+| style="text-align:center;"|'''<font color=red>F</font>'''
+| style="text-align:center;"|'''<font color=red>E</font>'''
+| style="text-align:center;"|'''<font color=red>D</font>'''
+| style="text-align:center;"|'''<font color=red>C</font>'''
+| style="text-align:center;"|'''B'''
+| style="text-align:center;"|'''<font color=blue>A</font>'''
+| style="text-align:center;"|'''<font color=blue>A+</font>'''
+| style="text-align:center;"|'''<font color=blue>S</font>'''
+| style="text-align:center;"|'''<font color=blue>S+</font>'''
+| style="text-align:center;"|'''<font color=blue>X</font>'''
+| style="text-align:center;"|'''<font color=green>O</font>'''
+|-
+| style="text-align:center;"| -5
+| style="text-align:center;"| -4
+| style="text-align:center;"| -3
+| style="text-align:center;"| -2
+| style="text-align:center;"| -1
+| style="text-align:center;"|0
+| style="text-align:center;"|1
+| style="text-align:center;"|2
+| style="text-align:center;"|3
+| style="text-align:center;"|4
+| style="text-align:center;"|5
+| style="text-align:center;"|6
+|}
+
+==Accessories leveling==
+Some accessories can gain experience and level up when used by any character in combat. Experience and level are shared between all copies of that accessory. When an accessory levels up, you get a corresponding message after combat.
+
+Accessory level is denoted with squares and an XP bar in its description window. They start out white (not acquired) and become gold (acquired); the XP bar fills from right to left.
+
+All such accessories only have 1 level and level up after 50 kills.
+
+For accessories that can level up, this list will contain both initial and leveled-up stats, denoted as "A<font color=grey>></font>B".
+
+==Accessories list==
+===001-025===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(English)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Restrictions
+! scope="col" style="white-space:nowrap;text-align:center;"|Hit
+! scope="col" style="white-space:nowrap;text-align:center;"|Str
+! scope="col" style="white-space:nowrap;text-align:center;"|Int
+! scope="col" style="white-space:nowrap;text-align:center;"|Spd
+! scope="col" style="white-space:nowrap;text-align:center;"|Luk
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|HP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|SP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|FS
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=brown>Erth</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=red>Fire</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=yellow>Holy</font>
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Effect / Skill
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+! scope="col" style="white-space:nowrap;text-align:center;"|Evd
+! scope="col" style="white-space:nowrap;text-align:center;"|Con
+! scope="col" style="white-space:nowrap;text-align:center;"|Res
+! scope="col" style="white-space:nowrap;text-align:center;"|Mov
+! scope="col" style="white-space:nowrap;text-align:center;"|Crit
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=blue>Ice</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=green>Wind</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|Dark
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|001
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-str1.png]]
+| rowspan="2" style="white-space:nowrap;"|歴戦の指輪
+| rowspan="2" style="white-space:nowrap;"|Soldier Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1<font color=grey>></font>2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|002
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-str2.png]]
+| rowspan="2" style="white-space:nowrap;"|軍神の指輪
+| rowspan="2" style="white-space:nowrap;"|Gladiator Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3<font color=grey>></font>5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|003
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-con1.png]]
+| rowspan="2" style="white-space:nowrap;"|砦の指輪
+| rowspan="2" style="white-space:nowrap;"|Iron Wall Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1<font color=grey>></font>2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|004
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-con2.png]]
+| rowspan="2" style="white-space:nowrap;"|城壁の指輪
+| rowspan="2" style="white-space:nowrap;"|Fortress Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3<font color=grey>></font>5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|005
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-int1.png]]
+| rowspan="2" style="white-space:nowrap;"|塔の首輪
+| rowspan="2" style="white-space:nowrap;"|Tower Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1<font color=grey>></font>2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|006
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-int2.png]]
+| rowspan="2" style="white-space:nowrap;"|天の首輪
+| rowspan="2" style="white-space:nowrap;"|Heaven Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3<font color=grey>></font>5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|007
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-res1.png]]
+| rowspan="2" style="white-space:nowrap;"|障壁の指輪
+| rowspan="2" style="white-space:nowrap;"|Shield Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1<font color=grey>></font>2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|008
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-res2.png]]
+| rowspan="2" style="white-space:nowrap;"|結界の指輪
+| rowspan="2" style="white-space:nowrap;"|Barrier Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|960
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3<font color=grey>></font>5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|009
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-proof1.png]]
+| rowspan="2" style="white-space:nowrap;"|戦士の証
+| rowspan="2" style="white-space:nowrap;"|Warrior Proof
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|010
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-proof2.png]]
+| rowspan="2" style="white-space:nowrap;"|騎士の証
+| rowspan="2" style="white-space:nowrap;"|Knight Proof
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|011
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-proof3.png]]
+| rowspan="2" style="white-space:nowrap;"|魔術師の証
+| rowspan="2" style="white-space:nowrap;"|Mage Proof
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|012
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-proof4.png]]
+| rowspan="2" style="white-space:nowrap;"|賢者の証
+| rowspan="2" style="white-space:nowrap;"|Sage Proof
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|013
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-mars1.png]]
+| rowspan="2" style="white-space:nowrap;"|マースティア
+| rowspan="2" style="white-space:nowrap;"|Tear of Mars
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|1
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|014
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-mars2.png]]
+| rowspan="2" style="white-space:nowrap;"|マリアハート
+| rowspan="2" style="white-space:nowrap;"|Maria's Heart
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|2
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|015
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-mars3.png]]
+| rowspan="2" style="white-space:nowrap;"|スティーニア
+| rowspan="2" style="white-space:nowrap;"|Stynia
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|3
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|016
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-tiara.png]]
+| rowspan="2" style="white-space:nowrap;"|エウシュリティア
+| rowspan="2" style="white-space:nowrap;"|Eushully Tiara
+| rowspan="2" style="white-space:nowrap;"|Females only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|017
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-flight.png]]
+| rowspan="2" style="white-space:nowrap;"|飛翔の腕輪
+| rowspan="2" style="white-space:nowrap;"|Wing Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Flight
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|018
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-teleport.png]]
+| rowspan="2" style="white-space:nowrap;"|転移の腕輪
+| rowspan="2" style="white-space:nowrap;"|Teleport Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Teleport
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|019
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-mine.png]]
+| rowspan="2" style="white-space:nowrap;"|発掘の腕輪
+| rowspan="2" style="white-space:nowrap;"|Mining Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Mine
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|020
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-dive.png]]
+| rowspan="2" style="white-space:nowrap;"|潜水の腕輪
+| rowspan="2" style="white-space:nowrap;"|Fish Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Dive
+| rowspan="2" style="white-space:nowrap;"|480
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|021
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-firewalk.png]]
+| rowspan="2" style="white-space:nowrap;"|耐熱の腕輪
+| rowspan="2" style="white-space:nowrap;"|Magma Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Firewalk
+| rowspan="2" style="white-space:nowrap;"|480
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|022
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-burrow.png]]
+| rowspan="2" style="white-space:nowrap;"|土流の腕輪
+| rowspan="2" style="white-space:nowrap;"|Mole Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Burrow
+| rowspan="2" style="white-space:nowrap;"|480
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|023
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-swift.png]]
+| rowspan="2" style="white-space:nowrap;"|俊敏の足輪
+| rowspan="2" style="white-space:nowrap;"|Swift Anklet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Swift
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|024
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-grounded.png]]
+| rowspan="2" style="white-space:nowrap;"|耐電の腕輪
+| rowspan="2" style="white-space:nowrap;"|Rubber Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Grounded
+| rowspan="2" style="white-space:nowrap;"|480
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|025
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-paraskevas.png]]
+| rowspan="2" style="white-space:nowrap;"|必中の腕輪
+| rowspan="2" style="white-space:nowrap;"|Hawkeye Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|30
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|1200
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|}
+
+===026-050===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(English)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Restrictions
+! scope="col" style="white-space:nowrap;text-align:center;"|Hit
+! scope="col" style="white-space:nowrap;text-align:center;"|Str
+! scope="col" style="white-space:nowrap;text-align:center;"|Int
+! scope="col" style="white-space:nowrap;text-align:center;"|Spd
+! scope="col" style="white-space:nowrap;text-align:center;"|Luk
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|HP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|SP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|FS
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=brown>Erth</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=red>Fire</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=yellow>Holy</font>
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Effect / Skill
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+! scope="col" style="white-space:nowrap;text-align:center;"|Evd
+! scope="col" style="white-space:nowrap;text-align:center;"|Con
+! scope="col" style="white-space:nowrap;text-align:center;"|Res
+! scope="col" style="white-space:nowrap;text-align:center;"|Mov
+! scope="col" style="white-space:nowrap;text-align:center;"|Crit
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=blue>Ice</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=green>Wind</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|Dark
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|026
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-lockpick.png]]
+| rowspan="2" style="white-space:nowrap;"|盗賊の合鍵
+| rowspan="2" style="white-space:nowrap;"|Master Key
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Lockpick
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|027
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-search.png]]
+| rowspan="2" style="white-space:nowrap;"|野伏のメガネ
+| rowspan="2" style="white-space:nowrap;"|Hermit's Monocle
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Search
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|028
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-ferocity.png]]
+| rowspan="2" style="white-space:nowrap;"|狂戦士のお守り
+| rowspan="2" style="white-space:nowrap;"|Berserker Charm
+| rowspan="2" style="white-space:nowrap;"|Cursed
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Ferocity I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|029
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-reflect.png]]
+| rowspan="2" style="white-space:nowrap;"|反射鏡
+| rowspan="2" style="white-space:nowrap;"|Reflector
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Reflect I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|030
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-resist1.png]]
+| rowspan="2" style="white-space:nowrap;"|魔術結界Ⅰの腕輪
+| rowspan="2" style="white-space:nowrap;"|Dampener Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Magic Resist I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|031
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-resist2.png]]
+| rowspan="2" style="white-space:nowrap;"|魔術結界Ⅱの腕輪
+| rowspan="2" style="white-space:nowrap;"|Resistance Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Magic Resist II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|032
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-resist3.png]]
+| rowspan="2" style="white-space:nowrap;"|魔術結界Ⅲの腕輪
+| rowspan="2" style="white-space:nowrap;"|Canceller Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Magic Resist III
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|033
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-earth.png]]
+| rowspan="2" style="white-space:nowrap;"|土精の首飾り
+| rowspan="2" style="white-space:nowrap;"|Gnome Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|034
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-ice.png]]
+| rowspan="2" style="white-space:nowrap;"|水精の首飾り
+| rowspan="2" style="white-space:nowrap;"|Undine Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|035
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-fire.png]]
+| rowspan="2" style="white-space:nowrap;"|火精の首飾り
+| rowspan="2" style="white-space:nowrap;"|Ifrit Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|036
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-wind.png]]
+| rowspan="2" style="white-space:nowrap;"|風精の首飾り
+| rowspan="2" style="white-space:nowrap;"|Sprite Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|640
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|037
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-holy.png]]
+| rowspan="2" style="white-space:nowrap;"|光の首飾り
+| rowspan="2" style="white-space:nowrap;"|Angel Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|1040
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|038
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-dark.png]]
+| rowspan="2" style="white-space:nowrap;"|闇の首飾り
+| rowspan="2" style="white-space:nowrap;"|Demon Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|1040
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|039
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-all.png]]
+| rowspan="2" style="white-space:nowrap;"|英雄の首飾り
+| rowspan="2" style="white-space:nowrap;"|Hero Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|040
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-marwen.png]]
+| rowspan="2" style="white-space:nowrap;"|マルウェンの指輪
+| rowspan="2" style="white-space:nowrap;"|Marwen's Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Growth Rate x1.5
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|041
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-marwen.png]]
+| rowspan="2" style="white-space:nowrap;"|マルウェンの首輪
+| rowspan="2" style="white-space:nowrap;"|Marwen's Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Growth Rate x2
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|042
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-sunora.png]]
+| rowspan="2" style="white-space:nowrap;"|スノラ
+| rowspan="2" style="white-space:nowrap;"|Sunora
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Rage II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|043
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-ful1.png]]
+| rowspan="2" style="white-space:nowrap;"|フールミル
+| rowspan="2" style="white-space:nowrap;"|Ful's Mill
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Drop Rate +1
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|044
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-ful2.png]]
+| rowspan="2" style="white-space:nowrap;"|フールティアス
+| rowspan="2" style="white-space:nowrap;"|Ful's Tears
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Drop Rate +2
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;" |1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|045
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-misc-grotina.png]]
+| rowspan="2" style="white-space:nowrap;"|グロティナ
+| rowspan="2" style="white-space:nowrap;"|Grotina
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|046
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-iron.png]]
+| rowspan="2" style="white-space:nowrap;"|鉄の盾
+| rowspan="2" style="white-space:nowrap;"|Iron Buckler
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|240
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|047
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-soldier.png]]
+| rowspan="2" style="white-space:nowrap;"|戦士の盾
+| rowspan="2" style="white-space:nowrap;"|Soldier's Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|048
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-knight.png]]
+| rowspan="2" style="white-space:nowrap;"|騎士の盾
+| rowspan="2" style="white-space:nowrap;"|Knight's Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|560
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|049
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-mithril.png]]
+| rowspan="2" style="white-space:nowrap;"|ミスリルシールド
+| rowspan="2" style="white-space:nowrap;"|Mithril Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|800
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|050
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-reyshia.png]]
+| rowspan="2" style="white-space:nowrap;"|レイシアシールド
+| rowspan="2" style="white-space:nowrap;"|Reyshia Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -3
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield II
+| rowspan="2" style="white-space:nowrap;"|4000
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|}
+
+===051-075===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(English)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Restrictions
+! scope="col" style="white-space:nowrap;text-align:center;"|Hit
+! scope="col" style="white-space:nowrap;text-align:center;"|Str
+! scope="col" style="white-space:nowrap;text-align:center;"|Int
+! scope="col" style="white-space:nowrap;text-align:center;"|Spd
+! scope="col" style="white-space:nowrap;text-align:center;"|Luk
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|HP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|SP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|FS
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=brown>Erth</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=red>Fire</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=yellow>Holy</font>
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Effect / Skill
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+! scope="col" style="white-space:nowrap;text-align:center;"|Evd
+! scope="col" style="white-space:nowrap;text-align:center;"|Con
+! scope="col" style="white-space:nowrap;text-align:center;"|Res
+! scope="col" style="white-space:nowrap;text-align:center;"|Mov
+! scope="col" style="white-space:nowrap;text-align:center;"|Crit
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=blue>Ice</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=green>Wind</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|Dark
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|051
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-demon.png]]
+| rowspan="2" style="white-space:nowrap;"|デーモンシールド
+| rowspan="2" style="white-space:nowrap;"|Demon Shield
+| rowspan="2" style="white-space:nowrap;"|Cursed
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -3
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|052
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-leather.png]]
+| rowspan="2" style="white-space:nowrap;"|皮の盾
+| rowspan="2" style="white-space:nowrap;"|Leather Buckler
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|128
+|-
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|053
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-skin.png]]
+| rowspan="2" style="white-space:nowrap;"|獣皮の盾
+| rowspan="2" style="white-space:nowrap;"|Skin Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|320
+|-
+| style="white-space:nowrap;text-align:center;"|4
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|054
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-scale.png]]
+| rowspan="2" style="white-space:nowrap;"|鱗の盾
+| rowspan="2" style="white-space:nowrap;"|Scale Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|055
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-carapace.png]]
+| rowspan="2" style="white-space:nowrap;"|甲殻の盾
+| rowspan="2" style="white-space:nowrap;"|Carapace Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -3
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield I
+| rowspan="2" style="white-space:nowrap;"|1600
+|-
+| style="white-space:nowrap;text-align:center;"|6
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|056
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-dragon.png]]
+| rowspan="2" style="white-space:nowrap;"|竜皮の盾
+| rowspan="2" style="white-space:nowrap;"|Dragon Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -4
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield II
+| rowspan="2" style="white-space:nowrap;"|4000
+|-
+| style="white-space:nowrap;text-align:center;"|8
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|057
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-shell.png]]
+| rowspan="2" style="white-space:nowrap;"|ゴブルの盾
+| rowspan="2" style="white-space:nowrap;"|Shell Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|9
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|058
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-angel.png]]
+| rowspan="2" style="white-space:nowrap;"|天使の羽盾
+| rowspan="2" style="white-space:nowrap;"|Angelwing Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -4
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield II
+| rowspan="2" style="white-space:nowrap;"|6400
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|059
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-shield-hero.png]]
+| rowspan="2" style="white-space:nowrap;"|英雄の盾
+| rowspan="2" style="white-space:nowrap;"|Hero Shield
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Shield III
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|060
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-mercy.png]]
+| rowspan="2" style="white-space:nowrap;"|手加減の腕輪
+| rowspan="2" style="white-space:nowrap;"|Training Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Mercy
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|061
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-emelita.png]]
+| rowspan="2" style="white-space:nowrap;"|聖闇王の血痕
+| rowspan="2" style="white-space:nowrap;"|Royal Necklace
+| rowspan="2" style="white-space:nowrap;"|Emelita only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|3
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|062
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-suina.png]]
+| rowspan="2" style="white-space:nowrap;"|地蛇の腕輪
+| rowspan="2" style="white-space:nowrap;"|Python Bracelet
+| rowspan="2" style="white-space:nowrap;"|Suina only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| -2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|063
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-aht.png]]
+| rowspan="2" style="white-space:nowrap;"|純土の足輪
+| rowspan="2" style="white-space:nowrap;"|Pure Anklet
+| rowspan="2" style="white-space:nowrap;"|Aht only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|064
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-crayl.png]]
+| rowspan="2" style="white-space:nowrap;"|隠密の腕輪
+| rowspan="2" style="white-space:nowrap;"|Secret Bracelet
+| rowspan="2" style="white-space:nowrap;"|Crayl only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|065
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-sharty.png]]
+| rowspan="2" style="white-space:nowrap;"|幸運の腕輪
+| rowspan="2" style="white-space:nowrap;"|Lucky Bracelet
+| rowspan="2" style="white-space:nowrap;"|Sharty only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|066
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-uya.png]]
+| rowspan="2" style="white-space:nowrap;"|持久の首輪
+| rowspan="2" style="white-space:nowrap;"|Enduring Collar
+| rowspan="2" style="white-space:nowrap;"|Uya only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Counterattack I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|067
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-melodiana.png]]
+| rowspan="2" style="white-space:nowrap;"|輪廻の腕輪
+| rowspan="2" style="white-space:nowrap;"|Revival Bracelet
+| rowspan="2" style="white-space:nowrap;"|Melodiana only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Resurrect II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|068
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-kohakuren.png]]
+| rowspan="2" style="white-space:nowrap;"|放術の腕輪
+| rowspan="2" style="white-space:nowrap;"|Refilling Bracelet
+| rowspan="2" style="white-space:nowrap;"|Kohakuren only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|SP Regen I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|069
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-elizasleyn.png]]
+| rowspan="2" style="white-space:nowrap;"|宝鏡の腕輪
+| rowspan="2" style="white-space:nowrap;"|Mirror Bracelet
+| rowspan="2" style="white-space:nowrap;"|Elizasleyn only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Reflect I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|070
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-crayanne.png]]
+| rowspan="2" style="white-space:nowrap;"|双時の腕輪
+| rowspan="2" style="white-space:nowrap;"|Time Bracelet
+| rowspan="2" style="white-space:nowrap;"|Crayanne only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Double Action
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|071
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-paraskevas.png]]
+| rowspan="2" style="white-space:nowrap;"|会心の腕輪
+| rowspan="2" style="white-space:nowrap;"|Charisma Bracelet
+| rowspan="2" style="white-space:nowrap;"|Paraskevas only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Pierce I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|072
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-gaptahl.png]]
+| rowspan="2" style="white-space:nowrap;"|決死の腕輪
+| rowspan="2" style="white-space:nowrap;"|Desperate Bracelet
+| rowspan="2" style="white-space:nowrap;"|Gaptahl only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Prevail I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|073
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-ragsmuena.png]]
+| rowspan="2" style="white-space:nowrap;"|不死の腕輪
+| rowspan="2" style="white-space:nowrap;"|Deathless Bracelet
+| rowspan="2" style="white-space:nowrap;"|Ragsmuena only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|20
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Resurrect II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|074
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-earth.png]]
+| rowspan="2" style="white-space:nowrap;"|石姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Mountain Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|075
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-ice.png]]
+| rowspan="2" style="white-space:nowrap;"|氷姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Blizzard Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|}
+
+===076-100===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(English)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Restrictions
+! scope="col" style="white-space:nowrap;text-align:center;"|Hit
+! scope="col" style="white-space:nowrap;text-align:center;"|Str
+! scope="col" style="white-space:nowrap;text-align:center;"|Int
+! scope="col" style="white-space:nowrap;text-align:center;"|Spd
+! scope="col" style="white-space:nowrap;text-align:center;"|Luk
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|HP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|SP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|FS
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=brown>Erth</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=red>Fire</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=yellow>Holy</font>
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Skill
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+! scope="col" style="white-space:nowrap;text-align:center;"|Evd
+! scope="col" style="white-space:nowrap;text-align:center;"|Con
+! scope="col" style="white-space:nowrap;text-align:center;"|Res
+! scope="col" style="white-space:nowrap;text-align:center;"|Mov
+! scope="col" style="white-space:nowrap;text-align:center;"|Crit
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=blue>Ice</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=green>Wind</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|Dark
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|076
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-fire.png]]
+| rowspan="2" style="white-space:nowrap;"|炎姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Inferno Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|077
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-wind.png]]
+| rowspan="2" style="white-space:nowrap;"|嵐姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Typhoon Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|078
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-holy.png]]
+| rowspan="2" style="white-space:nowrap;"|光姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Sanctified Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|079
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-res-dark.png]]
+| rowspan="2" style="white-space:nowrap;"|闇姫の首飾り
+| rowspan="2" style="white-space:nowrap;"|Nightmare Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|2400
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +3
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|080
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-str1.png]]
+| rowspan="2" style="white-space:nowrap;"|ヘタレスの指輪
+| rowspan="2" style="white-space:nowrap;"|Deadbeat Ring
+| rowspan="2" style="white-space:nowrap;"|Cursed
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|081
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-hannah.png]]
+| rowspan="2" style="white-space:nowrap;"|女神のガラス細工
+| rowspan="2" style="white-space:nowrap;"|Goddess Sculpture
+| rowspan="2" style="white-space:nowrap;"|Hannah only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Reflect I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|082
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-antideath.png]]
+| rowspan="2" style="white-space:nowrap;"|即死耐性の腕輪
+| rowspan="2" style="white-space:nowrap;"|Reaper Bane
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Anti-Death
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|083
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-necklace-anticharm.png]]
+| rowspan="2" style="white-space:nowrap;"|魅了耐性の首飾り
+| rowspan="2" style="white-space:nowrap;"|Faithful Necklace
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Faithful
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|084
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-ring-bullseye.png]]
+| rowspan="2" style="white-space:nowrap;"|一撃必中の指輪
+| rowspan="2" style="white-space:nowrap;"|Bullseye Ring
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|100
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|25
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|085
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-pierce.png]]
+| rowspan="2" style="white-space:nowrap;"|熟練技術の腕輪
+| rowspan="2" style="white-space:nowrap;"|Piercing Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Pierce III
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|086
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-bracelet-prevail.png]]
+| rowspan="2" style="white-space:nowrap;"|激闘の腕輪
+| rowspan="2" style="white-space:nowrap;"|Desperation Bracelet
+| rowspan="2" style="white-space:nowrap;"|
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Prevail III
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|087
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-wil.png]]
+| rowspan="2" style="white-space:nowrap;"|冒険者セット
+| rowspan="2" style="white-space:nowrap;"|Adventurer Set
+| rowspan="2" style="white-space:nowrap;"|Wil only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Peerless Alchemist
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|088
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-yuela.png]]
+| rowspan="2" style="white-space:nowrap;"|東方の髪飾り
+| rowspan="2" style="white-space:nowrap;"|Eastern Hairpin
+| rowspan="2" style="white-space:nowrap;"|Yuela only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Peerless Swordsman<br />Serv +20
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|089
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-emelita.png]]
+| rowspan="2" style="white-space:nowrap;"|ジルリティ王家の印
+| rowspan="2" style="white-space:nowrap;"|Zilterry Insignia
+| rowspan="2" style="white-space:nowrap;"|Emelita Only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Royal Lineage
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|090
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-serawi.png]]
+| rowspan="2" style="white-space:nowrap;"|エルフ族の飾り
+| rowspan="2" style="white-space:nowrap;"|Elven Ornament
+| rowspan="2" style="white-space:nowrap;"|Serawi only
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Peerless Elf
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|091
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-suina.png]]
+| rowspan="2" style="white-space:nowrap;"|氷精の魂片
+| rowspan="2" style="white-space:nowrap;"|Ice Mana Soul
+| rowspan="2" style="white-space:nowrap;"|Suina only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Alter Ego
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|092
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-uya.png]]
+| rowspan="2" style="white-space:nowrap;"|飾り尻尾
+| rowspan="2" style="white-space:nowrap;"|Tail Ornament
+| rowspan="2" style="white-space:nowrap;"|Uya only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|True Tail's Power
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|093
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-melodiana.png]]
+| rowspan="2" style="white-space:nowrap;"|蒼壁の浮遊盾
+| rowspan="2" style="white-space:nowrap;"|Blue Sky Bracers
+| rowspan="2" style="white-space:nowrap;"|Melodiana only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Angelic Awakening
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|094
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-sharty.png]]
+| rowspan="2" style="white-space:nowrap;"|豪華な装飾セット
+| rowspan="2" style="white-space:nowrap;"|Beautiful Jewels
+| rowspan="2" style="white-space:nowrap;"|Sharty only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| rowspan="2" style="white-space:nowrap;"|Master Thief
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|095
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-crayl.png]]
+| rowspan="2" style="white-space:nowrap;"|四葉の指輪･右
+| rowspan="2" style="white-space:nowrap;"|Twin Leaf Clover ♂
+| rowspan="2" style="white-space:nowrap;"|Crayl only
+| style="white-space:nowrap;text-align:center;"|30
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Force of Nature
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|096
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-crayanne.png]]
+| rowspan="2" style="white-space:nowrap;"|四葉の指輪･左
+| rowspan="2" style="white-space:nowrap;"|Twin Leaf Clover ♀
+| rowspan="2" style="white-space:nowrap;"|Crayanne only
+| style="white-space:nowrap;text-align:center;"|30
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Force of Nature
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|097
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-paraskevas.png]]
+| rowspan="2" style="white-space:nowrap;"|思い出の貝殻
+| rowspan="2" style="white-space:nowrap;"|Shell of Memories
+| rowspan="2" style="white-space:nowrap;"|Paraskevas only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Power of Nature
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|30
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|098
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-kohakuren.png]]
+| rowspan="2" style="white-space:nowrap;"|炎印の巾着
+| rowspan="2" style="white-space:nowrap;"|Flame Pouch
+| rowspan="2" style="white-space:nowrap;"|Kohakuren only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Earnest Effort
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|099
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-gaptahl.png]]
+| rowspan="2" style="white-space:nowrap;"|ガプタール専用鞍
+| rowspan="2" style="white-space:nowrap;"|Gaptahl's Saddle
+| rowspan="2" style="white-space:nowrap;"|Gaptahl only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Dragon Instinct
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|100
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-elizasleyn.png]]
+| rowspan="2" style="white-space:nowrap;"|リーベマイク
+| rowspan="2" style="white-space:nowrap;"|Liebe Microphone
+| rowspan="2" style="white-space:nowrap;"|Elizasleyn only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Listen to My Song!
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+|}
+
+===100-119===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|No.
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Icon
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(Japanese)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Name<br />(English)
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Restrictions
+! scope="col" style="white-space:nowrap;text-align:center;"|Hit
+! scope="col" style="white-space:nowrap;text-align:center;"|Str
+! scope="col" style="white-space:nowrap;text-align:center;"|Int
+! scope="col" style="white-space:nowrap;text-align:center;"|Spd
+! scope="col" style="white-space:nowrap;text-align:center;"|Luk
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|HP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|SP
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|FS
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=brown>Erth</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=red>Fire</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=yellow>Holy</font>
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Effect / Skill
+! rowspan="2" scope="col" style="white-space:nowrap;text-align:center;"|Price
+|-
+! scope="col" style="white-space:nowrap;text-align:center;"|Evd
+! scope="col" style="white-space:nowrap;text-align:center;"|Con
+! scope="col" style="white-space:nowrap;text-align:center;"|Res
+! scope="col" style="white-space:nowrap;text-align:center;"|Mov
+! scope="col" style="white-space:nowrap;text-align:center;"|Crit
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=blue>Ice</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|<font color=green>Wind</font>
+! scope="col" style="white-space:nowrap;text-align:center;"|Dark
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|101
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-ragsmuena.png]]
+| rowspan="2" style="white-space:nowrap;"|漆黒の宝玉
+| rowspan="2" style="white-space:nowrap;"|Jet Black Gem
+| rowspan="2" style="white-space:nowrap;"|Ragsmuena only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| rowspan="2" style="white-space:nowrap;"|Black Spirit
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|102
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-aht.png]]
+| rowspan="2" style="white-space:nowrap;"|鍛錬用ダンベル
+| rowspan="2" style="white-space:nowrap;"|Training Dumbbell
+| rowspan="2" style="white-space:nowrap;"|Aht only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Enduring Spirit
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|103
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-mylen.png]]
+| rowspan="2" style="white-space:nowrap;"|奇術師の仮面
+| rowspan="2" style="white-space:nowrap;"|Magician's Mask
+| rowspan="2" style="white-space:nowrap;"|Mylen only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Warped Essence
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|104
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-phinilly.png]]
+| rowspan="2" style="white-space:nowrap;"|精霊王女の真羽
+| rowspan="2" style="white-space:nowrap;"|Fairy Wings
+| rowspan="2" style="white-space:nowrap;"|Phinilly only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Dazzling Air
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|105
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-asmodeus.png]]
+| rowspan="2" style="white-space:nowrap;"|ベギアデマスク
+| rowspan="2" style="white-space:nowrap;"|Beggiade Veil
+| rowspan="2" style="white-space:nowrap;"|Asmodeus only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Devil's Play
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|106
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-eushully.png]]
+| rowspan="2" style="white-space:nowrap;"|白メイド天使絵馬
+| rowspan="2" style="white-space:nowrap;"|White Maid Charm
+| rowspan="2" style="white-space:nowrap;"|Eushully only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|White Angel Service
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|107
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-black-eushully.png]]
+| rowspan="2" style="white-space:nowrap;"|黒メイド天使絵馬
+| rowspan="2" style="white-space:nowrap;"|Black Maid Charm
+| rowspan="2" style="white-space:nowrap;"|Black Eushully only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Black Angel Service
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|108
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-anastasia.png]]
+| rowspan="2" style="white-space:nowrap;"|バケツ入りナス
+| rowspan="2" style="white-space:nowrap;"|Eggy Bucket
+| rowspan="2" style="white-space:nowrap;"|Anastasia only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Beast Spirit
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|109
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-eukleia.png]]
+| rowspan="2" style="white-space:nowrap;"|北方湖の木刀
+| rowspan="2" style="white-space:nowrap;"|Wooden Sword
+| rowspan="2" style="white-space:nowrap;"|Ms. Eukleia only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Peerless Swordsman
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"| +1
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|110
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-roka.png]]
+| rowspan="2" style="white-space:nowrap;"|マーズテリアの紋章
+| rowspan="2" style="white-space:nowrap;"|Marsterria Crest
+| rowspan="2" style="white-space:nowrap;"|Roka only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Inherited Memories
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|111
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-lyphia.png]]
+| rowspan="2" style="white-space:nowrap;"|メンフィル王家の証
+| rowspan="2" style="white-space:nowrap;"|Menfil Proof
+| rowspan="2" style="white-space:nowrap;"|Lyphia only
+| style="white-space:nowrap;text-align:center;"|30
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Curiosity
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|112
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-evelyn.png]]
+| rowspan="2" style="white-space:nowrap;"|魔力制御の指輪
+| rowspan="2" style="white-space:nowrap;"|Ring of Control
+| rowspan="2" style="white-space:nowrap;"|Evelyn only
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Devil's Seriousness
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|15
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|113
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-hannah.png]]
+| rowspan="2" style="white-space:nowrap;"|西方光神殿の首飾り
+| rowspan="2" style="white-space:nowrap;"|Saint's Necklace
+| rowspan="2" style="white-space:nowrap;"|Hannah only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Miracle of Prayer
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|114
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-lily.png]]
+| rowspan="2" style="white-space:nowrap;"|まおーさまの人形
+| rowspan="2" style="white-space:nowrap;"|Demon Lord Doll
+| rowspan="2" style="white-space:nowrap;"|Lily only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Trophy Hunter
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|115
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-lily.png]]
+| rowspan="2" style="white-space:nowrap;"|魔王様の魂片
+| rowspan="2" style="white-space:nowrap;"|Demon Lord Shard
+| rowspan="2" style="white-space:nowrap;"|Lily only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| rowspan="2" style="white-space:nowrap;"|Double Action
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|116
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-leguna.png]]
+| rowspan="2" style="white-space:nowrap;"|赤いマント
+| rowspan="2" style="white-space:nowrap;"|Red Mantle
+| rowspan="2" style="white-space:nowrap;"|Leguna only
+| style="white-space:nowrap;text-align:center;"|&nbsp;
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Barrier I
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|117
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-leguna.png]]
+| rowspan="2" style="white-space:nowrap;"|キザマント
+| rowspan="2" style="white-space:nowrap;"|Pompous Mantle
+| rowspan="2" style="white-space:nowrap;"|Leguna only
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+| rowspan="2" style="white-space:nowrap;"|Barrier II
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +1
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|118
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-chara-golem.png]]
+| rowspan="2" style="white-space:nowrap;"|創造体の石
+| rowspan="2" style="white-space:nowrap;"|Animation Stone
+| rowspan="2" style="white-space:nowrap;"|Stone Golem only
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|10
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Swift
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|10
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+|-
+| rowspan="2" style="white-space:nowrap;text-align:center;"|119
+| rowspan="2" style="white-space:nowrap;"|[[File:Kamidori-item-acc-art-golem.png]]
+| rowspan="2" style="white-space:nowrap;"|万能創造体の石
+| rowspan="2" style="white-space:nowrap;"|Almighty Stone
+| rowspan="2" style="white-space:nowrap;"|Stone Golem only
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|5
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|20
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| rowspan="2" style="white-space:nowrap;"|Double Action
+| rowspan="2" style="white-space:nowrap;"|
+|-
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|20
+| style="white-space:nowrap;text-align:center;"|1
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"|
+| style="white-space:nowrap;text-align:center;"| +2
+| style="white-space:nowrap;text-align:center;"|
+|}
+[[Category:God Catching Alchemy Meister|Accessories]]

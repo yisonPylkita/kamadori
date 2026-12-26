@@ -1,0 +1,85 @@
+{{God Catching Alchemy Meister nav|zh=神採りアルケミーマイスター}}[[Eushully]]'s 12th release, [[God Catching Alchemy Meister]] or 神採りアルケミーマイスター (Kamidori Alchemy Meister).
+
+An indirect sequel to [[Princess Hunting Dungeon Meister]] (姫狩りダンジョンマイスター). Elements shared include similar simulation/strategy gameplay, and a cameo from Lily of Himegari.
+[http://www.eukleia.co.jp/eushully/eu012.html Product Homepage]__NOTOC__
+
+Chronologically the game occurs after the events of [[Battle Goddess Verita]] and before [[La DEA of Libra]]. Geographically it is set south of the Avatar region.
+
+==Routes==
+The game features 3 routes, one for each main heroine (Yuela, Serawi, and Emilita). The route you take changes which of the three you romance, as well as unlocking specific quests.
+
+*During Chapter 3 (sometimes during the end of chapter 2), you will be awoken at night from noise in the backyard. If you check it out, you will enter Yuela's Route.
+*At some point in chapter 3, you will be visited by Serawi with a request to go somewhere, if you choose "Serawi is more important.", you will enter Serawi's Route <s>even if you already triggered Yuela's route</s>.
+
+*If you choose to turn down both Yuela and Serawi, you will automatically be pushed into the Emilita route.
+
+==Changes from Princess Hunting Dungeon Meister==
+The game spans beyond one dungeon with outdoor battles and at least one city to spend time in between battles. Has an overworld map and you can see where the game takes place geographically compared to other Eushully games.
+
+There are now unique recruitable monster girls and other characters with more events for them, rather than having an army of generic monsters (which makes this a RPG and not a warfare-oriented SLG like Himegari Dungeon Meister). A character reaching 0 HP is only knocked out of the field for the current play of a map, they're not killed for good and can be present the next time you explore a location.
+
+You have a workshop and item creation that is far more extensive than Dungeon Meister's. You can assign units to be shopkeepers and upgrade the shop to make it more effective.
+
+Items can be synthesised and used to give your characters new abilities and skills, or be sold at your shop.
+
+Units can equip three different items at once - a weapon and 2 accessories.
+
+Major characters can change into outfits with different elemental properties - however, this limits them to 1 accessory.
+
+Adjacent allies can perform support, attack, or defense actions. Specific units can perform an  union attack together, provided that the skill is equipped.
+
+Monsters have a base level in each map but will scale to the average level of your party if it exceeds that minimum level, up to a cap. It is possible to remove the cap for second, third, etc playthroughs.
+
+The current fully upgraded state of the game is 2.0, with three append disc extras (Special Alchemy, Hannah's Pilgrimage, and the v2.00 expansion).
+
+==English Translation Project==
+
+This game has been translated into english by Tenka Seiha. You can download the patch from their official site:
+
+http://tenka.seiha.org/2012/02/atelier-wil-and-his-pretty-princess-dressup-adventures/
+
+'''The patches have been removed.'''
+
+'''Note that the patch requires all append discs of the game installed in order of their times of release (as mentioned in the above section), or else the translation patch may malfunction. '''
+*if anyone have gotten the patch, Kamidori english patch ver 1.0 have a few untranslated lines that is fixed in version 1.1
+**MD5 Hash of ver 1.0: AD93A15D674C2C2D1C8FE35F6AEFF981
+**MD5 Hash of ver 1.1: 3EA1C555DC1183721D0EF94E9EF62905
+
+===Note to Editors===
+Please note at this time we are starting to translate (using the above patch) and are continuing to add information to the wiki. Feel free to leave or add the Japanese names of items, enemies, and skills. However, to save space, most (if not all) of the other information should be in English.
+
+In other words: '''We cannot be sure of everyone's update or translation state, so if possible, leave the Japanese for items IN THE SECTION MEANT FOR THEM. For example, append the EN name to the JP name of monsters in the Monsters section, but wherever else they appear (in Items and Stages), ONLY KEEP THE ENGLISH.'''
+
+This is to allow us to present the information necessary to those who must use the vanilla version, unpatched version, or otherwise.
+
+==Gallery==
+[[File:【Eukleia.co】『神採りアルケミーマイスター』ＯＰデモムービー|none|320x320px]]
+
+==Others==
+{{Infobox game
+|Name=God Catching Alchemy Meister
+|JapaneseName=神採りアルケミーマイスター
+|Romanization=Kamitori Arukemii Maisutaa
+|Genre=RPG
+|ReleaseDate=April 22, 2011
+|Price=9870
+|Rating=18+
+}}The full version of this game [http://www.eukleia.co.jp/eushully/eu012.html EUDV-012] was released on April 22, 2011, along with a preorder bonus disc (特殊錬金ディスク) containing an Append feature as well as concept art and wallpapers.
+
+The second Append Disk, [http://www.eukleia.co.jp/eushully/image/c80/c80_ap.jpg ハンナさんの巡礼旅行記 (Hannah's Pilgrimage)], was released during Comiket 80 (August 12-14, 2011), with retail versions releasing through their netshop later that month. The disk costs approximately 2000 Yen.
+
+On November 4, 2011, the [http://www.eukleia.co.jp/eushully/image/shop_tpx09.jpg パーフェクトガイドブック (Perfect Guidebook)] was released in conjunction with Enterbrain on their netshop. In addition to a number of features bringing insight into the Alchemy Meister universe, such as audio dramas, a CD-Rom was also included with the 2.0 upgrade, which also adds numerous things (such as more items and a hellishly hard EX map) to the main game. Unlike the previous patches, this update currently does not appear in the support section as it is a paid expansion, available only with the perfect guidebook at this time. The Perfect Guidebook costs approximately 3675 Yen.
+
+On August 2, 2013, the Download version of this game is released for 6,300 Yen. On September 6, 2013, [http://www.eukleia.co.jp/eushully/image/c80/c80_ap.jpg ハンナさんの巡礼旅行記 (Hannah's Pilgrimage)]is also released in DL version for the price of 2,100 Yen.
+
+==External links==
+*[http://www.eukleia.co.jp/eushully/eu012.html Official product page]
+*[http://www.eukleia.co.jp/eushully/kamidl/html/index.html Official game site]
+*[http://www.eukleia.co.jp/eushully/support/html/spdl_e12.html Official support page] (Update patch)
+*[http://www.dlsite.com/pro/work/=/product_id/VJ007882.html DLSite Purchase]
+*[http://holyseal.net/cgi-bin/mlistview.cgi?prdcode=9946 Holyseal product page]
+*[[Wikipedia:ja:神採りアルケミーマイスター|Wikipedia]]
+*[http://www44.atwiki.jp/kamidori/ atWiki Guide]
+*[http://hazama78.net/kamidori/index.html Guide at hazama78]
+[[Category:God Catching Alchemy Meister]]
+[[Category:Game titles]]

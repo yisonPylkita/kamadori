@@ -1,0 +1,2887 @@
+{{Template:God Catching Alchemy Meister nav}}
+==Furniture==
+===Room===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! style="text-align:center;" |No.
+! style="text-align:center;" |Name<br />(Japanese)
+! style="text-align:center;" |Name
+! style="text-align:center;" |Know<br />ledge
+! style="text-align:center;" |Clerk
+! style="text-align:center;" |Restrictions
+! style="text-align:center;" |Sale<br />value
+|-
+| style="text-align:center" |001
+| style="white-space:nowrap;" |小さな本棚
+| style="white-space:nowrap;" |Small Bookshelf
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center" |002
+| style="white-space:nowrap;" |大きな本棚
+| style="white-space:nowrap;" |Large Bookshelf
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |003
+| style="white-space:nowrap;" |豪華な本棚
+| style="white-space:nowrap;" |Gorgeous Bookshelf
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |004
+| style="white-space:nowrap;" |硬いベッド
+| style="white-space:nowrap;" |Hard Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center" |005
+| style="white-space:nowrap;" |普通のベッド
+| style="white-space:nowrap;" |Soft Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |006
+| style="white-space:nowrap;" |ふかふかなベッド
+| style="white-space:nowrap;" |Heavenly Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center" |007
+| style="white-space:nowrap;" |豪華なベッド
+| style="white-space:nowrap;" |Splendid Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center" |008
+| style="white-space:nowrap;" |神採りポスター
+| style="white-space:nowrap;" |Kamidori Poster
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" | ---
+|-
+| style="text-align:center" |009
+| style="white-space:nowrap;" |質素な屏風
+| style="white-space:nowrap;" |Plain Screen
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |010
+| style="white-space:nowrap;" |立派な屏風
+| style="white-space:nowrap;" |Designer Screen
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1200
+|-
+| style="text-align:center" |011
+| style="white-space:nowrap;" |豪華な屏風
+| style="white-space:nowrap;" |Elegant Screen
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |012
+| style="white-space:nowrap;" |安い壷
+| style="white-space:nowrap;" |Cheap Pot
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |013
+| style="white-space:nowrap;" |綺麗な壷
+| style="white-space:nowrap;" |Fancy Vase
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center" |014
+| style="white-space:nowrap;" |高級な壷
+| style="white-space:nowrap;" |Exquisite Vase
+| style="text-align:center;" | +9
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |720
+|-
+| style="text-align:center" |015
+| style="white-space:nowrap;" |小さな衣装棚
+| style="white-space:nowrap;" |Tiny Wardrobe
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |360
+|-
+| style="text-align:center" |016
+| style="white-space:nowrap;" |大きな衣装棚
+| style="white-space:nowrap;" |Large Wardrobe
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1200
+|-
+| style="text-align:center" |017
+| style="white-space:nowrap;" |豪華な衣装棚
+| style="white-space:nowrap;" |Luxurious Wardrobe
+| style="text-align:center;" | +9
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center" |018
+| style="white-space:nowrap;" |畳
+| style="white-space:nowrap;" |Mat
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |240
+|-
+| style="text-align:center" |019
+| style="white-space:nowrap;" |トラの敷物
+| style="white-space:nowrap;" |Tiger Skin
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |020
+| style="white-space:nowrap;" |熊の置物
+| style="white-space:nowrap;" |Stuffed Bear
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center" |021
+| style="white-space:nowrap;" |シロクマの置物
+| style="white-space:nowrap;" |Stuffed Polar Bear
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center" |022
+| style="white-space:nowrap;" |飾り刀
+| style="white-space:nowrap;" |Ornamental Sword
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center" |023
+| style="white-space:nowrap;" |飾り青竜刀
+| style="white-space:nowrap;" |Azure Dragon
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |024
+| style="white-space:nowrap;" |南方鎧飾り
+| style="white-space:nowrap;" |Southern Armor
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |025
+| style="white-space:nowrap;" |北方鎧飾り
+| style="white-space:nowrap;" |Northern Armor
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center" |026
+| style="white-space:nowrap;" |敷き布団・緑
+| style="white-space:nowrap;" |Fluffy Futon
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center" |027
+| style="white-space:nowrap;" |敷き布団・赤
+| style="white-space:nowrap;" |Splendid Futon
+| style="text-align:center;" |
+| style="text-align:center;" | +1<sup>1</sup>
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center" |028
+| style="white-space:nowrap;" |夫婦敷き布団
+| style="white-space:nowrap;" |Lovers Futon
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |029
+| style="white-space:nowrap;" |ダブルベッド
+| style="white-space:nowrap;" |Double Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center" |030
+| style="white-space:nowrap;" |機械式回転ベッド
+| style="white-space:nowrap;" |Honeymoon Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |6400
+|-
+| style="text-align:center" |031
+| style="white-space:nowrap;" |石油王のベッド
+| style="white-space:nowrap;" |Sultan's Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" | 2x2
+| style="text-align:center;" |8000
+|-
+| style="text-align:center" |032
+| style="white-space:nowrap;" |大しめ縄
+| style="white-space:nowrap;" |Sacred Rope
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |320
+|-
+| style="text-align:center" |033
+| style="white-space:nowrap;" |金魚鉢
+| style="white-space:nowrap;" |Fishbowl
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |034
+| style="white-space:nowrap;" |立方水槽
+| style="white-space:nowrap;" |Aquarium
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1760
+|-
+| style="text-align:center" |035
+| style="white-space:nowrap;" |円筒水槽
+| style="white-space:nowrap;" |Huge Aquarium
+| style="text-align:center;" | +16
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center" |036
+| style="white-space:nowrap;" |観葉植物の鉢植え
+| style="white-space:nowrap;" |Potted Fern
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |037
+| style="white-space:nowrap;" |針葉樹の鉢植え
+| style="white-space:nowrap;" |Potted Pine
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |038
+| style="white-space:nowrap;" |不思議植物の鉢植え
+| style="white-space:nowrap;" |Mysterious Plant
+| style="text-align:center;" | +9
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |039
+| style="white-space:nowrap;" |かわいらしい鉢植え
+| style="white-space:nowrap;" |Very Cute Flower
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |040
+| style="white-space:nowrap;" |豪華な花の鉢植え
+| style="white-space:nowrap;" |Gorgeous Plant
+| style="text-align:center;" | +16
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |041
+| style="white-space:nowrap;" |人没の鉢植え
+| style="white-space:nowrap;" |Potted Corpse
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |042
+| style="white-space:nowrap;" |箒
+| style="white-space:nowrap;" |Broom
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center" |043
+| style="white-space:nowrap;" |魔法の箒
+| style="white-space:nowrap;" |Magic Broom
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |044
+| style="white-space:nowrap;" |全自動箒
+| style="white-space:nowrap;" |Automatic Broom
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center" |045
+| style="white-space:nowrap;" |東方果実の空き箱Ⅰ
+| style="white-space:nowrap;" |Cardboard Box
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |160
+|-
+| style="text-align:center" |046
+| style="white-space:nowrap;" |東方果実の空き箱Ⅱ
+| style="white-space:nowrap;" |Cardboard Boxes
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |047
+| style="white-space:nowrap;" |東方果実の空き箱Ⅲ
+| style="white-space:nowrap;" |Cardboard Stack
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |048
+| style="white-space:nowrap;" |南方果実の空き箱Ⅰ
+| style="white-space:nowrap;" |Fruit Box
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |160
+|-
+| style="text-align:center" |049
+| style="white-space:nowrap;" |南方果実の空き箱Ⅱ
+| style="white-space:nowrap;" |Fruit Boxes
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center" |050
+| style="white-space:nowrap;" |南方果実の空き箱Ⅲ
+| style="white-space:nowrap;" |Fruit Box Stack
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |051
+| style="white-space:nowrap;" |鍛錬器具Ⅰ
+| style="white-space:nowrap;" |Weights
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center" |052
+| style="white-space:nowrap;" |鍛錬器具Ⅱ
+| style="white-space:nowrap;" |Barbell
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center" |053
+| style="white-space:nowrap;" |鍛錬器具Ⅲ
+| style="white-space:nowrap;" |Total Package
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |6720
+|-
+| style="text-align:center" |054
+| style="white-space:nowrap;" |縦置きサンドバッグ
+| style="white-space:nowrap;" |Punching Bag
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |055
+| style="white-space:nowrap;" |丸座卓
+| style="white-space:nowrap;" |Round Table
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |056
+| style="white-space:nowrap;" |角座卓
+| style="white-space:nowrap;" |Square Table
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |057
+| style="white-space:nowrap;" |麻雀卓
+| style="white-space:nowrap;" |Mah Jong Table
+| style="text-align:center;" | +16
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |058
+| style="white-space:nowrap;" |炬燵卓
+| style="white-space:nowrap;" |Kotatsu
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center" |059
+| style="white-space:nowrap;" |白襦袢の衣桁
+| style="white-space:nowrap;" |Plain Kimono
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |060
+| style="white-space:nowrap;" |桃羽織の衣桁
+| style="white-space:nowrap;" |Peach Kimono
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |061
+| style="white-space:nowrap;" |緑羽織の衣桁
+| style="white-space:nowrap;" |Bamboo Kimono
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |062
+| style="white-space:nowrap;" |赤羽織の衣桁
+| style="white-space:nowrap;" |Emperor Kimono
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |063
+| style="white-space:nowrap;" |質素な掛け軸
+| style="white-space:nowrap;" |Hanging Scroll
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |960
+|-
+| style="text-align:center" |064
+| style="white-space:nowrap;" |立派な掛け軸
+| style="white-space:nowrap;" |Fancy Scroll
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |065
+| style="white-space:nowrap;" |豪華な掛け軸
+| style="white-space:nowrap;" |Impressive Scroll
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |2240
+|-
+| style="text-align:center" |066
+| style="white-space:nowrap;" |藍の座布団
+| style="white-space:nowrap;" |Blue Pillow
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |067
+| style="white-space:nowrap;" |桃の座布団
+| style="white-space:nowrap;" |Pink Pillow
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |068
+| style="white-space:nowrap;" |火の座布団
+| style="white-space:nowrap;" |Fiery Pillow
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |069
+| style="white-space:nowrap;" |愛の座布団
+| style="white-space:nowrap;" |Love Pillow
+| style="text-align:center;" |
+| style="text-align:center;" | +1
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center" |070
+| style="white-space:nowrap;" |姫狩りポスター
+| style="white-space:nowrap;" |Himegari Poster
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" | ---
+|-
+| style="text-align:center" |071
+| style="white-space:nowrap;" |戦女神ポスター
+| style="white-space:nowrap;" |Battle Goddess Poster
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" | ---
+|-
+| style="text-align:center" |072
+| style="white-space:nowrap;" |あだるとなポスター
+| style="white-space:nowrap;" |Adult Poster
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |4800
+|-
+| style="text-align:center" |073
+| style="white-space:nowrap;" |筋肉男のポスター
+| style="white-space:nowrap;" |Manly Poster
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |1600
+|-
+| style="text-align:center" |074
+| style="white-space:nowrap;" |八位天使のポスター
+| style="white-space:nowrap;" |Angel Poster
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |9600
+|-
+| style="text-align:center" |075
+| style="white-space:nowrap;" |方形の姿見
+| style="white-space:nowrap;" |Mirror
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2080
+|-
+| style="text-align:center" |076
+| style="white-space:nowrap;" |耽美な姿見
+| style="white-space:nowrap;" |Beautiful Mirror
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2800
+|-
+| style="text-align:center" |077
+| style="white-space:nowrap;" |魔女語りの姿見
+| style="white-space:nowrap;" |Magic Mirror
+| style="text-align:center;" | +18
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3920
+|-
+| style="text-align:center" |078
+| style="white-space:nowrap;" |派遣店員用寝台
+| style="white-space:nowrap;" |Clerk's Bed
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center" |079
+| style="white-space:nowrap;" |多機能台所
+| style="white-space:nowrap;" |Wonder Kitchen
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1760
+|-
+| style="text-align:center" |080
+| style="white-space:nowrap;" |冷凍睡眠寝台
+| style="white-space:nowrap;" |Hibernation Beds
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center" |081
+| style="white-space:nowrap;" |小鳥囀る籠
+| style="white-space:nowrap;" |Songbird Cage
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |082
+| style="white-space:nowrap;" |黒鳥住まう大籠
+| style="white-space:nowrap;" |Parrot Cage
+| style="text-align:center;" | +7
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center" |083
+| style="white-space:nowrap;" |小夜啼鳥の凶籠
+| style="white-space:nowrap;" |Nightingale Cage
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center" |084
+| style="white-space:nowrap;" |トレーニングリング
+| style="white-space:nowrap;" |Training Ring
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |4400
+|}
+<sup>1</sup> The in-game description incorrectly says "+2 Clerk".
+
+===Store===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! style="text-align:center;" |No.
+! style="text-align:center;" |Name<br />(Japanese)
+! style="text-align:center;" |Name
+! style="text-align:center;" |Stock
+! style="text-align:center;" |Sales
+! style="text-align:center;" |Attract
+! style="text-align:center;" |Prices
+! style="text-align:center;" |Restrictions
+! style="text-align:center;" |Sale<br />value
+|-
+| style="text-align:center;" |085
+| style="white-space:nowrap;" |美しい剣
+| style="white-space:nowrap;" |Ornate Sword
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" | ---
+|-
+| style="text-align:center;" |086
+| style="white-space:nowrap;" |木製の商品棚
+| style="white-space:nowrap;" |Wooden Shelves
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |80
+|-
+| style="text-align:center;" |087
+| style="white-space:nowrap;" |鉄製の商品棚
+| style="white-space:nowrap;" |Iron Shelves
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |088
+| style="white-space:nowrap;" |豪華な商品棚
+| style="white-space:nowrap;" |Extravagant Shelf
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |089
+| style="white-space:nowrap;" |木製の在庫箱Ⅰ
+| style="white-space:nowrap;" |Wooden Box
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |090
+| style="white-space:nowrap;" |木製の在庫箱Ⅱ
+| style="white-space:nowrap;" |Wooden Boxes
+| style="text-align:center;" | +9
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |091
+| style="white-space:nowrap;" |木製の在庫箱Ⅲ
+| style="white-space:nowrap;" |More Wooden Boxes
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |092
+| style="white-space:nowrap;" |木製の在庫箱Ⅳ
+| style="white-space:nowrap;" |A Fire Hazard
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |093
+| style="white-space:nowrap;" |木製の武器立て
+| style="white-space:nowrap;" |Weapon Stand
+| style="text-align:center;" |
+| style="text-align:center;" |
+<p style="text-align:center;">+2</p>
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |094
+| style="white-space:nowrap;" |鉄製の武器立て
+| style="white-space:nowrap;" |Iron Weapon Stand
+| style="text-align:center;" |
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |095
+| style="white-space:nowrap;" |豪華な武器立て
+| style="white-space:nowrap;" |Gold Weapon Stand
+| style="text-align:center;" |
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |096
+| style="white-space:nowrap;" |木製の受付
+| style="white-space:nowrap;" |Wooden Counter
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |097
+| style="white-space:nowrap;" |鉄製の受付
+| style="white-space:nowrap;" |Iron Counter
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |098
+| style="white-space:nowrap;" |豪華な受付
+| style="white-space:nowrap;" |Ornate Counter
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |099
+| style="white-space:nowrap;" |小さな金庫
+| style="white-space:nowrap;" |Small Safe
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |100
+| style="white-space:nowrap;" |大きな金庫
+| style="white-space:nowrap;" |Large Safe
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |101
+| style="white-space:nowrap;" |豪華な金庫
+| style="white-space:nowrap;" |The Vault
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |102
+| style="white-space:nowrap;" |質素な机
+| style="white-space:nowrap;" |Simple Desk
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |103
+| style="white-space:nowrap;" |立派な机
+| style="white-space:nowrap;" |Nice Desk
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |104
+| style="white-space:nowrap;" |豪華な机
+| style="white-space:nowrap;" |Lovely Desk
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |105
+| style="white-space:nowrap;" |小さなBOX
+| style="white-space:nowrap;" |Bargain Box
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |106
+| style="white-space:nowrap;" |大きなBOX
+| style="white-space:nowrap;" |Chest
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |107
+| style="white-space:nowrap;" |豪華なBOX
+| style="white-space:nowrap;" |Treasure Chest
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |108
+| style="white-space:nowrap;" |魔法の商品棚
+| style="white-space:nowrap;" |Magic Shelf
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |109
+| style="white-space:nowrap;" |発禁の暖簾
+| style="white-space:nowrap;" |Private Shelves
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +30
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |110
+| style="white-space:nowrap;" |簡素な絨毯
+| style="white-space:nowrap;" |Simple Carpet
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |111
+| style="white-space:nowrap;" |綺麗な絨毯
+| style="white-space:nowrap;" |Beautiful Carpet
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |112
+| style="white-space:nowrap;" |豪華な絨毯
+| style="white-space:nowrap;" |Fabulous Carpet
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4800
+|-
+| style="text-align:center;" |113
+| style="white-space:nowrap;" |招き猫
+| style="white-space:nowrap;" |Lucky
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |8000
+|-
+| style="text-align:center;" |114
+| style="white-space:nowrap;" |招きナス
+| style="white-space:nowrap;" |Eggy
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |115
+| style="white-space:nowrap;" |信楽焼
+| style="white-space:nowrap;" |Tanuki
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2720
+|-
+| style="text-align:center;" |116
+| style="white-space:nowrap;" |展示品「武器」
+| style="white-space:nowrap;" |Weapon Showcase
+| style="text-align:center;" |
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |1x2<br />Wall
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |117
+| style="white-space:nowrap;" |展示品「盾」
+| style="white-space:nowrap;" |Shield Showcase
+| style="text-align:center;" |
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |118
+| style="white-space:nowrap;" |展示全身鎧
+| style="white-space:nowrap;" |Decorative Armor
+| style="text-align:center;" |
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |119
+| style="white-space:nowrap;" |展示全身鎧・二角
+| style="white-space:nowrap;" |Ornamental Armor
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |120
+| style="white-space:nowrap;" |展示全身鎧・北方
+| style="white-space:nowrap;" |Replica Armor
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2560
+|-
+| style="text-align:center;" |121
+| style="white-space:nowrap;" |展示全身鎧・軍神
+| style="white-space:nowrap;" |Soldier Armor
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |122
+| style="white-space:nowrap;" |神殺しの蝋像
+| style="white-space:nowrap;" |God Slayer Statue
+| style="text-align:center;" | +10
+| style="text-align:center;" | +10
+| style="text-align:center;" | +15
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |123
+| style="white-space:nowrap;" |双剣闘士の石像
+| style="white-space:nowrap;" |Warrior Statue
+| style="text-align:center;" | +1
+| style="text-align:center;" | +2
+| style="text-align:center;" | +2
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |124
+| style="white-space:nowrap;" |知識女神の石像
+| style="white-space:nowrap;" |Goddess Statue
+| style="text-align:center;" | +15
+| style="text-align:center;" | +15
+| style="text-align:center;" | +10
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |125
+| style="white-space:nowrap;" |プテテット製品棚
+| style="white-space:nowrap;" |Putetto Shelf
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2000
+|-
+| style="text-align:center;" |126
+| style="white-space:nowrap;" |女体の裸身像
+| style="white-space:nowrap;" |Alluring Statue
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |127
+| style="white-space:nowrap;" |男体の裸身像
+| style="white-space:nowrap;" |Handsome Statue
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |128
+| style="white-space:nowrap;" |三角木馬
+| style="white-space:nowrap;" |Wooden Horse
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1120
+|-
+| style="text-align:center;" |129
+| style="white-space:nowrap;" |土偶人形
+| style="white-space:nowrap;" |Clay Statue
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |130
+| style="white-space:nowrap;" |子供滑り台
+| style="white-space:nowrap;" |Children's Slide
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |131
+| style="white-space:nowrap;" |北方諸国の大砲
+| style="white-space:nowrap;" |Cannon
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |132
+| style="white-space:nowrap;" |機械文明時代の大砲
+| style="white-space:nowrap;" |Ancient Cannon
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +30
+| style="text-align:center;" |
+| style="white-space:nowrap;" |2x1
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |133
+| style="white-space:nowrap;" |淡水魚の水槽
+| style="white-space:nowrap;" |Aquarium
+| style="text-align:center;" |
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2720
+|-
+| style="text-align:center;" |134
+| style="white-space:nowrap;" |西方海域の水槽
+| style="white-space:nowrap;" |Western Aquarium
+| style="text-align:center;" |
+| style="text-align:center;" | +7
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |135
+| style="white-space:nowrap;" |海獅子獣の水槽
+| style="white-space:nowrap;" |Seal Tank
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |136
+| style="white-space:nowrap;" |人魚の水槽
+| style="white-space:nowrap;" |Mermaid Tank
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |5600
+|-
+| style="text-align:center;" |137
+| style="white-space:nowrap;" |書籍棚
+| style="white-space:nowrap;" |Book Shelf
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |138
+| style="white-space:nowrap;" |目録付き書籍棚
+| style="white-space:nowrap;" |Cataloged Shelf
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |139
+| style="white-space:nowrap;" |ベストセラー陳列棚
+| style="white-space:nowrap;" |Best Sellers Case
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |140
+| style="white-space:nowrap;" |蜜壺
+| style="white-space:nowrap;" |Honey Pot
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |141
+| style="white-space:nowrap;" |冷蔵の蜜壺
+| style="white-space:nowrap;" |Chilled Honey Pot
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |142
+| style="white-space:nowrap;" |自動販売の蜜壺
+| style="white-space:nowrap;" |Vending Machine
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |128
+|-
+| style="text-align:center;" |143
+| style="white-space:nowrap;" |骨董壺
+| style="white-space:nowrap;" |Antique Jar
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |128
+|-
+| style="text-align:center;" |144
+| style="white-space:nowrap;" |よいもの
+| style="white-space:nowrap;" |Heirloom
+| style="text-align:center;" | +2
+| style="text-align:center;" | +5
+| style="text-align:center;" | +5
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |6400
+|-
+| style="text-align:center;" |145
+| style="white-space:nowrap;" |神の宿る壺
+| style="white-space:nowrap;" |Djinn Bottle
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +30
+| style="white-space:nowrap;" |
+| style="text-align:center;" |9600
+|-
+| style="text-align:center;" |146
+| style="white-space:nowrap;" |集客用簡易トイレ
+| style="white-space:nowrap;" |Portable Toilet
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |147
+| style="white-space:nowrap;" |店舗警備の無人鎧
+| style="white-space:nowrap;" |Fake Guard
+| style="text-align:center;" |
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |148
+| style="white-space:nowrap;" |店舗警備の白金鎧
+| style="white-space:nowrap;" |Fake Soldier
+| style="text-align:center;" |
+| style="text-align:center;" | +25
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |149
+| style="white-space:nowrap;" |店舗警備の真珠鎧
+| style="white-space:nowrap;" |Fake Knight
+| style="text-align:center;" |
+| style="text-align:center;" | +30
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2880
+|-
+| style="text-align:center;" |150
+| style="white-space:nowrap;" |自動勘定装置
+| style="white-space:nowrap;" |Adding Machine
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +25
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |151
+| style="white-space:nowrap;" |雇われた占い師
+| style="white-space:nowrap;" |Street Machine
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" | ---
+|-
+| style="text-align:center;" |152
+| style="white-space:nowrap;" |現れた占い師
+| style="white-space:nowrap;" |Fortune Teller
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" | ---
+|-
+| style="text-align:center;" |153
+| style="white-space:nowrap;" |的中の占い師
+| style="white-space:nowrap;" |Psychic
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +30
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" | ---
+|-
+| style="text-align:center;" |154
+| style="white-space:nowrap;" |客寄せマペット
+| style="white-space:nowrap;" |Puppeteer
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1040
+|-
+| style="text-align:center;" |155
+| style="white-space:nowrap;" |客寄せパペット
+| style="white-space:nowrap;" |Puppet Troupe
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1040
+|}
+
+===Workshop===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! style="text-align:center;" | +10No.
+! style="text-align:center;" |Name<br />(Japanese)
+! style="text-align:center;" |Name
+! style="text-align:center;" |Tools
+! style="text-align:center;" |Skill
+! style="text-align:center;" |Mutate
+! style="text-align:center;" |Restrictions
+! style="text-align:center;" |Sale<br />value
+|-
+| style="text-align:center;" |156
+| style="white-space:nowrap;" |合成壷
+| style="white-space:nowrap;" |Cauldron
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |157
+| style="white-space:nowrap;" |作業台
+| style="white-space:nowrap;" |Workbench
+| style="text-align:center;" |
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |158
+| style="white-space:nowrap;" |素材箱Ⅰ
+| style="white-space:nowrap;" |Box
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |159
+| style="white-space:nowrap;" |素材箱Ⅱ
+| style="white-space:nowrap;" |Boxes
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |160
+| style="white-space:nowrap;" |素材箱Ⅲ
+| style="white-space:nowrap;" |More Boxes
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1760
+|-
+| style="text-align:center;" |161
+| style="white-space:nowrap;" |素材箱Ⅳ
+| style="white-space:nowrap;" |The Mess
+| style="text-align:center;" | +7
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |162
+| style="white-space:nowrap;" |工鍛冶道具セット
+| style="white-space:nowrap;" |Blacksmith Tools
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |163
+| style="white-space:nowrap;" |溶炉
+| style="white-space:nowrap;" |Kiln
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |416
+|-
+| style="text-align:center;" |164
+| style="white-space:nowrap;" |ランプ
+| style="white-space:nowrap;" |Lamp
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |384
+|-
+| style="text-align:center;" |165
+| style="white-space:nowrap;" |金床
+| style="white-space:nowrap;" |Anvil
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |166
+| style="white-space:nowrap;" |樽Ⅰ
+| style="white-space:nowrap;" |Barrel
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |167
+| style="white-space:nowrap;" |樽Ⅱ
+| style="white-space:nowrap;" |Pair of Barrels
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |168
+| style="white-space:nowrap;" |樽Ⅲ
+| style="white-space:nowrap;" |Barrel Pile
+| style="text-align:center;" | +3
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |169
+| style="white-space:nowrap;" |動物の毛皮
+| style="white-space:nowrap;" |Animal Pelt
+| style="text-align:center;" |
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |170
+| style="white-space:nowrap;" |白黒クマの毛皮
+| style="white-space:nowrap;" |Black Bear Pelt
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |171
+| style="white-space:nowrap;" |『地』の魔法陣
+| style="white-space:nowrap;" |Earth Circle
+| style="text-align:center;" | +3
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |172
+| style="white-space:nowrap;" |『水』の魔法陣
+| style="white-space:nowrap;" |Water Circle
+| style="text-align:center;" | +3
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |173
+| style="white-space:nowrap;" |『火』の魔法陣
+| style="white-space:nowrap;" |Fire Circle
+| style="text-align:center;" | +3
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |174
+| style="white-space:nowrap;" |『風』の魔法陣
+| style="white-space:nowrap;" |Wind Circle
+| style="text-align:center;" | +3
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |175
+| style="white-space:nowrap;" |『光』の魔法陣
+| style="white-space:nowrap;" |Light Circle
+| style="text-align:center;" | +5
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |6400
+|-
+| style="text-align:center;" |176
+| style="white-space:nowrap;" |『闇』の魔法陣
+| style="white-space:nowrap;" |Dark Circle
+| style="text-align:center;" | +5
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |6400
+|-
+| style="text-align:center;" |177
+| style="white-space:nowrap;" |裁縫台
+| style="white-space:nowrap;" |Sewing Stand
+| style="text-align:center;" | +2
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |178
+| style="white-space:nowrap;" |全自動裁縫台
+| style="white-space:nowrap;" |Automatic Sewer
+| style="text-align:center;" | +6
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |179
+| style="white-space:nowrap;" |機械式織り機
+| style="white-space:nowrap;" |Loom
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |180
+| style="white-space:nowrap;" |製図机
+| style="white-space:nowrap;" |Drafting Desk
+| style="text-align:center;" | +2
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |181
+| style="white-space:nowrap;" |仕事師の透光机
+| style="white-space:nowrap;" |Architect's Desk
+| style="text-align:center;" | +7
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1200
+|-
+| style="text-align:center;" |182
+| style="white-space:nowrap;" |束縛の透光机
+| style="white-space:nowrap;" |CADD Desk
+| style="text-align:center;" | +11
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |183
+| style="white-space:nowrap;" |薪割り丸太
+| style="white-space:nowrap;" |Firewood Log
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |184
+| style="white-space:nowrap;" |設計図の羊皮紙
+| style="white-space:nowrap;" |Blueprint Frame
+| style="text-align:center;" |
+| style="text-align:center;" | +5
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |185
+| style="white-space:nowrap;" |魔術式の羊皮紙
+| style="white-space:nowrap;" |Magical Blueprint
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |186
+| style="white-space:nowrap;" |魔法投影の羊皮紙
+| style="white-space:nowrap;" |Magical Projector
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="text-align:center;" | +15
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |187
+| style="white-space:nowrap;" |消火バケツ
+| style="white-space:nowrap;" |Fire Buckets
+| style="text-align:center;" | +1
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |188
+| style="white-space:nowrap;" |消火井戸
+| style="white-space:nowrap;" |Fire Well
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |189
+| style="white-space:nowrap;" |消火水噴射機
+| style="white-space:nowrap;" |Fire Extinguisher
+| style="text-align:center;" | +9
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4800
+|-
+| style="text-align:center;" |190
+| style="white-space:nowrap;" |赤の合成壷
+| style="white-space:nowrap;" |Red Cauldron
+| style="text-align:center;" |
+| style="text-align:center;" | +6
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |191
+| style="white-space:nowrap;" |魔法の合成壷
+| style="white-space:nowrap;" |Magic Cauldron
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |192
+| style="white-space:nowrap;" |不思議の合成釜
+| style="white-space:nowrap;" |Wonder Cauldron
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="text-align:center;" | +15
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3600
+|-
+| style="text-align:center;" |193
+| style="white-space:nowrap;" |菌糸の培養槽
+| style="white-space:nowrap;" |Bacteria Cultures
+| style="text-align:center;" | +3
+| style="text-align:center;" | +4
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |194
+| style="white-space:nowrap;" |細胞の培養槽
+| style="white-space:nowrap;" |Cell Cultures
+| style="text-align:center;" | +8
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |195
+| style="white-space:nowrap;" |魔導の培養槽
+| style="white-space:nowrap;" |Magic Cultures
+| style="text-align:center;" | +12
+| style="text-align:center;" | +16
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |4800
+|-
+| style="text-align:center;" |196
+| style="white-space:nowrap;" |研究机
+| style="white-space:nowrap;" |Study Desk
+| style="text-align:center;" |
+| style="text-align:center;" | +8
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |197
+| style="white-space:nowrap;" |解剖机
+| style="white-space:nowrap;" |Dissection Desk
+| style="text-align:center;" |
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2160
+|-
+| style="text-align:center;" |198
+| style="white-space:nowrap;" |手術台
+| style="white-space:nowrap;" |Operating Table
+| style="text-align:center;" |
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |2880
+|-
+| style="text-align:center;" |199
+| style="white-space:nowrap;" |研究用ソルガッシュ
+| style="white-space:nowrap;" |Solgash Replica
+| style="text-align:center;" | +2
+| style="text-align:center;" | +20
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1740
+|-
+| style="text-align:center;" |200
+| style="white-space:nowrap;" |とある庵の超電磁砲
+| style="white-space:nowrap;" |A Certain Railgun
+| style="text-align:center;" | +2
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |201
+| style="white-space:nowrap;" |茶汲みの唐繰人形
+| style="white-space:nowrap;" |Serving Doll
+| style="text-align:center;" | +5
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |440
+|-
+| style="text-align:center;" |202
+| style="white-space:nowrap;" |機械仕掛の工業旋盤
+| style="white-space:nowrap;" |Industrial Lathe
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |660
+|-
+| style="text-align:center;" |203
+| style="white-space:nowrap;" |工房警備の巨石像
+| style="white-space:nowrap;" |Megalith Guard
+| style="text-align:center;" | +10
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |204
+| style="white-space:nowrap;" |工房警備の鉄飛兵
+| style="white-space:nowrap;" |Iron Guard
+| style="text-align:center;" | +12
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1200
+|-
+| style="text-align:center;" |205
+| style="white-space:nowrap;" |工房警備の駆動戦鬼
+| style="white-space:nowrap;" |Demon Guard
+| style="text-align:center;" | +14
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |206
+| style="white-space:nowrap;" |工房警備の最終兵器
+| style="white-space:nowrap;" |Ultimate Guard
+| style="text-align:center;" | +18
+| style="text-align:center;" |
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1840
+|-
+| style="text-align:center;" |207
+| style="white-space:nowrap;" |遊星からの飛来物質
+| style="white-space:nowrap;" |Alien Specimen
+| style="text-align:center;" |
+| style="text-align:center;" | +10
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |3000
+|-
+| style="text-align:center;" |208
+| style="white-space:nowrap;" |人口太陽発生装置
+| style="white-space:nowrap;" |Solar Generator
+| style="text-align:center;" | +8
+| style="text-align:center;" | +15
+| style="text-align:center;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1300
+|}
+
+===Garden===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! style="text-align:center;" |No.
+! style="text-align:center;" |Name<br />(Japanese)
+! style="text-align:center;" |Name
+! style="text-align:center;" |Sense
+! style="text-align:center;" |Item
+! style="text-align:center;" |Days
+! style="text-align:center;" |Restrictions
+! style="text-align:center;" |Sale<br />value
+|-
+| style="text-align:center;" |209
+| style="white-space:nowrap;" |露天風呂セット
+| style="white-space:nowrap;" |Hot Spring
+| style="text-align:center;" | +12
+| style="white-space:nowrap;" |Small Potion
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |210
+| style="white-space:nowrap;" |不思議な種
+| style="white-space:nowrap;" |Mysterious Seeds
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Azure Fruit
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |211
+| style="white-space:nowrap;" |白根菜の畑
+| style="white-space:nowrap;" |Vegetable Garden
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |White Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |212
+| style="white-space:nowrap;" |赤根菜の畑
+| style="white-space:nowrap;" |Beet Garden
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Red Stone<sup>1</sup>
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |213
+| style="white-space:nowrap;" |紫野菜の畑
+| style="white-space:nowrap;" |Purple Garden
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Branches
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |214
+| style="white-space:nowrap;" |巨大豆の畑
+| style="white-space:nowrap;" |Soybean Garden
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Ivy
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |215
+| style="white-space:nowrap;" |地衣野菜の畑
+| style="white-space:nowrap;" |Weedy Garden
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Green Grass
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |216
+| style="white-space:nowrap;" |土窯
+| style="white-space:nowrap;" |Earth Kiln
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Big Clay Doll
+| style="text-align:center;" |20
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |217
+| style="white-space:nowrap;" |石焼き窯
+| style="white-space:nowrap;" |Lime Kiln
+| style="text-align:center;" | +15
+| style="white-space:nowrap;" |Cheap Pot
+| style="text-align:center;" |30
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |218
+| style="white-space:nowrap;" |石造りの噴水
+| style="white-space:nowrap;" |Fountain
+| style="text-align:center;" | +18
+| style="white-space:nowrap;" |Small Ether
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1920
+|-
+| style="text-align:center;" |219
+| style="white-space:nowrap;" |木製物置小屋
+| style="white-space:nowrap;" |Wood Shed
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Insect Shell
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |220
+| style="white-space:nowrap;" |鉄製物置小屋
+| style="white-space:nowrap;" |Iron Shed
+| style="text-align:center;" | +12
+| style="white-space:nowrap;" |Giant Husk
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |221
+| style="white-space:nowrap;" |因幡の物置小屋
+| style="white-space:nowrap;" |Rubbermaid Shed
+| style="text-align:center;" | +16
+| style="white-space:nowrap;" |Bekorito Shell
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |222
+| style="white-space:nowrap;" |水車の廻る池
+| style="white-space:nowrap;" |Water Wheel
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Small Stimulant
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |223
+| style="white-space:nowrap;" |緋鯉の泳ぐ庭園
+| style="white-space:nowrap;" |Koi Pond
+| style="text-align:center;" | +20
+| style="white-space:nowrap;" |Fish Skeleton
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |224
+| style="white-space:nowrap;" |熱帯虫類園
+| style="white-space:nowrap;" |Insect Garden
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Massive Stinger
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |225
+| style="white-space:nowrap;" |木製ブランコ
+| style="white-space:nowrap;" |Wooden Swing
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Branches
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1280
+|-
+| style="text-align:center;" |226
+| style="white-space:nowrap;" |春植物の花畑
+| style="white-space:nowrap;" |Flower Garden
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Sunflower
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |227
+| style="white-space:nowrap;" |秋植物の紅葉畑
+| style="white-space:nowrap;" |Autumn Garden
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Darklight Flower
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |228
+| style="white-space:nowrap;" |屋外焼き肉場
+| style="white-space:nowrap;" |Outdoor Grill
+| style="text-align:center;" | +7
+| style="white-space:nowrap;" |Animal Bones
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |3200
+|-
+| style="text-align:center;" |229
+| style="white-space:nowrap;" |露天飲食屋台
+| style="white-space:nowrap;" |Food Stall
+| style="text-align:center;" | +14
+| style="white-space:nowrap;" |Bag of Gold
+| style="text-align:center;" |30
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |4000
+|-
+| style="text-align:center;" |230
+| style="white-space:nowrap;" |ラーメン屋台
+| style="white-space:nowrap;" |Ramen Stall
+| style="text-align:center;" | +24
+| style="white-space:nowrap;" |Bag of Gems
+| style="text-align:center;" |50
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |2400
+|-
+| style="text-align:center;" |231
+| style="white-space:nowrap;" |水汲み井戸
+| style="white-space:nowrap;" |Wishing Well
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Chunk of Ice
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |232
+| style="white-space:nowrap;" |神居の社
+| style="white-space:nowrap;" |Shrine
+| style="text-align:center;" | +18
+| style="white-space:nowrap;" |Blood of Revival
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |233
+| style="white-space:nowrap;" |馬小屋
+| style="white-space:nowrap;" |Stable
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Soft Fur
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |234
+| style="white-space:nowrap;" |野営テント小
+| style="white-space:nowrap;" |Small Tent
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Red Mushroom
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |235
+| style="white-space:nowrap;" |野営テント大
+| style="white-space:nowrap;" |Camping Tent
+| style="text-align:center;" | +7
+| style="white-space:nowrap;" |Blue Mushroom
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1200
+|-
+| style="text-align:center;" |236
+| style="white-space:nowrap;" |薪藁小屋
+| style="white-space:nowrap;" |Animal Pen
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Purple Mushroom
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1440
+|-
+| style="text-align:center;" |237
+| style="white-space:nowrap;" |牛舎
+| style="white-space:nowrap;" |Cowshed
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Rainbow Mushroom
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |'''3x2'''
+| style="text-align:center;" |1760
+|-
+| style="text-align:center;" |238
+| style="white-space:nowrap;" |青色の池
+| style="white-space:nowrap;" |Blue Pond
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Blue Liquid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |239
+| style="white-space:nowrap;" |黄色の池
+| style="white-space:nowrap;" |Yellow Pond
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Golden Liquid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |240
+| style="white-space:nowrap;" |紫色の池
+| style="white-space:nowrap;" |Purple Pond
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Purple Liquid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |241
+| style="white-space:nowrap;" |緑色の池
+| style="white-space:nowrap;" |Green Pond
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Green Liquid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |242
+| style="white-space:nowrap;" |赤色の池
+| style="white-space:nowrap;" |Red Pond
+| style="text-align:center;" | +6
+| style="white-space:nowrap;" |Red Liquid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |243
+| style="white-space:nowrap;" |もの溶ける酸の池
+| style="white-space:nowrap;" |Acidic Pond
+| style="text-align:center;" | +2
+| style="white-space:nowrap;" |Acid
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |244
+| style="white-space:nowrap;" |赤水晶窟への入り口
+| style="white-space:nowrap;" |Red Crystal Cave
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Red Crystal
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |245
+| style="white-space:nowrap;" |青水晶窟への入り口
+| style="white-space:nowrap;" |Blue Crystal Cave
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Blue Crystal
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |246
+| style="white-space:nowrap;" |黄水晶窟への入り口
+| style="white-space:nowrap;" |Gold Crystal Cave
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Golden Crystal
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |247
+| style="white-space:nowrap;" |紫水晶窟への入り口
+| style="white-space:nowrap;" |Dark Crystal Cave
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Purple Crystal
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |248
+| style="white-space:nowrap;" |魔石鉱への入り口
+| style="white-space:nowrap;" |Magic Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Magic Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |249
+| style="white-space:nowrap;" |紫魔石鉱への入り口
+| style="white-space:nowrap;" |Purple Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Purple Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |250
+| style="white-space:nowrap;" |青魔石鉱への入り口
+| style="white-space:nowrap;" |Blue Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Blue Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |251
+| style="white-space:nowrap;" |緑魔石鉱への入り口
+| style="white-space:nowrap;" |Green Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Green Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |252
+| style="white-space:nowrap;" |黒魔石鉱への入り口
+| style="white-space:nowrap;" |Black Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Black Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |253
+| style="white-space:nowrap;" |炎魔石鉱への入り口
+| style="white-space:nowrap;" |Fire Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Flame Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |254
+| style="white-space:nowrap;" |水魔石鉱への入り口
+| style="white-space:nowrap;" |Water Stone Mine
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Azure Stone
+| style="text-align:center;" |5
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |255
+| style="white-space:nowrap;" |ヒノキの人工林
+| style="white-space:nowrap;" |Cypress Garden
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Quality Branch
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |160
+|-
+| style="text-align:center;" |256
+| style="white-space:nowrap;" |東北果実の木畑
+| style="white-space:nowrap;" |Fruit Grove
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Ripe Apple
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |257
+| style="white-space:nowrap;" |巨大南瓜の畑
+| style="white-space:nowrap;" |Pumpkin Field
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Pumpkin
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |258
+| style="white-space:nowrap;" |茶蚕の住まう木
+| style="white-space:nowrap;" |Brown Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Brown String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |259
+| style="white-space:nowrap;" |青蚕の住まう木
+| style="white-space:nowrap;" |Blue Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Blue String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |260
+| style="white-space:nowrap;" |赤蚕の住まう木
+| style="white-space:nowrap;" |Red Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Red String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |261
+| style="white-space:nowrap;" |緑蚕の住まう木
+| style="white-space:nowrap;" |Green Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Green String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |262
+| style="white-space:nowrap;" |白蚕の住まう木
+| style="white-space:nowrap;" |White Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |White String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |263
+| style="white-space:nowrap;" |黒蚕の住まう木
+| style="white-space:nowrap;" |Black Mulberry
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Black String
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |264
+| style="white-space:nowrap;" |雪中の原庭
+| style="white-space:nowrap;" |Snow Garden
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |White Grass
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1200
+|-
+| style="text-align:center;" |265
+| style="white-space:nowrap;" |ハーブの小径
+| style="white-space:nowrap;" |Herbal Path
+| style="text-align:center;" | +10
+| style="white-space:nowrap;" |Aromatic Herbs
+| style="text-align:center;" |3
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |920
+|-
+| style="text-align:center;" |266
+| style="white-space:nowrap;" |巨鳥の止まり木
+| style="white-space:nowrap;" |Great Eagle Roost
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Gallstones
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |
+| style="text-align:center;" |600
+|-
+| style="text-align:center;" |267
+| style="white-space:nowrap;" |浮遊庭園
+| style="white-space:nowrap;" |Floating Garden
+| style="text-align:center;" | +18
+| style="white-space:nowrap;" |Floating Stone
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1680
+|-
+| style="text-align:center;" |268
+| style="white-space:nowrap;" |聳え立つ氷岩
+| style="white-space:nowrap;" |Ice Crag
+| style="text-align:center;" | +16
+| style="white-space:nowrap;" |Chunk of Ice
+| style="text-align:center;" |7
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1320
+|-
+| style="text-align:center;" |269
+| style="white-space:nowrap;" |地獣の檻
+| style="white-space:nowrap;" |Earth Cage
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Worm Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |270
+| style="white-space:nowrap;" |雷獣の檻
+| style="white-space:nowrap;" |Lightning Cage
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Electric Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |271
+| style="white-space:nowrap;" |水獣の檻
+| style="white-space:nowrap;" |Water Cage
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Serpent Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |272
+| style="white-space:nowrap;" |火獣の檻
+| style="white-space:nowrap;" |Fire Cage
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Lava Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |273
+| style="white-space:nowrap;" |人狼の檻
+| style="white-space:nowrap;" |Werewolf Cage
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Werewolf Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |274
+| style="white-space:nowrap;" |石地竜の檻
+| style="white-space:nowrap;" |Dragon Cage
+| style="text-align:center;" | +4
+| style="white-space:nowrap;" |Chamyl Blood
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |680
+|-
+| style="text-align:center;" |275
+| style="white-space:nowrap;" |木星からの飛来物跡
+| style="white-space:nowrap;" |Jupiter Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Jupiter Stone
+| style="text-align:center;" |12
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |720
+|-
+| style="text-align:center;" |276
+| style="white-space:nowrap;" |月裏からの飛来物跡
+| style="white-space:nowrap;" |Moon Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Diana Stone
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1040
+|-
+| style="text-align:center;" |277
+| style="white-space:nowrap;" |太陽からの飛来物跡
+| style="white-space:nowrap;" |Sun Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Phoebus Stone
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |278
+| style="white-space:nowrap;" |火星からの飛来物跡
+| style="white-space:nowrap;" |Mars Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Mars Stone
+| style="text-align:center;" |12
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |279
+| style="white-space:nowrap;" |極海からの飛来物跡
+| style="white-space:nowrap;" |Star Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Vulcan Stone
+| style="text-align:center;" |18
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |280
+| style="white-space:nowrap;" |蒼天からの飛来物跡
+| style="white-space:nowrap;" |Heaven Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Mercury Stone
+| style="text-align:center;" |10
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |281
+| style="white-space:nowrap;" |水星からの飛来物跡
+| style="white-space:nowrap;" |Mercury Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Minerva Stone
+| style="text-align:center;" |18
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |282
+| style="white-space:nowrap;" |冥界からの飛来物跡
+| style="white-space:nowrap;" |Hades Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Neptune Stone
+| style="text-align:center;" |25
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |283
+| style="white-space:nowrap;" |金星からの飛来物跡
+| style="white-space:nowrap;" |Venus Meteorite
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Venus Stone
+| style="text-align:center;" |25
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |284
+| style="white-space:nowrap;" |桜の花見会場
+| style="white-space:nowrap;" |Sakura Tree
+| style="text-align:center;" | +25
+| style="white-space:nowrap;" |Rainbow Grass
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |285
+| style="white-space:nowrap;" |紅葉の月見会場
+| style="white-space:nowrap;" |Autumn Bench
+| style="text-align:center;" | +20
+| style="white-space:nowrap;" |Evening Primrose
+| style="text-align:center;" |4
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1600
+|-
+| style="text-align:center;" |286
+| style="white-space:nowrap;" |鯨幻獣の海路穴
+| style="white-space:nowrap;" |Water Tunnel
+| style="text-align:center;" | +12
+| style="white-space:nowrap;" |Rainbow Shell
+| style="text-align:center;" |20
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |287
+| style="white-space:nowrap;" |雷飛龍の休岩
+| style="white-space:nowrap;" |Dragon Roost
+| style="text-align:center;" | +12
+| style="white-space:nowrap;" |Golden Egg
+| style="text-align:center;" |15
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |288
+| style="white-space:nowrap;" |魔神の岩風呂
+| style="white-space:nowrap;" |Devil's Bath
+| style="text-align:center;" | +12
+| style="white-space:nowrap;" |Large Potion
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |960
+|-
+| style="text-align:center;" |289
+| style="white-space:nowrap;" |六米四方・獣の檻
+| style="white-space:nowrap;" |Wrestling Ring
+| style="text-align:center;" | +8
+| style="white-space:nowrap;" |Animal Bones
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1320
+|-
+| style="text-align:center;" |290
+| style="white-space:nowrap;" |兎ぶつかる木の根
+| style="white-space:nowrap;" |Rabbit Stump
+| style="text-align:center;" | +5
+| style="white-space:nowrap;" |Bushy Hair
+| style="text-align:center;" |6
+| style="white-space:nowrap;" |
+| style="text-align:center;" |200
+|-
+| style="text-align:center;" |291
+| style="white-space:nowrap;" |罠
+| style="white-space:nowrap;" |Trap
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Soft Fur
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |160
+|-
+| style="text-align:center;" |292
+| style="white-space:nowrap;" |狐を捕る罠
+| style="white-space:nowrap;" |Spring Trap
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Fox Fur
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |293
+| style="white-space:nowrap;" |熊を殺る罠
+| style="white-space:nowrap;" |Humane Trap
+| style="text-align:center;" | +3
+| style="white-space:nowrap;" |Stuffed Bear
+| style="text-align:center;" |8
+| style="white-space:nowrap;" |
+| style="text-align:center;" |360
+|-
+| style="text-align:center;" |294
+| style="white-space:nowrap;" |天を衝く啓示塔
+| style="white-space:nowrap;" |Tower of Babel
+| style="text-align:center;" | +40
+| style="white-space:nowrap;" |Divine Bones
+| style="text-align:center;" |20
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1080
+|-
+| style="text-align:center;" |295
+| style="white-space:nowrap;" |転生の泉
+| style="white-space:nowrap;" |Fountain of Youth
+| style="text-align:center;" | +24
+| style="white-space:nowrap;" |Goddess Tears
+| style="text-align:center;" |12
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |
+|-
+| style="text-align:center;" |296
+| style="white-space:nowrap;" |だいぶつさま
+| style="white-space:nowrap;" |Daibutsu-sama
+| style="text-align:center;" | +36
+| style="white-space:nowrap;" |Emerald
+| style="text-align:center;" |16
+| style="white-space:nowrap;" |2x2
+| style="text-align:center;" |1960
+|}
+<sup>1</sup> Incorrectly listed as White Stone in the description.
+
+===All-purpose furniture===
+{| border="1" cellpadding="1" cellspacing="1" class="article-table"
+! style="text-align:center;" |No.
+! style="text-align:center;" |Name<br />(Japanese)
+! style="text-align:center;" |Name
+! style="text-align:center;" |Room
+! style="text-align:center;" |Store
+! style="text-align:center;" |Workshop
+! style="text-align:center;" |Restrictions
+! style="text-align:center;" |Sale<br />value
+|-
+| style="text-align:center;" |297
+| style="white-space:nowrap;" |魚の骨
+| style="white-space:nowrap;" |Fish Skeleton
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |160
+|-
+| style="text-align:center;" |298
+| style="white-space:nowrap;" |巨大貝の死殻
+| style="white-space:nowrap;" |Ammonite Fossil
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |299
+| style="white-space:nowrap;" |竜骨の化石
+| style="white-space:nowrap;" |Dragon Skeleton
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |720
+|-
+| style="text-align:center;" |300
+| style="white-space:nowrap;" |古代人の全身骨格
+| style="white-space:nowrap;" |Missing Link
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |301
+| style="white-space:nowrap;" |心眼の全身骨格
+| style="white-space:nowrap;" |Psychic Skeleton
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |480
+|-
+| style="text-align:center;" |302
+| style="white-space:nowrap;" |大きな土偶人形
+| style="white-space:nowrap;" |Big Clay Doll
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |303
+| style="white-space:nowrap;" |謎の土偶人形
+| style="white-space:nowrap;" |Mysterious Doll
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |304
+| style="white-space:nowrap;" |はにわ人形
+| style="white-space:nowrap;" |Haniwa Statue
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |560
+|-
+| style="text-align:center;" |305
+| style="white-space:nowrap;" |サボテンはにわ人形
+| style="white-space:nowrap;" |Cactus Figure
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |640
+|-
+| style="text-align:center;" |306
+| style="white-space:nowrap;" |鹿の壁飾り
+| style="white-space:nowrap;" |Deer Mount
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |307
+| style="white-space:nowrap;" |山羊の壁飾り
+| style="white-space:nowrap;" |Goat Mount
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |308
+| style="white-space:nowrap;" |羊の壁飾り
+| style="white-space:nowrap;" |Ram Mount
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |309
+| style="white-space:nowrap;" |牛の壁飾り
+| style="white-space:nowrap;" |Bull Mount
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Wall
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |310
+| style="white-space:nowrap;" |爆発する芸術
+| style="white-space:nowrap;" |Abstract Sculpture
+| style="white-space:nowrap;" | +20 Knowledge
+| style="white-space:nowrap;" | +10 Sales<br />+10 Attract
+| style="white-space:nowrap;" | +20 Mutate
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |311
+| style="white-space:nowrap;" |食虫の鉢植え・小
+| style="white-space:nowrap;" |Carnivorous Plant
+| style="white-space:nowrap;" | +2 Knowledge
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" | +2 Skill
+| style="white-space:nowrap;" |
+| style="text-align:center;" |240
+|-
+| style="text-align:center;" |312
+| style="white-space:nowrap;" |食虫の鉢植え・大
+| style="white-space:nowrap;" |Venus Flytrap
+| style="white-space:nowrap;" | +4 Knowledge
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" | +4 Skill
+| style="white-space:nowrap;" |
+| style="text-align:center;" |320
+|-
+| style="text-align:center;" |313
+| style="white-space:nowrap;" |食虫の鉢植え・巨大
+| style="white-space:nowrap;" |Audrey III
+| style="white-space:nowrap;" | +6 Knowledge
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" | +6 Skill
+| style="white-space:nowrap;" |
+| style="text-align:center;" |400
+|-
+| style="text-align:center;" |314
+| style="white-space:nowrap;" |おじぞうさま
+| style="white-space:nowrap;" |Ojizou-sama
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" | +30 Prices
+| style="white-space:nowrap;" | +10 Tools
+| style="white-space:nowrap;" |
+| style="text-align:center;" |800
+|-
+| style="text-align:center;" |315
+| style="white-space:nowrap;" |ぼさつさま
+| style="white-space:nowrap;" |Bosatsu-sama
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" | +30 Sales
+| style="white-space:nowrap;" | +10 Skill
+| style="white-space:nowrap;" |
+| style="text-align:center;" |1460
+|}
+[[Category:God Catching Alchemy Meister|Furniture]]

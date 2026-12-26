@@ -1,0 +1,2849 @@
+{{Template:God Catching Alchemy Meister nav}}
+
+==Monsters==
+This page is for monster info in a game with all the expansions (appends 1 & 2 and v2 patch). Major changes were made to monsters (renumbered, rebalanced, etc) to the point where a completely separate page is required.
+===Monster basics===
+Monsters are displayed according to their positions in Info section in game. If you need to find which monster drops specified item, use CTRL+F and search for item name. Only global location names are displayed, not stages. To find name of the stage, look for monster name in a game after choosing global location, if there are none, search for ??? marks in a list. If monster is not found in the list and there are no more ???, it can mean that there will be new stages in that location or monster is special (you can see him only once or twice according to events). Notice, how The Reaper is displayed in several lines (168, 169, 170), yet it does not appear in "Stage monsters" list in the game.
+
+Experience you get when killing monsters depends on base monster level ('''LV''') and base exp ('''XP''') for that monster. For details on XP gain, refer to [[God Catching Alchemy Meister:Gameplay#XP gain|Gameplay#XP gain]].
+
+Drop items enclosed in asterisks (*Drop name*) denote rare drops (when you get one, it is displayed in gold popup window).<br />
+''NOTE: Weapons can't be dropped until you got someone being able to use it (ex:Bagre Eyeball). Character accessories (e.g. Revival Bracelet) can't be dropped until you get the corresponding character. Character artifacts (e.g. Menfil Proof) can drop only after you have cleared the corresponding EX location.''
+
+Locations marked with an asterisk (Location*) mean that the monster is special - it's either event-related or does not respawn once defeated...
+
+===1st page (001-023)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|001
+|Yuela
+|
+|Yuidora*
+|
+|25
+|20
+|-
+|002
+|Copy Yuela
+|
+|Yuidora Mine (NG+)*
+|
+|70
+|20
+|-
+|003
+|Emelita
+|
+|Yuidora*
+|
+|25
+|20
+|-
+|004
+|Copy Emelita
+|
+|Yuidora Mine (NG+)*
+|
+|70
+|20
+|-
+|005
+|Leguna
+|
+|Runic Forest Ruins*
+|
+|24
+|0
+|-
+|006
+|Leguna
+|
+|
+|
+|30
+|40
+|-
+|007
+|Leguna
+|
+|
+|
+|40
+|40
+|-
+|008
+|Copy Leguna
+|
+|Yuidora Mine (NG+)*
+|Breath of Elyun
+|60
+|40
+|-
+|009
+|Yuidora Soldier
+|
+|
+|
+|40
+|15
+|-
+|010
+|Disguised Soldier
+|
+|Amurent Forestland
+|Knight's Lance
+|32
+|15
+|-
+|011
+|Mikelty Soldier
+|
+|
+|Small Potion<br />Small Ether<br />Small Stimulant<br />Knight's Shield
+|40
+|15
+|-
+|012
+|Mikelty General
+|
+|
+|Breath of Elyun
+|42
+|40
+|-
+|013
+|Guard
+|
+|
+|Small Potion<br />Large Potion<br />Enchanted Knife
+|30
+|15
+|-
+|014
+|Archer
+|
+|Amurent Forestland<br />Limestone Caverns
+|Small Potion<br />Large Potion<br />Reinforced Bow
+|30
+|15
+|-
+|015
+|Fighter
+|
+|Limestone Caverns
+|Small Potion<br />Large Potion<br />Sui Iuris
+|30
+|15
+|-
+|016
+|Mercenary
+|
+|Amurent Forestland<br />Limestone Caverns
+|Small Potion<br />*Diamond*<br />Suzaku Sword
+|30
+|15
+|-
+|017
+|Crusader
+|
+|Shigen Palace
+|Small Potion<br />Large Potion<br />Sui Iuris
+|40
+|15
+|-
+|018
+|Warlord
+|
+|
+|Small Potion<br />Large Potion<br />Blue Dragon
+|42
+|15
+|-
+|019
+|Marauder
+|
+|
+|Small Potion<br />Large Potion<br />Blue Dragon
+|40
+|15
+|-
+|020
+|Zombie Soldier
+|
+|Yuidora Mine
+|Small Potion<br />Large Potion<br />Suzaku Sword
+|40
+|15
+|-
+|021
+|Enhanced Soldier
+|
+|Shigen Palace
+|Small Potion<br />Large Potion<br />Suzaku Sword
+|40
+|15
+|-
+|022
+|Disnafrody Soldier
+|
+|Yuidora Mine<br />Limestone Caverns<br />Shigen Palace
+|Small Potion<br />Large Potion<br />Blue Dragon
+|40
+|15
+|-
+|023
+|Wind Lord
+|
+|Shigen Palace
+|Jupiter Stone
+|45
+|30
+|}
+
+===2nd page (024-046)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|024
+|Thunder Lord
+|
+|Shigen Palace
+|Jupiter Stone
+|45
+|30
+|-
+|025
+|Dragon Lord
+|
+|
+|Mars Stone
+|45
+|30
+|-
+|026
+|Di-Phandao
+|
+|Shigen Palace
+|Breath of Elyun
+|45
+|40
+|-
+|027
+|Di-Phandao
+|
+|Shigen Palace
+|Disna
+|45
+|50
+|-
+|028
+|Yuidora Alchemist
+|
+|Yuidora Mine<br />Runic Forest Ruins
+|
+|17
+|0
+|-
+|029
+|Alchemist
+|
+|Rosean Mountains
+|
+|17
+|0
+|-
+|030
+|Crew
+|
+|Rosean Mountains<br />Shipwreck Beach
+|
+|17
+|0
+|-
+|031
+|Merchant
+|
+|
+|
+|20
+|0
+|-
+|032
+|Tribal Soldier
+|
+|Yusof Riverbed
+|Soft Fur<br />Amazon's Herbs<br />*Amazoness Axe*<br />*Berserker Charm*
+|28
+|15
+|-
+|033
+|Tigress
+|
+|Ominous Portals<br />Yuidora Mine (NG+)
+|Soft Fur<br />*Berserker Charm*
+|65
+|20
+|-
+|034
+|Tribal Archer
+|
+|Yusof Riverbead
+|Soft Fur<br />Amazon's Herbs<br />*Berserker Charm*
+|28
+|15
+|-
+|035
+|Lioness
+|
+|Ominous Portals<br />Yuidora Mine (NG+)
+|Soft Fur<br />Amazon's Herbs<br />*Berserker Charm*
+|60
+|15
+|-
+|036
+|Marsterria Knight
+|
+|Shipwreck Beach
+|
+|50
+|0
+|-
+|037
+|Servalwi
+|
+|Yuidora*
+|
+|25
+|20
+|-
+|038
+|Copy Servalwi
+|
+|Yuidora Mine (NG+)*
+|
+|70
+|20
+|-
+|039
+|Vali Elf
+|
+|Amurent Forestland
+|Silver Hair<br />Elven Herbs<br />Elven Bow
+|16
+|15
+|-
+|040
+|Rubin Elf
+|
+|Amurent Forestland
+|Silver Hair<br />Secret Herbs<br />*Elven Bow*
+|18
+|20
+|-
+|041
+|Neryil Soldier
+|
+|Shipwreck Beach
+|Silver Hair<br />Secret Herbs<br />*Gnome Bow*
+|52
+|20
+|-
+|042
+|Neryil Bishop
+|
+|Shipwreck Beach
+|Gnome Bow
+|55
+|40
+|-
+|043
+|Harpua
+|
+|Lake Shisetika<br />Yuidora Woodland<br />Cliffside Church<br />Yuma Lake
+|Harpy Blood<br />Soft Fur<br />Harpua Feather<br />Sprite Essence
+|5
+|10
+|-
+|044
+|Luto Harpua
+|
+|Cliffside Church<br />Yuma Lake
+|Harpy Blood<br />Soft Fur<br />Electric Claw<br />Sprite Essence
+|12
+|15
+|-
+|045
+|Glou Harpua
+|
+|Lake Shisetika<br />Cliffside Church<br />Misanshel
+|*Beautiful Feathers*<br />Harpua Feather<br />Electric Claw<br />Bushy Hair<br />Sprite Essence
+|23
+|20
+|-
+|046
+|Werewolf
+|
+|Yuidora Mine<br />Yuidora Woodland<br />Runic Forest Ruins
+|*Alexandrite*<br />Werewolf Blood<br />Werewolf Fur<br />Werewolf Claw
+|16
+|10
+|}
+
+===3rd page (047-069)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|047
+|Deadwolf
+|
+|Yuidora Woodland<br />Chaotic Warground
+|Discolored Blood<br />Rotted Fur<br />Rotten Fang<br />Electric Claw<br />*Revival Bracelet*
+|24
+|20
+|-
+|048
+|Wolf Fang Hunter
+|
+|Shigen Palace
+|*Alexandrite*<br />Werewolf Blood<br />Werewolf Claw<br />Werewolf Fur
+|40
+|20
+|-
+|049
+|Zel Lamia
+|
+|Rosean Mountains
+|Silver Hair
+|18
+|30
+|-
+|050
+|Lamia Queen
+|
+|Yuidora Mine (NG+)
+|Silver Hair
+|65
+|20
+|-
+|051
+|Goble
+|
+|Runic Forest Ruins
+|Goble Fang<br />Demon Essence
+|14
+|10
+|-
+|052
+|Goble Shaman
+|
+|Runic Forest Ruins
+|Goble Fang<br />Demon Essence<br />Goble Claw<br />Magic Stone<br />*Suspicious Mask*
+|14
+|15
+|-
+|053
+|Zombie Goble
+|
+|Yuidora Woodland<br />Runic Forest Ruins
+|Rotten Fang<br />Rotted Claw<br />*Deathless Bracelet*
+|24
+|15
+|-
+|054
+|Runaway Goble
+|
+|Runic Forest Ruins
+|Goble Claw<br />Goble Fang<br />Red Liquid
+|25
+|30
+|-
+|055
+|Wild Goble
+|
+|Runic Forest Ruins
+|Goble Claw<br />Goble Fang
+|20
+|10
+|-
+|056
+|Sei Goble
+|
+|Yuidora Mine (NG+)
+|Goble Fang<br />Demon Essence<br />*Goble Axe*<br />*Shell Shield*
+|50
+|20
+|-
+|057
+|Kouki
+|
+|Shrine of Flame*
+|
+|36
+|40
+|-
+|058
+|Zenki
+|
+|Shrine of Flame*
+|
+|36
+|40
+|-
+|059
+|Troll
+|
+|Yuidora Woodland<br />Dijenel Borderland
+|Giant Skin
+|24
+|10
+|-
+|060
+|Cave Troll
+|
+|Yuidora Woodland<br />Dijenel Borderland
+|Red Giant Skin<br />*Troll Hammer*
+|25
+|15
+|-
+|061
+|Glou Troll
+|
+|Dijenel Borderland
+|Blue Giant Skin<br />*Troll Hammer*
+|26
+|20
+|-
+|062
+|Troll Chief
+|
+|Yuidora Woodland<br />Dijenel Borderland
+|Blue Giant Skin<br />*Troll Hammer*
+|26
+|40
+|-
+|063
+|Ogre
+|
+|
+|Giant Skin<br />*Troll Hammer*
+|60
+| 20
+|-
+|064
+|Cyclops
+|
+|Rosean Mountains
+|
+|30
+|40
+|-
+|065
+|Crayl
+|
+|Yuidora Woodland*
+|Yuichiri Nectar
+|9
+|20
+|-
+|066
+|Crayanne
+|
+|Yuidora Woodland*
+|Yuichiri Honey
+|10
+|20
+|-
+|067
+|Phinilly<sup>[1]</sup>
+|
+|Mercy Light Valley*
+|Fairy Beads
+|60
+|50
+|-
+|068
+|Phinilly<sup>[1]</sup>
+|
+|Mercy Light Valley*
+|Fairy Wings
+|60
+|50
+|-
+|069
+|Earthman
+|
+|Yuidora Mine
+|*Gold Dust*<br />Soil<br />Gnome Essence
+|5
+|10
+|}
+<sup>[1]</sup>Phinilly fake can be visually determined by observing its stats; the real Phinilly has lower STR (among other minor stat differences).
+
+===4th page (070-092)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|070
+|Tainted Earthman
+|
+|Yuidora Mine<br />Yuidora Woodland
+|*Gold Dust*<br />Good Soil<br />Gnome Essence<br />*Pure Anklet*
+|20
+|15
+|-
+|071
+|Corrosive Earthman
+|
+|Yuidora Mine
+|*Gold Dust*<br />Refined Soil<br />Gnome Essence
+|20
+|15
+|-
+|072
+|Oil Earthman
+|
+|Garden Ruins<br />Shipwreck Beach
+|*Gold Dust*<br />Refined Soil<br />Gnome Essence
+|28
+|20
+|-
+|073
+|Earth Eater
+|
+|Yuidora Mine (NG+)
+|*Gold Dust*<br />Soil<br />Gnome Essence
+|55
+|20
+|-
+|074
+|Timid Undine
+|
+|Lake Shisetika*
+|
+|6
+|20
+|-
+|075
+|Undine
+|
+|Lake Shisetika
+|Blue Liquid<br />Undine Essence<br />Undine Tear<br />Blue Crystal
+|7
+|10
+|-
+|076
+|Infected Undine
+|
+|Yuidora Mine<br />Lake Shisetika<br />Forest of Souls
+|*Sapphire*<br />Purple Liquid<br />Undine Essence<br />Purple Crystal
+|8
+|10
+|-
+|077
+|Berserk Naiad
+|
+|Lake Shisetika<br />Yuidora Woodland<br />Garden Ruins
+|Golden Liquid<br />Undine Essence<br />Golden Crystal<br />*Refilling Bracelet*
+|25
+|20
+|-
+|078
+|Lenia Nui
+|
+|Lake Shisetika*
+|Siren Gem
+|30
+|30
+|-
+|079
+|Lacus Lenia
+|
+|Lake Shisetika*
+|Ice Queen Icicle
+|35
+|40
+|-
+|080
+|Will o' Wisp
+|
+|Yuidora Woodland<br />Cliffside Church
+|Yellow Fruit<br />Golden Liquid<br />Golden Crystal
+|3
+|10
+|-
+|081
+|Fesp
+|
+|Yuidora Woodland<br />Cliffside Church<br />Mercy Light Valley
+|Yellow Fruit<br />*Alexandrite*<br />Golden Liquid<br />Golden Crystal
+|8
+|10
+|-
+|082
+|Felura
+|
+|Cliffside Church<br />Mercy Light Valley
+|Yellow Fruit<br />Alexandrite<br />Golden Liquid<br />Golden Crystal<br />*Mirror Bracelet*
+|40
+|20
+|-
+|083
+|Deva
+|
+|Yuidora Mine
+|Yellow Fruit<br />Alexandrite<br />Golden Liquid<br />Golden Crystal<br />*Mirror Bracelet*
+|65
+|20
+|-
+|084
+|Treant
+|
+|Yuidora Mine<br />Yuidora Woodland<br />Mercy Light Valley
+|Good Wood<br />Quality Branch<br />Sacred Root<br />Sacred Branch<br />*Time Bracelet*
+|35
+|15
+|-
+|085
+|Elizasleyn
+|
+|Yuidora*
+|Angel Beads
+|36
+|40
+|-
+|086
+|Principatus
+|
+|Cliffside Church*
+|Angel Feather<br />Angel Halo<br />Angel Essence<br />Angel Beads
+|26
+|40
+|-
+|087
+|Voice of God
+|
+|Yuidora Mine (NG+)<br />Cliffside Church
+|Angel Feather<br />Angel Halo<br />Angel Essence<br />Angel Beads
+|65
+|20
+|-
+|088
+|Angel
+|
+|Misanshel
+|Angel Feather<br />Angel Halo<br />Angel Essence
+|15
+|20
+|-
+|089
+|Hand of God
+|
+|Yuidora Mine (NG+)<br />Misanshel
+|Angel Feather<br />Angel Halo<br />Angel Essence
+|65
+|20
+|-
+|090
+|Archangel
+|
+|Cliffside Church<br />Morigawa Palace<br />Misanshel
+|Angel Feather<br />Angel Halo<br />Angel Essence<br />*Angel Blade*
+|24
+|20
+|-
+|091
+|Blade of God
+|
+|Yuidora Mine (NG+)<br />Cliffside Church<br />Misanshel
+|Angel Feather<br />Angel Halo<br />Angel Essence<br />*Angel Blade*
+|65
+|20
+|-
+|092
+|Alquemiakelos
+|
+|Yuidora Mine (NG+)*
+|Teleport Bracelet
+|99
+|50
+|}
+
+===5th page (093-115)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|093
+|Guardian Angel
+|
+|Misanshel (NG+)*
+|
+|70
+|60
+|-
+|094
+|Innocent Mare
+|
+|Yuidora*
+|*Tempting Honey*
+|10
+|20
+|-
+|095
+|Lesser Demon
+|
+|Lake Shisetika<br />Forest of Souls<br />Shrine of Flame<br />Morigawa Palace
+|Demon Claw<br />Demon Essence
+|25
+|10
+|-
+|096
+|Sweetie
+|
+|Yuidora Mine
+|*Tempting Honey*<br />Mare Wing<br />Mare Tail<br />Mare Essence<br />Demon Essence
+|9
+|10
+|-
+|097
+|Rizalis
+|
+|Yuidora Mine<br />Morigawa Palace
+|*Tempting Honey*<br />Mare Wing<br />Mare Tail<br />Mare Essence<br />Demon Essence
+|30
+|20
+|-
+|098
+|Lyriel
+|
+|Morigawa Palace<br />Gushimera Temple
+|*Tempting Honey*<br />Mare Wing<br />Mare Tail<br />Mare Essence<br />Demon Essence
+|40
+|25
+|-
+|099
+|Succubus
+|
+|Lake Shisetika<br />Forest of Souls<br />Shrine of Flame
+|*Tempting Honey*<br />Mare Tail<br />Mare Essence<br />Demon Essence
+|25
+|15
+|-
+|100
+|Lilith
+|
+|Lake Shisetika<br />Forest of Souls<br />Shrine of Flame
+|*Tempting Honey*<br />Mare Tail<br />Mare Essence<br />Demon Essence
+|28
+|20
+|-
+|101
+|Zaroul Demon
+|
+|Lake Shisetika<br />Forest of Souls
+|Demon Skin<br />Demon Essence
+|30
+|20
+|-
+|102
+|Soulless Demon
+|
+|Shrine of Flame*
+|Rotted Skin<br />Rotted Claw<br />Demon Essence
+|35
+|20
+|-
+|103
+|Baur Demon
+|
+|Shrine of Flame*<br />Morigawa Palace
+|Demon Skin<br />Demon Essence
+|40
+|25
+|-
+|104
+|Spina Protol
+|
+|Random*
+|Gold Bar
+|40
+|0
+|-
+|105
+|Lam Protohl
+|
+|Gushimera Temple
+|Demon Claw<br />Demon Essence
+|50
+|20
+|-
+|106
+|Prola
+|
+|Gushimera Temple
+|Demon Claw<br />Demon Essence
+|52
+|25
+|-
+|107
+|Protea
+|
+|Gushimera Temple
+|Demon Claw<br />Demon Essence
+|52
+|25
+|-
+|108
+|Mylen Ploa
+|
+|Yuidora*<br />Gushimera Temple*
+|Fiend Beads
+|60
+|50
+|-
+|109
+|Lord of Hell
+|
+|Yuidora Mine (NG+)*
+|Demon Skin<br />Demon Essence
+|65
+|40
+|-
+|110
+|Giant Devil
+|
+|Yuidora Mine (NG+)*
+|Devil Beads
+|60
+|50
+|-
+|111
+|Asmodeus
+|
+|Yuidora Mine (NG+)*
+|Devil Beads
+|70
+|50
+|-
+|112
+|Halphas
+|
+|Yuidora Mine (NG+)*
+|Divine Claw
+|65
+|50
+|-
+|113
+|Enraged Halphas
+|
+|Yuidora Mine (NG+)*
+|Divine Claw
+|70
+|50
+|-
+|114
+|Halphas Child
+|
+|Yuidora Mine (NG+)*
+|Divine Claw
+|55
+|50
+|-
+|115
+|Greyhound
+|
+|Yuidora Mine<br />Lake Shisetika<br />Cliffside Church<br />Yuma Lake
+|Lizard Blood<br />Lizard Skin<br />Lizard Claw<br />Lizard Fang
+|12
+|10
+|}
+
+===6th page (116-138)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|116
+|Hellhound
+|
+|Rosean Mountains<br />Limestone Caverns<br />Misanshel
+|Lava Blood<br />Flame Skin<br />Fire Claw<br />Fire Fang<br />Ifrit Essence
+|12
+|10
+|-
+|117
+|Labrador
+|
+|Rosean Mountains<br />Shrine of Flame<br />Limestone Caverns<br />Misanshel
+|*Ruby*<br />Red Stone<br />Lava Blood<br />Fire Fang<br />Ifrit Essence
+|22
+|15
+|-
+|118
+|Gutehound
+|
+|Dijenel Borderland
+|Electric Skin<br />Electric Fang<br />Sprite Essence
+|25
+|25
+|-
+|119
+|Gutehound Pup
+|
+|Dijenel Borderland
+|Electric Skin<br />Electric Fang<br />Sprite Essence
+|20
+|20
+|-
+|120
+|Baisehound
+|
+|Rosean Mountains*
+|Ifrit Essence
+|22
+|40
+|-
+|121
+|Magaro
+|
+|Rosean Mountains<br />Kania Wastelands
+|*Topaz*<br />Ore<br />Corshino Steel<br />Gallstones<br />Insect Shell
+|12
+|10
+|-
+|122
+|Magaworm
+|
+|Rosean Mountains<br />Shrine of Flame<br />Chaotic Warground<br />Kania Wastelands
+|*Topaz*<br />Ore<br />Seton Steel<br />Gallstones<br />Insect Shell
+|12
+|15
+|-
+|123
+|Alkeni
+|
+|Yuidora Mine<br />Shrine of Flame<br />Chaotic Warground
+|Giant Husk<br />Giant Insect Claw<br />Venomous Stinger<br />Massive Stinger<br />*Charisma Bracelet*
+|30
+|20
+|-
+|124
+|Magmole
+|
+|Yuidora Mine
+|Insect Wing<br />Giant Husk<br />Giant Insect Claw<br />Venomous Stinger<br />Massive Stinger
+|37
+|25
+|-
+|125
+|Massive Creature
+|
+|Yuma Lake*
+|Neptune Stone
+|30
+|40
+|-
+|126
+|Thunder Dragon
+|
+|
+|
+|40
+|40
+|-
+|127
+|Thunder Dragon
+|
+|
+|Wing Bracelet
+|40
+|40
+|-
+|128
+|Rym Dragon
+|
+|Forest of Souls<br />Runic Forest Ruins
+|Rym Blood<br />Rym Skin<br />Rym Claw<br />Rym Fang
+|18
+|30
+|-
+|129
+|Chamyl Dragon
+|
+|Runic Forest Ruins
+|Chamyl Blood<br />Chamyl Skin<br />Chamyl Claw<br />Chamyl Fang
+|25
+|30
+|-
+|130
+|Mifu Dragon
+|
+|Shrine of Flame
+|Mifu Blood<br />Mifu Skin<br />Mifu Claw<br />Mifu Fang
+|50
+|50
+|-
+|131
+|Undead Dragon
+|
+|Kania Wasteland*
+|Dark Dragon Blood<br />Rotted Skin<br />Rotted Claw<br />Rotten Fang
+|55
+|40
+|-
+|132
+|Ryumil Dragon
+|
+|Cliffside Church*<br />Morigawa Palace
+|Dragon Beads
+|28
+|40
+|-
+|133
+|Storm Dragon
+|
+|Shipwreck Beach
+|Divine Claw
+|60
+|40
+|-
+|134
+|Saerav
+|
+|Shrine of Flame*
+|
+|28
+|20
+|-
+|135
+|Suzabu
+|
+|Shrine of Flame*
+|
+|30
+|20
+|-
+|136
+|Tainted Saerav
+|
+|Yuidora Mine (NG+)*<br />Kania Wastelands*
+|Fox Blood<br />Fox Claw<br />Fox Fang
+|60
+|20
+|-
+|137
+|Akuko Uya
+|
+|
+|Fox Blood<br />Fox Fur
+|28
+|40
+|-
+|138
+|Hychuei
+|
+|Yuidora Mine<br />Lake Shisetika
+|Waterfowl Skin<br />Feathers<br />Animal Fin
+|7
+|10
+|}
+
+===7th page (139-161)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|139
+|Mesaichuei
+|
+|Lake Shisetika<br />Yusof Riverbed
+|*Golden Egg*<br />Waterfowl Skin<br />Mesai Feathers<br />Mesai Beak
+|28
+|15
+|-
+|140
+|Zombie Hychuei
+|
+|Forest of Souls
+|Discolored Blood<br />Rotted Skin<br />
+|9
+|15
+|-
+|141
+|Bagre
+|
+|Lake Shisetika<br />Limstone Caverns
+|Large Fish Fin<br />Huge Fish Fang<br />Giant Fish Eye<br />*Bagre Eyeball*
+|7
+|10
+|-
+|142
+|Sawbagre
+|
+|Yuma Lake<br />Limstone Caverns
+|Huge Fish Fin<br />Massive Fish Fang<br />Enormous Fish Eye<br />*Bagre Eyeball*
+|23
+|15
+|-
+|143
+|Guard of the Depths
+|
+|Yuma Lake
+|*Gold Scale*<br />Discolored Blood<br />Fish Scale<br />Rotten Fang
+|25
+|20
+|-
+|144
+|Fang Bat
+|
+|Yuidora Mine
+|Yellow Fruit<br />Gallstones<br />Bat Wing<br />Bat Fang
+|3
+|10
+|-
+|145
+|Dark Bat
+|
+|Yuidora Mine<br />Yuma Lake<br />Limestone Caverns
+|Yellow Fruit<br />Gallstones<br />Black Bat Wing<br />Black Bat Fang
+|18
+|10
+|-
+|146
+|Green Putetto
+|
+|Yuidora Mine<br />Yuidora Woodland<br />Forest of Souls
+|Azure Fruit<br />Green Liquid
+|3
+|10
+|-
+|147
+|Red Putetto
+|
+|Yuidora Mine<br />Forest of Souls
+|Green Fruit<br />Red Liquid
+|5
+|10
+|-
+|148
+|Black Putetto
+|
+|Yuidora Mine<br />Yuidora Woodland<br />Forest of Souls<br />Runic Forest Ruins
+|Azure Fruit<br />Purple Liquid
+|18
+|15
+|-
+|149
+|Treasure Putetto
+|
+|Yuidora Mine<br />Amurent Forestland<br />Yuma Lake<br />Chaotic Warground
+|Bag of Gold<br />Bag of Gems<br />Treasure Chest
+|22
+|20
+|-
+|150
+|Orange Putetto
+|
+|Lake Shisetika<br />Yuidora Woodland<br />Rosean Mountains
+|Treasure Chest<br />Orange Jelly
+|30
+|20
+|-
+|151
+|Worm
+|
+|Forest of Souls<br />Runic Forest Ruins<br />Kania Wastelands
+|*Topaz*<br />Worm Blood
+|12
+|10
+|-
+|152
+|Heatworm
+|
+|Rosean Mountains<br />Shrine of Flame<br />Limestone Caverns
+|Flame Stone<br />Lava Blood<br />Ifrit Essence<br />Red Crystal
+|12
+|10
+|-
+|153
+|Iron Worm
+|
+|Kania Wastelands
+|Mithril<br />Worm Blood<br />*Python Bracelet*
+|17
+|15
+|-
+|154
+|Bekorito
+|
+|Amurent Forestland
+|Bekorito Wing<br />Bekorito Shell<br />*Lucky Bracelet*
+|17
+|10
+|-
+|155
+|Acidic Bekorito
+|
+|Amurent Forestland
+|*Alexandrite*<br />Acid<br />Bekorito Wing<br />Bekorito Shell
+|20
+|15
+|-
+|156
+|Possessed Bekorito
+|
+|Yuidora Mine<br />Amurent Forestland
+|*Alexandrite*<br />Bekorito Wing<br />Bekorito Shell
+|30
+|15
+|-
+|157
+|Ankloshell
+|
+|Yuma Lake
+|*Rainbow Shell*<br />Ammonite Fossil<br />Blue Stone<br />Blue Crystal
+|20
+|15
+|-
+|158
+|Grollshell
+|
+|Yuma Lake
+|*Rainbow Shell*<br />Ammonite Fossil<br />Purple Stone<br />Purple Crystal
+|22
+|20
+|-
+|159
+|Avidoseras
+|
+|Yuma Lake*
+|*Rainbow Shell*<br />Ammonite Fossil<br />Red Stone<br />Red Crystal
+|35
+|40
+|-
+|160
+|Flame Whelk
+|
+|Shipwreck Beach
+|*Rainbow Shell*<br />Ammonite Fossil<br />Red Stone<br />Red Crystal
+|50
+|40
+|-
+|161
+|Segpent
+|
+|Amurent Forestland<br />Yuma Lake<br />Limestone Caverns
+|*Monster Liver*<br />Serpent Blood<br />Serpent Skin<br />Serpent Fang<br />*Enduring Collar*
+|16
+|15
+|}
+
+===8th page (162-184)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|162
+|Mitorunt
+|
+|Lake Shisetika<br />Yuma Lake<br />Limestone Caverns<br />Yusof Riverbed
+|*Monster Liver*<br />Serpent Blood<br />Fish Scale<br />Monster Fin<br />Narwhal Horn
+|20
+|15
+|-
+|163
+|Undead Serpent
+|
+|Yuidora Mine
+|*Monster Liver*<br />Discolored Blood<br />Rotted Skin<br />Rotten Fang
+|35
+|20
+|-
+|164
+|Takush
+|
+|Limestone Caverns
+|Snake Blood<br />Snake Claw<br />Snake Fang<br />*Desperate Bracelet*
+|25
+|20
+|-
+|165
+|Bird of Prey
+|
+|Forest of Souls<br />Yuma Lake
+|*Golden Egg*<br />Huge Talon
+|24
+|20
+|-
+|166
+|Roc
+|
+|Lake Shisetika
+|*Golden Egg*<br />Huge Talon
+|40
+|30
+|-
+|167
+|Rocktoise
+|
+|Yuidora Mine<br />Rosean Mountains
+|*Gold Bar*<br />Corshino Steel<br />Seton Steel
+|15
+|20
+|-
+|168
+|Adamantoise
+|
+|Amurent Forestland*
+|
+|20
+|40
+|-
+|169
+|Fawn
+|
+|Yuidora Woodland*
+|
+|1
+|0
+|-
+|170
+|Wraith
+|
+|Yuidora Mine<br />Forest of Souls
+|Gallstones<br />Spirit Stones<br />Soul Essence<br />*Secret Bracelet*
+|8
+|10
+|-
+|171
+|Wight
+|
+|Forest of Souls<br />Runic Forest Ruins
+|Gallstones<br />Spirit Stones<br />Soul Essence
+|9
+|10
+|-
+|172
+|Banshee Soul
+|
+|Forest of Souls<br />Runic Forest Ruins<br />Yuma Lake
+|Gallstones<br />Charming Stones<br />Ghost Essence
+|25
+|15
+|-
+|173
+|Fell Spectre
+|
+|Yuidora Mine<br />Forest of Souls<br />Yuma Lake
+|Gallstones<br />Charming Stones<br />Ghost Essence
+|28
+|20
+|-
+|174
+|Zeitgeist
+|
+|Yuma Lake*
+|Minerva Stone
+|28
+|40
+|-
+|175
+|Zielritter
+|
+|Chaotic Warground*
+|Judgement Spear
+|30
+|40
+|-
+|176
+|
+Reaper
+|
+|Yuidora Woodland*
+|Mars Stone
+|4
+|0
+|-
+|177
+|Reaper
+|
+|Random
+|
+|12
+|0
+|-
+|178
+|Reaper
+|
+|Yuidora Mine*
+|
+|12
+|10
+|-
+|179
+|Reaper
+|
+|Runic Forest Ruins*
+|Demon Necklace
+|16
+|40
+|-
+|180
+|Reaper?
+|
+|Yuidora Mine*<br />Runic Forest Ruins*
+|
+|30
+|40
+|-
+|181
+|Abyss Cocoon
+|
+|Morigawa Palace
+|Demeter Gem
+|50
+|100
+|-
+|182
+|Queen of Souls
+|
+|Kania Wastelands*
+|Aphrodite Gem
+|55
+|40
+|-
+|183
+|Spirit Envoy
+|
+|Yusof Riverbed*
+|Jupiter Stone
+|50
+|40
+|-
+|184
+|Tartarus Envoy
+|
+|Yusof Riverbed*
+|Diana Stone
+|50
+|40
+|}
+
+===9th page (185-207)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|185
+|Niflheim Envoy
+|
+|Yusof Riverbed*
+|Phoebus Stone
+|50
+|40
+|-
+|186
+|Hell Envoy
+|
+|Yusof Riverbed*
+|Mars Stone
+|50
+|40
+|-
+|187
+|Gehenna Envoy
+|
+|Yusof Riverbed*
+|Vulcan Stone
+|50
+|40
+|-
+|188
+|Kankuri
+|
+|Chaotic Warground<br />Limestone Caverns<br />Yusof Riverbed
+|*Alexandrite*<br />Magic Stone<br />Kankuri Fragments
+|25
+|20
+|-
+|189
+|Sand Kankuri
+|
+|Chaotic Warground
+|*Alexandrite*<br />Black Stone<br />Sand Fragments
+|30
+|20
+|-
+|190
+|Frozen Kankuri
+|
+|Chaotic Warground
+|*Sapphire*<br />Blue Stone<br />Frozen Fragments
+|30
+|20
+|-
+|191
+|Flame Kankuri
+|
+|Chaotic Warground
+|*Ruby*<br />Red Stone<br />Flame Fragments
+|30
+|20
+|-
+|192
+|Static Kankuri
+|
+|Chaotic Warground
+|*Emerald*<br />Green Stone<br />Static Fragments
+|30
+|20
+|-
+|193
+|Battery Kankuri
+|
+|Yusof Riverbed*
+|Static Fragments
+|27
+|40
+|-
+|194
+|Spirit Kankuri
+|
+|Yuidora Mine (NG+)
+|*Alexandrite*<br />Purple Stone
+|60
+|20
+|-
+|195
+|Ghost Princess
+|
+|Yuidora Mine (NG+)
+|*Alexandrite*<br />White Stone
+|65
+|20
+|-
+|196
+|Gargoyle
+|
+|Yuidora Mine<br />Garden Ruins
+|Ore<br />Stone Wing
+|25
+|15
+|-
+|197
+|Ancient Gargoyle
+|
+|Yuidora Mine (NG+)<br />Garden Ruins
+|Ore<br />Stone Wing
+|55
+|20
+|-
+|198
+|Stone Soldier
+|
+|Limestone Caverns*
+|
+|24
+|15
+|-
+|199
+|Stone Slayer
+|
+|Limestone Caverns
+|Ore<br />Stone Wing
+|55
+|20
+|-
+|200
+|Stone Tengu
+|
+|Limestone Caverns*
+|
+|26
+|40
+|-
+|201
+|Sealed Soldier
+|
+|Kania Wastelands
+|Corshino Steel<br />Seton Steel<br />Mithril
+|35
+|40
+|-
+|202
+|Volt Io
+|
+|Garden Ruins<br />Cliffside Church*
+|Seton Steel<br />Mithril<br />Albunea Steel
+|35
+|20
+|-
+|203
+|L-Volt Io
+|
+|Morigawa Palace<br />
+
+Misanshel*
+|Mithril<br />Albunea Steel<br />Pearl Steel
+|35
+|20
+|-
+|204
+|Melkaveil
+|
+|Yuidora Mine*<br />Garden Ruins
+|Ramius Stone<br />*Rocket Punch*
+|30
+|20
+|-
+|205
+|Gun Hellion
+|
+|Garden Ruins
+|Ramius Stone<br />*Rocket Punch*
+|38
+|20
+|-
+|206
+|Gun Knight
+|
+|Shigen Palace
+|Ramius Stone<br />*Rocket Punch*
+|40
+|20
+|-
+|207
+|Wall
+|
+|Runic Forest Ruins*
+|Ramius Stone
+|18
+|40
+|}
+
+===10th page (208-230)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|208
+|Stone Golem
+|
+|
+|Pearl Steel
+|28
+|40
+|-
+|209
+|Solgash
+|
+|
+|Demeter Gem
+|50
+|100
+|-
+|210
+|Earth Guardian
+|
+|Morigawa Palace
+|Gorgon Gem
+|45
+|40
+|-
+|211
+|Water Guardian
+|
+|Morigawa Palace
+|Siren Gem
+|45
+|40
+|-
+|212
+|Flame Guardian
+|
+|Morigawa Palace
+|Cerberus Gem
+|45
+|40
+|-
+|213
+|Storm Guardian
+|
+|Morigawa Palace
+|Pegasus Gem
+|45
+|40
+|-
+|214
+|Boulder
+|
+|Yuidora Mine (NG+)
+|
+|50
+|0
+|-
+|215
+|Deadbeatetto
+|
+|Deadbeat Dungeon
+|Bag of Gold<br />Green Stone
+|5
+|40
+|-
+|216
+|Deadbeatine
+|
+|Deadbeat Dungeon
+|Bag of Gold<br />Blue Stone
+|10
+|40
+|-
+|217
+|Deadbeatlin
+|
+|Deadbeat Dungeon
+|Bag of Gems<br />Black Stone
+|15
+|40
+|-
+|218
+|Deadbeatolf
+|
+|Deadbeat Dungeon
+|Bag of Gems<br />White Stone
+|20
+|40
+|-
+|219
+|Deadbeatroll
+|
+|Deadbeat Dungeon
+|Treasure Chest<br />Purple Stone
+|25
+|40
+|-
+|220
+|King Putetto
+|
+|Deadbeat Dungeon*
+|Breath of Elyun
+|70
+|100
+|-
+|221
+|Apprentice Warrior
+|
+|Arena
+|
+|5
+|10
+|-
+|222
+|Apprentice Archer
+|
+|Arena
+|
+|5
+|10
+|-
+|223
+|Swift Archer
+|
+|Arena
+|
+|10
+|10
+|-
+|224
+|Bounty Hunter
+|
+|Arena
+|
+|10
+|10
+|-
+|225
+|Gladiator Wolf
+|
+|Arena
+|
+|15
+|10
+|-
+|226
+|Hired Blade
+|
+|Arena
+|
+|15
+|10
+|-
+|227
+|Hired Soldier
+|
+|Arena
+|
+|20
+|10
+|-
+|228
+|Hired Archer
+|
+|Arena
+|
+|20
+|10
+|-
+|229
+|Amazon
+|
+|Arena
+|
+|25
+|15
+|-
+|230
+|Amazon Archer
+|
+|Arena
+|
+|25
+|15
+|}
+
+===11th page (231-253)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|231
+|Whimsical Soldier
+|
+|Arena
+|
+|30
+|15
+|-
+|232
+|Whimsical Tengu
+|
+|Arena
+|
+|30
+|15
+|-
+|233
+|Arena Guard
+|
+|Arena
+|
+|35
+|20
+|-
+|234
+|Arena Protector
+|
+|Arena
+|
+|35
+|20
+|-
+|235
+|Sei Goble A
+|
+|Arena
+|
+|15
+|15
+|-
+|236
+|Goble A
+|
+|Arena
+|
+|15
+|15
+|-
+|237
+|Luto Harpua A
+|
+|Arena
+|
+|15
+|15
+|-
+|238
+|Harpua A
+|
+|Arena
+|
+|15
+|15
+|-
+|239
+|Deadwolf A
+|
+|Arena
+|
+|20
+|20
+|-
+|240
+|Werewolf A
+|
+|Arena
+|
+|20
+|20
+|-
+|241
+|Glou Troll A
+|
+|Arena
+|
+|25
+|20
+|-
+|242
+|Cave Troll A
+|
+|Arena
+|
+|25
+|20
+|-
+|243
+|Gutehound A
+|
+|Arena
+|
+|30
+|25
+|-
+|244
+|Gutehound Pup A
+|
+|Arena
+|
+|30
+|25
+|-
+|245
+|Cyclops Chief A
+|
+|Arena
+|
+|35
+|25
+|-
+|246
+|Cyclops A
+|
+|Arena
+|
+|35
+|25
+|-
+|247
+|Zielritter A
+|
+|Arena
+|
+|35
+|30
+|-
+|248
+|Melkaveil A
+|
+|Arena
+|
+|35
+|30
+|-
+|249
+|Iron Worm A
+|
+|Arena
+|
+|12
+|15
+|-
+|250
+|Greyhound A
+|
+|Arena
+|
+|12
+|15
+|-
+|251
+|Infected Undine A
+|
+|Arena
+|
+|18
+|20
+|-
+|252
+|Undine A
+|
+|Arena
+|
+|18
+|20
+|-
+|253
+|Tainted Earthman A
+|
+|Arena
+|
+|24
+|20
+|}
+
+===12th page (254-276)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|254
+|Earthman A
+|
+|Arena
+|
+|24
+|20
+|-
+|255
+|Labrador A
+|
+|Arena
+|
+|30
+|25
+|-
+|256
+|Hellhound A
+|
+|Arena
+|
+|30
+|25
+|-
+|257
+|Bird of Prey A
+|
+|Arena
+|
+|36
+|25
+|-
+|258
+|Takush A
+|
+|Arena
+|
+|36
+|25
+|-
+|259
+|Berserk Naiad A
+|
+|Arena
+|
+|42
+|30
+|-
+|260
+|Glou Harpua A
+|
+|Arena
+|
+|42
+|30
+|-
+|261
+|Zel Lamia A
+|
+|Arena
+|
+|48
+|30
+|-
+|262
+|Chamyl Dragon A
+|
+|Arena
+|
+|48
+|30
+|-
+|263
+|Lindworm
+|
+|Yuidora Mine (NG+)
+|Ore<br />Seton Steel<br />Gallstones<br />Insect Shell
+|60
+|15
+|-
+|264
+|Anansi
+|
+|Yuidora Mine (NG+)
+|Gallstones<br />Giant Husk<br />Giant Insect Claw<br />Massive Stinger
+|60
+|15
+|-
+|265
+|Clawbeast
+|
+|Yuidora Mine (NG+)
+|Gallstones<br />Insect Wing<br />Giant Husk<br />Giant Insect Claw<br />Massive Stinger
+|60
+|15
+|-
+|266
+|Rusalka
+|
+|Yuidora Mine (NG+)
+|Blue Liquid<br />Undine Essence<br />Undine Tear<br />Blue Crystal
+|64
+|15
+|-
+|267
+|Shambling Mound
+|
+|Yuidora Mine (NG+)
+|*Gold Dust*<br />Gnome Essence
+|64
+|15
+|-
+|268
+|Skin-Walker
+|
+|Yuidora Mine (NG+)
+|*Alexandrite*<br />Werewolf Blood<br />Werewolf Fur<br />Werewolf Claw
+|64
+|15
+|-
+|269
+|Anubis
+|
+|Yuidora Mine (NG+)
+|Demon Skin<br />Demon Essence
+|68
+|15
+|-
+|270
+|Lich
+|
+|Yuidora Mine (NG+)
+|Green Fruit<br />Gallstones<br />Spirit Stones<br />Soul Essence
+|68
+|15
+|-
+|271
+|Nightshade
+|
+|Yuidora Mine (NG+)
+|Gallstones<br />Spirit Stones<br />Soul Essence
+|68
+|15
+|-
+|272
+|Devourer
+|
+|Yuidora Mine (NG+)
+|Gallstones<br />Spirit Stones<br />Soul Essence
+|68
+|15
+|-
+|273
+|Onyx Guardian
+|
+|Yuidora Mine (NG+)
+|Ore<br />Stone Wing
+|72
+|15
+|-
+|274
+|Siren
+|
+|Yuidora Mine (NG+)
+|Harpy Blood<br />Soft Fur<br />Electric Claw<br />Sprite Essence
+|72
+|15
+|-
+|275
+|Heriron Dragon
+|
+|Yuidora Mine (NG+)
+|Rym Blood<br />Rym Skin<br />Rym Claw<br />Rym Fang
+|72
+|15
+|-
+|276
+|Skoll
+|
+|Yuidora Mine (NG+)
+|*Ruby*<br />Red Stone<br />Lava Blood<br />Fire Fang<br />Ifrit Essence
+|72
+|15
+|}
+
+===13th page (277-299)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|277
+|Lenia Virgo
+|
+|Yuidora Mine (NG+)
+|Ice Stone<br />Chunk of Ice<br />Ice Queen Icicle
+|72
+|15
+|-
+|278
+|Vritra
+|
+|Yuidora Mine (NG+)
+|Snake Blood<br />Snake Claw<br />Snake Fang
+|74
+|15
+|-
+|279
+|Hati
+|
+|Yuidora Mine (NG+)
+|*Ruby*<br />Red Stone<br />Lava Blood<br />Fire Fang<br />Ifrit Essence
+|74
+|15
+|-
+|280
+|Alkonost
+|
+|Yuidora Mine (NG+)
+|Harpy Blood<br />Soft Fur<br />Harpua Feather<br />Sprite Essence
+|74
+|15
+|-
+|281
+|Dark Putetto
+|
+|Yuidora Mine (NG+)
+|Azure Fruit<br />Purple Liquid
+|76
+|15
+|-
+|282
+|Garou
+|
+|Yuidora Mine (NG+)
+|Discolored Blood<br />Rotted Fur<br />Electric Fang<br />Rotten Fang
+|76
+|15
+|-
+|283
+|Barghest
+|
+|Yuidora Mine (NG+)
+|Fox Blood<br />Fox Fur
+|76
+|15
+|-
+|284
+|Genbu
+|
+|Yuidora Mine (NG+)
+|*Gold Bar*<br />Corshino Steel<br />Seton Steel
+|80
+|15
+|-
+|285
+|Demon Lord
+|
+|Yuidora Mine (NG+)
+|Demon Skin<br />Demon Essence
+|80
+|15
+|-
+|286
+|Tainted Angel
+|
+|Yuidora Mine (NG+)
+|Angel Feather<br />Angel Halo<br />Angel Essence<br />Angel Beads
+|80
+|15
+|-
+|287
+|Songbird
+|
+|Yuidora Mine (NG+)
+|*Beautiful Feathers*<br />Harpua Feather<br />Electric Claw<br />Bushy Hair<br />Sprite Essence
+|80
+|15
+|-
+|288
+|Furiro Dragon
+|
+|Yuidora Mine (NG+)
+|Chamyl Blood<br />Chamyl Skin<br />Chamyl Claw<br />Chamyl Fang
+|80
+|15
+|-
+|289
+|Kensei
+|
+|Yuidora Mine (NG+)*
+|Small Potion<br />Large Potion<br />Blue Dragon
+|84
+|15
+|-
+|290
+|Centurion
+|
+|Yuidora Mine (NG+)*
+|Small Potion<br />Smal Ether<br />Small Stimulant<br />Knight's Shield
+|84
+|15
+|-
+|291
+|Dragoon
+|
+|Yuidora Mine (NG+)*
+|Small Potion<br />Large Potion
+|84
+|15
+|-
+|292
+|War Machine
+|
+|Yuidora Mine (NG+)
+|Ramius Stone
+|90
+|15
+|-
+|293
+|Magna Lenia
+|
+|Yuidora Mine (NG+)
+|Ice Stone<br />Chunk of Ice<br />Ice Queen Icicle
+|90
+|15
+|-
+|294
+|Hell Demon
+|
+|Yuidora Mine (NG+)
+|Demon Skin<br />Demon Essence
+|90
+|15
+|-
+|295
+|Gorgon Queen
+|
+|Yuidora Mine (NG+)
+|Silver Hair
+|90
+|15
+|-
+|296
+|Dark Paladin
+|
+|Yuidora Mine (NG+)
+|Small Ether<br />Large Ether
+|90
+|15
+|-
+|297
+|Stiuri Dragon
+|
+|Yuidora Mine (NG+)*
+|Chamyl Blood<br />Chamyl Skin<br />Chamyl Claw<br />Chamyl Fang
+|90
+|15
+|-
+|298
+|Regina Lenia
+|
+|Yuidora Mine (NG+)*
+|Ice Stone<br />Chunk of Ice<br />Ice Queen Icicle
+|90
+|15
+|-
+|299
+|Naga Queen
+|
+|Yuidora Mine (NG+)*
+|Silver Hair
+|90
+|15
+|}
+
+===14th page (300-322)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|300
+|War Maiden
+|
+|Yuidora Mine (NG+)*
+|Soft Fur<br />*Berserker Charm*
+|90
+|20
+|-
+|301
+|Archdemon
+|
+|Yuidora Mine (NG+)*
+|Demon Skin<br />Demon Essence
+|90
+|15
+|-
+|302
+|Soul Harvester
+|
+|Yuidora Mine (NG+)*
+|Small Ether<br />Large Ether
+|90
+|15
+|-
+|303
+|Valkyrie
+|
+|Valkyrie Falls
+|Amazon's Herbs<br />*Berserker Charm*<br />*White Maid Charm*
+|90
+|40
+|-
+|304
+|Idisi
+|
+|Valkyrie Falls
+|Amazon's Herbs<br />*Berserker Charm*<br />*Black Maid Charm*
+|90
+|40
+|-
+|305
+|Norn
+|
+|Valkyrie Falls
+|Amazon's Herbs<br />*Berserker Charm*<br />*Wooden Sword*
+|90
+|40
+|-
+|306
+|Drakaina
+|
+|Valkyrie Falls
+|*Ruby*<br />Silver Hair<br />*Menfil Proof*
+|90
+|50
+|-
+|307
+|Siren
+|
+|Phema Mountains
+|*Beautiful Feathers*<br />Sprite Essence<br />*Liebe Microphone*
+|90
+|40
+|-
+|308
+|Orc
+|
+|Valkyrie Falls
+|Large Stimulant<br />*Storm Scythe*<br />*Adventurer Set*
+|90
+|40
+|-
+|309
+|Gigas
+|
+|Valkyrie Falls
+|Large Stimulant<br />*Bag of Gold*<br />*Eastern Hairpin*
+|90
+|40
+|-
+|310
+|Lenia Vea
+|
+|Phema Sluicegate
+|Ice Queen Icicle<br />*Icicle Gloves*<br />*Ice Mana Soul*
+|90
+|40
+|-
+|311
+|Erdgeist
+|
+|Mirage Forest
+|*Gold Dust*<br />Gnome Essence<br />*Elven Ornament*
+|90
+|40
+|-
+|312
+|Ascended One
+|
+|Advent Bay
+|*Alexandrite*<br />Golden Liquid<br />*Twin Leaf Clover ♂*
+|90
+|40
+|-
+|313
+|Ophanim
+|
+|Advent Bay
+|Jupiter Stone<br />Angel Feather<br />*Beggiade Veil*
+|90
+|40
+|-
+|314
+|Seraphim
+|
+|Advent Bay
+|Diana Stone<br />Angel Essence<br />*Ring of Control*
+|90
+|40
+|-
+|315
+|Cherubim
+|
+|Advent Bay
+|Phoebus Stone<br />Angel Halo<br />*Blue Sky Bracers*
+|90
+|40
+|-
+|316
+|Freki
+|
+|Phema Mountains
+|*Emerald*<br />Electric Skin<br />*Tail Ornament*
+|90
+|40
+|-
+|317
+|Devilfish
+|
+|Phema Sluicegate
+|*Sapphire*<br />Enormous Fish Eye<br />*Eggy Bucket*
+|90
+|40
+|-
+|318
+|Thunder Wyrm
+|
+|Phema Mountains
+|*Sapphire*<br />Sprite Essence<br />*Zilterry Insignia*
+|90
+|40
+|-
+|319
+|Fafnir
+|
+|Mirage Forest
+|Chamyl Fang<br />*Explosive Hammer*<br />*Twin Leaf Clover ♀*
+|90
+|40
+|-
+|320
+|Bahamut
+|
+|Mirage Forest
+|Mifu Fang<br />*Dragon Eye*<br />*Marsterria Crest*
+|90
+|50
+|-
+|321
+|Quetzalcoatl
+|
+|Phema Sluicegate
+|Snake Blood<br />Snake Fang<br />*Flame Pouch*
+|90
+|40
+|-
+|322
+|Garuda
+|
+|Phema Sluicegate
+|Large Stimulant<br />*Dragonfire Staff*<br />*Gaptahl's Saddle*
+|90
+|50
+|}
+
+===15th page (323-333)===
+{| border="1" style="border-collapse: collapse;"
+!N
+!Name (E)
+!Name (J)
+!Locations
+!Drops
+!LV
+!XP
+|-
+|323
+|
+Jormungand
+|
+|
+Mirage Forest
+|*Diamond*<br />Mithril<br />*Training Dumbbell*
+|90
+|40
+|-
+|324
+|Razorwing
+|
+|Phema Mountains
+|*Topaz*<br />Acid<br />*Fairy Wings*
+|90
+|40
+|-
+|325
+|Abyssal Terror
+|
+|Phema Sluicegate
+|*Rainbow Shell*<br />Red Stone<br />*Shell of Memories*
+|90
+|40
+|-
+|326
+|Pale Rider
+|
+|Advent Bay
+|Jupiter Stone<br />Soul Essence<br />*Magician's Mask*
+|90
+|50
+|-
+|327
+|Daitengu
+|
+|Mirage Forest
+|Rien Stone<br />Albunea Steel<br />*Jet Black Gem*
+|90
+|40
+|-
+|328
+|Slime Princess
+|
+|Advent Bay*
+|Dark Dragon Staff<br />
+|99
+|50
+|-
+|329
+|Slime Swordmaid
+|
+|Advent Bay*
+|Inferno Pipe<br />
+|99
+|50
+|-
+|330
+|Slime Spearmaid
+|
+|Advent Bay*
+|Byakko<br />
+|99
+|50
+|-
+|331
+|Slime War Princess
+|
+|Advent Bay*
+|Rain Scythe<br />
+|99
+|50
+|-
+|332
+|Slime Elf
+|
+|Advent Bay*
+|Icicle Bow<br />
+|99
+|50
+|-
+|333
+|Slime Priestess
+|
+|Advent Bay*
+|Razor Gloves<br />
+|99
+|50
+|}
+[[Category:God Catching Alchemy Meister|Enemies (Full)]]

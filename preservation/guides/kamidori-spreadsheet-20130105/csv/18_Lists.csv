@@ -1,0 +1,446 @@
+Item,,Weapon,,Accessories,,Clothes,,Furniture,,Other,,Key,,Monsters,,Skills,
+1,Azure Fruit,1,Iron Hammer,1,Soldier Ring,1,Wil's Clothing ,1,Small Bookshelf,1,Zeus Gem,1,Bronze Key,1,Yuela,1,Iron Wall 
+2,Green Fruit,2,Beginner's Hammer,2,Gladiator Ring,2,Alchemist Clothing ,2,Large Bookshelf,2,Artemis Gem,2,Silver Key,2,Copy Yulea,2,Flight 
+3,Yellow Fruit,3,Battle Axe,3,Iron Wall Ring,3,Yuela's Armor ,3,Gorgeous Bookshelf,3,Apollo Gem,3,Gold Key,3,Emelita,3,Teleport 
+4,Small Potion,4,Large Hammer,4,Fortress Ring,4,Beast Master Amor ,4,Hard Bed,4,Ares Gem,4,Initiate License,4,Copy Emelita,4,Burrow 
+5,Large Potion,5,Initiate's Hammer,5,Tower Necklace,5,Dark Knight Armor ,5,Soft Bed,5,Hephaestus Gem,5,Fledgling License,5,Leguna,5,Dive 
+6,Massive Potion,6,Mithril Hammer,6,Heaven Necklace,6,Flare Hunter Armor ,6,Heavenly Bed,6,Athena Gem,6,Tradesman License,6,Leguna,6,Firewalk 
+7,Small Ether,7,Earth Axe,7,Shield Ring,7,Brave Lord Armor ,7,Splendid Bed,7,Poseidon Gem,7,Craftsman License,7,Leguna,7,Grounded 
+8,Large Ether,8,Amazoness Axe,8,Barrier Ring,8,Vestal Blade Armor ,8,Kamidori Poster,8,Hermes Gem,8,Artisan License,8,Copy Leguna,8,Ethereal 
+9,Small Stimulant,9,Troll Hammer,9,Warrior Proof,9,Gothic Doll Armor ,9,Plain Screen,9,Aphrodite Gem,9,Artificer License,9,Yuidora Soldier,9,Plunge Dive 
+10,Large Stimulant,10,* Soul Maul,10,Knight Proof,10,God Slayer Armor ,10,Designer Screen,10,Demeter Gem,10,Virtuoso License,10,Disguised Soldier,10,Grounded Flight 
+11,Breath of Elyun,11,Crimson Seal,11,Mage Proof,11,Emelita's Robe ,11,Elegant Screen,11,Plutus Gem,11,Master License,11,Mikelty Soldier,11,Interdimensional 
+12,Blood of Revival,12,* Demon Hammer,12,Sage Proof,12,Swan Robe ,12,Cheap Pot,12,Pan Gem,12,Grand Master License,12,Mikelty General,12,Insulated
+13,Goddess Tears,13,Master's Hammer,13,Tear of Mars,13,Sage Robe ,13,Fancy Vase,13,Clotho Gem,13,Meister License,13,Guard,13,Levitation 
+14,Unsealing Charm,14,G. Master's Hammer,14,Maria's Heart,14,Blessed Robe ,14,Exquisite Vase,14,Lachesis Gem,14,Guild Signboard,14,Archer,14,Crash Dive 
+15,Clarity Powder,15,Chamyl Hammer,15,Stynia,15,Pumpkin Robe ,15,Tiny Wardrobe,15,Atropos Gem,15,Gnome Stone,15,Fighter,15,Search 
+16,Smelling Salts,16,Reyshia Hammer,16,Eushully Tiara,16,Frog Queen Robe ,16,Large Wardrobe,16,Gorgon Gem,16,Glass Sculpture,16,Mercenary,16,Lockpick 
+17,Rousing Powder,17,Mifu Hammer,17,Wing Bracelet,17,Gothic Rocker Robe ,17,Luxurious Wardrobe,17,Siren Gem,17,Sumisake,17,Crusader,17,Mine 
+18,Antidote,18,Baroque Axe,18,Teleport Bracelet,18,Little Devil Robe ,18,Mat,18,Cerberus Gem,18,Rotgut,18,Warlord,18,Thief 
+19,Bravery Powder,19,Zorn's Battle Axe,19,Mining Bracelet,19,Serawi's Tunic ,19,Tiger Skin,19,Pegasus Gem,19,Elder Mano,19,Marauder,19,Adventurer 
+20,Plant Supplement,20,* Corrupt Axe,20,Fish Bracelet,20,Sprite Tunic,20,Stuffed Bear,20,Nyx Gem,20,Apprentice Chisel,20,Zombie Soldier,20,Swift 
+21,Twin's Supplement,21,Fairy Hammer,21,Magma Bracelet,21,Undine Tunic,21,Stuffed Polar Bear,21,Iris Gem,21,Water Purifier,21,Enhanced Soldier,21,Double Action 
+22,Supplement λ,22,Goble Axe,22,Mole Bracelet,22,Shade Tunic,22,Ornamental Sword,22,Chronos Gem,22,Warrior King Proof,22,Disnafrody Soldier,22,Regenerate 
+23,Supplement Ω,23,Meister Hammer,23,Swift Anklet,23,Ifrit Tunic,23,Azure Dragon,23,Topaz,23,Impurity Cleanser,23,Wind Lord,23,Relax 
+24,HP Supplement,24,Carbonel's Hammer,24,Rubber Bracelet,24,Harmonic Tunic,24,Southern Armor,24,Ruby,24,Beautiful Necklace,24,Thunder Lord,24,Concentrate 
+25,SP Supplement,25,Hammer of Gods,25,Hawkeye Bracelet,25,Gothic Maid Tunic,25,Northern Armor,25,Sapphire,25,Beautiful Ring,25,Dragon Lord,25,Tireless 
+26,FS Supplement,26,God King Hammer,26,Master Key,26,Elf Princess Tunic,26,Fluffy Futon,26,Alexandrite,26,Starfall Ore,26,Di-Phandao,26,Hyper Regeneration 
+27,Eggplant Ramen,27,Explosive Hammer,27,Hermit's Monocle,,,27,Splendid Futon,27,Emerald,27,Northern Book,27,Di-Phandao,27,Forcefield 
+28,Hit Salve,28,Frozen Hammer,28,* Berserker Charm,,,28,Lovers Futon,28,Gold Bar,28,Zalme Clam,28,Yuidora Alchemist,28,Anticipation 
+29,Evasion Salve,29,Flame Fox Hammer,29,Reflector,,,29,Double Bed,29,Gold Dust,29,Gift Wine,29,Alchmist,29,Antivenom 
+30,Strength Salve,30,Machspeed Hammer,30,Dampener Bracelet,,,30,Honeymoon Bed,30,Golden Egg,30,Wedding Dress,30,Crew,30,Anti-Death 
+31,Constitution Salve,31,Legendary Hammer,31,Resistance Bracelet,,,31,Sultan's Bed,31,Gold Scale,31,Ebony Pearl,31,Merchant,31,Faithful 
+32,Intelligence Salve,32,Shell Battlehammer,32,Canceller Bracelet,,,32,Sacred Rope,32,Suspicious Mask,32,Fairy Candlestick,32,Tribal Soldier,32,Battle Orders 
+33,Resistance Salve,33,The Annihilator,33,Gnome Necklace,,,33,Fishbowl,33,Beautiful Feathers,33,Charcoal Catalyst,33,Tigress,33,Angelic Command 
+34,Speed Salve,34,* Deadbeat Hammer,34,Undine Necklace,,,34,Aquarium,34,Monster Liver,34,Purifier Core,34,Tribal Archer,34,Earth Blessing 
+35,Critical Salve,35,Sword,35,Ifrit Necklace,,,35,Huge Aquarium,35,Tempting Honey,35,New Purifier,35,Lioness,35,Water Blessing 
+36,Egress Stone,36,Enchanted Knife,36,Sprite Necklace,,,36,Potted Fern,36,Rainbow Shell,36,Dragon Saddle,36,Marsterria Knight,36,Flame Blessing 
+37,Teleport Stone,37,Suzaku Sword,37,Angel Necklace,,,37,Potted Pine,37,Bag of Gold,37,Spirit Vessel,37,Servalwi,37,Wind Blessing 
+38,Portal Stone,38,Sui Iuris,38,Demon Necklace,,,38,Mysterious Plant,38,Bag of Gems,38,Stoneworking Tools,38,Copy Servalwi,38,Light Blessing 
+39,Door Stone,39,Blue Dragon,39,Hero Necklace,,,39,Very Cute Flower,39,Treasure Chest,39,Grinding Stone,39,Vali Elf,39,Darkness Blessing 
+40,Jupiter Stone,40,Sea Dragon,40,Marwen's Ring,,,40,Gorgeous Plant,40,Gantz's Treasure,40,Crustacean,40,Rubin Elf,40,Elemental 
+41,Diana Stone,41,Beast Fang,41,Marwen's Necklace,,,41,Potted Corpse,41,Stone,41,Shaderune Bracelet,41,Neryil Soldier,41,Divide 
+42,Phoebus Stone,42,Blue Fang,42,Sunora,,,42,Broom,42,Good Stone,42,Celestial Bracelet,42,Neryil Bishop,42,Escape 
+43,Mars Stone,43,Flametongue,43,Ful's Mill,,,43,Magic Broom,43,Refined Stone,43,Odd Black Stone,43,Harpua,43,Seal 
+44,Vulcan Stone,44,Mithril Sword,44,Ful's Tears,,,44,Automatic Broom,44,Grade A Stone,44,Alert Powder,44,Luto Harpua,44,Manhunter 
+45,Mercury Stone,45,* Black Sword,45,Grotina,,,45,Cardboard Box,45,Clay,45,Crimson Aegis,45,Glou Harpua,45,Poacher 
+46,Minerva Stone,46,Angel Blade,46,Iron Buckler,,,46,Cardboard Boxes,46,Good Clay,46,Lucky Card,46,Werewolf,46,Spirit Hunter 
+47,Neptune Stone,47,Naqua Ninja Blade,47,Soldier's Shield,,,47,Cardboard Stack,47,Refined Clay,47,Ultimate Recipe,47,Deadwolf,47,Profane 
+48,Venus Stone,48,Rym Dragon Sword,48,Knight's Shield,,,48,Fruit Box,48,Grade A Clay,,,48,Wolf Fang Hunter,48,Exorcist 
+49,Light Pink Dye,49,Mifu Dragon Sword,49,Mithril Shield,,,49,Fruit Boxes,49,Wood,,,49,Zel Lamia,49,Mythbuster 
+50,Blue Orchid Dye,50,Reyshia Sword,50,Reyshia Shield,,,50,Fruit Box Stack,50,Good Wood,,,50,Lamia Queen,50,Disruptor 
+51,Lilac Dye,51,Divine Blue Fang,51,* Demon Shield,,,51,Weights,51,Refined Wood,,,51,Goble,51,Trophy Hunter 
+52,Mint Dye,52,Disna,52,Leather Buckler,,,52,Barbell,52,Grade A Wood,,,52,Goble Shaman,52,Shield I 
+53,Crimson Stone,53,Toy Knife,53,Skin Shield,,,53,Total Package,53,Soil,,,53,Zombie Goble,53,Shield II 
+54,Cobalt Stone,54,Zaulura,54,Scale Shield,,,54,Punching Bag,54,Good Soil,,,54,Runaway Goble,54,Shield III 
+55,Violet Stone,55,Thunder Clab,55,Carapace Shield,,,55,Round Table,55,Refined Soil,,,55,Wild Goble,55,Ice Shield I 
+56,Beryl Stone,56,Persoa's Blade,56,Dragon Shield,,,56,Square Table,56,Grade A Soil,,,56,Sei Goble,56,Ice Shield II 
+57,Ebony Stone,57,Soulking Sword,57,Shell Shield,,,57,Mah Jong Table,57,Ore,,,57,Kouki,57,Ice Shield III 
+58,Brown Cloth,58,Haishel Sword,58,Angelwing Shield,,,58,Kotatsu,58,Flame Stone,,,58,Zenki,58,Evasive I 
+59,Blue Cloth,59,Powerless Sword,59,Hero Shield,,,59,Plain Kimono,59,Azure Stone,,,59,Troll,59,Evasive II 
+60,Red Cloth,60,Eastern Moon,60,Training Bracelet,,,60,Peach Kimono,60,Magic Stone,,,60,Cave Troll,60,Evasive III 
+61,Green Cloth,61,Crescent Moon,61,Royal Necklace,,,61,Bamboo Kimono,61,Red Stone,,,61,Glou Troll,61,Focus I 
+62,Fruit Spice,62,Cutting Moon,62,Python Bracelet,,,62,Emperor Kimono,62,Blue Stone,,,62,Troll Chief,62,Focus II 
+63,Alluring Perfume,63,Genbu,63,Pure Anklet,,,63,Hanging Scroll,63,Green Stone,,,63,Ogre,63,Focus III 
+64,Plant Stimulant,64,Seiryuu,64,Secret Bracelet,,,64,Fancy Scroll,64,Purple Stone,,,64,Cyclops,64,Prevail I 
+65,Honey Barrel,65,Suzaku,65,Lucky Bracelet,,,65,Impressive Scroll,65,White Stone,,,65,Crayl,65,Prevail II 
+66,Pumpkin Ornament,66,Byakko,66,Enduring Collar,,,66,Blue Pillow,66,Black Stone,,,66,Crayanne,66,Prevail III 
+67,Energy Vitamin,67,Kitchen Knife,67,Revival Bracelet,,,67,Pink Pillow,67,Floating Stone,,,67,Phinilly,67,Undress I 
+68,Dazzling Ball,68,B.N.H. Knife,68,Refilling Bracelet,,,68,Fiery Pillow,68,Pearl Stone,,,68,Phinilly,68,Undress II 
+69,Imp Tail,69,* Deadbeat Sword,69,Mirror Bracelet,,,69,Love Pillow,69,Ramius Stone,,,69,Earthman,69,Undress III 
+70,Heartmold Drug,70,Staff,70,Time Bracelet,,,70,Himegari Poster,70,Rien Stone,,,70,Tainted Earthman,70,Ferocity I 
+71,Fever Medicine,71,Staff of Light,71,Charisma Bracelet,,,71,Battle Goddess Poster,71,Diamond,,,71,Corrosive Earthman,71,Ferocity II 
+72,Wasting Medicine,72,Tiger Bell,72,Desperate Bracelet,,,72,Adult Poster,72,Ice Stone,,,72,Oil Earthman,72,Ferocity III 
+73,Seal Stone,73,Mithril Staff,73,Deathless Bracelet,,,73,Manly Poster,73,Corshino Steel,,,73,Earth Eater,73,Intimidate I 
+74,Pick-Me-Up,74,Magi Staff,74,Mountain Necklace,,,74,Angel Poster,74,Seton Steel,,,74,Timid Undine,74,Intimidate II 
+75,Modesty Perfume,75,Swanwing Staff,75,Blizzard Necklace,,,75,Mirror,75,Mithril,,,75,Undine,75,Intimidate III 
+76,Waste Catalyst,76,Fossil Staff,76,Inferno Necklace,,,76,Beautiful Mirror,76,Albunea Steel,,,76,Infected Undine,76,Bloodsuck I 
+77,New Fever Drug,77,Slicer Staff,77,Typhoon Necklace,,,77,Magic Mirror,77,Pearl Steel,,,77,Berserk Naiad,77,Bloodsuck II 
+78,Detergent Ω,78,Sword Cane,78,Sanctified Necklace,,,78,Clerk's Bed,78,Reyshia Steel,,,78,Lenia Nui,78,Bloodsuck III 
+79,Warm Straw,79,Barrier Staff,79,Nightmare Necklace,,,79,Wonder Kitchen,79,Electric Rock,,,79,Lacus Lenia,79,Resurrection I 
+80,Sword Kit,80,Heirloom Staff,80,* Deadbeat Ring,,,80,Hibernation Beds,80,Philosopher Stone,,,80,Will o' Wisp,80,Resurrection II 
+81,Fabric Toughener,81,* Witch's Wand,81,Goddess Sculpture,,,81,Songbird Cage,81,Bronze Coin,,,81,Fesp,81,Resurrection III 
+82,Fabric Bracer,82,Halo Staff,82,Reaper Bane,,,82,Parrot Cage,82,Aromatic Herbs,,,82,Felura,82,Magic Resist I 
+83,Fabric Fortifier,83,Blue Wing,83,Faithful Necklace,,,83,Nightingale Cage,83,Green Grass,,,83,Deva,83,Magic Resist  II 
+84,Fabric Enhancer,84,Pumpkin Rod,84,Bullseye Ring,,,84,Training Ring ,84,Water Plant,,,84,Treant,84,Magic Resist III 
+85,Fabric Wonder,85,Flametail,85,Piercing Bracelet,,,85,Ornate Sword,85,White Grass,,,85,Elizasleyn,85,Soul Shield I 
+86,Fabric Miracle,86,Rymscale Staff,86,Desperation Bracelet,,,86,Wooden Shelves,86,Withered Grass,,,86,Principatus,86,Soul Shield II 
+,,87,Reyshia Rod,87,Adventurer Set,,,87,Iron Shelves,87,Dried Grass,,,87,Voice of God,87,Soul Shield III 
+,,88,Mifuscale Staff,88,Eastern Hairpin,,,88,Extravagant Shelf,88,Ivy,,,88,Angel,88,Reflect I 
+,,89,Archmage Staff,89,Zilterry Insignia,,,89,Wooden Box,89,Sturdy Ivy,,,89,Hand of God,89,Reflect II 
+,,90,Seal Staff,90,Elven Ornament,,,90,Wooden Boxes,90,Branches,,,90,Archangel,90,Reflect III 
+,,91,Miracle Rod,91,Ice Mana Soul,,,91,More Wooden Boxes,91,Particleboard,,,91,Blade of God,91,Anti-Air I 
+,,92,Frozen Staff,92,Tail Ornament,,,92,A Fire Hazard,92,Fiberboard,,,92,Alquemiakelos,92,Anti-Air II 
+,,93,Karmic Staff,93,Blue Sky Bracers,,,93,Weapon Stand,93,Plywood,,,93,Guardian Angel,93,Anti-Air III 
+,,94,Bell Staff,94,Beautiful Jewels,,,94,Iron Weapon Stand,94,Furniture Board,,,94,Innocent Mare,94,Depth Charge I 
+,,95,Mage's Bell Staff,95,Twin Leaf Clover ♂,,,95,Gold Weapon Stand,95,Quality Branch,,,95,Lesser Demon,95,Depth Charge II 
+,,96,Promise Staff,96,Twin Leaf Clover ♀,,,96,Wooden Counter,96,Evening Primrose,,,96,Sweetie,96,Depth Charge III 
+,,97,Queen's Staff,97,Shell of Memories,,,97,Iron Counter,97,Rainbow Grass,,,97,Rizalis,97,Preemptive I 
+,,98,Magical Stick,98,Flame Pouch,,,98,Ornate Counter,98,Ebony Flower,,,98,Lyriel,98,Preemptive II 
+,,99,Soulseal Staff,99,Gaptahl's Saddle,,,99,Small Safe,99,Darklight Flower,,,99,Succubus,99,Preemptive III 
+,,100,Priestess's Staff,100,Liebe Microphone,,,100,Large Safe,100,Sunflower,,,100,Lilith,100,Flash Step I 
+,,101,Earth Mana Staff,101,Jet Black Gem,,,101,The Vault,101,Dark Grass,,,101,Zaroul Demon,101,Flash Step II 
+,,102,Ocean Mana Staff,102,Training Dumbbell,,,102,Simple Desk,102,Swan Grass,,,102,Soulless Demon,102,Flash Step III 
+,,103,Volcano Mana Staff,103,Magician's Mask,,,103,Nice Desk,103,Sacred Root,,,103,Baur Demon,103,Sword Flash I 
+,,104,Sky Mana Staff,104,Fairy Wings,,,104,Lovely Desk,104,Sacred Branch,,,104,Spina Protol,104,Sword Flash II 
+,,105,Temple Staff,105,Beggiade Veil,,,105,Bargain Box,105,Holy Branch,,,105,Lam Protohl,105,Sword Flash III 
+,,106,Alaina's Staff,106,White Maid Charm,,,106,Chest,106,Suspicious Stem,,,106,Prola,106,Counterattack I 
+,,107,Chamylfang Staff,107,Black Maid Charm,,,107,Treasure Chest,107,Red Mushroom,,,107,Protea,107,Counterattack II 
+,,108,Dragonfire Staff,108,Eggy Bucket,,,108,Magic Shelf,108,Blue Mushroom,,,108,Mylen Ploa,108,Counterattack III 
+,,109,Dragonbreath Staff,109,Wooden Sword,,,109,Private Shelves,109,Purple Mushroom,,,109,Lord of Hell,109,Vorpal Counter I 
+,,110,Dark Dragon Staff,110,Marsterria Crest,,,110,Simple Carpet,110,Rainbow Mushroom,,,110,Giant Devil,110,Vorpal Counter II 
+,,111,Zilterry Staff,111,Menfil Proof,,,111,Beautiful Carpet,111,Ripe Apple,,,111,Asmodeus,111,Vorpal Counter III 
+,,112,Seraphic Staff,112,Ring of Control,,,112,Fabulous Carpet,112,Pumpkin,,,112,Halphas,112,Pierce I 
+,,113,Age Rod,113,Saint's Necklace,,,113,Lucky,113,Red String,,,113,Enraged Halphas,113,Pierce II 
+,,114,Folter Rod,114,Demon Lord Doll,,,114,Eggy,114,Blue String,,,114,Halphas Child,114,Pierce III 
+,,115,* Deadbeat Rod,115,Demon Lord Shard,,,115,Tanuki,115,Green String,,,115,Greyhound,115,Flurry I 
+,,116,Short Bow,116,Red Mantle,,,116,Weapon Showcase,116,Brown String,,,116,Hellhound,116,Flurry II 
+,,117,Wing Bow,117,Pompous Mantle,,,117,Shield Showcase,117,White String,,,117,Labrador,117,Flurry III 
+,,118,Reinforced Bow,118,Animation Stone,,,118,Decorative Armor,118,Black String,,,118,Gutehound,118,Cover I 
+,,119,Rapid Bow,119,Almighty Stone,,,119,Ornamental Armor,119,Rainbow Thread,,,119,Gutehound Pup,119,Cover II 
+,,120,Darksun Bow,,,,,120,Replica Armor,120,Animal Bones,,,120,Baisehound,120,Cover III 
+,,121,Swanwing Bow,,,,,121,Soldier Armor,121,Skull,,,121,Magaro,121,Flighty Guardian 
+,,122,Elven Bow,,* Cursed Accessory,,,122,God Slayer Statue,122,Earth Bones,,,122,Magaworm,122,Wil's Guardian 
+,,123,Sacred Bow,,,,,123,Warrior Statue,123,Water Bones,,,123,Alkeni,123,Yuela's Guardian 
+,,124,Anfal,,,,,124,Goddess Statue,124,Fire Bones,,,124,Magmole,124,Emelita's Guardian 
+,,125,* Mare Bow,,,,,125,Putetto Shelf,125,Electric Bones,,,125,Massive Creature,125,Serawi's Guardian 
+,,126,Morph Bow,,,,,126,Alluring Statue,126,Holy Bones,,,126,Thunder Dragon,126,Undine's Guardian 
+,,127,Grazam,,,,,127,Handsome Statue,127,Dark Bones,,,127,Thunder Dragon,127,Yuichiri's Guardian 
+,,128,Crimson Bow,,,,,128,Wooden Horse,128,Divine Bones,,,128,Rym Dragon,128,Angel's Guardian 
+,,129,Rym Bone Bow,,,,,129,Clay Statue,129,Gallstones,,,129,Chamyl Dragon,129,Fox's Guardian 
+,,130,Lightning Bolt,,,,,130,Children's Slide,130,Spirit Stones,,,130,Mifu Dragon,130,Senko's Guardian 
+,,131,Reyshia Bow,,,,,131,Cannon,131,Charming Stones,,,131,Undead Dragon,131,Golem Guardian 
+,,132,Dryad Flatbow,,,,,132,Ancient Cannon,132,Chunk of Ice,,,132,Ryumil Dragon,132,Afanc's Guardian 
+,,133,Mifu Bone Bow,,,,,133,Aquarium,133,Fresh Mud,,,133,Storm Dragon,133,Mercy 
+,,134,Dryad Shortbow,,,,,134,Western Aquarium,134,Packed Mud,,,134,Saerav,134,Projectile Defense 
+,,135,Herse Parfaite,,,,,135,Seal Tank,135,Magic Sand,,,135,Suzabu,135,Perfect Focus 
+,,136,Medias,,,,,136,Mermaid Tank,136,Desert Sand,,,136,Tainted Saerav,136,Peerless Alchemist 
+,,137,Angel Bow,,,,,137,Book Shelf,137,Red Liquid,,,137,Akuko Uya,137,Peerless Swordsman 
+,,138,Fallen Angel Bow,,,,,138,Cataloged Shelf,138,Blue Liquid,,,138,Hychuei,138,Royal Lineage 
+,,139,Gnome Bow,,,,,139,Best Sellers Case,139,Golden Liquid,,,139,Mesaichuei,139,Peerless Elf 
+,,140,Ev-Yuichiri,,,,,140,Honey Pot,140,Green Liquid,,,140,Zombie Hychuei,140,Enduring Spirit 
+,,141,Lun-Stelina,,,,,141,Chilled Honey Pot,141,Purple Liquid,,,141,Bagre,141,Alter Ego 
+,,142,Archer Retel,,,,,142,Vending Machine,142,Acid,,,142,Sawbagre,142,Force of Nature 
+,,143,Alsel Retel,,,,,143,Antique Jar,143,Orange Jelly,,,143,Guard of the Depths,143,Master Thief 
+,,144,Tortel Retel,,,,,144,Heirloom,144,Purifying Salt,,,144,Fang Bat,144,True Tail's Power 
+,,145,Kinolas Retel,,,,,145,Djinn Bottle,145,Holy Water,,,145,Dark Bat,145,Angelic Awakening 
+,,146,Zeo,,,,,146,Portable Toilet,146,Worm Blood,,,146,Green Putetto,146,Power of Nature 
+,,147,One Ton Ball,,,,,147,Fake Guard,147,Serpent Blood,,,147,Red Putetto,147,Earnest Effort 
+,,148,Icicle Bow,,,,,148,Fake Soldier,148,Lava Blood,,,148,Black Putetto,148,Listen To My Song! 
+,,149,Phoenix Bow,,,,,149,Fake Knight,149,Harpy Blood,,,149,Treasure Putetto,149,Dragon Instinct 
+,,150,Edel Swordbow,,,,,150,Adding Machine,150,Lizard Blood,,,150,Orange Putetto,150,Black Spirit 
+,,151,Ryugna Swordbow,,,,,151,Street Magician,151,Werewolf Blood,,,151,Worm,151,Warped Essence 
+,,152,Sylph Parfaite,,,,,152,Fortune Teller,152,Fox Blood,,,152,Heatworm,152,Dazzling Air 
+,,153,Sister's Love,,,,,153,Psychic,153,Snake Blood,,,153,Iron Worm,153,Devil's Play 
+,,154,Brother's Love,,,,,154,Puppeteer,154,Rym Blood,,,154,Bekorito,154,White Angel Service 
+,,155,Devil's Blue Sky,,,,,155,Puppet Troupe,155,Chamyl Blood,,,155,Acidic Bekorito,155,Black Angel Service 
+,,156,* Deadbeat Bow,,,,,156,Cauldron,156,Dark Dragon Blood,,,156,Possessed Bekorito,156,Beast Spirit 
+,,157,Crystal,,,,,157,Workbench,157,Mifu Blood,,,157,Ankloshell,157,Inherited Memories 
+,,158,Blue Crystal,,,,,158,Box,158,Discolored Blood,,,158,Grollshell,158,Curiosity 
+,,159,Earth Crystal,,,,,159,Boxes,159,Lizard Skin,,,159,Avidoseras,159,Devil's Seriousness 
+,,160,Purple Crystal,,,,,160,More Boxes,160,Serpent Skin,,,160,Flame Whelk,160,Miracle of Prayer 
+,,161,Bagre Eyeball,,,,,161,The Mess,161,Flame Skin,,,161,Segpent,161,Barrier I 
+,,162,Prism Crystal,,,,,162,Blacksmith Tools,162,Electric Skin,,,162,Mitorunt,162,Barrier II 
+,,163,Frozen Crystal,,,,,163,Kiln,163,Waterfowl Skin,,,163,Undead Serpent,163,Flying Sword Dance 
+,,164,Fire Crystal,,,,,164,Lamp,164,Fish Scale,,,164,Takush,164,Sky Sword Dance 
+,,165,Obsidian Crystal,,,,,165,Anvil,165,Werewolf Fur,,,165,Bird of Prey,165,Heaven Sword Dance 
+,,166,Magnetic Crystal,,,,,166,Barrel,166,Giant Skin,,,166,Roc,166,Suzaku Sword Dance 
+,,167,Soul Crystal,,,,,167,Pair of Barrels,167,Red Giant Skin,,,167,Rocktoise,167,Earth Sword Dance 
+,,168,Princess Crystal,,,,,168,Barrel Pile,168,Blue Giant Skin,,,168,Adamantoise,168,Rym Sword Dance 
+,,169,Ten Ton Ball,,,,,169,Animal Pelt,169,Soft Fur,,,169,Fawn,169,Black Wing Dance 
+,,170,Silver Crystal,,,,,170,Black Bear Pelt,170,Fox Fur,,,170,Wraith,170,Shadow Dance 
+,,171,* Dragon Eye,,,,,171,Earth Circle,171,Rym Skin,,,171,Wight,171,Flame Flash 
+,,172,Meteorite,,,,,172,Water Circle,172,Chamyl Skin,,,172,Banshee Soul,172,Divine Blaze 
+,,173,Kankuri Heart,,,,,173,Fire Circle,173,Rotted Skin,,,173,Fell Spectre,173,Dream Sever 
+,,174,Seraph Crystal,,,,,174,Wind Circle,174,Mifu Skin,,,174,Zeitgeist,174,Heavenly Phantasm 
+,,175,Bowling Ball,,,,,175,Light Circle,175,Demon Skin,,,175,Zielritter,175,Light Sword Dance 
+,,176,Crystal Ball,,,,,176,Dark Circle,176,Rotted Fur,,,176,Reaper,176,Divine Flight 
+,,177,Rock Claws,,,,,177,Sewing Stand,177,Feathers,,,177,Reaper,177,100 Blade Dance 
+,,178,Mystic Beast Claws,,,,,178,Automatic Sewer,178,Mesai Feathers,,,178,Reaper,178,1000 Blade Dance 
+,,179,Electric Claws,,,,,179,Loom,179,Insect Wing,,,179,Reaper,179,Volley 
+,,180,Mithril Claws,,,,,180,Drafting Desk,180,Angel Feather,,,180,Reaper?,180,Double Volley 
+,,181,* Devil Claws,,,,,181,Architect's Desk,181,Bat Wing,,,181,Abyss Cocoon,181,Triple Volley 
+,,182,Insect Claws,,,,,182,CADD Desk,182,Black Bat Wing,,,182,Queen of Souls,182,Targeted Shot 
+,,183,Icy Claws,,,,,183,Firewood Log,183,Mare Wing,,,183,Spirit Envoy,183,Snipe 
+,,184,Reyshia Claws,,,,,184,Blueprint Frame,184,Bekorito Wing,,,184,Tartarus Envoy,184,Explosive Barrage 
+,,185,Soulfire Claws,,,,,185,Magical Blueprint,185,Fairy Wing,,,185,Niflheim Envoy,185,Critical Snipe 
+,,186,Watcher Claws,,,,,186,Magical Projector,186,Stone Wing,,,186,Hell Envoy,186,Spin 
+,,187,Dragon Claws,,,,,187,Fire Buckets,187,Harpua Feather,,,187,Gehenna Envoy,187,Tumble 
+,,188,Thunder Slash,,,,,188,Fire Well,188,Animal Fin,,,188,Kankuri,188,Cat Punch 
+,,189,Iron Reavers,,,,,189,Fire Extinguisher,189,Monster Fin,,,189,Sand Kankuri,189,Super Cat Punch 
+,,190,Auela Claws,,,,,190,Red Cauldron,190,Large Fish Fin,,,190,Frozen Kankuri,190,Mega Cat Punch 
+,,191,Oyuki's Claws,,,,,191,Magic Cauldron,191,Huge Fish Fin,,,191,Flame Kankuri,191,Ultra Cat Punch 
+,,192,Magma Knuckles,,,,,192,Wonder Cauldron,192,Insect Shell,,,192,Static Kankuri,192,Omega Cat Punch 
+,,193,Cygnus Claws,,,,,193,Bacteria Cultures,193,Giant Husk,,,193,Battery Kankuri,193,Lightning Thrust 
+,,194,Black Knuckles,,,,,194,Cell Cultures,194,Bekorito Shell,,,194,Spirit Kankuri,194,Accelerated Thrust 
+,,195,Brass Knuckles,,,,,195,Magic Cultures,195,Goble Claw,,,195,Ghost Princess,195,Meteor Blade 
+,,196,Mercury Fist,,,,,196,Study Desk,196,Werewolf Claw,,,196,Gargoyle,196,Meteor Light Spear 
+,,197,Earth-mover Fist,,,,,197,Dissection Desk,197,Lizard Claw,,,197,Ancient Gargoyle,197,Comet Light Spear 
+,,198,Crab Claw,,,,,198,Operating Table,198,Fire Claw,,,198,Stone Soldier,198,Stab 
+,,199,Flame Fist,,,,,199,Solgash Replica,199,Electric Claw,,,199,Stone Slayer,199,Poison Stab 
+,,200,Thunder Fist,,,,,200,A Certain Railgun,200,Giant Insect Claw,,,200,Stone Tengu,200,Tremor 
+,,201,Shining Fist,,,,,201,Serving Doll,201,Demon Claw,,,201,Sealed Soldier,201,Rock Throw 
+,,202,Dark Fist,,,,,202,Industrial Lathe,202,Fox Claw,,,202,Volt Io,202,Lava Throw 
+,,203,Diamond Fist,,,,,203,Megalith Guard,203,Snake Claw,,,203,L-Volt Io,203,Slash 
+,,204,Regular Gloves,,,,,204,Iron Guard,204,Rym Claw,,,204,Melkaveil,204,Iron Punch 
+,,205,Cat Cloves,,,,,205,Demon Guard,205,Chamyl Claw,,,205,Gun Hellion,205,Iron Straight 
+,,206,White Cat Gloves,,,,,206,Ultimate Guard,206,Rotted Claw,,,206,Gun Knight,206,Iron Upper 
+,,207,Black Cat Gloves,,,,,207,Alien Specimen,207,Mifu Claw,,,207,Wall,207,Wild Assault 
+,,208,Calico Cat Gloves,,,,,208,Solar Generator ,208,Huge Talon,,,208,Stone Golem,208,Break Fist 
+,,209,Hot Blooded Gloves,,,,,209,Hot Spring,209,Divine Claw,,,209,Solgash,209,Arm Cutter 
+,,210,Wolf Gloves,,,,,210,Mysterious Seeds,210,Mesai Beak,,,210,Earth Guardian,210,Arm Slash 
+,,211,One-Two Gloves,,,,,211,Vegetable Garden,211,Goble Fang,,,211,Water Guardian,211,Card Throw 
+,,212,Lion Gloves,,,,,212,Beet Garden,212,Lizard Fang,,,212,Flame Guardian,212,Explosive Strike 
+,,213,Fox Gloves,,,,,213,Purple Garden,213,Fire Fang,,,213,Storm Guardian,213,Explosive Assault 
+,,214,Tiger Gloves,,,,,214,Soybean Garden,214,Electric Fang,,,214,Boulder,214,Death Invitation 
+,,215,Rocket Punch,,,,,215,Weedy Garden,215,Serpent Fang,,,215,Deadbeatetto,215,Death's Decree 
+,,216,Demon Gloves,,,,,216,Earth Kiln,216,Huge Fish Fang,,,216,Deadbeatine,216,Amorous Touch 
+,,217,Special Gloves,,,,,217,Lime Kiln,217,Massive Fish Fang,,,217,Deadbeatlin,217,Lusty Whisper 
+,,218,Cat Maid Gloves,,,,,218,Fountain,218,Bat Fang,,,218,Deadbeatolf,218,Lusty Embrace 
+,,219,Miracle Gloves,,,,,219,Wood Shed,219,Black Bat Fang,,,219,Deadbeatroll,219,Sonic Wave 
+,,220,Dragon Gloves,,,,,220,Iron Shed,220,Fox Fang,,,220,King Putetto,220,Supersonic 
+,,221,Warm Stone Gloves,,,,,221,Rubbermaid Shed,221,Snake Fang,,,221,Apprentice Warrior,221,Dragon Scratch 
+,,222,Icicle Gloves,,,,,222,Water Wheel,222,Rym Fang,,,222,Apprentice Archer,222,Dragon Assault 
+,,223,Razor Gloves,,,,,223,Koi Pond,223,Chamyl Fang,,,223,Swift Archer,223,Super Claw 
+,,224,Drill Gloves,,,,,224,Insect Garden,224,Rotten Fang,,,224,Bounty Hunter,224,Iron Claw 
+,,225,Scrappy Gloves,,,,,225,Wooden Swing,225,Mifu Fang,,,225,Gladiator Wolf,225,Bombardment 
+,,226,Rocky Gloves,,,,,226,Flower Garden,226,Narwhal Horn,,,226,Hired Blade,226,Artillery 
+,,227,Chilly Gloves,,,,,227,Autumn Garden,227,Ice Queen Icicle,,,227,Hired Soldier,227,Heavy Fire 
+,,228,Toasty Gloves,,,,,228,Outdoor Grill,228,Giant Fish Eye,,,228,Hired Archer,228,Rapid Barrage 
+,,229,Shocky Gloves,,,,,229,Food Stall,229,Enormous Fish Eye,,,229,Amazon,229,Enhanced Bombard 
+,,230,Shiny Gloves,,,,,230,Ramen Stall,230,Venomous Stinger,,,230,Amazon Archer,230,Enhanced Battery 
+,,231,Gloomy Gloves,,,,,231,Wishing Well,231,Massive Stinger,,,231,Whimsical Soldier,231,Enhanced Shelling 
+,,232,Demon Lord Gloves,,,,,232,Shrine,232,Mare Tail,,,232,Whimsical Tengu,232,Enhanced Barrage 
+,,233,Magic Gloves,,,,,233,Stable,233,Silver Hair,,,233,Arena Guard,233,Bite 
+,,234,Mole Gloves,,,,,234,Small Tent,234,Bushy Hair,,,234,Arena Protector,234,Entangle 
+,,235,Jellyfish Gloves,,,,,235,Camping Tent,235,Angel Halo,,,235,Sei Goble A,235,Rush 
+,,236,Salamander Gloves,,,,,236,Animal Pen,236,Gnome Essence,,,236,Goble A,236,Flame Fox Assault 
+,,237,Electrode Gloves,,,,,237,Cowshed,237,Undine Essence,,,237,Luto Harpua A,237,Acid 
+,,238,Bright Gloves,,,,,238,Blue Pond,238,Ifrit Essence,,,238,Harpua A,238,Double Strike 
+,,239,Darkflame Gloves,,,,,239,Yellow Pond,239,Sprite Essence,,,239,Deadwolf A,239,Triple Strike 
+,,240,Genesis Gloves,,,,,240,Purple Pond,240,Soul Essence,,,240,Werewolf A,240,Dark Strike 
+,,241,Beast Fangs,,,,,241,Green Pond,241,Ghost Essence,,,241,Glou Troll A,241,Water Gun 
+,,242,Icy Fangs,,,,,242,Red Pond,242,Angel Essence,,,242,Cave Troll A,242,Spin Kick
+,,243,Mithril Fangs,,,,,243,Acidic Pond,243,Mare Essence,,,243,Gutehound A,243,Windup Punch 
+,,244,* Devil Fangs,,,,,244,Red Crystal Cave,244,Demon Essence,,,244,Gutehound Pup A,244,Cross Counter I 
+,,245,Bagre Fangs,,,,,245,Blue Crystal Cave,245,Elemental Essence,,,245,Cyclops Chief A,245,Cross Counter II 
+,,246,Flamebeast Fangs,,,,,246,Gold Crystal Cave,246,Amazon's Herbs,,,246,Cyclops A,245,Cross Counter III 
+,,247,Holy Fang,,,,,247,Dark Crystal Cave,247,Elven Herbs,,,247,Zielritter A,247,Whirlwind Slash 
+,,248,Reyshia Fangs,,,,,248,Magic Stone Mine,248,Secret Herbs,,,248,Melkaveil A,248,Hurricane 
+,,249,Hilfe Fang,,,,,249,Purple Stone Mine,249,Yuichiri Honey,,,249,Iron Worm A,249,Flower Bloom 
+,,250,Thunder Bite,,,,,250,Blue Stone Mine,250,Yuichiri Nectar,,,250,Greyhound A,250,Flower Storm 
+,,251,Earth Fangs,,,,,251,Green Stone Mine,251,Undine Tear,,,251,Infected Undine A,251,Ravaging Storm 
+,,252,Ice Fangs,,,,,252,Black Stone Mine,252,Kankuri Fragments,,,252,Undine A,252,Crimson Lord 
+,,253,Flame Fangs,,,,,253,Fire Stone Mine,253,Sand Fragments,,,253,Tainted Earthman A,253,Yuichiri One Shot 
+,,254,Vampire Fangs,,,,,254,Water Stone Mine,254,Frozen Fragments,,,254,Earthman A,254,Yuichiri Two Shot 
+,,255,Gaptahl Fangs,,,,,255,Cypress Garden,255,Flame Fragments,,,255,Labrador A,255,Yuichiri Archery 
+,,256,Saerav Fangs,,,,,256,Fruit Grove,256,Static Fragments,,,256,Hellhound A,256,Guillotine 
+,,257,Iron Spear,,,,,257,Pumpkin Field,257,Red Crystal,,,257,Bird of Prey A,257,Persoa Herz 
+,,258,Knight's Lance,,,,,258,Brown Mulberry,258,Blue Crystal,,,258,Takush A,258,Riu Nehl
+,,259,Partisan,,,,,259,Blue Mulberry,259,Golden Crystal,,,259,Berserk Naiad A,259,Cero Anfini
+,,260,Glistening Halberd,,,,,260,Red Mulberry,260,Purple Crystal,,,260,Glou Harpua A,260,Swallow Fist
+,,261,Fire Partisan,,,,,261,Green Mulberry,261,Fairy Beads,,,261,Zel Lamia A,261,Ball Slam
+,,262,Dark Partisan,,,,,262,White Mulberry,262,Angel Beads,,,262,Chamyl Dragon A,262,Ball Throw
+,,263,Shizu Javelin,,,,,263,Black Mulberry,263,Fiend Beads,,,263,Lindworm,263,Electric Purge
+,,264,Pent Lance,,,,,264,Snow Garden,264,Devil Beads,,,264,Anasi,264,Twin Fang Thrust
+,,265,Judgement Spear,,,,,265,Herbal Path,265,Dragon Beads,,,265,Clawbeast,265,Water Blade
+,,266,Partisan of Light,,,,,266,Great Eagle Roost,266,Sacred Charm,,,266,Rusalka,266,Assasin Snipe
+,,267,Earth Dragon Spear,,,,,267,Floating Garden,267,Angel's Charm,,,267,Shambling Mound,267,Assasinate
+,,268,Yatagarasu Spear,,,,,268,Ice Crag,268,Pink Maid Feather,,,268,Skin-Walker,268,Comet Blade
+,,269,Qualfyr,,,,,269,Earth Cage,269,Dark Maid Feather,,,269,Anubis,269,Genbu Rush
+,,270,Demon Soul Spear,,,,,270,Lightning Cage,270,Purple Maid Wing,,,270,Lich,270,Seiryuu Bite
+,,271,Fairy Spear,,,,,271,Water Cage,271,Gold Maid Feather,,,271,Nightshade,271,Suzaku Dance
+,,272,Auela Spear,,,,,272,Fire Cage,272,Silky Powder,,,272,Devourer,272,Byakko Roar
+,,273,Valkyrie Halberd,,,,,273,Werewolf Cage,273,Dried Noodles,,,273,Onyx Guardian,273,Sniping Knife
+,,274,Persoa's Lance,,,,,274,Dragon Cage,274,Fluffy Straw,,,274,Siren,274,Infinite Beating
+,,275,Twin Edge Halberd,,,,,275,Jupiter Meteorite,275,Golden Rod,,,275,Heriron Dragon,275,Infinite Petals
+,,276,Shovel,,,,,276,Moon Meteorite,276,Pink Steel,,,276,Skoll,276,Tornado Upper
+,,277,Bamboo Spear,,,,,277,Sun Meteorite,277,Black Steel,,,277,Lenia Virgo,277,Zeleraoben
+,,278,Clothesline,,,,,278,Mars Meteorite,278,Purple Steel,,,278,Vritra,278,Burning Fist
+,,279,Stasia Lance,,,,,279,Star Meteorite,279,Golden Steel,,,279,Hati,279,Grinding Ice Fang
+,,280,Spirit Lance,,,,,280,Heaven Meteorite,,,,,280,Alkonost,280,Grinding Fire Fang
+,,281,Marsterria Spear,,,,,281,Mercury Meteorite,,,,,281,Dark Putetto,281,Rune - Defense 
+,,282,Plain Pipe,,,,,282,Hades Meteorite,,,,,282,Garou,282,Rune - Strength 
+,,283,Wooden Pipe,,,,,283,Venus Meteorite,,,,,283,Barghest,283,Rune - Enhance 
+,,284,Iron Pipe,,,,,284,Sakura Tree,,,,,284,Genbu,284,High Rune 
+,,285,Black Pipe,,,,,285,Autumn Bench,,,,,285,Demon Lord,285,Crayanne Support 
+,,286,Acrid Pipe,,,,,286,Water Tunnel,,,,,286,Tainted Angel,286,Displace 
+,,287,Chilling Pipe,,,,,287,Dragon Roost,,,,,287,Songbird,287,Healing Breath 
+,,288,Golden Pipe,,,,,288,Devil's Bath,,,,,288,Furiro Dragon,288,Healing Touch 
+,,289,Senko Pipe,,,,,289,Wrestling Ring,,,,,289,Kensei,289,Healing Wind 
+,,290,Elegant Pipe,,,,,290,Rabbit Stump,,,,,290,Centurion,290,Healing Breeze
+,,291,Silver Pipe,,,,,291,Trap,,,,,291,Dragoon,291,Healing Zephyr
+,,292,Reyshia Pipe,,,,,292,Spring Trap,,,,,292,War Machine,292,Leaf Gryunte 
+,,293,Bewitching Pipe,,,,,293,Humane Trap,,,,,293,Magna Lenia,293,Leaf Gelpus
+,,294,Lucky Pipe,,,,,294,Tower of Babel,,,,,294,Hell Demon,294,Magic Missile 
+,,295,Azure Sky Pipe,,,,,295,Fountain of Youth,,,,,295,Gorgon Queen,295,Homing Missile 
+,,296,Devil Pipe,,,,,296,Daibutsu-sama,,,,,296,Dark Paladin,296,Prism Blast
+,,297,Goddess Pipe,,,,,297,Fish Skeleton,,,,,297,Stiuri Dragon,297,Judgement Lance
+,,298,Earth Pipe,,,,,298,Ammonite Fossil,,,,,298,Regina Lenia,298,Persoa Raozam 
+,,299,Frozen Pipe,,,,,299,Dragon Skeleton,,,,,299,Naga Queen,299,Pellet 
+,,300,Inferno Pipe,,,,,300,Missing Link,,,,,300,War Maiden,300,Fissure 
+,,301,Conflagration Pipe,,,,,301,Psychic Skeleton,,,,,301,Archdemon,301,Aftershock 
+,,302,Reaper Scythe,,,,,302,Big Clay Doll,,,,,302,Soul Harvester,302,Boulder
+,,303,Beast Talon,,,,,303,Mysterious Doll,,,,,303,Valkyrie,303,Water Bullet 
+,,304,* Soul Reaver,,,,,304,Haniwa Statue,,,,,304,Idisi,304,Water Volley 
+,,305,* Soul Robber,,,,,305,Cactus Figure,,,,,305,Norn,305,Frozen Blade 
+,,306,Undine Scythe,,,,,306,Deer Mount,,,,,306,Drakaina,306,Ice Blade Dance
+,,307,Reyshia Scythe,,,,,307,Goat Mount,,,,,307,Siren,307,Tidal Wave 
+,,308,Guilty Scythe,,,,,308,Ram Mount,,,,,308,Orc,308,Ice Bullet
+,,309,Gospel Scythe,,,,,309,Bull Mount,,,,,309,Gigas,309,Fireball 
+,,310,Karmic Scythe,,,,,310,Abstract Sculpture,,,,,310,Lenia Vea,310,Fire Barrage 
+,,311,Rebirth Scythe,,,,,311,Carnivorous Plant,,,,,311,Erdgeist,311,Firewall 
+,,312,Earth Scythe,,,,,312,Venus Flytrap,,,,,312,Ascended One,312,Erupting Fireball
+,,313,Rain Scythe,,,,,313,Audrey III,,,,,313,Ophanim,313,Fox Flame 
+,,314,Hellcage Scythe,,,,,314,Ojizou-sama,,,,,314,Seraphim,314,Dark Tail Flame 
+,,315,Storm Scythe,,,,,315,Bosatsu-sama,,,,,315,Cherubim,315,Four Tail Flame 
+,,316,Burial Scythe,,,,,,,,,,,316,Freki,316,Nine Tail Flame 
+,,317,Pinkwing Vacuum,,,,,,,,,,,317,Devilfish,317,Twisting Blade 
+,,318,Maid Vortex,,,,,,,,,,,318,Thunder Wyrm,318,Static Shock 
+,,319,Eushully Vortex,,,,,,,,,,,319,Fafnir,319,Thunder Bolt 
+,,320,Stia Vortex,,,,,,,,,,,320,Bahamut,320,Lightning Strike 
+,,321,Sand Vacuum,,,,,,,,,,,321,Quetzalcoatl,321,Thunder Carnage 
+,,322,Ice Vacuum,,,,,,,,,,,322,Garuda,322,Particle Shot 
+,,323,Orange Spira,,,,,,,,,,,323,Jormungand,323,Particle Stream 
+,,324,Purple Spira,,,,,,,,,,,324,Razorwing,324,Photon 
+,,325,Industrial Vacuum,,,,,,,,,,,325,Abyssal Terror,325,Sunlight Burst 
+,,326,Infini Spira,,,,,,,,,,,326,Pale Rider,326,Divine Lance 
+,,327,Iron Kettle,,,,,,,,,,,327,Daitengu,327,Light Crusade 
+,,328,Maid Kettle,,,,,,,,,,,328,Slime Princess,328,Cross Ciel
+,,329,Eushully Kettle,,,,,,,,,,,329,Slime Swordmaid,329,Hades Blast 
+,,330,Jiden Kettle,,,,,,,,,,,330,Slime Spearmaid,330,Hellfire Cage 
+,,331,Muddy Kettle,,,,,,,,,,,331,Slime War Princess,331,Tilwan's Hell
+,,332,Ice Water Kettle,,,,,,,,,,,332,Slime Elf,332,Dark Lance 
+,,333,Hot Water Kettle,,,,,,,,,,,333,Slime Priestess,333,Roiling Darkness 
+,,334,Stun Gun Kettle,,,,,,,,,,,,,334,Abyssal Ruin
+,,335,Black Putettle,,,,,,,,,,,,,335,Consign to Hell
+,,336,Infini Kettle,,,,,,,,,,,,,336,Death Beckoning 
+,,337,Iron Bucket,,,,,,,,,,,,,337,Fear Touch 
+,,338,Maid Bucket,,,,,,,,,,,,,338,Charm Touch 
+,,339,Eushully Bucket,,,,,,,,,,,,,339,Seductive Smile 
+,,340,Balt Bucket,,,,,,,,,,,,,340,Succubus Kiss 
+,,341,Sand Bucket,,,,,,,,,,,,,341,Succubus Embrace 
+,,342,Ice Bucket,,,,,,,,,,,,,342,Explosion
+,,343,Charcoal Bucket,,,,,,,,,,,,,343,Harpy Shriek 
+,,344,Stun Gun Bucket,,,,,,,,,,,,,344,Harpy Scream 
+,,345,Dark Gate Bucket,,,,,,,,,,,,,345,Harpy Aria 
+,,346,Infini Bucket,,,,,,,,,,,,,346,Angelic Hymn 
+,,347,Iron Fan,,,,,,,,,,,,,347,Sonic Song
+,,348,Maid Fan,,,,,,,,,,,,,348,Sonic Shout
+,,349,Eushully Fan,,,,,,,,,,,,,349,Sonic Scream
+,,350,Rail Fan,,,,,,,,,,,,,350,Blossa Lave
+,,351,Erde Fan,,,,,,,,,,,,,351,Blossa Shuv
+,,352,Cold Wind Fan,,,,,,,,,,,,,352,Veowarl
+,,353,Hot Air Fan,,,,,,,,,,,,,353,Slipgene
+,,354,Sparking Fan,,,,,,,,,,,,,354,Fire Maelstrom
+,,355,Black Petal Fan,,,,,,,,,,,,,355,Nightmare Lightning
+,,356,Infini Fan,,,,,,,,,,,,,356,Leaf Graos
+,,,,,,,,,,,,,,,,357,Seraphic Judgement
+,,,,,,,,,,,,,,,,358,Endless Heaven
+,,,* Cursed Weapon,,,,,,,,,,,,,359,Endless Hell
+,,,,,,,,,,,,,,,,360,Demon Lord's Power
+,,,,,,,,,,,,,,,,361,Railgun
+,,,,,,,,,,,,,,,,362,☆Double Blade 
+,,,,,,,,,,,,,,,,363,☆Triumphant Duet 
+,,,,,,,,,,,,,,,,364,☆Archery Volley 
+,,,,,,,,,,,,,,,,365,☆Twin Heaven
+,,,,,,,,,,,,,,,,366,☆Double Quake
+,,,,,,,,,,,,,,,,367,☆Twin Shadow Fang
+,,,,,,,,,,,,,,,,368,☆Raging Wildfire
+,,,,,,,,,,,,,,,,369,☆Fantasy Sever 
+,,,,,,,,,,,,,,,,370,☆Blinding Flash
+,,,,,,,,,,,,,,,,371,☆Double Shadow
+,,,,,,,,,,,,,,,,372,☆Hell Blade
+,,,,,,,,,,,,,,,,373,☆Glacier Blade
+,,,,,,,,,,,,,,,,374,☆Pure Ascension
+,,,,,,,,,,,,,,,,375,☆Divine Phalanx 
+,,,,,,,,,,,,,,,,376,☆Hellquake
+,,,,,,,,,,,,,,,,377,☆Forked Lightning
+,,,,,,,,,,,,,,,,378,☆Divine Chorus
+,,,,,,,,,,,,,,,,379,☆Meyl Ax 
+,,,,,,,,,,,,,,,,380,☆Leaf Val
+,,,,,,,,,,,,,,,,381,☆Yun Dirai
+,,,,,,,,,,,,,,,,382,☆Kel Phia
+,,,,,,,,,,,,,,,,383,☆Mer Zeth
+,,,,,,,,,,,,,,,,384,☆Run Ahat 
+,,,,,,,,,,,,,,,,385,☆Stelina Elf
+,,,,,,,,,,,,,,,,386,☆Twin Riot Shot 
+,,,,,,,,,,,,,,,,387,☆Twin Riot Wave 
+,,,,,,,,,,,,,,,,388,☆Pas de Deux
+,,,,,,,,,,,,,,,,389,☆Purification
+,,,,,,,,,,,,,,,,390,☆Vivisection
+,,,,,,,,,,,,,,,,391,☆Frozen Flame 
+,,,,,,,,,,,,,,,,392,☆Three Tail Blaze 
+,,,,,,,,,,,,,,,,393,☆Incineration 
+,,,,,,,,,,,,,,,,394,☆Shadelight Clash 
+,,,,,,,,,,,,,,,,395,☆Beat Down! 
+,,,,,,,,,,,,,,,,396,☆Lesson Complete 
+,,,,,,,,,,,,,,,,397,☆Blood Purge
+,,,,,,,,,,,,,,,,398,☆Shatterer
+,,,,,,,,,,,,,,,,399,Ο Lo Rune
+,,,,,,,,,,,,,,,,400,Ο Celt Rune
+,,,,,,,,,,,,,,,,401,I Ley Rune
+,,,,,,,,,,,,,,,,402,Ο Meteor Swarm
+,,,,,,,,,,,,,,,,403,∆ Demon Vortex
+,,,,,,,,,,,,,,,,404,∆ Breath
+,,,,,,,,,,,,,,,,405,Ο Scatterer Roar
+,,,,,,,,,,,,,,,,406,∆ Quake Breath
+,,,,,,,,,,,,,,,,407,Ο Explosive Shout
+,,,,,,,,,,,,,,,,408,∆ Water Breath
+,,,,,,,,,,,,,,,,409,∆ Aqua Breath
+,,,,,,,,,,,,,,,,410,д Huge Tsunami
+,,,,,,,,,,,,,,,,411,Ο Snap Freeze
+,,,,,,,,,,,,,,,,412,Ο Blizzard
+,,,,,,,,,,,,,,,,413,I Ice Jet
+,,,,,,,,,,,,,,,,414,∆ Fire Breath
+,,,,,,,,,,,,,,,,415,∆ Flare Breath
+,,,,,,,,,,,,,,,,416,I Flame Jet
+,,,,,,,,,,,,,,,,417,∆ Thunder Breath
+,,,,,,,,,,,,,,,,418,∆ Poison Breath
+,,,,,,,,,,,,,,,,419,∆ Alakel Poison
+,,,,,,,,,,,,,,,,420,Ο Darkness Torrent
+,,,,,,,,,,,,,,,,421,Ο Prismatic Light
+,,,,,,,,,,,,,,,,422,Ο Light Veil
+,,,,,,,,,,,,,,,,423,Ο Atonement
+,,,,,,,,,,,,,,,,424,д Photon Cannon
+,,,,,,,,,,,,,,,,425,д Wave Blast
+,,,,,,,,,,,,,,,,426,Ο Sacred Column
+,,,,,,,,,,,,,,,,427,Ο Covering Fire
+,,,,,,,,,,,,,,,,428,Ο Suppressing Fire
+,,,,,,,,,,,,,,,,429,Ο Carpet Bomb
+,,,,,,,,,,,,,,,,430,Ο Tentacle Dance
+,,,,,,,,,,,,,,,,431,Ο Execution
+,,,,,,,,,,,,,,,,432,Ο Self Destruct
+,,,,,,,,,,,,,,,,433,Ο Rock Explosion
+,,,,,,,,,,,,,,,,434,Ο Ice Explosion
+,,,,,,,,,,,,,,,,435,Ο Fire Explosion
+,,,,,,,,,,,,,,,,436,Ο Wind Explosion
+,,,,,,,,,,,,,,,,437,Ο Dark Explosion
+,,,,,,,,,,,,,,,,438,Ο Crimson Overlord 
+,,,,,,,,,,,,,,,,439,Ο Massacre
+,,,,,,,,,,,,,,,,440,Ο Fine Chop
+,,,,,,,,,,,,,,,,441,Ο Biodeuce
+,,,,,,,,,,,,,,,,442,Ο Descending Strike
+,,,,,,,,,,,,,,,,443,Ο Healing Field
+,,,,,,,,,,,,,,,,444,Ο New Life
+,,,,,,,,,,,,,,,,445,∆ Fox Inferno

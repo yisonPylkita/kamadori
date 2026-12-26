@@ -1,0 +1,1164 @@
+{{Template:God Catching Alchemy Meister nav}}
+==家具 (Furniture)                                                                                                                                        ==
+
+{| align="center" border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected" style="border-collapse: collapse; width: 1000px; height: 1000px;"
+! scope="row" rowspan="2"|No.
+! scope="col" rowspan="2"|Name
+! colspan="4" scope="col" style="text-align: center;"|Recipe
+! colspan="3" scope="col" style="text-align: center;"|Requirement
+|-
+! scope="col"|Ingredient 1
+! scope="col"|Ingredient 2
+! scope="col"|Ingredient 3
+! scope="col"|Ingredient 4
+! scope="col"|Guild Rank
+! scope="col"|Synthesis Rank
+! scope="col"|Other
+|-
+! scope="row"|1
+|Small Bookshelf
+|Particleboard x1
+|Ore x1
+|
+|
+|
+|
+|
+|-
+! scope="row"|2
+|Large Bookshelf
+|Particleboard x2
+|Ore x1
+|
+|
+|
+|D
+|Room Lv 3
+|-
+! scope="row"|3
+|Gorgeous Bookshelf
+|Fiberboard x2
+|Magic Stone x1
+|
+|
+|
+|C
+|Room Lv 5
+|-
+! scope="row"|4
+|Hard Bed
+|Particleboard x1
+|Ore x2
+|
+|
+|
+|
+|
+|-
+! scope="row"|5
+|Soft Bed
+|Waterfowl Skin x2
+|Dried Grass x2
+|Particleboard x2
+|
+|
+|D
+|Room Lv 3
+|-
+! scope="row"|6
+|Heavenly Bed
+|Soft Fur x3
+|Dried Grass x2
+|Fiberboard x3
+|
+|
+|C
+|Room Lv 5
+|-
+! scope="row"|7
+|Plain Screen
+|Rym Blood x1
+|Dried Grass x2
+|Blue Liquid x2
+|
+|
+|
+|
+|-
+! scope="row"|8
+|Designer Screen
+|Snake Blood x1
+|Dried Grass x2
+|Golden Liquid x2
+|
+|
+|C
+|
+|-
+! scope="row"|9
+|Elegant Screen
+|Mifu Blood x1
+|Dried Grass x2
+|Purple Liquid x2
+|
+|
+|A
+|
+|-
+! scope="row"|10
+|Cheap Pot
+|Packed Mud x1
+|Red Mushroom x3
+|
+|
+|
+|
+|Quest [Create an Earthman] Clear
+|-
+! scope="row"|11
+|Fancy Vase
+|Packed Mud x1
+|Blue Mushroom x3
+|
+|
+|
+|D
+|Quest [Create an Earthman] Clear
+|-
+! scope="row"|12
+|Exquisite Vase
+|Packed Mud x1
+|Purple Mushroom x3
+|
+|
+|
+|C
+|Quest [Create an Earthman] Clear
+|-
+! scope="row"|13
+|Northern Armor
+|Mithril x1
+|White Stone x1
+|
+|
+|
+|
+|Research Northern Techniques
+|-
+! scope="row"|14
+|Broom
+|Branches x5
+|Brown String x2
+|
+|
+|
+|
+|Quest [Pinkwing Vacuum] Clear
+|-
+! scope="row"|15
+|Automatic Broom
+|Waterfowl Skin x1
+|Red Giant Skin x1
+|Angel Feather x1
+|
+|
+|
+|Quest [Automatic Broom]
+|-
+! scope="row"|16
+|Fruit Box
+|Withered Grass x2
+|Lizard Skin x1
+|
+|
+|
+|
+|New Game+
+|-
+! scope="row"|17
+|Fruit Boxes
+|Withered Grass x2
+|Werewolf Fur x1
+|
+|
+|
+|
+|New Game+
+|-
+! scope="row"|18
+|Fruit Box Stack
+|Withered Grass x2
+|Rym Skin x1
+|
+|
+|
+|
+|New Game+
+|-
+! scope="row"|19
+|Weights
+|Ramius Stone x1
+|Ore x2
+|
+|
+|
+|
+|Key Item [Warrior King's Proof]
+|-
+! scope="row"|20
+|Barbell
+|Rien Stone x1
+|Ore x2
+|
+|
+|
+|
+|Key Item [Warrior King's Proof]
+|-
+! scope="row"|21
+|Total Package
+|Diamond x1
+|Ore x2
+|
+|
+|
+|
+|Key Item [Warrior King's Proof]
+|-
+! scope="row"|22
+|Hanging Scroll
+|Giant Skin x1
+|Green Liquid x2
+|Green String x1
+|
+|
+|C
+|
+|-
+! scope="row"|23
+|Fancy Scroll
+|Red Giant Skin x1
+|Red Liquid x2
+|Red String x1
+|
+|
+|B
+|
+|-
+! scope="row"|24
+|Impressive Scroll
+|Blue Giant Skin x1
+|Acid x2
+|Blue String x1
+|
+|
+|A
+|
+|-
+! scope="row"|25
+|
+
+Clerk's Bed
+|Particleboard x1
+|Soft Fur x1
+|Dried Grass x1
+|
+|
+|
+|250 Knowledge
+|-
+! scope="row"|26
+|Wooden Shelves
+|Ore x1
+|Particleboard x1
+|
+|
+|
+|
+|
+|-
+! scope="row"|27
+|Iron Shelves
+|Corshino Steel x1
+|Magic Stone x2
+|Particleboard x2
+|
+|
+|D
+|
+Store Lv 3<br />30 Knowledge<br />30 Sense
+|-
+! scope="row"|28
+|Extravagant Shelf
+|Mithril x1
+|Pearl Stone x2
+|Particleboard x2
+|
+|
+|C
+|
+Store Lv 5<br />70 Knowledge<br />70 Sense
+|-
+! scope="row"|29
+|Wooden Box
+|Particleboard x1
+|Ore x1
+|Lizard Claw x1
+|
+|
+|
+|
+|-
+! scope="row"|30
+|Wooden Boxes
+|Fiberboard x1
+|Ore x1
+|Goble Claw x1
+|
+|
+|D
+|
+|-
+! scope="row"|31
+|More Wooden Boxes
+|Plywood x1
+|Ore x1
+|Werewolf Claw x1
+|
+|
+|C
+|
+|-
+! scope="row"|32
+|A Fire Hazard
+|Furniture Board x1
+|Ore x1
+|Demon Claw x1
+|
+|
+|B
+|
+|-
+! scope="row"|33
+|Weapon Stand
+|Particleboard x2
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"|34
+|Iron Weapon Stand
+|Ore x2
+|
+|
+|
+|
+|D
+|
+Store Lv 3<br />30 Knowledge<br />30 Sense
+|-
+! scope="row"|35
+|Gold Weapon Stand
+|Pearl Stone x2
+|
+|
+|
+|
+|C
+|
+Store Lv 5<br />70 Knowledge<br />70 Sense
+|-
+! scope="row"|36
+|Wooden Counter
+|Particleboard x2
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"|37
+|Iron Counter
+|Corshino Steel x1
+|Ore x2
+|
+|
+|
+|D
+|
+Store Lv 3<br />30 Knowledge<br />30 Sense
+|-
+! scope="row"|38
+|Ornate Counter
+|Pearl Stone x1
+|Corshino Steel x2
+|
+|
+|
+|C
+|
+Store Lv 5<br />70 Knowledge<br />70 Sense
+|-
+! scope="row"|39
+|Simple Desk
+|Particleboard x2
+|Gallstones x1
+|
+|
+|
+|
+|Quest [Crayl's Request]
+|-
+! scope="row"|40
+|Nice Desk
+|Corshino Steel x1
+|Gallstones x2
+|
+|
+|
+|D
+|
+Quest [Crayl's Request]<br />40 Knowledge<br />40 Sense
+|-
+! scope="row"|41
+|Lovely Desk
+|Pearl Stone x1
+|Mithril x1
+|
+|
+|
+|C
+|
+Quest [Crayl's Request]<br />80 Knowledge<br />80 Sense
+|-
+! scope="row"|42
+|Bargain Box
+|Particleboard x2
+|Bat Fang x1
+|
+|
+|
+|
+|
+|-
+! scope="row"|43
+|Chest
+|Fiberboard x2
+|Black Bat Fang x1
+|
+|
+|
+|D
+|
+|-
+! scope="row"|44
+|Treasure Chest
+|Plywood x2
+|Snake Fang x1
+|
+|
+|
+|C
+|
+|-
+! scope="row"|45
+|Simple Carpet
+|Blue String x1
+|Brown String x1
+|Red String x1
+|
+|
+|
+|
+|-
+! scope="row"|46
+|Weapon Showcase
+|Corshino Steel x1
+|Rotten Fang x1
+|Goble Fang x1
+|
+|
+|
+|
+Store Lv 3<br />50 Knowledge
+|-
+! scope="row"|47
+|Shield Showcase
+|Corshino Steel x1
+|Insect Shell x1
+|Magic Stone x1
+|
+|
+|
+|
+Store Lv 3<br />50 Knowledge
+|-
+! scope="row"|48
+|Replica Armor
+|Mithril x1
+|Serpent Fang x1
+|
+|
+|
+|
+|Research Northern Techniques
+|-
+! scope="row"|49
+|Cannon
+|Albunea Steel x1
+|Black Stone x1
+|Particleboard x1
+|
+|
+|
+|Research Northern Techniques
+|-
+! scope="row"|50
+|Book Shelf
+|Fiberboard x1
+|Ivy x1
+|Harpua Feather x1
+|
+|
+|
+|50 Knowledge
+|-
+! scope="row"|51
+|Cataloged Shelf
+|Plywood x1
+|Ivy x1
+|Angel Feather x1
+|
+|
+|
+|50 Knowledge
+|-
+! scope="row"|52
+|Portable Toilet
+|Plywood x5
+|Holy Water x10
+|Aromatic Herbs x10
+|
+|
+|
+|250 Knowledge
+|-
+! scope="row"|53
+|Fake Guard
+|Pearl Steel x2
+|Purifying Salt x10
+|Soul Essence x3
+|
+|
+|
+|<span style="font-size:14px;font-weight:normal;line-height:22px;">v2.0 Extra Dungeon Complete</span>
+|-
+! scope="row"|54
+|Fake Soldier
+|Pearl Steel x2
+|Charming Stones x10
+|Soul Essence x3
+|
+|
+|
+|<span style="font-size:14px;font-weight:normal;line-height:22px;">v2.0 Extra Dungeon Complete</span>
+|-
+! scope="row"|55
+|Fake Knight
+|Pearl Steel x2
+|Pearl Stone x10
+|Soul Essence x3
+|
+|
+|
+|v2.0 Extra Dungeon Complete
+|-
+! scope="row"|56
+|Cauldron
+|Packed Mud x2
+|
+|
+|
+|
+|
+|Relationship with Emelita
+|-
+! scope="row"|57
+|Workbench
+|Particleboard x2
+|
+|
+|
+|
+|
+|Relationship with Emelita
+|-
+! scope="row"|58
+|Box
+|Particleboard x2
+|Ore x1
+|
+|
+|
+|
+|Relationship with Emelita
+|-
+! scope="row"|59
+|Boxes
+|Fiberboard x2
+|Corshino Steel x1
+|
+|
+|
+|D
+|
+|-
+! scope="row"|60
+|More Boxes
+|Plywood x2
+|Seton Steel x1
+|
+|
+|
+|C
+|
+|-
+! scope="row"|61
+|The Mess
+|Furniture Board x2
+|Mithril x1
+|
+|
+|
+|B
+|
+|-
+! scope="row"|62
+|Blacksmith Tools
+|Ore x1
+|Lizard Fang x1
+|Brown String x1
+|
+|
+|
+|
+|-
+! scope="row"|63
+|Kiln
+|Ore x3
+|Gallstones x2
+|
+|
+|
+|
+|
+Relationship with Emelita<br />Workshop Lv 2
+|-
+! scope="row"|64
+|Lamp
+|Flame Stone x1
+|Ore x1
+|
+|
+|
+|
+|
+Relationship with Emelita<br />Workshop Lv 3
+|-
+! scope="row"|65
+|Anvil
+|Corshino Steel x1
+|Ore x1
+|Flame Stone x1
+|
+|
+|D
+|
+|-
+! scope="row"|66
+|Barrel
+|Particleboard x2
+|Ivy x2
+|
+|
+|
+|
+|
+|-
+! scope="row"|67
+|Pair of Barrels
+|Fiberboard x2
+|Ivy x2
+|
+|
+|
+|D
+|
+|-
+! scope="row"|68
+|Barrel Pile
+|Plywood x2
+|Ivy x2
+|
+|
+|
+|C
+|
+|-
+! scope="row"|69
+|Automatic Sewer
+|Plywood x2
+|Mithril x2
+|Giant Insect Claw x1
+|
+|
+|C
+|
+New Game+<br />150 Knowledge
+|-
+! scope="row"|70
+|Loom
+|Furniture Board x2
+|Pearl Steel x1
+|Fox Fang x1
+|
+|
+|D
+|
+New Game+<br />200 Knowledge
+|-
+! scope="row"|71
+|Blueprint Frame
+|Soft Fur x1
+|Fox Blood x1
+|Harpua Feather x1
+|
+|
+|C
+|
+New Game+<br />150 Knowledge
+|-
+! scope="row"|72
+|Magical Blueprint
+|Soft Fur x1
+|Dark Dragon Blood x1
+|Harpua Feather x1
+|
+|
+|A
+|
+New Game+<br />200 Knowledge
+|-
+! scope="row"|73
+|Magical Projector
+|Mifu Skin x1
+|Enormous Fish Eye x2
+|Rotted Fur x3
+|
+|
+|
+|Character (Asmodeus ?) Friendship
+|-
+! scope="row"|74
+|Fire Buckets
+|Sand Fragments x1
+|Blue Liquid x1
+|Blue Crystal x1
+|
+|
+|
+|
+|-
+! scope="row"|75
+|Fire Well
+|Seton Steel x2
+|Frozen Fragments x1
+|Undine Tear x1
+|
+|
+|C
+|
+|-
+! scope="row"|76
+|Magic Cauldron
+|Rien Stone x1
+|Fresh Mud x2
+|Discolored Blood x3
+|
+|
+|
+|Character (Asmodeus ?) Friendship
+|-
+! scope="row"|77
+|Magic Cultures
+|Dark Bone x1
+|Blue Crystal x2
+|Bekorito Shell x3
+|
+|
+|
+|Character (Asmodeus ?) Friendship
+|-
+! scope="row"|78
+|Study Desk
+|Static Fragments x1
+|Demon Skin x1
+|Giant Fish Eye x1
+|
+|
+|C
+|200 Knowledge
+|-
+! scope="row"|79
+|Dissection Desk
+|Frozen Fragments x1
+|Rotted Fur x1
+|Enormous Fish Eye x1
+|
+|
+|A
+|250 Knowledge
+|-
+! scope="row"|80
+|Operating Table
+|Pearl Steel x1
+|Narwhal Horn x2
+|Soul Essence x1
+|
+|
+|
+|
+|-
+! scope="row"|81
+|Hot Spring
+|Pearl Stone x2
+|Ore x3
+|Particleboard x2
+|
+|
+|
+|Purchase at Dungeon [Lake of Souls]
+|-
+! scope="row"|82
+|Mysterious Seeds
+|Fresh Mud x1
+|Blue Liquid x1
+|
+|
+|
+|
+|Purchase at Dungeon [Lake of Souls]
+|-
+! scope="row"|83
+|Soybean Garden
+|Fresh Mud x1
+|Golden Liquid x1
+|
+|
+|
+|
+|Dungeon [Training Ground] Clear
+|-
+! scope="row"|84
+|Weedy Garden
+|Fresh Mud x1
+|Green Liquid x1
+|
+|
+|
+|
+|Dungeon [Training Ground] Clear
+|-
+! scope="row"|85
+|Earth Kiln
+|Packed Mud x1
+|Fresh Mud x1
+|Golden Liquid x2
+|
+|
+|
+|Purchase at Dungeon [Lake of Souls]
+|-
+! scope="row"|86
+|Fountain
+|Seton Steel x1
+|Magic Sand x1
+| Blue Liquid x2
+|
+|
+|
+|Purchase at Dungeon [Lake of Souls]
+|-
+! scope="row"|87
+|Ramen Stall
+|Furniture Board x2
+|Flame Fragments x2
+|Bekorito Shell x2
+|
+|
+|
+|Purchase at Dungeon [Lake of Souls]
+|-
+! scope="row"|88
+|Small Tent
+|Brown String x3
+|Bat Wing x2
+|
+|
+|
+|
+|
+|-
+! scope="row"|89
+|Camping Tent
+|Brown String x5
+|Blue Giant Skin x2
+|
+|
+|
+|C
+|
+|-
+! scope="row"|90
+|Animal Pen
+|Fiberboard x2
+|Withered Grass x5
+|Stone Wing x2
+|
+|
+|
+|
+New Game+<br />200 Knowledge<br />200 Sense
+|-
+! scope="row"|91
+|Cowshed
+|Fiberboard x2
+|Dried Grass x5
+|Animal Bones x2
+| Narwhal Horn x2
+|
+|
+|
+New Game+<br />250 Knowledge<br />250 Sense
+|-
+! scope="row"|92
+|Cypress Garden
+|Fiberboard x20
+|Fresh Mud x5
+|Green Grass x50
+|
+|
+|
+|Quest [Forest Revival] Clear
+|-
+! scope="row"|93
+|Brown Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|Withered Grass x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|94
+|Blue Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|Evening Primrose x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|95
+|Red Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|Sunflower x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|96
+|Green Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|Green Grass x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|97
+|White Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|White Grass x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|98
+|Black Mulberry
+|Cypress Garden x1
+|Plant Supplement x1
+|Darklight Flower x10
+|Sturdy Ivy x3
+|
+|
+|V2.0 Extra Dungeon Clear
+|-
+! scope="row"|99
+|Earth Cage
+|Reyshia Steel x2
+|Earth Bones x3
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Worms Killed
+|-
+! scope="row"|100
+|Lightning Cage
+|Reyshia Steel x2
+|Electric Bones x3
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Gutehounds Killed
+|-
+! scope="row"|101
+|
+Water Cage
+|Reyshia Steel x2
+|Water
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Segpents Killed
+|-
+! scope="row"|102
+|Fire Cage
+|Reyshia Steel x2
+|Fire Bones x3
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Hellhounds Killed
+|-
+! scope="row"|103
+|Werewolf Cage
+|Reyshia Steel x2
+|Werewolf Claw x3
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Werewolves Killed
+|-
+! scope="row"|104
+|Dragon Cage
+|Reyshia Steel x2
+|Chamyl Claw x3
+|Kankuri Fragments x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Chamyl Dragons Killed
+|-
+! scope="row"|105
+|Trap
+|Albunea Steel x2
+|Huge Talon x5
+|Desert Sand x5
+|
+|
+|
+|Quest [Trap]
+|-
+! scope="row"|106
+|Spring Trap
+|Albunea Steel x2
+|Snake Fang x5
+|Desert Sand x8
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Tainted Saerav killed
+|-
+! scope="row"|107
+|Humane Trap
+|Albunea Steel x2
+|Narwhal Horn x5
+|Desert Sand x10
+|
+|
+|
+|
+Quest [Trap] clear<br />30 Trolls killed
+|-
+! scope="row"|108
+|Carnivorous Plant
+|Fiberboard x5
+|Insect Shell x10
+|Aromatic Herbs x10
+|Dark Grass x10
+|
+|
+|Quest [Forest Revival] Clear
+|-
+! scope="row"|109
+|Venus Flytrap
+|Fiberboard x5
+|Giant Husk x10
+|Aromatic Herbs x10
+|Dark Grass x10
+|
+|
+|V2.0 Extra Dungeon Clear
+|}
+
+==Mutations==
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! style="white-space:nowrap;text-align:center;"|No.
+! style="white-space:nowrap;text-align:center;"|Name
+! style="white-space:nowrap;text-align:center;"|Mutation
+|-
+| scope="row"|001
+| style="white-space: nowrap;"|Small Bookshelf
+| style="white-space: nowrap;"|Tiny Wardrobe
+|-
+| scope="row"|002
+| style="white-space: nowrap;"|Large Bookshelf
+| style="white-space: nowrap;"|Large Wardrobe
+|-
+| scope="row"|003
+| style="white-space: nowrap;"|Gorgeous Bookshelf
+| style="white-space: nowrap;"|Luxurious Wardrobe
+|-
+| scope="row"|014
+| style="white-space: nowrap;"|Broom
+| style="white-space: nowrap;"|Magic Broom
+|-
+| scope="row"|109
+| style="white-space: nowrap;"|Venus Flytrap
+| style="white-space: nowrap;"|Audrey III
+|}
+[[Category:God Catching Alchemy Meister|Recipes (Furniture)]]

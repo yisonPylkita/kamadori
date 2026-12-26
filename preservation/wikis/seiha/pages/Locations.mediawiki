@@ -1,0 +1,965 @@
+Only a list of maps that can be revisited. Initial monsters may be different and does not include bosses that do not respawn on revisit.
+
+Clear conditions are only the additional ones beyond 100% Control and Clear Map.
+
+!!!!!NOTE BEFORE EDITING!!!!!
+
+Not all materials are available initially. More are added to areas as the game progresses. You can see the currently available materials when you select the map. 
+
+==Yuidora Mine==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Sediment Corridor*
+|style="width: 3%"| 5
+|style="width: 19%"| Green Grass, Brown String
+|style="width: 19%"| Stone, Fresh Mud, Packed Mud, Magic Sand
+|style="width: 19%"| Earthman, Green Putetto, Red Putetto, Rocktoise
+|style="width: 13%"| 
+|style="width: 14%"| 2.0 Monster Hunt quest here
+|- align="center"
+| *Bottomless Pit*
+| 20
+| Green Grass, Sacred Root, Brown String
+| Ore, Corshino Steel, Seton Steel, Reyshia Steel
+| Earthman, Tainted Earthman, Sweetie, Rizalis, Magaworm
+| None
+| Spina Protol (lvl 40 demon) will appear if you stay for 35 turns, drops gold bars when killed.
+|- align="center"
+| *Siege Grounds*
+| 22
+| Green Grass Sacred Root, Brown String
+| Refined Clay, Grade A Clay, Ore, Seton Steel
+| Tainted Earthman, Corrosive Earthman, Dark Bat, Black Putetto
+| None
+| 
+|- align="center"
+| Guild Test Area
+| 1
+| Green Grass, Brown String
+| Stone, Ore, Corshino Steel
+| Greyhound, Fang Bat, Green Putetto
+| Control All Deployment Gates
+| 
+|- align="center"
+| Training Ground
+| 4
+| Green Grass, Brown String
+| Stone, Fresh Mud, Packed Mud, Magic Sand
+| Greyhound, Fang Bat, Green Putetto, Rocktoise
+| Defeat the Rocktoise
+| Spina Protol (lvl 40 demon) will appear if you stay for 35 turns, drops gold bars when killed. Can only be killed one time. There may be a relationship between portals and this monster. 
+|- align="center"
+| Bat Tunnel
+| 12
+| Green Grass, Sacred Root, Brown String
+| Stone, Ore, Good Stone, Ore, Corshino Steel, Seton Steel
+| Infected Undine, Sweetie, Rizalis, Magaworm, Rocktoise, Wraith
+| Claim All Collection Points
+| 
+|- align="center"
+| Alchemist Test Grounds
+| 26
+| Green Grass, Sacred Root, Brown String
+| Ore, Corshino Steel, Seton Steel, Reyshia Steel
+| Tainted Earthman, Dark Bat, Gargoyle
+| All Green Chests Open
+| 
+|- align="center"
+| Dark Cavern
+| 32
+| Green Grass, Sacred Root, Brown String
+| Ore, Rien Stone, Corshino Steel, Seton Steel, Reyshia Steel
+| Lesser Demon, Black Putetto, Possessed Bekorito, Banshee Soul, Fell Spectre, Gargoyle
+| Control All Deployment Gates
+| 
+|- align="center"
+| Secret Seal
+| 35
+| Green Grass, Sacred Root, Brown String
+| Ore, Corshino Steel, Seton Steel, Reyshia Steel
+| Treant, Alkeni, Magmole, Undead Serpent, Gargoyle
+| All Portals Suppressed, Trigger Spike Trap x3
+| Yuela and Serawi Routes only
+
+|- align="center"
+| Hell Corridor
+| 35
+| Green Grass, Sacred Root, Brown String
+| Ore, Corshino Steel, Seton Steel, Reyshia Steel
+| Alkeni, Magmole, Dark Bat, Black Putetto, Gargoyle
+| Collect All Cards
+| Yuela Route only
+|- align="center"
+| Hidden Passage
+| 38
+| Green Grass, Sacred Root, Brown String
+| Ore, Corshino Steel, Seton Steel, Reyshia Steel
+| Zombie Soldier, Sweetie, Rizalis, Treasure Putetto, Gargoyle
+| Close All Doors
+| Yuela Route only
+|- align="center"
+| Sin Gate
+| 60
+| Grade A Wood, Ebony Flower, Darklight Flower, Suspicious Stem, Rainbow Thread
+| Grade A Soil, Pearl Steel, Reyshia Steel, Divine Bones
+| Sei Goble, Spirit Kankuri, Ancient Gargoyle, Stone Slayer
+| Collect Locked Card, Map Suppressed < 8 Turns
+| NG+ Only
+|- align="center"
+| Ragena Ruins
+| 65
+| None
+| None
+| Sei Goble, Earth Eater
+| Trigger a Spike Trap, All Doors Open
+| NG+ Only, Costumes available after clear
+|- align="center"
+| Demonic Banquet
+| 70
+| None
+| None
+| Sei Goble, Tainted Saerav
+| All Enemies Defeated, All Portals Suppressed
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Untouchable Cage
+| 70
+| None
+| None
+| Tigress, Lioness, Deva
+| Trigger Spike Across Water, Collect All Treasures & Chests
+| NG+ Only, can withdraw without clearing, Ful's Tears (+2 Drops) here
+|- align="center"
+| Blockaded Pit
+| 70
+| None
+| None
+| Sei Goble, Spirit Kankuri, Ghost Princess
+| Open Treasure Chest, All Portals Suppressed
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Dark Road
+| 70
+| None
+| None
+| Tigress, Lioness, Sei Goble, Deva
+| Enter Electricity, Enter Flame Pit
+| NG+ Only, can withdraw without clearing, all units available after clear
+|- align="center"
+| Bestora Seal
+| 70
+| None
+| None
+| Lindworm, Anansi, Clawbeast, Rusalka, Shambling Mound
+| Open All Treasure Chests, Use All Hidden Teleport Gates
+| NG+ Only, can withdraw without clearing, costumes available after clear
+|- align="center"
+| Suppression Cavity
+| 80
+| None
+| None
+| Rusalka, Shambling Mound, Skin-Walker
+| All Enemies Defeated, All Treasures Collected
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Eroding Menace
+| 80
+| None
+| None
+| Lich, Nightshade, Devourer
+| Enter a Swamp, Exactly 80% Control at start of turn (or withdrawal)
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Isolated Path
+| 75
+| None
+| None
+| Onyx Guardian, Siren, Heriron Dragon, Skoll, Lenia Virgo
+| Collect Card in Central Passage, Enter Marsh 5 times
+| NG+ Only, can withdraw without clearing, all units available after clear
+|- align="center"
+| Strange Cavern
+| 80
+| None
+| None
+| Vritra, Hati, Alkonost
+| Control All Deployment Gates, Collect Hidden Card
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Hinaos Hall
+| 80
+| None
+| None
+| Dark Putetto, Garou, Barghest
+| Open the Hidden Chest, Open All Doors
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Isolated Battlefield
+| 80
+| None
+| None
+| Genbu, Demon Lord, Tainted Angel, Songbird, Furiro Dragon
+| Open the Hidden Chest, Enter Hazard 10 times
+| NG+ Only, can withdraw without clearing, all units available after clearing
+|- align="center"
+| Corrupt Dungeon
+| 90
+| None
+| None
+| Lindworm, Anansi, Clawbeast
+| Control All Deployment Gates, Collect All Treasures
+| NG+ Only, can withdraw without clearing, all units available after clearing
+|- align="center"
+| Oppression Corridor
+| 90
+| None
+| None
+| Rusalka, Shambling Mound, Skin-Walker, Anubis, Devourer, Vritra, Hati, Alkonost
+| Control All Cards, All Enemies Defeated
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Closing Space
+| 90
+| None
+| None
+| War Machine, Magna Lenia, Hell Demon, Gorgon Queen, Dark Paladin
+| Open the Hidden Chest, Collect the Hidden Treasure
+| NG+ Only, can withdraw without clearing, all units available after clearing
+|- align="center"
+| Sealed Ground
+| 70
+| None
+| None
+| Skin-Walker, Lich, Dark Putetto
+| Control All Deployment Gates, Collect the Hidden Chest
+| NG+ Only, can withdraw without clearing, enemies spawn after clearing
+|- align="center"
+| Verdant Cave
+| 80
+| None
+| None
+| Ghost Princess, Shambling Mound, Skin-Walker, Anubis, Alkonost, Dark Putetto
+| Open All Treasure Chests, Collect All Cards
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Devil Bird Nest
+| 95
+| None
+| None
+| Spirit Kankuri, Ghost Princess, Vritra, Hati
+| All Portals Suppressed, Collect the Devil's Treasure
+| NG+ Only, can withdraw without clearing
+|- align="center"
+| Room of Legensaad
+| 95
+| None
+| None
+| Shambling Mound, Lich, Vritra, Hati, Genbu, Tainted Angel
+| Use the Teleport Gate, Collect the Card in the Center
+| NG+ Only, can withdraw without clearing
+|}
+
+==Yuidora Woodland==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Peaceful Ground
+|style="width: 3%"| 2
+|style="width: 19%"| Wood, Aromatic Herbs, White Grass, Branches, Red Mushroom, Ripe Apple, White String, Elven Herbs
+|style="width: 19%"| None
+|style="width: 19%"| Will o' Wisp, Green Putetto
+|style="width: 13%"| All Enemies Defeated
+|style="width: 14%"| 2.0 Monster Hunt quest here
+|- align="center"
+| Sunlit Clearing
+| 3
+| Wood, Aromatic Herbs, White Grass, Branches, Red Mushroom, Ripe Apple, White String, Elven Herbs
+| Clay, Soil, Magic Stone, White Stone
+| Harpua, Will o' Wisp, Green Putetto
+| Collect the Treasure
+|
+|- align="center"
+| Wood of Mana
+| 5
+| Wood, Aromatic Herbs, Branches, Red Mushroom, Elven Herbs
+| Clay, Soil, Magic Stone, White Stone
+| Harpua, Will o' Wisp, Fesp, Orange Putetto
+| Fesp Appears
+| Orange Putetto spawns during Hannah append quest
+|- align="center"
+| Fruitful Woods
+| 14
+| Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs
+| Flame Stone, Magic Stone, White Stone, Ramius Stone
+| Werewolf, Deadwolf, Tainted Earthman, Black Putetto, Banshee Soul
+| Stage Clear, Collect All Cards
+| Serawi Route only, Spina Protol (lvl 40 demon) will appear if you stay for 35 turns, drops gold bars when killed. 
+|- align="center"
+| Preserved Forest
+| 26
+| Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs
+| Flame Stone, Magic Stone, White Stone, Ramius Stone
+| Werewolf, Zombie Goble, Black Putetto, Banshee Soul
+| Claim all Collection Points, Find the Hidden Treasure
+| Serawi Route only
+|- align="center"
+| Dirwong Forest
+| 36
+| Aromatic Herbs, White Grass, Quality Branch, White String, Elven Herbs, Secret Herbs
+| Flame Stone, Magic Stone, White Stone, Ramius Stone
+| Berserk Naiad, Fesp, Treant, Mesaichuei
+| Collect All Cards, Collect the Hidden Treasure
+| Serawi Route only
+|}
+
+==Lake Shisetika==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Western Shore*
+|style="width: 3%"| 4
+|style="width: 19%"| Green Grass, Ivy, Green String
+|style="width: 19%"| None
+|style="width: 19%"| Harpua, Undine, Hychuei
+|style="width: 13%"| None
+|style="width: 14%"| 2.0 Monster Hunt quest here
+|- align="center"
+| Southern Shore
+| 5
+| Blue Mushroom, Blue String
+| Azure Stone, Blue Stone
+| Greyhound, Bagre, Orange Putetto
+| All Portals Suppressed
+| Putetto only spawns for Hannah quest
+|- align="center"
+| Kalenri River
+| 24
+| Green Grass, Ivy, Blue Mushroom, Blue String, Green String
+| Azure Stone, Blue Stone, Ice Stone, Chunk of Ice
+| Glou Harpua, Berserk Naiad, Mesaichuei, Mitorunt
+| All Portals Suppressed, Map Suppressed < 9 turns
+| Serawi Route only
+|- align="center"
+| Central Lake
+| 28
+| Green Grass, Ivy, Green String
+| Azure stone, Blue Stone, Ice Stone, Chunk of Ice
+| Undine, Mesaichuei, Mitorunt, Roc
+| All Enemies Defeated
+| 
+|- align="center"
+| Kalenri Floodgates
+| 32
+| Green Grass, Ivy, Blue Mushroom, Blue String, Green String
+| Azure Stone, Blue Stone, Ice Stone, Chunk of Ice
+| Werewolf, Zombie Goble, Black Putetto, Banshee Soul
+| All Enemies Defeated
+| Serawi Route only
+|}
+
+==Forest of Souls==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Spiritual Woods*
+|style="width: 3%"| 7
+|style="width: 19%"| Dried Grass, Rainbow Grass, Purple Mushroom
+|style="width: 19%"| Ore, Purple Stone
+|style="width: 19%"| Infected Undine, Green Putetto, Red Putetto, Wraith, Wight
+|style="width: 13%"| None
+|style="width: 14%"| Bridge Fix 2.0 Quest here
+|- align="center"
+| Noxious Woodland
+| 10
+| Withered Grass, Rainbow Grass, Purple Mushroom
+| Clay, Purple Stone
+| Rym Dragon, Zombie Hychuei, Red Putetto, Worm, Wraith
+| Suppress NW Base
+| 
+|- align="center"
+| Polluted Upstream
+| 10
+| Withered Grass, Rainbow Grass, Purple Mushroom
+| Clay, Purple Stone
+| Infected Undine, Zombie Hychuei, Wraith, Wight
+| Claim Island Collection Point
+| 
+|- align="center"
+| Mare Sisters Lair
+| 28
+| Withered Grass, Rainbow Grass, Purple Mushroom
+| Clay, Purple Stone
+| Zombie Hychuei, Black Putetto, Bird of Prey, Banshee Soul, Fell Spectre
+| Suppress Isolated Portal, Enter a Swamp
+| Spina Protol (lvl 40 demon) will appear if you stay for 35 turns, drops gold bars when killed.
+|- align="center"
+| Divergent River
+| 23
+| Withered Grass, Rainbow Grass, Purple Mushroom
+| Clay, Purple Stone
+| Infected Undine, Lesser Demon, succubus, Lilith, Banshee Soul
+| Collect All Cards
+| 
+|}
+
+==Cliffside Church==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Mountain in the Sky*
+|style="width: 3%"| 7
+|style="width: 19%"| White Grass, Evening Primrose
+|style="width: 19%"| Mysterious Doll, Magic Stone, Green Stone, White Stone, Floating Stone
+|style="width: 19%"| Harpua, Luto Harpua, Will o' Wisp, Fesp, Greyhound
+|style="width: 13%"| None
+|style="width: 14%"| 2.0 Monster Hunt Quest here
+|- align="center"
+| Trail to the Church
+| 10
+| White Grass, Evening Primrose
+| Mysterious Doll, Magic Stone, Green Stone, White Stone, Floating Stone
+| Harpua, Luto Harpua, Will o' Wisp, Fesp, Greyhound
+| All Enemies Defeated
+| 
+|- align="center"
+| Hallowed Ground
+| 30
+| White Grass, Sunflower
+| Cactus Figure, Magic Stone, Green Stone, White Stone, Floating Stone
+| Luto Harpua, Glou Harpua, Fesp
+| Close All Green Chests
+| Ryumil Dragon here (doesn't respawn)
+|- align="center"
+| Mountain Path
+| 60
+| White Grass, Evening Primrose, Sunflower
+| Mysterious Doll, Cactus Figure, Magic Stone
+| Glou Harpua, Felura, Archangel, Volt Io, L-Volt Io
+| Collect all Treasures & Chests, Use Both Teleport Gates
+| 
+|}
+
+==Rosean Mountains==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Hidden Volcano Path*
+|style="width: 3%"| 15
+|style="width: 19%"| Red Mushroom, Red String
+|style="width: 19%"| Stone, Good Stone, Flame Stone, Red Stone
+|style="width: 19%"| Zel Lamia, Orange Putetto, Heatworm, Rocktoise
+|style="width: 13%"| None
+|style="width: 14%"| Putetto only spawns during Hannah quest
+|- align="center"
+| Flame Fox's Den
+| 10
+| Red Mushroom, Red String
+| Stone, Good Stone, Flame Stone, Red Stone
+| Hellhound, Magaro, Red Putetto, Heatworm
+| Enter Flame Pit
+| 
+|- align="center"
+| Baked Clay Foothills
+| 15
+| Red Mushroom, Red String
+| Stone, Good Stone, Flame Stone, Fire Bones
+| Hellhound, Red Putetto, Heatworm
+| Collect All Treasures
+| 
+|- align="center"
+| Scorching Caves
+| 18
+| Red Mushroom, Red String
+| Stone, Good Stone, Flame Stone, Fire Bones
+| Hellhound, Labrador, Magaworm, Heatworm
+| Collect all Treasures & Chests
+| 
+|- align="center"
+| Giants' Mine
+| 23
+| Red Mushroom, Red String
+| Stone, Good Stone, Flame Stone, Fire Bones
+| Cyclops, Hellhound, Labrador, Heatworm
+| Collect All Cards, < 3 Enemies Left Within 5 Turns
+|
+|}
+
+==Yuma Lake==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Underground Lake*
+|style="width: 3%"| 16
+|style="width: 19%"| Wood, Good Wood, Pumpkin
+|style="width: 19%"| Good Clay, Blue Stone, Water Bones
+|style="width: 19%"| Segpent, Bird of Prey
+|style="width: 13%"| None
+|style="width: 14%"| Ful's Mill in chest behind door
+|- align="center"
+| Lake Passage
+| 14
+| Good Wood, Refined Wood, Water Plant, Blue Mushroom
+| Good Clay, Blue Stone, Pearl Stone
+| Harpua, Luto Harpua, Greyhound, Segpent
+| Enter Marsh x3
+| 
+|- align="center"
+| Lake of Souls
+| 20
+| Good Wood, Refined Wood, Water Plant, Blue Mushroom
+| Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones
+| Dark Bat, Ankloshell, Grollshell, Segpent, Mitorunt
+| Map Suppressed < 8 Turns, Purchase All Recipes
+| Secret Recipe Store in SW
+|- align="center"
+| Forgotten Caverns
+| 24
+| Good Wood, Refined Wood, Water Plant, Blue Mushroom
+| Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones
+| Guard of the Depths, Treasure Putetto, Ankloshell, Grollshell, Banshee Soul, Fell Spectre
+| All Portals Suppressed, Fish Room Suppressed < 5 Turns
+| Putetto spawns randomly when map begins ONLY
+|- align="center"
+| Western Shores
+| 30
+| Good Wood, Refined Wood, Water Plant, Blue Mushroom
+| Refined Clay, Blue Stone, Pearl Stone, Pearl Steel, Water Bones
+| Sawbagre, Treasure Putetto, Grollshell, Mitorunt, Banshee Soul, Fell Spectre
+| Claim Locked Collection Point, Treasure Putetto Appears, 
+| Yuela Route only, Putetto spawns randomly when map begins ONLY
+|}
+
+==Runic Forest Ruins==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Ancient Ruins*
+|style="width: 3%"| 14
+|style="width: 19%"| Ivy, branches, Quality Branch, Black String
+|style="width: 19%"| Black Stone, Corshino Steel, Mithril, Earth Bones
+|style="width: 19%"| Goble, Goble Shaman, Chamyl Dragon
+|style="width: 13%"| None
+|style="width: 14%"| 
+|- align="center"
+| Scorched Battleground
+| 17
+| Ivy, Branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch
+| Green Stone, Mithril, Albunea Steel
+| Werewolf, Goble, Goble Shaman, Rym Dragon, Worm, Wight
+| All Doors Opened, Exactly 50% Control at Start of a Turn (or withdrawal)
+| 
+|- align="center"
+| Prayer Grounds
+| 17
+| Ivy, Branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch
+| Green Stone, Mithril, Albunea Steel
+| Goble, Goble Shaman, Wild Goble
+| All monster portals suppressed, Suppressed within 6 turns
+| Emi Route only
+|- align="center"
+| Ancient Village
+| 30
+| Ivy, branches, Quality Branch, Ebony Flower, Darklight Flower, Sacred Branch
+| Green Stone, Mithril, Albunea Steel
+| Zombie Goble, Runaway Goble, Rym Dragon, Black Putetto, Banshee Soul
+| Capture Northern Deployment Gate, Collect All Treasures and Chests
+| 
+|}
+
+==Kania Wastelands==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Blockaded Area*
+|style="width: 3%"| 20
+|style="width: 19%"| Wood, Good Wood, Sunflower, Sacred Root, Sacred Branch
+|style="width: 19%"| Stone, Good Stone, Skull, Earth Bones
+|style="width: 19%"| Magaro, Magaworm, Worm, Iron Worm, Sealed Soldier
+|style="width: 13%"| 
+|style="width: 14%"| Need 5 Seal Stones to complete
+|- align="center"
+| Blitz Moors
+| 20
+| Wood, Good Wood, Sunflower, Sacred Root, Sacred Branch
+| Stone, Good Stone, Animal Bones, Earth Bones
+| Magaro, Magaworm, Worm, Iron Worm
+| Units on All Four Corners at End of Turn (or withdrawal)
+| Yuela Route only, monsters spawn after clear. Spina Protol appears at turn 35.
+|}
+
+==Dijenel Borderland==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Monster Nest*
+|style="width: 3%"| 20
+|style="width: 19%"| Ivy, Branches, Quality Branch
+|style="width: 19%"| Refined Stone, Refined Clay, Rien Stone, Albunea Steel, Electric Bones
+|style="width: 19%"| Troll, Cave Troll, Gutehound, Gutehound Pup
+|style="width: 13%"| 
+|style="width: 14%"| Help dog to event point to open area
+|- align="center"
+| Troll's Lair
+| 23
+| Ivy, Branches, Quality Branch
+| Refined Stone, Refined Clay, Grade A Clay, Magic Stone, Rien Stone, Animal Bones
+| Zombie Goble, Troll, Cave Troll, Glou Troll
+| Zombie Goble Spawns
+| Capture all portals but northern < 20 turns to make zombie spawn 
+|}
+
+==Limestone Caverns==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Stream Cave
+|style="width: 3%"| 24
+|style="width: 19%"| Refined Stone, Grade A Stone
+|style="width: 19%"| Refined Wood, White Grass, Rainbow Grass, Ebony Flower, Purple Mushroom
+|style="width: 19%"| Bagre, Sawbagre, Dark Bat, Segpent
+|style="width: 13%"| 
+|style="width: 14%"| 
+|- align="center"| 
+|}
+
+==Chaotic Warground==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Wartorn Ruins*
+|style="width: 3%"| 26
+|style="width: 19%"| Withered Grass, Dried Grass, Suspicious Stem, Black String
+|style="width: 19%"| Animal Bones, Skull
+|style="width: 19%"| Deadwolf, Magaworm, Alkeni, Kankuri, Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri
+|style="width: 13%"| None
+|style="width: 14%"| 
+|- align="center"
+| Serpent Road
+| 28
+| Withered Grass, Dried Grass, Suspicious Stem, Black String
+| Animal Bones, Skull
+| Deadwolf, Magaworm, Alkeni, Treasure Putetto, Kankuri, Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri
+| Collect All Treasure Chests
+| Spinal Protol spawns at turn 35. Immune to spells, high evasion and weak to holy.
+|}
+
+==Yusof Riverbed==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Riverside Ruins
+|style="width: 3%"| 28
+|style="width: 19%"| Ivy, Branches, Quality Branch
+|style="width: 19%"| Azure Stone, Ice Stone
+|style="width: 19%"| Tribal Soldier, Tribal Archer, Mesaichuei, Mitorunt, Bird of Prey, Kankuri
+|style="width: 13%"| Use Hidden Teleport Gate, Riverside Suppressed Within 3 Turns
+|style="width: 14%"| Stage Clear, Hidden Teleport appears every 10 turn
+|- align="center"
+| Serpent Road
+| 28
+| Withered Grass, Dried Grass, Suspicious Stem, Black String
+| Animal Bones, Skull
+| Deadwolf, Magaworm, Alkeni, Treasure Putetto, Kankuri, Sand Kankuri, Frozen Kankuri, Flame Kankuri, Static Kankuri
+| Collect All Treasure Chests
+| 
+|}
+
+==Garden Ruins==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Mausoleum
+|style="width: 3%"| 28
+|style="width: 19%"| White Grass, Darklight Flower, Green String
+|style="width: 19%"| Ore, Magic Stone, Ramius Stone, Rien Stone
+|style="width: 19%"| Oil Earthman, berserk Naiad, Gargoyle, Volt IO, Melkaveil
+|style="width: 13%"| Enter Electricity 3 Times
+|style="width: 14%"| Emi Route only
+|- align="center"
+| Sealed Cave
+| 36
+| Aromatic Herbs, Darklight Flower, Green String, Black String
+| Ore, Maic Stone, Ramius Stone, Rien Stone, Diamond
+| Oil Earthman, Berserk Naiad, Gargoyle, Melkaveil
+| Claim All Collection Points, Enter Electricity 5 Times
+| Emi Route only
+|}
+
+==Shrine of Flame==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Fox Shrine
+|style="width: 3%"| 30
+|style="width: 19%"| Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String
+|style="width: 19%"| Ore, Flame Stone, Red Stone, Ramius Stone
+|style="width: 19%"| Magaworm, Alkeni, Mifu Dragon, Heatworm
+|style="width: 13%"| Collect Hidden Card, Map Suppressed < 9 Turns
+|style="width: 14%"| 
+|- align="center"
+| Ravaged Area
+| 32
+| Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String
+| Ore, Flame Stone, Red Stone, Ramius Stone
+| Labrador, Magaworm, Alkeni, Heatworm
+| Collect Hidden Treasure, Map Suppressed < 9 Turns
+| Yuela Route only
+|- align="center"
+| Invaded Volcano
+| 38
+| Green Grass, Dried Grass, Sunflower, Red Mushroom, Red String
+| Ore, Flame Stone, Red Stone, Pearl Steel, Reyshia Steel, Dark Bones
+| Labrador, Magaworm, Alkeni
+| All Portals Suppressed, Map Suppressed < 8 Turns
+| Serawi Route only
+|}
+
+==Deadbeat Dungeon==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| *Deadbeat Door*
+|style="width: 3%"| 1
+|style="width: 19%"| 
+|style="width: 19%"| 
+|style="width: 19%"| Deadbeatetto
+|style="width: 13%"| None
+|style="width: 14%"| Doing anything here adds Deadbeat Title (No effect, only shame)
+|- align="center"
+| *Deadbeat Graduates*
+| 12
+| 
+| 
+| Deadbeatine
+| 
+| 
+|- align="center"
+| *Divine Deadbeats*
+| 20
+| 
+| 
+| Deadbeatlin
+| 
+| 
+|- align="center"
+| *Deadbeat Kings
+| 28
+| 
+| 
+| Deadbeatolf
+| 
+| 
+|- align="center"
+| *Deadbeat God*
+| 70
+| 
+| 
+| Deadbeatroll
+| 
+| Defeating the boss here removes Deadbeat title, Devil Bead treasure here
+|}
+
+==Gushimera Temple==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Road to Gefaria
+|style="width: 3%"| 55
+|style="width: 19%"| Black String, Rainbow Thread
+|style="width: 19%"| Refined Stone, Grade A Stone, Magic Stone, Black Stone, Dark Bones
+|style="width: 19%"| Lyriel, Lilith, Lam Protohl
+|style="width: 13%"| Use All Teleport Gates
+|style="width: 14%"| NG+ Only, immediately proceed to next map on first visit
+|- align="center"
+| Ryugehl
+| 55
+| Black String Rainbow Thread
+| Magic Stone, Black Stone, Rien Stone, Diamon, Dark Bones
+| Lyriel, Lilith, Lam Protohl, Prola, Protea
+| All Doors Opened, Map Suppressed < 9 Turns
+| NG+ Only
+|}
+
+==Mercy Light Valley==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Zihito Pass
+|style="width: 3%"| 60
+|style="width: 19%"| White Grass, White String, Rainbow Thread
+|style="width: 19%"| Magic Stone, Floating Stone
+|style="width: 19%"| Fesp, Felura, Treant
+|style="width: 13%"| Collect the Hidden Treasure, Capture the Deployment Gate
+|style="width: 14%"| NG+ Only
+|}
+
+==Valkyrie Falls==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Land of Regrets
+|style="width: 3%"| 90
+|style="width: 19%"| White Grass, Quality Branch, Holy Branch, Rainbow Mushroom
+|style="width: 19%"| Black Stone, Ramius Stone, Philosopher Stone, Animal Bones, Earth Bones
+|style="width: 19%"| Valkyrie, Idisi, Norn, Drakaina, Orc, Gigas
+|style="width: 13%"| Collect All Cards, NW Base Captured < 5 Turns
+|style="width: 14%"| NG+ Only
+|}
+
+Four score and seven minutes ago, I read a sweet article. Lol thakns
+
+One or two to remebmer, that is.
+
+==Advent Bay==
+{|align="center" border="1" cellpadding="1" cellspacing="1" style="width: 960px;"  
+|- style="background-color:#ffffcc;"
+!| Map
+!| Base Level
+!| Harvest
+!| Excavation
+!| Monsters
+!| Clear Conditions
+!| Notes
+|- align="center"
+|style="width: 13%"| Pagan Seal
+|style="width: 3%"| 90
+|style="width: 19%"| Green Grass, Darklight Flower, Dark Grass, Sacred Root
+|style="width: 19%"| Magic Stone, Black Stone, Philosopher Stone, Bronze Coin
+|style="width: 19%"| Ascended One, Ophanim, Seraphim, Cherubim, Pale Rider
+|style="width: 13%"| Capture All Flags, Map Suppressed Within 7 Turns
+|style="width: 14%"| NG+ Only
+|}

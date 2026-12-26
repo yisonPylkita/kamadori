@@ -1,0 +1,20 @@
+==Spatial Rift<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Wil
+|-
+|Available
+|Chapter 5
+|-
+|Prerequisites
+|NG+
+|-
+|Unlocks
+|Quest 107
+|-
+|Failure Condition
+|Chapter 9 begins
+|}
+This quest is separated in two battles. The first one is a battle with 2 methods of winning: 1. survive 15 rounds or 2. close all the monster-spawns and kill all monsters. The spawn-points are to the east, north and west. Only south has no spawns, but still 3 banshees from the east will regularly use teleporters to rush your base you from the south.   
+
+The second has only 1 win condition, defeat the Soul Queen. But this battle has some special conditions: 1. you cant use any items while in battle. 2. Lyphia & Evelyn will temporary be in your party for this battle. They are both level 50 which can be a big disadvantage if you removed the enemy level cap at the start of the start of NG+. Also you only start with Wil at the homebase, deploy as fast as possible your best fighters to aid Wil. The AI will try to swarm you with Banshee's that spam the charm-attack.

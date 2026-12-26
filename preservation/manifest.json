@@ -1,0 +1,1636 @@
+{
+  "archived_at": "2026-12-27",
+  "generated_at": "2026-12-26T23:44:03Z",
+  "total_files": 291,
+  "total_bytes": 20958268,
+  "sources": [
+    {
+      "id": "kamidori-spreadsheet-20130105",
+      "title": "Kamidori Alchemy Meister Spreadsheet (KamidoriInfo_20130105 / Kamidori_20130105.xls)",
+      "author": "Ross (Seiha Translations forums); thanks to worldendDominator for suggestions and data checking; based on Aroduc's English translation",
+      "date": "2013-01-05",
+      "urls": [
+        "http://www.mediafire.com/download/a8ajb6ubgfusrdm/KamidoriInfo_20130105.rar",
+        "https://www.mediafire.com/file/a8ajb6ubgfusrdm/KamidoriInfo_20130105.rar/file"
+      ],
+      "local": [
+        "guides/kamidori-spreadsheet-20130105/"
+      ],
+      "status": "archived",
+      "notes": "Original 26-sheet Excel workbook, original RAR archive, and full CSV conversion of every sheet. Final release; author states no further updates. Later re-uploaded to Scribd as document 573354959."
+    },
+    {
+      "id": "seiha-wiki",
+      "title": "Kamidori Wiki (Seiha Translations) — WikiTeam dump 2014-04-21",
+      "author": "Seiha Translations community wiki contributors",
+      "date": "2014-04-21",
+      "urls": [
+        "http://kamidori.seiha.org/",
+        "https://archive.org/details/wiki-kamidoriseihaorg",
+        "https://archive.org/download/wiki-kamidoriseihaorg/kamidoriseihaorg-20140421-wikidump.7z"
+      ],
+      "local": [
+        "wikis/seiha/"
+      ],
+      "status": "archived",
+      "notes": "Original WikiTeam 7z dump (2,078 pages, mostly spam-bot pages) preserved intact; the 8 genuine content pages (Main Page, FAQ, Gameplay, Locations, Materials, Monster, Quests, Clothes) extracted verbatim as MediaWiki wikitext. Site offline on 2026-12-27."
+    },
+    {
+      "id": "eushully-fandom",
+      "title": "Eushully Wiki (Fandom) — God Catching Alchemy Meister pages",
+      "author": "Eushully Wiki contributors",
+      "date": "live wiki, snapshot 2026-12-27",
+      "urls": [
+        "https://eushully.fandom.com/wiki/God_Catching_Alchemy_Meister",
+        "https://eushully.fandom.com/api.php"
+      ],
+      "local": [
+        "wikis/eushully-fandom/"
+      ],
+      "status": "archived",
+      "notes": "All 67 canonical Kamidori pages fetched as MediaWiki wikitext via the Fandom API, plus redirect map. Source of the Scribd document 397509661 (Kamidori Stages). Fandom content is CC-BY-SA unless otherwise noted."
+    },
+    {
+      "id": "atwiki",
+      "title": "神採りアルケミーマイスター wiki (atwiki.jp/kamidori)",
+      "author": "Japanese atwiki contributors",
+      "date": "Wayback snapshot 2024-11-16",
+      "urls": [
+        "https://w.atwiki.jp/kamidori/",
+        "https://web.archive.org/web/20241116164851/https://w.atwiki.jp/kamidori/"
+      ],
+      "local": [
+        "wikis/atwiki/"
+      ],
+      "status": "partially archived (58/127 linked pages)",
+      "notes": "Live site blocks automated access (Cloudflare 403). Linked pages were fetched from the Wayback Machine snapshot 20241116164851 (pages/*.md + raw HTML): 58 pages archived, 51 not captured by Wayback (HTTP 404), 18 rate-limited during fetch. See _index.json and _errors.json."
+    },
+    {
+      "id": "fuwanovel-thread",
+      "title": "Kamidori Alchemy Meister — Unformatted Walkthroughs (Fuwanovel Forums thread 3653)",
+      "author": "Tom, Okami, TridentScythe, Writer4Hire and other Fuwanovel posters",
+      "date": "2014-02-27 to 2014-03-27",
+      "urls": [
+        "https://forums.fuwanovel.net/topic/3653-kamidori-alchemy-meister/",
+        "https://forums.fuwanovel.net/topic/3653-kamidori-alchemy-meister/page/2/"
+      ],
+      "local": [
+        "guides/fuwanovel-walkthrough/"
+      ],
+      "status": "archived",
+      "notes": "All 32 posts across both pages as Markdown + JSON; guide-posts.md isolates the long guide posts."
+    },
+    {
+      "id": "pastebins",
+      "title": "Kamidori Alchemy Meister /kamg/ Pastebin FAQs",
+      "author": "Anonymous /kamg/ community (multiple revisions)",
+      "date": "2012-03 to 2014-03",
+      "urls": [
+        "https://pastebin.com/ftzVfFii",
+        "https://pastebin.com/JqX7SAWe",
+        "https://pastebin.com/wJYCQS3q",
+        "https://pastebin.com/ZwDkXPxS"
+      ],
+      "local": [
+        "guides/pastebins/"
+      ],
+      "status": "archived",
+      "notes": "Raw text of four revisions of the community download/install/troubleshooting/gameplay FAQ and useful-links list."
+    },
+    {
+      "id": "megaden-route-charts",
+      "title": "神採りアルケミーマイスター 攻略チャート1-4 (Megaden adult blog)",
+      "author": "Megaden blog",
+      "date": "circa 2011-2012",
+      "urls": [
+        "http://adult.megaden.net/archives/55461737.html",
+        "http://adult.megaden.net/archives/55464923.html",
+        "http://adult.megaden.net/archives/55468662.html",
+        "http://adult.megaden.net/archives/55470455.html"
+      ],
+      "local": [
+        "guides/route-charts-megaden/"
+      ],
+      "status": "archived",
+      "notes": "Four-page Japanese Emelita-route walkthrough, converted from EUC-JP to UTF-8 HTML and Markdown."
+    },
+    {
+      "id": "2dfdf-walkthrough",
+      "title": "神採りアルケミーマイスター图文攻略 (2DFan topic 5194)",
+      "author": "2DFan community",
+      "date": "unknown (site snapshot 2026-12-27)",
+      "urls": [
+        "https://2dfdf.de/topics/5194"
+      ],
+      "local": [
+        "guides/chinese-walkthrough-2dfdf/"
+      ],
+      "status": "archived",
+      "notes": "Chinese illustrated walkthrough; body archived as cleaned UTF-8 HTML + Markdown. Comment pages not mirrored."
+    },
+    {
+      "id": "openmaid",
+      "title": "Open Maid — Kamidori Alchemy Meister database and modding reference",
+      "author": "Open Maid project (OpenMaid/openmaid.org)",
+      "date": "snapshot 2026-12-27 (game data rev 0294c8eafacf, game v2.00.0019)",
+      "urls": [
+        "https://openmaid.org/kamidori/",
+        "https://openmaid.org/docs/",
+        "https://openmaid.org/docs/games/kamidori/",
+        "https://github.com/OpenMaid/openmaid.org"
+      ],
+      "local": [
+        "databases/openmaid/"
+      ],
+      "status": "partially archived",
+      "notes": "Snapshots of the Kamidori database landing pages and modding guide pages, plus upstream repo README. Uses Aroduc's English translation alongside Japanese game text. Live detailed record pages are not mirrored."
+    },
+    {
+      "id": "internet-archive-scans",
+      "title": "Kamidori Alchemy Meister 1200 DPI scans (original DVD release)",
+      "author": "Internet Archive uploader",
+      "date": "unknown",
+      "urls": [
+        "https://archive.org/details/kamidori-alchemy-meister"
+      ],
+      "local": [
+        "references/internet-archive.md",
+        "references/internet-archive/"
+      ],
+      "status": "reference-only",
+      "notes": "811 MB of 1200 DPI box/DVD scans on the Internet Archive; not mirrored in git due to size/copyright. Metadata archived locally."
+    },
+    {
+      "id": "scribd-reuploads",
+      "title": "Scribd re-uploads: 'Kamidori walk-through' (573354959) and 'Kamidori Stages' (397509661)",
+      "author": "Re-uploaded by Scribd users Jbt NpH and Muhammad Iqbal Purwana",
+      "date": "Scribd uploads (~2021 and ~2019)",
+      "urls": [
+        "https://www.scribd.com/document/573354959/Kamidori-walk-through",
+        "https://www.scribd.com/document/397509661/Kamidori-Stages"
+      ],
+      "local": [
+        "references/scribd-provenance.md"
+      ],
+      "status": "provenance-only",
+      "notes": "Neither is original Scribd content. 573354959 is a re-upload of Ross's 2013 spreadsheet/PDF; 397509661 is a Word/PDF re-upload of Fandom's 'God Catching Alchemy Meister:Stages Full'. Original sources archived above."
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6128,
+      "sha256": "4f1d48766e2317332eb528b9dea12b8a6ae0eff67ab7953a864971d5ca71969e"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 7764,
+      "sha256": "6cae6b814e0b9346cd55d5ef97e1cef719c845a728f9332ffb4cdc53ddbb3b67"
+    },
+    {
+      "path": "databases/openmaid/README.md",
+      "bytes": 1493,
+      "sha256": "85ffa8921196865c67b67b8a2c188c32a90a1b7cb1cf38bd6ba8ac3265bb80ec"
+    },
+    {
+      "path": "databases/openmaid/_index.json",
+      "bytes": 3404,
+      "sha256": "c0d54d02dce405bb0c241f761a167c46a5e5c44977b875d1a693984c750ab3e8"
+    },
+    {
+      "path": "databases/openmaid/openmaid-repo-README.md",
+      "bytes": 11513,
+      "sha256": "ef6acadcc965f57454a1979365d6fc11667aad0b3ef3d2c6f1056eff832cbf53"
+    },
+    {
+      "path": "databases/openmaid/pages/card.html",
+      "bytes": 67728,
+      "sha256": "fc7fa1bd6059a3ab75617028bf608dc0d49803df8762db429ee62beb47ae5bed"
+    },
+    {
+      "path": "databases/openmaid/pages/character_profile.html",
+      "bytes": 47119,
+      "sha256": "6eb2cc1c496c8c00801c3d5d0dcbb178ad9af6c4c53cf596a0ce0bc6528a1936"
+    },
+    {
+      "path": "databases/openmaid/pages/condition.html",
+      "bytes": 42699,
+      "sha256": "57e25577713e34ddad70bc1a13e2895444edd77ac037966462dee3392550b69b"
+    },
+    {
+      "path": "databases/openmaid/pages/docs-games-kamidori.html",
+      "bytes": 122759,
+      "sha256": "f4b9bec204fd3ed335134b9e9cb75ca0fcf98d890aba7ed4f05d13102ce07cd0"
+    },
+    {
+      "path": "databases/openmaid/pages/docs-index.html",
+      "bytes": 68054,
+      "sha256": "6f278769228ccceae25f92fff4509ca54df6cb96c593801e4198a5734e5fbbec"
+    },
+    {
+      "path": "databases/openmaid/pages/element.html",
+      "bytes": 33446,
+      "sha256": "e35473da9fa7d78a425fc81c1bf3b95ca7568ec0a61aa89acd72a8c8c108f196"
+    },
+    {
+      "path": "databases/openmaid/pages/glossary_entry.html",
+      "bytes": 69819,
+      "sha256": "bbd52f4338bdd9a9217ad1ef262c10c060656c05258c79dd2f5704bfe16db336"
+    },
+    {
+      "path": "databases/openmaid/pages/index.html",
+      "bytes": 38447,
+      "sha256": "5794060161dea1ca0c9dbb344576c47002942e9939201c87bf4594b6d1fe2f21"
+    },
+    {
+      "path": "databases/openmaid/pages/item.html",
+      "bytes": 914078,
+      "sha256": "e31a41861a4f0611705b27d728fdff272469ba2ba241de54b34593f4242e1bf0"
+    },
+    {
+      "path": "databases/openmaid/pages/map_object.html",
+      "bytes": 60065,
+      "sha256": "81afc35ee8978dc87af107b1b1fed71c4c49e1686c40932ad1b21f9b9f6f111a"
+    },
+    {
+      "path": "databases/openmaid/pages/objective.html",
+      "bytes": 60998,
+      "sha256": "95f334c8de53cbf80b026d29f629577a19194b1b2d27fc0489473fae956e7c19"
+    },
+    {
+      "path": "databases/openmaid/pages/quest.html",
+      "bytes": 148438,
+      "sha256": "c16d1c4f3115d1198286c792694f03d2d3059444946e7b21c1e0c122c153e487"
+    },
+    {
+      "path": "databases/openmaid/pages/race.html",
+      "bytes": 36346,
+      "sha256": "e404020d7fc694267d43faf0f0e56720c3e12d54ff7c6b999066ca6e1d54468e"
+    },
+    {
+      "path": "databases/openmaid/pages/recipe.html",
+      "bytes": 566536,
+      "sha256": "e9f6a514a5ede4a43dfb14468625c46c5b43fa3b74462199f79668531e2e074b"
+    },
+    {
+      "path": "databases/openmaid/pages/skill.html",
+      "bytes": 300042,
+      "sha256": "4a0d9ec2cb9295f21a071b3216523b740931360fecfe4616362e2c96b227e140"
+    },
+    {
+      "path": "databases/openmaid/pages/stage.html",
+      "bytes": 123667,
+      "sha256": "a889f94b72bfd11c18b86f3ce55ce670c9f88f96b4f20468a3656a8f90b3e983"
+    },
+    {
+      "path": "databases/openmaid/pages/terrain.html",
+      "bytes": 51608,
+      "sha256": "0710d0e74536cdc357ade1a55cd41dabf681e6c7b3765bda4ea853c0f5ff53bc"
+    },
+    {
+      "path": "databases/openmaid/pages/unit.html",
+      "bytes": 413607,
+      "sha256": "e70006b73da2fd65d5e64eed0652d566274762f3fecfd36549417f2f210f4ec2"
+    },
+    {
+      "path": "databases/openmaid/pages/world_area.html",
+      "bytes": 45836,
+      "sha256": "a9786ade55e19d550953b0c76b704094c8406a815950da771e8b520fff8a56ea"
+    },
+    {
+      "path": "guides/chinese-walkthrough-2dfdf/5194_cn-walkthrough.md",
+      "bytes": 7483,
+      "sha256": "50af5b3c36abbf512fa87f3f05dc0685d8613fa95b6db1882bc4598ddb096513"
+    },
+    {
+      "path": "guides/chinese-walkthrough-2dfdf/5194_source.html",
+      "bytes": 9383,
+      "sha256": "f7047243b061781af8ffc48d18c2a87396b9b729c61510873a25ea96f41ee205"
+    },
+    {
+      "path": "guides/chinese-walkthrough-2dfdf/README.md",
+      "bytes": 479,
+      "sha256": "4383a6599d39c970cc6a888d762a078604b15f439991bdcdc7040c8fc57f563a"
+    },
+    {
+      "path": "guides/fuwanovel-walkthrough/README.md",
+      "bytes": 1040,
+      "sha256": "ef4dc07664f1a00297845240e60ba63be84c6b73d4f2b9b3734fdb9a90e9003e"
+    },
+    {
+      "path": "guides/fuwanovel-walkthrough/guide-posts.md",
+      "bytes": 71454,
+      "sha256": "e15eb86e3153c96e6bed761b1e8761c22b21da29b18b115deb5edef50ef26248"
+    },
+    {
+      "path": "guides/fuwanovel-walkthrough/posts.json",
+      "bytes": 90340,
+      "sha256": "e86a4b4782039240ae67c8fbe44766d9fd74fbc0816ec74c2b5a18fc4f762444"
+    },
+    {
+      "path": "guides/fuwanovel-walkthrough/thread.md",
+      "bytes": 85531,
+      "sha256": "f5d24a4618142eaba3e7fa3c649de387caff70e2bb1459d01cb9c458d77c196e"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/KamidoriInfo_20130105.rar",
+      "bytes": 130175,
+      "sha256": "c5c953aa32928020bdc14e647603ab173a14b2190e40f859b9e7b8649321ba12"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/Kamidori_20130105.xls",
+      "bytes": 602624,
+      "sha256": "a9d6bcb5ee484b37265d36a8cdad124a845c98a8893bcf12208aff9e15de075b"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/README.md",
+      "bytes": 2537,
+      "sha256": "3bd6ff94279d219bbea57afdfd405d5b1eb4de0a81bb5aac04504d86d908c5e2"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/00_Info.csv",
+      "bytes": 6726,
+      "sha256": "1823371c64f04539a550e239ca1358c6212b42a424e76a424ae3bc6af69c0d57"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/01_Quests.csv",
+      "bytes": 15821,
+      "sha256": "897c40064012b48a91ded5a224bce88f4be9b65172151e2c21339955513356ff"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/02_Q_Summary.csv",
+      "bytes": 12606,
+      "sha256": "bafd961727e0fb10f225eaf481263d272587ae4189383f96d61be31074754ad9"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/03_Q_Items.csv",
+      "bytes": 3084,
+      "sha256": "18a448e608ad17796f864f2cc905630a5ddec606c775f97bb210ce276797894b"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/04_Map_Info.csv",
+      "bytes": 714,
+      "sha256": "422ae783cb7db417dc4e6c75491492a706487f6c13614af850c5f13613f39b07"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/05_Item_Info.csv",
+      "bytes": 2276,
+      "sha256": "f84e98df78f53537a355730d7dd70a7f30703738b79a013f837c52a50b1dac72"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/06_LookupMap.csv",
+      "bytes": 3663,
+      "sha256": "f4573d5e1680912f7e772db71f30de0cc6caa198d3c69966a55ffcac23d95933"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/07_LookupItems.csv",
+      "bytes": 37459,
+      "sha256": "3727706292e8d7802f6ee4f1ade50868f71a3d37fa59d6763ad75ea353eb15f3"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/08_Rewards.csv",
+      "bytes": 16708,
+      "sha256": "ba2d6e435ce828e3f3e70c5a314684f5c83e8c503258a45118395f83837bf04c"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/09_Treasure.csv",
+      "bytes": 9451,
+      "sha256": "278a3476ef69bdc83792b78772a4d0377acf527b99630235f343b290f2142491"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/10_Locations.csv",
+      "bytes": 19727,
+      "sha256": "bbfc6ba9b4cc25119c298960787951e3d45a0d3db14cfbc7cd950dc42b5d6e6f"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/11_Members.csv",
+      "bytes": 3692,
+      "sha256": "4bc2aaa72fcff7393f32701e733028ddc529ae607f1a60435267614dedc62053"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/12_Classes.csv",
+      "bytes": 3474,
+      "sha256": "be8325e39229eef51ff45934110a9881ed3d5922290e7353e80de7bdd8d6eb9c"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/13_Skills.csv",
+      "bytes": 6714,
+      "sha256": "f6ecb7c4c9d092d857dc9ac9537ac6b1f960cd75bf3e0a9e667622d530d7eb92"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/14_Clothes.csv",
+      "bytes": 2406,
+      "sha256": "518caa67ca8d7e4fabdbb247d09c9d08f330ef63127beec0a152c3e741d43081"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/15_C_Skills.csv",
+      "bytes": 7461,
+      "sha256": "159540d38c678aca7bf03c86befa8922f22b9a52b77d0b95159a05a9ed41e075"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/16_Arena.csv",
+      "bytes": 2818,
+      "sha256": "cb71ddd86a059076b8b003ae251a8ef4905afbb05caa03e74e39a1292db626ae"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/17_EU_Cards.csv",
+      "bytes": 1859,
+      "sha256": "e4cf26e64d67625c486cfe01d6c1b5692dada795e17a957fb538a6bfd020bc2f"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/18_Lists.csv",
+      "bytes": 38064,
+      "sha256": "a84b8b0524bcdf3591e4eaa057b6500761cac8596c81cc9e6c74a821a6e9f238"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/19_Recipe.csv",
+      "bytes": 19299,
+      "sha256": "1356b54210a5364870997c1e808833c1ba7de1ceede9e738529592b94d39afc9"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/20_Drops.csv",
+      "bytes": 3665,
+      "sha256": "78a1d409b5c6ebb2671eef441ed790b8f7e00452af45e1e327bded2e4e4ee374"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/21_Tips.csv",
+      "bytes": 2572,
+      "sha256": "6f39287edc41d42f4aa606b8798de9b282f46e181c470e610fe668f30ab1f74c"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/22_Tips_2.csv",
+      "bytes": 1960,
+      "sha256": "5a1979e9a98fb309d348b8c46839c232539bd86a0bb92a1197289d46ba64b538"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/23_Events.csv",
+      "bytes": 2863,
+      "sha256": "bb2eab05eee772261971dd1a8b136c05a6230cdd95580d67cdf47e3098987a3d"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/24_Eushully_s_Room.csv",
+      "bytes": 2466,
+      "sha256": "a55915ac77b192ca44c42b6203a11f10d3090299da1991d0427a99b00c73eb5b"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/25_My_Chars.csv",
+      "bytes": 6219,
+      "sha256": "bf29cb39fd201318a5ece9c324b77a08de690ac03bd0a3af11a651313d2edc39"
+    },
+    {
+      "path": "guides/kamidori-spreadsheet-20130105/csv/_sheets.json",
+      "bytes": 2948,
+      "sha256": "e017a7a28f17915284a9f52dd5d374765c9977d69c2ac26ed0ce5ec4e2b1ba05"
+    },
+    {
+      "path": "guides/pastebins/JqX7SAWe_kamidori-download-install-faq.txt",
+      "bytes": 8674,
+      "sha256": "8ecd7d6868e59dac8dbe2fbcf1a2941fb239fa3f9cc2d3c59f37e09a7ae7e6db"
+    },
+    {
+      "path": "guides/pastebins/README.md",
+      "bytes": 1004,
+      "sha256": "c9aea39691ddaa0c8348273167ef553c5a8451ce5bff299fcdd10c6911ae3510"
+    },
+    {
+      "path": "guides/pastebins/ZwDkXPxS_kamidori-kamg-pastebin-2013-11.txt",
+      "bytes": 8854,
+      "sha256": "bdb8820a3ec04455395098beed55e7a12d7e6007e2abb060c84248704582716f"
+    },
+    {
+      "path": "guides/pastebins/ftzVfFii_kamidori-download-install-faq-2012-03.txt",
+      "bytes": 8576,
+      "sha256": "4c585394fcf1b5c3376e9df9d5f56cf8f66debb2c1c51d2cfa2d894433efc885"
+    },
+    {
+      "path": "guides/pastebins/wJYCQS3q_kamidori-dl-install-sites-faq-2014-03.txt",
+      "bytes": 11222,
+      "sha256": "2d35adbf4b9d442fabe8e95bc9560203e9797c6e2f308bf78da2828687d63b9c"
+    },
+    {
+      "path": "guides/route-charts-megaden/55461737_chart1.md",
+      "bytes": 18765,
+      "sha256": "c57f643a8898fcc18e00afeaaf7189b2650ae402696d2a89bf805b2c1954217b"
+    },
+    {
+      "path": "guides/route-charts-megaden/55461737_chart1_source.html",
+      "bytes": 54395,
+      "sha256": "cc176e4254d22394ae786214f239212f38a6093f67bb1b0bb977e8441474e817"
+    },
+    {
+      "path": "guides/route-charts-megaden/55464923_chart2.md",
+      "bytes": 35466,
+      "sha256": "41bac761de1a5d885434072c2a754ee91bae15276e942144672377792ced4985"
+    },
+    {
+      "path": "guides/route-charts-megaden/55464923_chart2_source.html",
+      "bytes": 82060,
+      "sha256": "a194bf2e419ed54811c92a7162da124a2bae7e0f3f31ad0fd70b7d2dfb831371"
+    },
+    {
+      "path": "guides/route-charts-megaden/55468662_chart3.md",
+      "bytes": 9711,
+      "sha256": "b7fdcf1c13f4a646c23b264d76f278edd745aea6d4aaddf897d1695b19ef53d0"
+    },
+    {
+      "path": "guides/route-charts-megaden/55468662_chart3_source.html",
+      "bytes": 37542,
+      "sha256": "23390b21c605a614ca9c1adf721c2b5d0916e054c9cd7ed50895dcd71627a954"
+    },
+    {
+      "path": "guides/route-charts-megaden/55470455_chart4.md",
+      "bytes": 10845,
+      "sha256": "cbf3dec6dd8c4ef0ef8429411a5d9565b73dd6ae3871e5625411e1bb8aa7fa8d"
+    },
+    {
+      "path": "guides/route-charts-megaden/55470455_chart4_source.html",
+      "bytes": 39061,
+      "sha256": "b021844ea0300124b6366ae2af10d6f1ac29df750e697f926d03c52ea9b61403"
+    },
+    {
+      "path": "guides/route-charts-megaden/README.md",
+      "bytes": 599,
+      "sha256": "1b297b4930e0869fa646e22f76ce644138abf119ecd7a3b30f2a07d164a68ff3"
+    },
+    {
+      "path": "guides/route-charts-megaden/_index.json",
+      "bytes": 1038,
+      "sha256": "231262a8516f683e5696ad50b69232ca4afc7664594f7399a4fca01cd3c68fc6"
+    },
+    {
+      "path": "references/internet-archive.md",
+      "bytes": 1763,
+      "sha256": "d6da5577f38e3c6c244d99fbf9d76b0bd191691d69e217b31976fad57b7e9bb0"
+    },
+    {
+      "path": "references/scribd-provenance.md",
+      "bytes": 3053,
+      "sha256": "69d1d2690f3ef8eabdcc3477bf542c2e0158c81913fb389258e766336dde66f7"
+    },
+    {
+      "path": "references/weblinks.md",
+      "bytes": 4472,
+      "sha256": "42afee083c52b4132228f4b29aedb2a9073bf4396f6dd29ee8c1b9851dbf7675"
+    },
+    {
+      "path": "references/internet-archive/ia_search.json",
+      "bytes": 855,
+      "sha256": "2286f159c3eb7c4c1fe68e69b32c3e763f79309058df48181741dcc477697738"
+    },
+    {
+      "path": "references/internet-archive/kamidori-alchemy-meister_scans_metadata.json",
+      "bytes": 8904,
+      "sha256": "f1289a7bf7d957160af8ff1999218feaa44f1c59266372d05b54ffaec226452c"
+    },
+    {
+      "path": "references/internet-archive/wiki-kamidoriseihaorg_metadata.json",
+      "bytes": 2736,
+      "sha256": "d050f0b910dff9daa67f25176047733eafb4880d965265ba6c6da31884dab367"
+    },
+    {
+      "path": "scripts/build_manifest.py",
+      "bytes": 2730,
+      "sha256": "404bcf327e69ad34c65250b6cc22a591eac91fa55c50d8b99423fcaf6e8c5d14"
+    },
+    {
+      "path": "scripts/convert_spreadsheet.py",
+      "bytes": 1742,
+      "sha256": "c5ce18457d9bc12447499c0468efac201ef0ff736c7663e71000be82946082e5"
+    },
+    {
+      "path": "scripts/extract_fuwanovel.py",
+      "bytes": 6577,
+      "sha256": "576b209feecc802276609e27901ed3b4878dea3a7846348f984f261d3ed0a3a0"
+    },
+    {
+      "path": "scripts/extract_seiha_wiki.py",
+      "bytes": 3464,
+      "sha256": "bb87327ec3dac9be8f8a2e09f65c28ec15fa6b75e717ef19795661cb8a0549c0"
+    },
+    {
+      "path": "scripts/fetch_atwiki_wayback.py",
+      "bytes": 7456,
+      "sha256": "0c5ac5acb72e28810c97518d789b4a25f54674b36e55f863831b3f17ee2b93a1"
+    },
+    {
+      "path": "scripts/fetch_fandom.py",
+      "bytes": 4605,
+      "sha256": "6cf12e3a887ca15cb20baabb5e738257463a5d6b6ca61d19c851748953554d9d"
+    },
+    {
+      "path": "scripts/verify_manifest.py",
+      "bytes": 1011,
+      "sha256": "50338877c02f52361eee2906ccea8243cde9955ddb60872e474f476a165471e7"
+    },
+    {
+      "path": "scripts/__pycache__/fetch_atwiki_wayback.cpython-315.pyc",
+      "bytes": 14074,
+      "sha256": "05acfa1cefd31ffbaaddc69feb8a61104c47d407cece9dd2ae845933b1e53a5c"
+    },
+    {
+      "path": "wikis/atwiki/README.md",
+      "bytes": 2728,
+      "sha256": "d3ce62145a63918f8cd75cd8ede2c4c247b82f82c96a56e6843be552d1d872e8"
+    },
+    {
+      "path": "wikis/atwiki/_errors.json",
+      "bytes": 2085,
+      "sha256": "71844ed5f63ecc46b6d264fcd8dd580fd66990dee307942d94870e582ccc954a"
+    },
+    {
+      "path": "wikis/atwiki/_home-snapshot.html",
+      "bytes": 70441,
+      "sha256": "f68175f6150f6ede75931a7a91673d3469025736bdae63c7d755ec9f03b9dea2"
+    },
+    {
+      "path": "wikis/atwiki/_index.json",
+      "bytes": 25451,
+      "sha256": "468823c52837f85b484dac4cc65513dde8ffbb151aa0f1a86e7f6540e4ae03a5"
+    },
+    {
+      "path": "wikis/atwiki/pages/1.md",
+      "bytes": 2152,
+      "sha256": "73655bff1a5c06799ed7817d9a9fe39e64e98803becbec96eef4e1f60117bc56"
+    },
+    {
+      "path": "wikis/atwiki/pages/113.md",
+      "bytes": 10231,
+      "sha256": "dd8f04a91aa110d536837acd5b914376aea27614e30bdc2d2aa4b4b73f0ddaf8"
+    },
+    {
+      "path": "wikis/atwiki/pages/114.md",
+      "bytes": 6990,
+      "sha256": "fd616b8993c549d20a6f6e4b396775c33b935a0640b2c1037510167eb1179aae"
+    },
+    {
+      "path": "wikis/atwiki/pages/118.md",
+      "bytes": 6647,
+      "sha256": "eb892b43b85d6a1f9dac38535b6e80398b65f5700fa4d5cc62ddc257234a0545"
+    },
+    {
+      "path": "wikis/atwiki/pages/119.md",
+      "bytes": 7363,
+      "sha256": "625267ab560e7302c0a52c61420b5b877a8f7a76e636b2bb7452ba29c35898cd"
+    },
+    {
+      "path": "wikis/atwiki/pages/12.md",
+      "bytes": 3317,
+      "sha256": "cd8fdcfd12a831fb0ddcd2974ca962b60a4d5e451e17201f0d236cb506fdaf62"
+    },
+    {
+      "path": "wikis/atwiki/pages/127.md",
+      "bytes": 6345,
+      "sha256": "cda16a8f5819943659fa051cd3c4798eb8e9d6987fceb3bdd25602c0a61113cb"
+    },
+    {
+      "path": "wikis/atwiki/pages/13.md",
+      "bytes": 10197,
+      "sha256": "cdad12b8e2c2c01fb1b9d2cb1126d37e1e67e4cf25aef874e7ff65734714ffe3"
+    },
+    {
+      "path": "wikis/atwiki/pages/131.md",
+      "bytes": 26692,
+      "sha256": "ab49f6a4570531308230ea4db3d959081df85c20845ae1666041624616eddf09"
+    },
+    {
+      "path": "wikis/atwiki/pages/135.md",
+      "bytes": 24452,
+      "sha256": "45c5d79db9b2a6e7bbeb3ee87170d646b12dace110f9d9f0486d0622b4aaaf85"
+    },
+    {
+      "path": "wikis/atwiki/pages/160.md",
+      "bytes": 5477,
+      "sha256": "3ea72b9bf7ecb8087af537bfa2154a3db6d9a01b3037ca40ed2d665328bc8ba4"
+    },
+    {
+      "path": "wikis/atwiki/pages/164.md",
+      "bytes": 22868,
+      "sha256": "b7551964b3fe553623ad73d59a9ef08ab98c386376b5a46d23a9a2f5e5501343"
+    },
+    {
+      "path": "wikis/atwiki/pages/166.md",
+      "bytes": 21762,
+      "sha256": "005d484371f0d928d079b1ef90c20f865fda251ac7695ad7e97f96e4e8868f5c"
+    },
+    {
+      "path": "wikis/atwiki/pages/17.md",
+      "bytes": 83334,
+      "sha256": "ea3c0de041ce3cc74c75ba5b674853f6cc96d9b40935952ed1b836af3ae090c3"
+    },
+    {
+      "path": "wikis/atwiki/pages/181.md",
+      "bytes": 38195,
+      "sha256": "6e7ba1239fcc1eb1e651fb86d46faa23f12a58154112095eb38831070aab4725"
+    },
+    {
+      "path": "wikis/atwiki/pages/183.md",
+      "bytes": 9222,
+      "sha256": "7ab1f77c12cd02bcc35945d5e4284b3ea1a3b45138026b4d8b32cbbec163cc5e"
+    },
+    {
+      "path": "wikis/atwiki/pages/190.md",
+      "bytes": 35650,
+      "sha256": "46284ff37d3acee1ec7aa476d01f1dc13b701d69310cad0401ead4c60e111323"
+    },
+    {
+      "path": "wikis/atwiki/pages/20.md",
+      "bytes": 16540,
+      "sha256": "7927a7585c81a417e7f183575b1a01662fa071bf20e9bc6fdc30ada4195f94a0"
+    },
+    {
+      "path": "wikis/atwiki/pages/200.md",
+      "bytes": 37996,
+      "sha256": "ddd507563ea0c0240a1931a0a16a09d7474eeb476a25afe5a04f6333b100258e"
+    },
+    {
+      "path": "wikis/atwiki/pages/22.md",
+      "bytes": 11245,
+      "sha256": "5e7831f6dab90a100c198c010457bc41ad263935dd0da344019dbed2b7f64fb1"
+    },
+    {
+      "path": "wikis/atwiki/pages/225.md",
+      "bytes": 6561,
+      "sha256": "25204cb6ae98977d3cea3de72f0a4097c9cd588c253194fb074233eaebb77eb2"
+    },
+    {
+      "path": "wikis/atwiki/pages/228.md",
+      "bytes": 15141,
+      "sha256": "d42b256d534c756a20e2e8ded8d40650d6a9e7aa7213047df828115a17a22669"
+    },
+    {
+      "path": "wikis/atwiki/pages/230.md",
+      "bytes": 11289,
+      "sha256": "7bb95cc57e34416689999ecd4a25906f0af2afd7ff744581f0d2d9ed616c981d"
+    },
+    {
+      "path": "wikis/atwiki/pages/237.md",
+      "bytes": 5377,
+      "sha256": "f1b21376761b3f30993e1811ec720a6400871f0f74e4eee86e1037f12bdd7d70"
+    },
+    {
+      "path": "wikis/atwiki/pages/238.md",
+      "bytes": 8243,
+      "sha256": "ea90658622a2e937cecbd633861bea04643d1feebab34945af60d5cb7cf6de54"
+    },
+    {
+      "path": "wikis/atwiki/pages/258.md",
+      "bytes": 2146,
+      "sha256": "850e7b8e5e6258a2d3d3ffd950ba19b86f10e6ac9f878cd3128d0f07a6c5b52e"
+    },
+    {
+      "path": "wikis/atwiki/pages/272.md",
+      "bytes": 5157,
+      "sha256": "94a25ce603156d7227824b7e9fc572532b75d59b384698cb202c469dd0381525"
+    },
+    {
+      "path": "wikis/atwiki/pages/282.md",
+      "bytes": 10006,
+      "sha256": "b49beab59059db3a417ce0afca745e1b9589988ea3cc46e3d06d57d9f8753bd0"
+    },
+    {
+      "path": "wikis/atwiki/pages/29.md",
+      "bytes": 16174,
+      "sha256": "8ad9274dbcd26f95aacd98721a6bf382cc23b4d069ce531f07a29b26513bcd18"
+    },
+    {
+      "path": "wikis/atwiki/pages/293.md",
+      "bytes": 7069,
+      "sha256": "b86d914dd46a5c1df2a26bdf29d969c5570826a5e461cd1dd27ab24ad5ad8835"
+    },
+    {
+      "path": "wikis/atwiki/pages/294.md",
+      "bytes": 4905,
+      "sha256": "52216812aa5f2156fdba8f5e159a147a37e22ab7791d485b85cc4b5d6135d77a"
+    },
+    {
+      "path": "wikis/atwiki/pages/296.md",
+      "bytes": 7928,
+      "sha256": "62b7f50f7ef25cb895888f5a87a7fa501d743eba46bef211b50a0af08c609777"
+    },
+    {
+      "path": "wikis/atwiki/pages/31.md",
+      "bytes": 12838,
+      "sha256": "9f18792ac6a6529de27a1e08e988ca91ccf12d9549f5880f9ab80446e141528c"
+    },
+    {
+      "path": "wikis/atwiki/pages/34.md",
+      "bytes": 8731,
+      "sha256": "da5d22944f33e39e21a8d68ee4a1935e80e870acc88d9c1ca44dfb7d24d4cc0a"
+    },
+    {
+      "path": "wikis/atwiki/pages/36.md",
+      "bytes": 5234,
+      "sha256": "7837c97a76e84e9121d999da2427d2c58bddf1b8cd8dc3c13e2e1cee0a2dae03"
+    },
+    {
+      "path": "wikis/atwiki/pages/37.md",
+      "bytes": 54996,
+      "sha256": "9982652c9e21b7e6ace2ef40c2d4945fcaa8edb7ddb7f4d964ac439f14fcd18c"
+    },
+    {
+      "path": "wikis/atwiki/pages/38.md",
+      "bytes": 148512,
+      "sha256": "0a1c62dfd026d637b4a036ddcd4126daf81557fd133a5aeccb1c600691a75bd2"
+    },
+    {
+      "path": "wikis/atwiki/pages/40.md",
+      "bytes": 45124,
+      "sha256": "f6489aa0a423a95d2d33e3296eab66501482347507cbe749b0c11f7b427040f3"
+    },
+    {
+      "path": "wikis/atwiki/pages/45.md",
+      "bytes": 4211,
+      "sha256": "8f6a72b7c3ac4970f2a5c00c4d17892b49fb5370f539933fd9a0adba63ebaa38"
+    },
+    {
+      "path": "wikis/atwiki/pages/47.md",
+      "bytes": 107980,
+      "sha256": "96d5086e2272a875c832c839f45618f095e013978b6300b83325443c08d51c1a"
+    },
+    {
+      "path": "wikis/atwiki/pages/49.md",
+      "bytes": 33662,
+      "sha256": "6bdb90f0c5022ed660066de21fd455ebcc884894e5ab05f699800e30353e4be8"
+    },
+    {
+      "path": "wikis/atwiki/pages/5.md",
+      "bytes": 78595,
+      "sha256": "f2bc207a1b3a6b576771d2ff0771d0ae1255770812173def3d5b2d3490747163"
+    },
+    {
+      "path": "wikis/atwiki/pages/50.md",
+      "bytes": 8658,
+      "sha256": "54b869d84af34cf43fd1051f8ef73e8fe52810f29528e4524f168e6e127dd88a"
+    },
+    {
+      "path": "wikis/atwiki/pages/52.md",
+      "bytes": 25723,
+      "sha256": "427c7dde212c4e04e68056b880856fcaab1907c1543cbe840a7621626705678d"
+    },
+    {
+      "path": "wikis/atwiki/pages/56.md",
+      "bytes": 16896,
+      "sha256": "c3a9981c7fcd57f395ed7f450e496416782d8e00d8fe077cdbb6b6bc8b469db4"
+    },
+    {
+      "path": "wikis/atwiki/pages/60.md",
+      "bytes": 36872,
+      "sha256": "b06a40b7da6c389141f37793cf5c659e329b0b138c35ad2f16afebd359a4df51"
+    },
+    {
+      "path": "wikis/atwiki/pages/63.md",
+      "bytes": 8804,
+      "sha256": "22b05bf5f85eda5468b7aa86fe55dd35b0cd9ca89ae05bd866c51be4fafa06f1"
+    },
+    {
+      "path": "wikis/atwiki/pages/64.md",
+      "bytes": 8594,
+      "sha256": "2ab70c2328fa7d8b25d92983fb19a5faff00305a289b296a0eafd669a63cf84f"
+    },
+    {
+      "path": "wikis/atwiki/pages/65.md",
+      "bytes": 7600,
+      "sha256": "db48cf84f5b02ee78b2deef9379fd1f3936010645f408173958fbd9846f465e4"
+    },
+    {
+      "path": "wikis/atwiki/pages/66.md",
+      "bytes": 9872,
+      "sha256": "d6dd40b2f78fb67776413b54f56b095bd75c3aac9a36c62235b18f8b49fe3e4d"
+    },
+    {
+      "path": "wikis/atwiki/pages/68.md",
+      "bytes": 15985,
+      "sha256": "3f109ce5dd569d34d9f93bcb22b21088edf9bd43059f2137c5c74802589d4147"
+    },
+    {
+      "path": "wikis/atwiki/pages/69.md",
+      "bytes": 11660,
+      "sha256": "f951b0a54471778c34bd2beebaf8d93133df7abd39ace4a085e56d7c9970b96c"
+    },
+    {
+      "path": "wikis/atwiki/pages/72.md",
+      "bytes": 8762,
+      "sha256": "b4a140311859b69f6eb626b5594ebfe4f0af6c6a93bab175d049563c55554aaf"
+    },
+    {
+      "path": "wikis/atwiki/pages/75.md",
+      "bytes": 6317,
+      "sha256": "5ba7bb31b4c22fd32f04f6259acfd715e2dc44ad3d781a7a25225f09147af388"
+    },
+    {
+      "path": "wikis/atwiki/pages/80.md",
+      "bytes": 3933,
+      "sha256": "e117cf0baaad139a164bceb7b02a4dab5ff0ec8f3ca10c1ac2a6cd29729abb04"
+    },
+    {
+      "path": "wikis/atwiki/pages/84.md",
+      "bytes": 8115,
+      "sha256": "efb800de1609b7c60ca370378d61adec34da5160491f1dc2a7f68853ad4d5809"
+    },
+    {
+      "path": "wikis/atwiki/pages/87.md",
+      "bytes": 9584,
+      "sha256": "456a03fbf2fe87288a2a7f8f6d46f244465fd3e00b359bd5bb63487ef5071e0a"
+    },
+    {
+      "path": "wikis/atwiki/pages/9.md",
+      "bytes": 3820,
+      "sha256": "b3ebb232d686169ade79d343e76246629dbc98a98ce165cf200898114998f5d2"
+    },
+    {
+      "path": "wikis/atwiki/raw/1.html",
+      "bytes": 60153,
+      "sha256": "95cfa2f9cce395a85c4de3b35644fad7903d8d7df0f7623d00458b88bef33b11"
+    },
+    {
+      "path": "wikis/atwiki/raw/113.html",
+      "bytes": 90734,
+      "sha256": "26cd04105e4384716c9dbd1bff2e89f46261137fefd9854efc30f5a4498f7fad"
+    },
+    {
+      "path": "wikis/atwiki/raw/114.html",
+      "bytes": 82352,
+      "sha256": "81f60414268e272bd6700fe87c3cbf39c9a759bc91fe2c6a683e13282dd349ec"
+    },
+    {
+      "path": "wikis/atwiki/raw/118.html",
+      "bytes": 81285,
+      "sha256": "15b3bd09871f12d6e11c6c24ddfa48dee75fd4a9e0519bb78fc781ba33cd6128"
+    },
+    {
+      "path": "wikis/atwiki/raw/119.html",
+      "bytes": 82847,
+      "sha256": "19916d10ca8c17199a12f7cedc3dd5875b2abad393282e5cb3f7a64a7fabf142"
+    },
+    {
+      "path": "wikis/atwiki/raw/12.html",
+      "bytes": 72979,
+      "sha256": "8fda4099078bf675db37495ba0400d6daf499743e95afb94e0e9e1287fc6efab"
+    },
+    {
+      "path": "wikis/atwiki/raw/127.html",
+      "bytes": 74973,
+      "sha256": "340d658833ee69e4ca51877a8edeb7ba1a2384a94a22d92d4f82fef779c42d62"
+    },
+    {
+      "path": "wikis/atwiki/raw/13.html",
+      "bytes": 88840,
+      "sha256": "9a499d52376c23c1bfab503bbc6733368496c845b3b2df48c51f60bd78e92652"
+    },
+    {
+      "path": "wikis/atwiki/raw/131.html",
+      "bytes": 110676,
+      "sha256": "629780a5d1567f121d0b96e2e680aef43b084e65ca4eba32c84ba6c74d59b65a"
+    },
+    {
+      "path": "wikis/atwiki/raw/135.html",
+      "bytes": 128965,
+      "sha256": "e3c0507c43b8bf58376fb86ec1195464b67b73ce50b82d7f10a22e979e086da5"
+    },
+    {
+      "path": "wikis/atwiki/raw/160.html",
+      "bytes": 73339,
+      "sha256": "1b4b3ed1ca3bd7676047b7ccb38e003f2ecd7b0d993f1ac5309ebc33cae921ab"
+    },
+    {
+      "path": "wikis/atwiki/raw/164.html",
+      "bytes": 119779,
+      "sha256": "a3d456337ffd18ebb24d1aba022ad8f014e9858e980250eb4633ca4d29d75db7"
+    },
+    {
+      "path": "wikis/atwiki/raw/166.html",
+      "bytes": 115062,
+      "sha256": "ec463d50d3cc840f69850627c9a1495ed737b1585297b8e144721b706f935528"
+    },
+    {
+      "path": "wikis/atwiki/raw/17.html",
+      "bytes": 348237,
+      "sha256": "4cb4b07648414b3ad3f3c6c8b7602b24a5f94fc9d57c5830740db3e083d6a190"
+    },
+    {
+      "path": "wikis/atwiki/raw/181.html",
+      "bytes": 178904,
+      "sha256": "3e43efeaf08a7b368c26508e37454ffcaf25984df1b8d28a3e3ea451c7b66ed4"
+    },
+    {
+      "path": "wikis/atwiki/raw/183.html",
+      "bytes": 83473,
+      "sha256": "e44885b28f6223ad7069073a33b3f437d41986c1a71444e398e023b1ccab840a"
+    },
+    {
+      "path": "wikis/atwiki/raw/190.html",
+      "bytes": 161257,
+      "sha256": "4aff6425c52a2cf7efefead5d92daf7e3af7cb98235049577a6f660041fa0112"
+    },
+    {
+      "path": "wikis/atwiki/raw/20.html",
+      "bytes": 117236,
+      "sha256": "9d85ae9c22d0c49f0f2460faa7556001f554c765de017ed6aec7ae930d2089e8"
+    },
+    {
+      "path": "wikis/atwiki/raw/200.html",
+      "bytes": 169496,
+      "sha256": "340d2a9302a7513047a548fda3253b753ead2e43d7908a3fbb7206f4744d7159"
+    },
+    {
+      "path": "wikis/atwiki/raw/22.html",
+      "bytes": 106567,
+      "sha256": "c5a4d338142820de8d1b8859ba7c0bda080148ead2d85cc930528a69aa76939a"
+    },
+    {
+      "path": "wikis/atwiki/raw/225.html",
+      "bytes": 72349,
+      "sha256": "79a2109cdf19a4e8632845f9715f53f807a7b8873f894e8a8f3c1587e86c72d2"
+    },
+    {
+      "path": "wikis/atwiki/raw/228.html",
+      "bytes": 111749,
+      "sha256": "08f58a509a4c686fb17a54ec7a1126988aa7849b353c679da5af315e8e6d0170"
+    },
+    {
+      "path": "wikis/atwiki/raw/230.html",
+      "bytes": 90443,
+      "sha256": "22c2df961cf66252965f0cf3b5727f6300aad6e1e17dbd74b671abff2cbcefad"
+    },
+    {
+      "path": "wikis/atwiki/raw/237.html",
+      "bytes": 77247,
+      "sha256": "f495870c0e3f07829ae950cfc5de82f4107fdb639549265e0845fbec95af0d40"
+    },
+    {
+      "path": "wikis/atwiki/raw/238.html",
+      "bytes": 83885,
+      "sha256": "c94b2890603bf4b03634cd86275f514ba2b88832669dc30ebe9a86667c145dd4"
+    },
+    {
+      "path": "wikis/atwiki/raw/258.html",
+      "bytes": 60632,
+      "sha256": "3eff18acc5e91d9c868c35edf85f6c690ff98748e3165cb7de80c2f53d115611"
+    },
+    {
+      "path": "wikis/atwiki/raw/272.html",
+      "bytes": 76833,
+      "sha256": "5cf2983c99a92425dca946685b09952d26d51503aa63877e78e88ed1527d21b3"
+    },
+    {
+      "path": "wikis/atwiki/raw/282.html",
+      "bytes": 85500,
+      "sha256": "770c00c69cadef7d3ccde9379c4f1113fd3ddd221ccc6a253f8b9d713474ce13"
+    },
+    {
+      "path": "wikis/atwiki/raw/29.html",
+      "bytes": 152954,
+      "sha256": "60ce73b5ab1684971fe8df9d71a58857c782a2ec0a91901c8d6de4a922348945"
+    },
+    {
+      "path": "wikis/atwiki/raw/293.html",
+      "bytes": 73078,
+      "sha256": "a9ff48dff74eecbd1535314845bd5ecdafaa3948749975875d196e3ac939736d"
+    },
+    {
+      "path": "wikis/atwiki/raw/294.html",
+      "bytes": 70742,
+      "sha256": "24e64dea3d3733af59f6f01798046e0d2078419d2fce5f747e536716d5183747"
+    },
+    {
+      "path": "wikis/atwiki/raw/296.html",
+      "bytes": 74621,
+      "sha256": "f11bca19889ec9886ca5edfb5cb752fd60ba40784554f60e3e5c1871b698e69e"
+    },
+    {
+      "path": "wikis/atwiki/raw/31.html",
+      "bytes": 99164,
+      "sha256": "c5f6aa00a8bb5c233e1f86f474d13e1f0a9c3440b411490344602d5fe0b64244"
+    },
+    {
+      "path": "wikis/atwiki/raw/34.html",
+      "bytes": 87437,
+      "sha256": "835e49949eab7952f5342791361a9273a5f20c4b0db4fbd4bdc3030deacee3a3"
+    },
+    {
+      "path": "wikis/atwiki/raw/36.html",
+      "bytes": 68587,
+      "sha256": "055d1e3436991c7045ba61f78380f1fca8a1594fca24820792500a292b202850"
+    },
+    {
+      "path": "wikis/atwiki/raw/37.html",
+      "bytes": 226984,
+      "sha256": "23b08aa7bda1e2d8c93cd1810ff01f79a7c91775c005b9c5c9d40853e64b5e8e"
+    },
+    {
+      "path": "wikis/atwiki/raw/38.html",
+      "bytes": 1237075,
+      "sha256": "7e88b30fcab10572afd06c014313004a36544052c1ddde316e0a5cb4141db331"
+    },
+    {
+      "path": "wikis/atwiki/raw/40.html",
+      "bytes": 375447,
+      "sha256": "8cd1c0c342b262477ec95607b6feefbb3db0483f2ba406c6ec6921a9770e00b8"
+    },
+    {
+      "path": "wikis/atwiki/raw/45.html",
+      "bytes": 73433,
+      "sha256": "3adb34d478cdae4aded27fd66f25bfa644c8664524071ea8cc3960fd459f7c0c"
+    },
+    {
+      "path": "wikis/atwiki/raw/47.html",
+      "bytes": 480933,
+      "sha256": "fcd5db5b05f4d14174cf584ddf2577f35408c59c775a1dd0b85ec80bcf4378bb"
+    },
+    {
+      "path": "wikis/atwiki/raw/49.html",
+      "bytes": 174220,
+      "sha256": "19139fc592b0bc7666e186b8ab42cc47cf3fc4c3f6095086859fb5b33e0285b3"
+    },
+    {
+      "path": "wikis/atwiki/raw/5.html",
+      "bytes": 1367644,
+      "sha256": "2818e74703710985eb4e58a33da5fd255d43c629ec996bfae415d9fd7830b0c4"
+    },
+    {
+      "path": "wikis/atwiki/raw/50.html",
+      "bytes": 84454,
+      "sha256": "37af2ee98c3a2821704a89afe36ec983e6208339b3ddf4a0aebc626cd62542a7"
+    },
+    {
+      "path": "wikis/atwiki/raw/52.html",
+      "bytes": 145339,
+      "sha256": "f0386677c8e56f6d8e76a22730c801364b2982cb51525fcde45cfa943dc3ef9f"
+    },
+    {
+      "path": "wikis/atwiki/raw/56.html",
+      "bytes": 108354,
+      "sha256": "3f2320e3962e894b1abc6fb5ab084bd113d26849bdb9e1541560b2e681eb9884"
+    },
+    {
+      "path": "wikis/atwiki/raw/60.html",
+      "bytes": 113765,
+      "sha256": "fd0c71fbc6193c9c67e44fdf6028e709d06db4ea9fc15b00c9bbd08eda3f3db6"
+    },
+    {
+      "path": "wikis/atwiki/raw/63.html",
+      "bytes": 86403,
+      "sha256": "c53b6edff2b30bf688fc43182e080cdfbdf9a4ab7e7041027989ad2638161aef"
+    },
+    {
+      "path": "wikis/atwiki/raw/64.html",
+      "bytes": 86356,
+      "sha256": "8f37eeba1a881233be8434a1677f56060553cf09716eb4558bfbdfaa3247d223"
+    },
+    {
+      "path": "wikis/atwiki/raw/65.html",
+      "bytes": 84581,
+      "sha256": "0bbff02fce60f3ebe190ab2e0ffd7c1ca7fc1f93205c92b7974cc554fb3780c7"
+    },
+    {
+      "path": "wikis/atwiki/raw/66.html",
+      "bytes": 84919,
+      "sha256": "6b4ecb01f631792bbf4af25f6bdc910caadb19dc60b2f2c98005d2361917d471"
+    },
+    {
+      "path": "wikis/atwiki/raw/68.html",
+      "bytes": 108184,
+      "sha256": "d266f45c75202be18884738308f41eecde78a68ecc01b65fe9aec6e8e2943878"
+    },
+    {
+      "path": "wikis/atwiki/raw/69.html",
+      "bytes": 102147,
+      "sha256": "64d9c8695b1440bc638f511d046eb6245589389c0c7560f6b6a887e19689a1e7"
+    },
+    {
+      "path": "wikis/atwiki/raw/72.html",
+      "bytes": 94618,
+      "sha256": "c5ec39a296f0d720abcf33c1bcfefcbc1400742e3920be02d984509b915a6f26"
+    },
+    {
+      "path": "wikis/atwiki/raw/75.html",
+      "bytes": 90656,
+      "sha256": "3025662632d26d3ef1a13986f1450932cb094a058fb67174823aeb43a2510830"
+    },
+    {
+      "path": "wikis/atwiki/raw/80.html",
+      "bytes": 62398,
+      "sha256": "f62a29ed0bfee703ca9d18acc6e83cabf31e849fc846401a755492798fc3e5fb"
+    },
+    {
+      "path": "wikis/atwiki/raw/84.html",
+      "bytes": 94388,
+      "sha256": "273d3531d0fa8a93c186139ca240167e24deab18bbfe96c29ee2901e648f8797"
+    },
+    {
+      "path": "wikis/atwiki/raw/87.html",
+      "bytes": 80520,
+      "sha256": "2159e10757505af03f39ddf96fb346a733509d928dd9e4c5f8b97092568dd0e6"
+    },
+    {
+      "path": "wikis/atwiki/raw/9.html",
+      "bytes": 76425,
+      "sha256": "790be10fe9be9931eb4d8f4e376b6b928298be9ea6b86ab39692a8701b7c6123"
+    },
+    {
+      "path": "wikis/eushully-fandom/README.md",
+      "bytes": 1559,
+      "sha256": "e4c38ccbbb2587a5823cae12f40c546558e2d14de10ce223a6945630ac8e3d70"
+    },
+    {
+      "path": "wikis/eushully-fandom/_index.json",
+      "bytes": 22588,
+      "sha256": "f50b35617e1c9d8509c688805561e1759b5dd84c0a255d6b6f0552e5b8a3c039"
+    },
+    {
+      "path": "wikis/eushully-fandom/_redirects.json",
+      "bytes": 1183,
+      "sha256": "2fc302459374cc6e33c01b8415f2228307700f4d68b91a5b3ba014232ef6ac5e"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister.mediawiki",
+      "bytes": 7011,
+      "sha256": "f14de1f6bde082850b5fe46357013519ac11c8f637a020ec2f078ccc08f318ef"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Accessories.mediawiki",
+      "bytes": 178387,
+      "sha256": "2061b15f9cfa7c6749a924bc61e57f9d1a5229f35587692796ef4073337fd504"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Alchemy_Full.mediawiki",
+      "bytes": 5654,
+      "sha256": "a00c84de7a3d5edc4e2e960cfc2bd85390ed36ae99d8861e8fdd098f8a210b89"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Alchemy_Trial.mediawiki",
+      "bytes": 12973,
+      "sha256": "24fe35da114a05055eb5c81cebcf5f7c36ac79422d4db68155ff808c8c23f8a4"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Arena.mediawiki",
+      "bytes": 13656,
+      "sha256": "0164bde0345f75f1c9c4293475ccc9bfcc456b69eaebc7fe0f642845a0446a4e"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Bugs.mediawiki",
+      "bytes": 4201,
+      "sha256": "af4e675c9181ed1b0a324f922c9c24d15cece1a89df706efd64a7cd58bb8243a"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Chapter0_3.mediawiki",
+      "bytes": 6873,
+      "sha256": "cc3e323b7eb672bd4d67c4e2443781d2626184ee398db9f9fc9ffc75508ded2d"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Chapter4_9_Yuela.mediawiki",
+      "bytes": 17725,
+      "sha256": "c7bff5b8d94544c78655654a6da90196d6384f4bf11f24b59cb7666cd6f19bc0"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Characters.mediawiki",
+      "bytes": 220520,
+      "sha256": "f0422ee553f0ae5717572a4ec5c448ed526371fef39a2d72c647080c87595292"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Clothes.mediawiki",
+      "bytes": 227272,
+      "sha256": "fb1b1d53903b9c544f622084d92ce64931395bfc7913d6f94b2f0b7c46e321df"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Consumables.mediawiki",
+      "bytes": 30577,
+      "sha256": "acef8900ca70bb4880f707ad0c63869b1b0b5d6d5a86b30b224b69aa84c88929"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Earning_Money.mediawiki",
+      "bytes": 20237,
+      "sha256": "4178b0706d3109baaa15f4f4bbe78c804122b8f3f3b8397fbd89302301b2c834"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Enemies_Full.mediawiki",
+      "bytes": 33217,
+      "sha256": "1fd239a1170064b951fa0b909f4c29b516c4ea3da6e16870502d48a088c0eff7"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Enemies_Trial.mediawiki",
+      "bytes": 2719,
+      "sha256": "8855eba30ea472956f2b603f2cbaf326adb15352f3057b2f9742bf02eef205be"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Enemies_Vanilla.mediawiki",
+      "bytes": 41449,
+      "sha256": "151d0e3d43f33632000941ead6d0923d7ee757fe88c5e837a7205d378cd6065c"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Equipment_Full.mediawiki",
+      "bytes": 1320,
+      "sha256": "35a167eead9553d55512076d3b9a197f3ac820f2bd39dd0ed070b935171954e2"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Equipment_Trial.mediawiki",
+      "bytes": 2929,
+      "sha256": "4e054dab1d3e71ed17cc224bba99159c810d73c0c34ee09c934ec3edca0ae4c8"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Equipments_Guide.mediawiki",
+      "bytes": 33515,
+      "sha256": "4e9c7cf78c0454b5be09549d2430f0a839e35a016efd666d44cd5208b8fc0336"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Excellist_for_Items.mediawiki",
+      "bytes": 940,
+      "sha256": "86f56b32ffa70c02f2efd5d60deb7e5b5a66a0f2b6f1cca76dfdba1a4b63e6db"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_FAQ.mediawiki",
+      "bytes": 11847,
+      "sha256": "6f224a7d2a2f773712904887e867a6f7b1dd4ccf6632e79f164d395801a14eb1"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Furniture.mediawiki",
+      "bytes": 96148,
+      "sha256": "80a2cadcf779d92d9af97a886653a27fec51a141c70c684f76115eb44a7a20db"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Gameplay.mediawiki",
+      "bytes": 31114,
+      "sha256": "db8b13e4d8599fa4efa7e009b90f1f310c75dc95c94168cbc3784cc6c9925769"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Guild_Test_Area.mediawiki",
+      "bytes": 1758,
+      "sha256": "2744f605da4452f71ccca66977bcf2df5b8cb99899da73720c3b8d7b81d45cf5"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Important.mediawiki",
+      "bytes": 13830,
+      "sha256": "0e60e9f8cf629a202303fd77bea827dd799e95fa10ebdfa1033b26c8c3f91b22"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Items.mediawiki",
+      "bytes": 1169,
+      "sha256": "2b65915f46f808bf113e3445956f3c56ac138b06f3d9c18927a4a7837aacb71d"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Levelling_Guide_and_Tips.mediawiki",
+      "bytes": 28657,
+      "sha256": "346b2cfe31e6f1fa86a1015491c9d4a32cb5b1d1f034585713ccf8975cd06211"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Materials.mediawiki",
+      "bytes": 136354,
+      "sha256": "6ab2bda78d3d3ed0e7aedc6c749be65b1320820381afc41765b68494c743d822"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Misc_Info.mediawiki",
+      "bytes": 7104,
+      "sha256": "31cd68816bc7aae6d1f3558e3dc32fef46712649594938bd1cb7cd6042d15ee7"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Mountain_In_The_Sky.mediawiki",
+      "bytes": 1337,
+      "sha256": "55c48091cdc4bc0c8567709fc8fde687bbe25f65bf565ec7a9a7c0d672a00e89"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Peaceful_Grounds.mediawiki",
+      "bytes": 1343,
+      "sha256": "34bf85e93b362c44a791114fac2abc3a821d2821112bbb162ecb2572a5fefaf5"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_1.mediawiki",
+      "bytes": 501,
+      "sha256": "ebd7152494c33012504abcf0e67053a7986d939eeb8a0a5278dd54884beef5a6"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_106.mediawiki",
+      "bytes": 1094,
+      "sha256": "932c2c46f42498b437a5eb19bd423814eed92cbe76bc8ba800bbc6a5d6deb7c2"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_107.mediawiki",
+      "bytes": 526,
+      "sha256": "8bd9cd235a4e5d7e8b454755e81b7275c49ef377fd0a48f0969342c3d45fc780"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_108.mediawiki",
+      "bytes": 836,
+      "sha256": "71f8ceb1b90a8db61aee472634086645667524482a8a55ae908ad81fdbfbe7e1"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_112.mediawiki",
+      "bytes": 618,
+      "sha256": "1ef4e694b9225abd966e969be92e9566ff160c449a652b557a1cc694b28aa547"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_113.mediawiki",
+      "bytes": 908,
+      "sha256": "fc692529a3cda5873dc621c9b973d9f203ecb8f34a67a72c5689829755d8b2f3"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_141.mediawiki",
+      "bytes": 474,
+      "sha256": "d73999505f9167e85abd006800f3cc23405e49fbd3f2b853741cec4a53dfd77e"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_143.mediawiki",
+      "bytes": 470,
+      "sha256": "58f66f63effe779726c78f1475d04850f955a4d1fab2ec9a035165acb3cfb599"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_2.mediawiki",
+      "bytes": 921,
+      "sha256": "b8b849b2b81839276336cfc1333cfdcb57536e4657067a070b3c4c80ec988a8e"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_23.mediawiki",
+      "bytes": 953,
+      "sha256": "145363309b9ccb55cb613c2bb1ebe453c4b4d369c36185afab09beaee0ddaf93"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_27.mediawiki",
+      "bytes": 692,
+      "sha256": "7eb1536efe45db24efbc3d49870fecee9c1f208cd243b05dddd96dd4454f0d35"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_28.mediawiki",
+      "bytes": 719,
+      "sha256": "291a0f4773007dbd60047dbc5951bd4bc1966b1bbf869bce61814c47a73bcb0d"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_3.mediawiki",
+      "bytes": 1066,
+      "sha256": "74a27b8ff76fc5ee6d3d668a08adcd40d788c16b47a782920fecca665b5a812f"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_4.mediawiki",
+      "bytes": 982,
+      "sha256": "7d3b32bdf01c5cd6b0941de8a4cff4cb566a66fdcf75282b0f741905d2941ae7"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_85.mediawiki",
+      "bytes": 431,
+      "sha256": "3a7ca3a50608e6301ff2084d6a9194ea48dada429de8dcfb686b126b55351db3"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_86.mediawiki",
+      "bytes": 474,
+      "sha256": "3652ee0bc0b8657b494e6c0c6d90dc6ac6aae6e2ff9ae07cc9de94c260307872"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quest_89.mediawiki",
+      "bytes": 554,
+      "sha256": "93df6eb6193f9c661e31fe9f0fe9c1c3d3dc66f6f4cdd80d223cdf63d5d941b2"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Quests.mediawiki",
+      "bytes": 44898,
+      "sha256": "9903b8c211a6e4d180fdf5f565bf478b2e942b926af8651d343d36f3a85826e2"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Accessories.mediawiki",
+      "bytes": 10017,
+      "sha256": "041667c02a1d741c9a6fdd18fdff8a5de405b598a71eda8850a56aa05e923700"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Clothes.mediawiki",
+      "bytes": 7197,
+      "sha256": "d291ae5d9ba9c46c2f757d8ab62a10a2d386df3f9ff7e9c1991839ce0955b86b"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Consumables.mediawiki",
+      "bytes": 9424,
+      "sha256": "64f4c759d6bffbed4aaafa0729a8d9fae9a3746a973337c188e463485d016fd8"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Furniture.mediawiki",
+      "bytes": 13479,
+      "sha256": "d389417d43d74e9048ac0407c7986030ccc95da44b29ebdbaf34d58794a87a81"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Important.mediawiki",
+      "bytes": 8649,
+      "sha256": "a9fb23869bb21f81db3c72360e888e7140029f25b14abbca35b464f50df69789"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Recipes_Weapons.mediawiki",
+      "bytes": 97205,
+      "sha256": "aad56065fe1ebbb05a5873698dffe8c001e21ca2ed0d54373050a9925d840851"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Routes.mediawiki",
+      "bytes": 13150,
+      "sha256": "ed4c1c06adfbcb17dc306a0118801b0d3bb2c24adf569b7deed749477cc9d71c"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Sediment_Corridor.mediawiki",
+      "bytes": 872,
+      "sha256": "9abd5fd35a418bbf45f80416a474e3dd17d3e481a0b54635ef1f378466282ca2"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Skills.mediawiki",
+      "bytes": 256672,
+      "sha256": "22808d90a4a4fc1741721431dde4c3c68a86df432e9f58f13210dab1ac7e1d80"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Stages_Full.mediawiki",
+      "bytes": 78876,
+      "sha256": "2c127ded5eab2c841bb55105c78cd7daaa5bd31523d586d355f5a65a9aaca49c"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Stages_Trial.mediawiki",
+      "bytes": 6928,
+      "sha256": "a6291c6df4dabadd80803f5428d5c471aa829fd9076b11d6a0fd0bb96e56d4c3"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Stats.mediawiki",
+      "bytes": 3528,
+      "sha256": "d9fbf2aff9725184de186b66020a737c0567b7cb72a0686e6dc35b2f9bab80bb"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Sunlit_Clearing.mediawiki",
+      "bytes": 154,
+      "sha256": "87227ed3f6ab3b2808b52b3082fafa6cfbe0a584baad5d1f0b5c7d923ea88a91"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Trail_To_The_Church.mediawiki",
+      "bytes": 1287,
+      "sha256": "7a664f044dd55ed14724efe7c0828a2244abcd49973d4a89e52f25deb8a68be6"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Training_Ground.mediawiki",
+      "bytes": 1196,
+      "sha256": "c277fd3b6da31f01ec2138da249fea5d4a95ce9758ef24dabf3527d8df377d21"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Trial.mediawiki",
+      "bytes": 1567,
+      "sha256": "c9f073e03069758158acd06261feb0d53d66469597d0d8fd5d375bfebbf17ef9"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Weapons.mediawiki",
+      "bytes": 284812,
+      "sha256": "67b993617adc533ed27342ac67b619858acc5e89cf3fd995af93d790bf383998"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Workshop_Full.mediawiki",
+      "bytes": 16286,
+      "sha256": "35fa7ca25c4aac11e0e569d9729587fae2f20a36b528e130dafbac9a150e96ba"
+    },
+    {
+      "path": "wikis/eushully-fandom/pages/God_Catching_Alchemy_Meister_Workshop_Trial.mediawiki",
+      "bytes": 3642,
+      "sha256": "16e4d74629e3acaef1c09094d0ee1de30ce0a11779a5777ba7ef762b3daad9ed"
+    },
+    {
+      "path": "wikis/seiha/README.md",
+      "bytes": 1590,
+      "sha256": "e328cdf978f819076d834189ac7feb53a84a29242beb7d587f967728da2d48e7"
+    },
+    {
+      "path": "wikis/seiha/_index.json",
+      "bytes": 2488,
+      "sha256": "b6b61f2637a697ef9cc9eea8c2ad75c8c60a7e5ad7e61e8890abffa082946b7d"
+    },
+    {
+      "path": "wikis/seiha/kamidoriseihaorg-20140421-wikidump.7z",
+      "bytes": 3366430,
+      "sha256": "d065916e02e2360b74c5913ff4a09cf7b110a32d039d5375bc0c344807ee6691"
+    },
+    {
+      "path": "wikis/seiha/pages/Clothes.mediawiki",
+      "bytes": 90244,
+      "sha256": "efecd73f21b6204091ca72a38b0b2a43296f838a2fd259154b365fe335106fc0"
+    },
+    {
+      "path": "wikis/seiha/pages/FAQ.mediawiki",
+      "bytes": 4185,
+      "sha256": "15de61dc7aa3c42cdfc5e37518347ea83c9b36cb09fe99840a1fe6e4796ca139"
+    },
+    {
+      "path": "wikis/seiha/pages/Gameplay.mediawiki",
+      "bytes": 3197,
+      "sha256": "7fedeec39921837a9bf34f25b3775527f2d22302ee62330aa285241a4367876e"
+    },
+    {
+      "path": "wikis/seiha/pages/Locations.mediawiki",
+      "bytes": 28288,
+      "sha256": "02cb9a639a846783c78c2be40112dd9677c50af3ab8f81e72121f82426bc3c1e"
+    },
+    {
+      "path": "wikis/seiha/pages/Main_Page.mediawiki",
+      "bytes": 1560,
+      "sha256": "0afde622dd99a40309fc54efec3f5a10fb3b42cdf610210564becb1fb66c81e7"
+    },
+    {
+      "path": "wikis/seiha/pages/Materials.mediawiki",
+      "bytes": 60836,
+      "sha256": "6498738c7a8605acb1f51c1699381ac1a0fa5f2f4622cd541e9abc1e19597f44"
+    },
+    {
+      "path": "wikis/seiha/pages/Monster.mediawiki",
+      "bytes": 53439,
+      "sha256": "d802ed58c8f3ff6473f066765165cc46f73abaadf1840e7fc8ee7f7d09c748d6"
+    },
+    {
+      "path": "wikis/seiha/pages/Quests.mediawiki",
+      "bytes": 36106,
+      "sha256": "725f27c4104f0922faf4058136f850d347e7ddea1b1745c20fe02a718332407a"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+==Regroup and Reinforce<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Wil
+|-
+|Available
+|Chapter 3
+|-
+|Prerequisites
+|Clear Quest 85
+|-
+|Unlocks
+|
+|-
+|Failure Condition
+|Clear becomes impossible
+|}
+Similar to Quest 84 Wil needs to raise his level to 60 also need a number of secondary characters in your party to progress the quest. The necessary characters are: Crayanne, Kohakuren, Elizasleyn, Paraskevas, Gaptahl and Ragsmuena.

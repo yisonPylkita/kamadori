@@ -1,0 +1,36 @@
+==Trail To The Church==
+[[File:G_TrailToTheChurch.jpg|thumb|Trail To The Church]]
+
+Hannah has requested you to go to the church here. It's rumored that an angel lives there...
+
+==Gathering==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''E1 [5]'''===
+|-
+| style="width:120px;text-align:center;"|Mysterious Doll
+| style="text-align:right;"|~'''0.025'''/day
+|-
+| style="width:120px;text-align:center;"|Magic Stone
+| style="text-align:right;"|~'''0.75'''/day
+|-
+| style="width:120px;text-align:center;"|Green Stone
+| style="text-align:right;"|~'''0.75'''/day
+|-
+| style="width:120px;text-align:center;"|White Stone
+| style="text-align:right;"|~'''0.5'''/day
+|-
+| style="width:120px;text-align:center;"|Floating Stone
+| style="text-align:right;"|~'''0.5'''/day
+|}
+{| border="0" cellpadding="1" cellspacing="1" class="article-table article-table-selected" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''H1 [6] | H2 [4] | H3 [5]'''===
+|-
+| style="width:120px;text-align:center;"|White Grass
+| style="text-align:right;"|~'''5.25'''/day
+|-
+| style="width:120px;text-align:center;"|Evening Primrose
+| style="text-align:right;"|~'''2.25'''/day
+|}
+[[Category:God Catching Alchemy Meister guides]]

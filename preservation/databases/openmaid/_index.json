@@ -1,0 +1,116 @@
+[
+  {
+    "url": "https://openmaid.org/kamidori/",
+    "file": "pages/index.html",
+    "title": "Kamidori Alchemy Meister database | Open Maid",
+    "bytes": 38447
+  },
+  {
+    "url": "https://openmaid.org/kamidori/item/",
+    "file": "pages/item.html",
+    "title": "Items of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 914078
+  },
+  {
+    "url": "https://openmaid.org/kamidori/unit/",
+    "file": "pages/unit.html",
+    "title": "Units of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 413607
+  },
+  {
+    "url": "https://openmaid.org/kamidori/skill/",
+    "file": "pages/skill.html",
+    "title": "Skills of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 300042
+  },
+  {
+    "url": "https://openmaid.org/kamidori/quest/",
+    "file": "pages/quest.html",
+    "title": "Quests of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 148438
+  },
+  {
+    "url": "https://openmaid.org/kamidori/recipe/",
+    "file": "pages/recipe.html",
+    "title": "Recipes of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 566536
+  },
+  {
+    "url": "https://openmaid.org/kamidori/condition/",
+    "file": "pages/condition.html",
+    "title": "Conditions of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 42699
+  },
+  {
+    "url": "https://openmaid.org/kamidori/stage/",
+    "file": "pages/stage.html",
+    "title": "Stages of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 123667
+  },
+  {
+    "url": "https://openmaid.org/kamidori/world_area/",
+    "file": "pages/world_area.html",
+    "title": "World areas of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 45836
+  },
+  {
+    "url": "https://openmaid.org/kamidori/character_profile/",
+    "file": "pages/character_profile.html",
+    "title": "Character profiles of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 47119
+  },
+  {
+    "url": "https://openmaid.org/kamidori/objective/",
+    "file": "pages/objective.html",
+    "title": "Objectives of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 60998
+  },
+  {
+    "url": "https://openmaid.org/kamidori/glossary_entry/",
+    "file": "pages/glossary_entry.html",
+    "title": "Glossary entries of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 69819
+  },
+  {
+    "url": "https://openmaid.org/kamidori/element/",
+    "file": "pages/element.html",
+    "title": "Elements of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 33446
+  },
+  {
+    "url": "https://openmaid.org/kamidori/race/",
+    "file": "pages/race.html",
+    "title": "Races of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 36346
+  },
+  {
+    "url": "https://openmaid.org/kamidori/terrain/",
+    "file": "pages/terrain.html",
+    "title": "Terrains of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 51608
+  },
+  {
+    "url": "https://openmaid.org/kamidori/map_object/",
+    "file": "pages/map_object.html",
+    "title": "Map objects of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 60065
+  },
+  {
+    "url": "https://openmaid.org/kamidori/card/",
+    "file": "pages/card.html",
+    "title": "Cards of Kamidori Alchemy Meister | Open Maid",
+    "bytes": 67728
+  },
+  {
+    "url": "https://openmaid.org/docs/",
+    "file": "pages/docs-index.html",
+    "title": "Modding guide | Open Maid",
+    "bytes": 68054
+  },
+  {
+    "url": "https://openmaid.org/docs/games/kamidori/",
+    "file": "pages/docs-games-kamidori.html",
+    "title": "Modding Kamidori | Open Maid",
+    "bytes": 122759
+  }
+]

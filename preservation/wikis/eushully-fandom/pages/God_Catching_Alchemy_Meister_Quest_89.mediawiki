@@ -1,0 +1,20 @@
+==Asmodeus<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Wil
+|-
+|Available
+|Chapter 9
+|-
+|Prerequisites
+|Clear Quest 88
+|-
+|Unlocks
+|Quest 90
+|-
+|Failure Condition
+|None
+|}
+This is the final Quest where you have to fight Asmodeus. Despite the description only reads to go to the Beshtora Seal in Yuidora Mine, the level will not immediately be unlocked. To unlock the level you beat the numerous level 70 NG+ levels.
+
+If you have beaten enough (you don't have to beat all of them) the level will be selectable.

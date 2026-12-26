@@ -1,0 +1,190 @@
+Item,,,Acc,,,Wpn,,
+No.,Recipe,Requirements,No.,Recipe,Requirements,No.,Recipe,Requirements
+1,Small Potion,-,1,Soldier Ring,Soldier Ring leveled,1,Beginner's Hammer,-
+2,Large Potion,"Craftsman, Synth C",2,Gladiator Ring,Gladiator Ring leveled,2,Battle Axe,Fledgling
+3,Small Ether,-,3,Iron Wall Ring,Iron Wall Ring leveled,3,Initiate's Hammer,"Fledgling, Workshop Lv 3"
+4,Large Ether,"Craftsman, Synth C",4,Fortress Ring,"Fortress Ring leveled, Synth D",4,Mithril Hammer,"Tradesman, Synth D"
+5,Small Stimulant,-,5,Tower Necklace,Tower Necklace leveled,5,Earth Axe,"Tradesman, Character Friendship, Workshop Lv 4, 40 Know, Synth D"
+6,Large Stimulant,"Craftsman, Synth C",6,Heaven Necklace,"Heaven Necklace leveled, Synth D",6,Crimson Seal,Monster Capture event
+7,Clarity Powder,Synth D,7,Shield Ring,Shield Ring leveled,7,Master's Hammer,"Master, Synth B"
+8,Smelling Salts,Synth D,8,Barrier Ring,"Barrier Ring leveled, Synth D",8,G. Master's Hammer,"G Master, Synth A"
+9,Rousing Powder,Synth D,9,Mining Bracelet,Q Investigate Sluicegate,9,Chamyl Hammer,"Artificer, Synth B"
+10,Antidote,Polluted Upstream clear,10,Fish Bracelet,Tradesman,10,Reyshia Hammer,"G Master, Synth S"
+11,Bravery Powder,Synth D,11,Magma Bracelet,Craftsman,11,Mifu Hammer,"Virtuoso, D Fox Shrine clear, Synth A"
+12,Plant Supplement,Q Crayl's Vitamins,12,Mole Bracelet,Artisan,12,Corrupt Axe,Fiend Princess joined
+13,Twin's Supplement,Q Twin's Vitamins,13,Rubber Bracelet,Artificer,13,Fairy Hammer,Fairy Princess joined
+14,Supplement λ,"Virtuoso, Q Twin's Vitamins λ",14,Hawkeye Bracelet,Virtuoso,14,Meister Hammer,"Meister, NG+"
+15,Supplement Ω,"Virtuoso, Q Twin's Vitamins Ω",15,Canceller Bracelet,Two specific clear bonuses,15,Colonel's Hammer,Huge Devil joined
+16,Eggplant Ramen,Q Eggplant Ramen,16,Gnome Necklace,Character Friendship,16,Hammer of the Gods,"Meister, NG+, 200 Know, 200 Sense"
+17,Egress Stone,Synth D,17,Undine Necklace,Character Friendship,17,Fox Flame Hammer,D Thunder Peak clear
+18,Teleport Stone,Synth A,18,Ifrit Necklace,Character Friendship,18,Legendary Hammer,"Meister, Synth M, Ultimate Recipe"
+19,Portal Stone,Synth C,19,Sprite Necklace,Character Friendship,19,Shell Battlehammer,"Meister, Synth M, Ultimate Recipe"
+20,Door Stone,Synth B,20,Angel Necklace,Character Friendship,20,The Annihilator,"Meister, Synth M, Ultimate Recipe"
+21,Light Pink Dye,Q Light Pink Dye,21,Demon Necklace,Character Friendship,21,Enchanted Knife,-
+22,Blue Orchid Dye,D Training Ground Clear,22,Iron Buckler,Initiate,22,Suzaku Sword,"Fledgling, D Flame Fox Den clear"
+23,Lilac Dye,Q River Polution,23,Soldier's Shield,Fledgling,23,Sui Iuris,"Fledgling, Workshop Lv 3"
+24,Mint Dye,D Training Ground Clear,24,Knight's Shield,Tradesman,24,Blue Dragon,"Fledgling, Workshop Lv 3, 30 Know"
+25,Crimson Stone,Chapter 2 begins,25,Mithril Shield,Craftsman,25,Beast Fang,"Tradesman, Uya Fox Joined, Synth D"
+26,Cobalt Stone,D Training Ground Clear,26,Reyshia Shiled,Master,26,Blue Fang,"Artificer, Character Friendship, Synth D"
+27,Violet Stone,Q River Polution,27,Leather Buckler,Fledgling,27,Flametongue,"Virtuoso, Character Friendship, Synth D"
+28,Beryl Stone,Q River Polution,28,Skin Shield,Tradesman,28,Mithril Sword,"Tradesman, Workshop Lv 4, Synth D"
+29,Ebony Stone,Chapter 3 begins,29,Carapace Shield,Craftsman,29,Naqua Ninja Blade,Research Northern Techniques
+30,Brown Cloth,D Training Ground Clear,30,Dragon Shield,Artisan,30,Rym Dragon Sword,"Artificer, Synth B"
+31,Blue Cloth,D Training Ground Clear,31,Angelwing Shield,Virtuoso,31,Mifu Dragon Sword,"Virtuoso, D Fox Shrine clear, Synth A"
+32,Red Cloth,Chapter 2 begins,32,Reaper Bane,D Thunder Peak clear,32,Reyshia Sword,"Master, Synth A"
+33,Green Cloth,D Training Ground Clear,33,Faithful Necklace,D Parallel Rivers clear,33,Zaulura,Character Friendship
+34,Fruit Spice,Q Fruit Spice,34,Bullseye Ring,D Boiling Sand clear,34,Haishel Sword,"NG+, Synth M"
+35,Alluring Perfume,Q Demon Thief,35,Piercing Bracelet,D Land of Regrets clear,35,Crescent Moon,"Virtuoso, Eastern Moon Leveled, Synth A"
+36,Plant Stimulant,Q Plant Stimulant,36,Desperation Bracelet,D Land of Regrets clear,36,Cutting Moon,"Meister, Cresent Moon Leveled, 200 Know, 200 Sense, Synth M"
+37,Honey Barrel,D Training Ground Clear,37,Beautiful Jewels,"Meister, D Land of Regrets clear, Synth M, 250 Sense",37,Kitchen Knife,"Meister, Synth M, Ultimate Recipe"
+38,Pumpkin Ornament,Q Shellfish,38,Saint's Necklace,"Meister, Ultimate Recipe, Synth M",38,B.N.H. Knife,"Meister, Synth M, Ultimate Recipe"
+39,Energy Vitamin,Q Prepare Substitutes,39,Red Mantle,"250 Sense, Leguna joined",39,Staff of Light,D Training Ground Clear
+40,Dazzling Ball,Q Anti-Angel Measures,40,Animation Stone,"250 Sense, Stone Golem joined",40,Tiger Bell,Fledgling
+41,Imp Tail,Q Anti-Angel Measures,,,,41,Mithril Staff,"Tradesman, Synth D"
+42,Heartmold Drug,Q Heartmold Drug,,,,42,Swanwing Staff,"Tradesman, Character Friendship,  Synth D"
+43,Fever Medicine,Q Fever Medicine,,,,43,Fossil Staff,"Craftsman, Synth C"
+44,Withering Medicine,Q Withering Medicine,,,,44,Slicer Staff,"Craftsman, Synth C"
+45,Seal Stone,Craftsman,,,,45,Halo Staff,"Artisan, Q Mishansel's Trial clear, Synth B"
+46,Pick-Me-Up,Q Pick-Me-Up,,,,46,Pumpkin Rod,"Artisan, Character Friendship, Synth B"
+47,Modesty Perfume,Q Modesty Perfume,,** Character Friendship means a character has to be at a certain level.,,47,Flametail,"Artisan, Character Friendship, Synth B"
+48,Waste Catalyst,Q Waste Catalyst,,   The character you need to level is not indicated because I don't remember.,,48,Rymscale Staff,"Artificer, Synth A"
+49,New Fever Drug,Q New Fever Drug,,"   To achive all game events, all characters should be levelled.",,49,Reyshia Rod,"G Master, Synth A"
+50,Detergent Ω,Q Ultimate Cleaner,,,,50,Mifuscale Rod,"Virtuoso, D Fox Shrine clear, Synth A"
+51,Warm Straw,Q Warm Straw,,,,51,Miracle Rod,"NG+, Synth S"
+52,Sword Kit,Q Sword Kit,,,,52,Frozen Staff,"NG+, Character Friendship, Synth M"
+53,Fabric Toughener,Fledgling,,,,53,Bell Staff,Relationship With Emelita
+54,Fabric Bracer,Tradesman,,,,54,Mage's Bell Staff,"Artisan, Bell Staff Leveled, Synth B"
+55,Fabric Fortifier,"Craftsman, Synth D",,,,55,Promise Staff,"Virtuoso, Mage's Bell Staff Leveled, Synth A"
+56,Fabric Enhancer,"Artisan, Synth D",,,,56,Queen's Staff,"Meister, Promise Staff Leveled, 200 Know, 200 Sense, Synth M"
+57,Fabric Wonder,"Artificer, Synth C",,,,57,Soulseal Staff,Q Soulseal Staff
+58,Fabric Miricle,"Virtuoso, Synth B",,,,58,Priestess's Staff,Q Mishansel's Escort clear
+,,,,,,59,Earth Mana Staff,"Fledgling, Q Mishansel's Escort clear, Synth D"
+,,,,,,60,Ocean Mana Staff,"Tradesman, Q Mishansel's Escort clear, Synth C"
+,,,,,,,,
+,,,,,,,,
+Wpn,,,Wpn,,,Wpn,,
+No.,Recipe,Requirements,No.,Recipe,Requirements,No.,Recipe,Requirements
+61,Volcano Mana Staff,"Craftsman, Q Mishansel's Escort clear, Synth B",121,Dark Fist,D Land of Regrets clear,181,Azure Sky Pipe,"NG+, Synth M"
+62,Temple Staff,"Artificer, Q Mishansel's Escort clear, Synth A",122,Diamond Fist,"Meister, Synth M, Ultimate Recipe",182,Earth Pipe,D Burning Sands clear
+63,Alaina's Staff,"Master, Q Mishansel's Escort clear, Synth S",123,Cat Gloves,-,183,Conflagration Pipe,"Meister, Synth M, Ultimate Recipe"
+64,Chamylfang Staff,D Burning Sands clear,124,White Cat Gloves,Tradesman,184,Beast Talon,-
+65,Zilterry Staff,"Meister, Synth M, Ultimate Recipe",125,Hot Blooded Gloves,Character Friendship,185,Soul Reaver,Character Friendship
+66,Seraphic Staff,"Meister, Synth M, Ultimate Recipe",126,Wolf Gloves,"Craftsman, Uya Fox Joined, Synth C",186,Undine Scythe,Character Friendship
+67,Age Rod,"Meister, Synth M, Ultimate Recipe",127,Fox Gloves,NG+,187,Reyshia Scythe,"G Master, Synth A"
+68,Folter Rod,"Meister, Synth M, Ultimate Recipe",128,Special Gloves,Character Friendship,188,Gospel Scythe,"NG+, Synth S"
+69,Wing Bow,D Training Ground clear,129,Cat Maid Gloves,"Q Automatic Broom clear, 200 Sense, Synth M",189,Karmic Scythe,"NG+, 200 Know, 100 Sense, Synth M"
+70,Reinforced Bow,Fledgling,130,Drill Gloves,"Meister, Synth M, Ultimate Recipe",190,Earth Scythe,D Burning Sands clear
+71,Rapid Bow,Tradesman,131,Rocky Gloves,D Parallel Rivers clear,191,Burial Scythe,"Meister, Synth M, Ultimate Recipe"
+72,Swanwing Bow,"Craftsman, Character Friendship",132,Chilly Gloves,D Parallel Rivers clear,192,Pinkwing Vacuum,Q Pinkwing Vacuum
+73,Sacred Bow,"Craftsman, Character Friendship",133,Toasty Gloves,D Burning Sands clear,193,Maid Vortex,Q Pinkwing Vacuum clear
+74,Mare Bow,"Craftsman, Character Friendship, Synth C",134,Shocky Gloves,D Burning Sands clear,194,Eushully Vortex,Q Pinkwing Vacuum clear
+75,Grazam,Research Northern Techniques,135,Shiny Gloves,D Thunder Peak clear,195,Stia Vortex,Q Stia Vortex
+76,Rym Bone Bow,"Artificer, Synth B",136,Gloomy Gloves,D Land of Regrets clear,196,Sand Vacuum,D Burning Sands clear
+77,Reyshia Bow,"G Master, Synth A",137,Demon Lord Gloves,"Meister, Synth M, Ultimate Recipe",197,Ice Vacuum,D Parallel Rivers clear
+78,Mifu Bone Bow,"Virtuoso, D Fox Shrine clear, Synth A",138,Mole Gloves,D Parallel Rivers clear,198,Orange Spira,D Thunder Peak clear
+79,Angel Bow,"Master, Character Friendship, Synth A",139,Jellyfish Gloves,D Parallel Rivers clear,199,Industrial Vacuum,D Land of Regrets clear
+80,Fallen Angel Bow,"Master, Character Friendship, Synth A",140,Salamander Gloves,D Burning Sands clear,200,Infini Spira,"Meister, Synth M, Ultimate Recipe"
+81,Ev-Yuichiri,"G Master, Character Friendship, Synth M",141,Electrode Gloves,D Burning Sands clear,201,Iron Kettle,Q Iron Kettle
+82,Archer Retel,"Craftsman, Relationship With Serawi",142,Bright Gloves,D Thunder Peak clear,202,Maid Kettle,Q Iron Kettle clear
+83,Alsel Retel,"Artisan, Archer Retel Leveled, Synth C",143,Darkflame Gloves,D Land of Regrets clear,203,Eushully Kettle,Q Iron Kettle clear
+84,Tortel Retel,"Virtuoso, Alsel Retel Leveled, Synth A",144,Genesis Gloves,"Meister, Synth M, Ultimate Recipe",204,Jidan Kettle,Q Iron Kettle
+85,Kinolas Retel,"Meister, Tortel Retel Leveled, 200 Know, 200 Sense, Synth M",145,Beast Fangs,-,205,Muddy Kettle,D Burning Sands clear
+86,One Ton Ball,D Shipwreck Coast clear,146,Icy Fangs,Character Friendship,206,Ice Water Kettle,D Parallel Rivers clear
+87,Edel Swordbow,D Parallel Rivers clear,147,Mithril Fangs,"Tradesman, Workshop Lv 4, 45 Know, Synth D",207,Hot Water Kettle,D Thunder Peak clear
+88,Sylph Parfaite,"Meister, Synth M, Ultimate Recipe",148,Bagre Fangs,"Craftsman, Character Friendship, Synth D",208,Stun Gun Kettle,D Land of Regrets clear
+89,Sister's Love,"Meister, Synth M, Ultimate Recipe",149,Flamebeast Fangs,Character Friendship,209,Infini Kettle,"Meister, Synth M, Ultimate Recipe"
+90,Brother's Love,"Meister, Synth M, Ultimate Recipe",150,Holy Fang,"Artisan, Character Friendship, Synth C",210,Iron Bucket,Q Iron Bucket
+91,Devil's Blue Sky,"Meister, Synth M, Ultimate Recipe",151,Reyshia Fangs,"G Master, Synth A",211,Maid Bucket,Q Iron Bucket clear
+92,Blue Crystal,-,152,Earth Fangs,D Land of Regrets clear,212,Eushully Bucket,Q Iron Bucket clear
+93,Earth Crystal,"Fledgling, Aht Joined",153,Ice Fangs,D Parallel Rivers clear,213,Balt Bucket,Q Balt Bucket
+94,Prism Crystal,"Craftsman, Synth D",154,Flame Fangs,D Thunder Peak clear,214,Sand Bucket,D Burning Sands clear
+95,Fire Crystal,Character Friendship,155,Gaptahl Fangs,"Meister, Synth M, Ultimate Recipe",215,Ice Bucket,D Parallel Rivers clear
+96,Obsidian Crystal,"Artificer, Synth C",156,Saerav Fangs,"Meister, Synth M, Ultimate Recipe",216,Charcoal Bucket,D Thunder Peak clear
+97,Magnetic Crystal,"G Master, Synth A",157,Partisan,-,217,Stun Gun Bucket,D Land of Regrets clear
+98,Princess Crystal,"Character Friendship, Synth S",158,Glistening Halberd,"Tradesman, Character Friendship, Synth D",218,Infini Bucket,"Meister, Synth M, Ultimate Recipe"
+99,Ten Ton Ball,"NG+, Synth S",159,Fire Partisan,"Craftsman, Character Friendship, Synth D",219,Iron Fan,Q Iron Fan
+100,Silver Crystal,"NG+, 200 Know, 200 Sense, Synth M",160,Dark Partisan,"Craftsman, Character Friendship, Synth D",220,Maid Fan,Q Iron Fan clear
+101,Seraph Crystal,D Parallel Rivers clear,161,Partisan of Light,"Artisan, Synth B",221,Eushully Fan,Q Iron Fan clear
+102,Crystal Ball,"Meister, Synth M, Ultimate Recipe",162,Earth Dragon Spear,"Artificer, Synth A",222,Rail Fan,Q Rail Fan
+103,Rock Claws,-,163,Yatagarasu Spear,Character Friendship,223,Erde Fan,D Burning Sands clear
+104,Mystic Beast Claws,Fledgling,164,Auela Spear,"NG+, Synth S",224,Cold Wind Fan,D Parallel Rivers clear
+105,Electric Claws,"Fledgling, Character Friendship",165,Valkyrie Halberd,"NG+, 200 Know, 100 Sense, Synth M",225,Sparkling Fan,D Thunder Peak clear
+106,Mithril Claws,"Tradesman, Workshop Lv 4, 45 Know, Synth D",166,Twin Edge Halberd,"NG+, 180 Know, Synth S",226,Black Petal Fan,D Land of Regrets clear
+107,Insect Claws,"Artisan, Synth C",167,Stasia Lance,"Meister, Synth M, Ultimate Recipe",227,Infini Fan,"Meister, Synth M, Ultimate Recipe"
+108,Icy Claws,"Virtuoso, Synth B",168,Spirit Lance,"Meister, Synth M, Ultimate Recipe",,,
+109,Reyshia Claws,"G Master, Synth A",169,Marsterria Spear,"Meister, Synth M, Ultimate Recipe",,,
+110,Watcher Claws,Synth S,170,Wooden Pipe,-,,,
+111,Dragon Claws,"NG+, 200 Know, 100 Sense, Synth M",171,Iron Pipe,-,,,
+112,Magma Knuckle,D Thunder Peak clear,172,Black Pipe,"Q Meet Sharty's Sister clear, Synth C",,,
+113,Cygnus Claws,D Land of Regrets clear,173,Acrid Pipe,Synth C,,,
+114,Black Knuckle,D Land of Regrets clear,174,Chilling Pipe,"Character Friendship, Synth B",,,
+115,Brass Knuckles,"Meister, Synth M, Ultimate Recipe",175,Senko Pipe,"99 Know, 100 Sense, Synth B",,,
+116,Earth-mover Fist,D Parallel Rivers clear,176,Elegant Pipe,"120 Know, 120 Sense, Synth A",,,
+117,Crab Claw,D Parallel Rivers clear,177,Silver Pipe,"150 Know, 150 Sense, Synth A",,,
+118,Flame Fist,D Burning Sands clear,178,Reyshia Pipe,"G Master, Synth A",,,
+119,Thunder Fist,D Burning Sands clear,179,Bewitching Pipe,"Virtuoso, Character Friendship, Synth S",,,
+120,Shining Fist,D Thunder Peak clear,180,Lucky Pipe,"NG+, Synth S",,,
+,,,,,,,,
+,,,,,,,,
+Furn,,,Furn,,,Other,,
+No.,Recipe,Requirements,No.,Recipe,Requirements,No.,Recipe,Requirements
+1,Small Bookshelf,-,61,The Mess,Synth B,1,Good Stone,Tradesman
+2,Large Bookshelf,"Room Lv 3, Synth D",62,Blacksmith Tools,-,2,Refined Stone,Artisan
+3,Gorgeous Bookshelf,"Room Lv 5, Synth C",63,Kiln,"Relationship with Emelita, Workshop Lv 2",3,Grade A Stone,Virtuoso
+4,Hard Bed,-,64,Lamp,"Relationship with Emelita, Workshop Lv 3",4,Good Clay,Tradesman
+5,Soft Bed,"Room Lv 3, Synth D",65,Anvil,Synth D,5,Refined Clay,Artisan
+6,Heavenly Bed,"Room Lv 5, Synth C",66,Barrel,-,6,Grade A Clay,Virtuoso
+7,Plain Screen,-,67,Pair of Barrels,Synth D,7,Good Wood,Tradesman
+8,Designer Screen,Synth C,68,Barrel Pile,Synth C,8,Refined Wood,Artisan
+9,Elegant Screen,Synth A,69,Automatic Sewer,"NG+, 150 Know, Synth C",9,Grade A Wood,Virtuoso
+10,Cheap Pot,Q Create an Earthman clear,70,Loom,"NG+, 200 Know, Synth D",10,Good Soil,Tradesman
+11,Fancy Pot,"Q Create an Earthman clear, Synth C",71,Blueprint Frame,"NG+, 150 Know, Synth C",11,Refined Soil,Artisan
+12,Exquisite Vase,"Q Create an Earthman clear, Synth D",72,Magical Blueprint,"NG+, 200 Know, Synth A",12,Grade A Soil,Virtuoso
+13,Northern Armor,Research Northern Techniques,73,Magical Projector,Character Friendship,13,Particleboard,-
+14,Broom,Q Pinkwing Vacuum clear,74,Fire Buckets,-,14,Fiberboard,Tradesman
+15,Automatic Broom,Q Automatic Broom,75,Fire Well,Synth C,15,Plywood,Artisan
+16,Fruit Box,NG+,76,Magic Cauldron,Character Friendship,16,Furniture Board,Virtuoso
+17,Fruit Boxes,NG+,77,Magic Cultures,Character Friendship,17,Rainbow Thread,"Initiate, 30 Knowledge"
+18,Fruit Box Stack,NG+,78,Study Desk,"200 Know, Synth C",18,Elemental Essence,Synth D
+19,Weights,Key Item Warrior Proof obtained,79,Dissection Desk,"250 Know, Synth A",,,
+20,Barbell,Key Item Warrior Proof obtained,80,Operating Table,Character Friendship,,,
+21,Total Package,Key Item Warrior Proof obtained,81,Hot Spring,Purchase at D Lake of Souls,,,
+22,Hanging Scroll,Synth C,82,Mysterious Seeds,Purchase at D Lake of Souls,,,
+23,Fancy Scroll,Synth B,83,Soybean Garden,D Training Grounds clear,,,
+24,Impressive Scroll,Synth A,84,Weedy Garden,D Training Grounds clear,,,
+25,Clerk's Bed,250 Know,85,Earth Kiln,Purchase at D Lake of Souls,,,
+26,Wooden Shelves,-,86,Fountain,Purchase at D Lake of Souls,,,
+27,Iron Shelves,"Store Lv 3, 30 Know, 30 Sense, Synth D",87,Ramen Stall,Purchase at D Lake of Souls,,,
+28,Extravagant Shelf,"Store Lv 5, 70 Know, 70 Sense, Synth C",88,Small Tent,-,,,
+29,Wooden Box,-,89,Camping Tent,Synth C,Key,,
+30,Wooden Boxes,Synth D,90,Animal Pen,"NG+, 150 Know, 150 Sense",No.,Recipe,Requirements
+31,More Wooden Boxes,Synth C,91,Cowshed,"NG+, 200 Know, 200 Sense",1,Bronze Key,"Craftsman, Synth D"
+32,A Fire Hazard,Synth B,92,Cypress Garden,Q Forest Revival clear,2,Silver Key,"Virtuoso, Synth A"
+33,Weapon Stand,-,93,Brown Mulberry,v2.0 Extra Dungeon Clear,3,Gold Key,"NG+, Synth S"
+34,Iron Weapon Stand,"Store Lv 3, 30 Know, 30 Sense, Synth D",94,Blue Mulberry,v2.0 Extra Dungeon Clear,4,Gnome Stone,Q Create an Earthman
+35,Gold Weapon Stand,"Store Lv 5, 70 Know, 70 Sense, Synth C",95,Red Mulberry,v2.0 Extra Dungeon Clear,5,Water Purifier,Q Lake Shisetika Project
+36,Wooden Counter,-,96,Green Mulberry,v2.0 Extra Dungeon Clear,6,Impurity Cleanser,Q Aht's impurities
+37,Iron Counter,"Store Lv 3, 30 Know, 30 Sense, Synth D",97,White Mulberry,v2.0 Extra Dungeon Clear,7,Beautiful Necklace,Q Beautiful Necklace
+38,Ornate Counter,"Store Lv 5, 70 Know, 70 Sense, Synth C",98,Black Mulberry,v2.0 Extra Dungeon Clear,8,Beautiful Ring,Q Beautiful Ring
+39,Simple Desk,Q Crayl's Request,99,Earth Cage,"Q Trap Clear, 30 Worms Killed",9,Gift Wine,Q Present
+40,Nice Desk,"Q Crayl's Request, 40 Know, 40 Sense, Synth D",100,Lightning Cage,"Q Trap Clear, 30 Gutehounds Killed",10,Wedding Dress,Q Wedding Dress
+41,Lovely Desk,"Q Crayl's Request, 80 Know, 80 Sense, Synth C",101,Water Cage,"Q Trap Clear, 30 Segpents Killed",11,Charcoal Catalist,Q Charcoal Catalist
+42,Bargain Box,-,102,Fire Cage,"Q Trap Clear, 30 Hellhounds Killed",12,Purifier Core,Q Purifier Core
+43,Chest,Synth D,103,Werewolf Cage,"Q Trap Clear, 30 Werewolves Killed",13,New Purifier,Q New Purifier
+44,Treasure Chest,Synth C,104,Dragon Cage,"Q Trap Clear, 30 Chamyl Dragons Killed",14,Dragon Saddle,Q Saddle Making
+45,Simple Carpet,-,105,Trap,Q Trap,15,Spirit Vessel,Q Prepare Substitutes
+46,Weapon Showcase,"Store Lv 3, 50 Know",106,Spring Trap,"Q Trap Clear, 30 Tainted Saerav Killed",16,Stoneworking Tools,Q Stoneworking
+47,Shield Showcase,"Store Lv 3, 50 Know",107,Humane Trap,"Q Trap Clear, 30 Cave Trolls Killed",17,Grinding Stone,Q Stoneworking
+48,Replica Armor,Research Northern Techniques,108,Carnivorous Plant,Q Forest Revival clear,18,Alert Powder,Q Alert Powder
+49,Cannon,Research Northern Techniques,109,Venus Flytrap,v2.0 Extra Dungeon Clear,19,Crimson Aegis,Q Crimson Aegis
+50,Bookshelf,50 Know,,,,,,
+51,Cataloged Shelf,50 Know,,,,,,
+52,Portable Toilet,250 Know,,,,,,
+53,Fake Guard,D Land of Regrets clear,,,,,,
+54,Fake Soldier,D Land of Regrets clear,,,,,,
+55,Fake Knight,D Land of Regrets clear,,,,,,
+56,Cauldron,Relationship with Emelita,,,,,,
+57,Workbench,Relationship with Emelita,,,,,,
+58,Box,Relationship with Emelita,,,,,,
+59,Boxes,Synth D,,,,,,
+60,More Boxes,Synth C,,,,,,

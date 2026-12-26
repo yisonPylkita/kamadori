@@ -1,0 +1,71 @@
+
+
+==Guild Test Area==
+
+[[File:G_GuildTestArea.jpg|thumb|Guild Test Area]][[File:Guild_Test_Area.jpg|thumb]]
+
+A convenient mine for the final exam to become an alchemist. Many support facilities make it easy to collect materials here.
+
+==Gathering==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px; height: 200px;"
+! colspan="2" style="height:50px;"|
+==='''E1 [6]'''===
+|-
+| style="width:120px;text-align:center;"|Stone
+| style="text-align:right;"|~'''2.4'''/day
+|-
+| style="width:120px;text-align:center;"|Ore
+| style="text-align:right;"|<span style="text-align:right;">~'''2.4'''/day</span>
+|-
+| style="width:120px;text-align:center;"|Corshino Steel
+| style="text-align:right;"|~ '''1.2'''/day
+|}
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''H1 [5]'''===
+|-
+| style="width:120px;"|Green Grass
+| style="text-align:right;"|~ '''2'''/day
+|-
+| style="width:120px;"|Brown String
+| style="text-align:right;"|~ '''3'''/day
+|}
+
+==Monsters==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+! scope="col"|Monster
+! scope="col"|Amount
+|-
+|Greyhound
+|1
+|-
+|Fang Bat
+|2
+|-
+|Green Putetto
+|2+w(x6)
+|}
+
+====Treasure====
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+! scope="col"|Treasure
+|-
+|Small Potion x2 (treasure)
+|-
+|Soldier Ring (chest)
+|}
+====Bonus====
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+! scope="col"|Bonus
+! scope="col"|Reward
+|-
+|100% Control
+|Santoeril (100)
+|-
+|Stage Clear
+|Evaluation (10)
+|-
+|Capture all Deploy Gates
+|Jupiter Stone (1)
+|}
+[[Category:God Catching Alchemy Meister guides]]

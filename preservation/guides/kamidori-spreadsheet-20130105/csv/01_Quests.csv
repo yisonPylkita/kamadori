@@ -1,0 +1,178 @@
+#,Title,Route,Reward,Begin,Requirements,Clear,Fail,Notes
+1,Yuela's Sword,,None,Prologue,,,None,
+2,Light Pink Dye,,"200S, Azure Fruit x10, Green Fruit x10,
+Yellow Fruit x10",Prologue,,,None,
+3,Fruit Spice,,"300S, Stone x2, Clay x2, Wood x2, Soil x2",Prologue,,,None,
+4,Withering Medicine,,"2000S, Ornamental Sword",Ch 1,"Emelita lv5, Quest 23 & 27 clear,
+Reaper not defeated",,10 Days,
+5,Underground Lake,,"5000S, Floating Stone x3",Ch 3,,,None,
+6,Reaper,,20000S,Ch 3,"Store lv 4, Workshop lv 4 ???",,None,
+7,Lost Chisel,,"Good Stone, Good Clay, Good Wood, Good Soil",Ch 3,,,None,
+8,Tengu,Yuela,"4000S, Antique Jar",Ch 5,,,None,
+9,Pick-Me-Up,Emelita,"5000S, Honey Pot",Ch 4,,,None,
+10,Modesty Perfume,Emelita,"5000S, Fishbowl",Ch 4,,,None,
+11,Present,Emelita,"7000S, Chilled Honey Pot",Ch 5,,,None,
+12,Wedding Dress,Emelita,"10000S, Lovers Futon",Ch 6,,,None,
+13,Monster Investigation,Emelita,5000S,Ch 5,,,None,
+14,Fever Medicine,Serawi,"1000S, Brown String x4, Blue String x4,
+Red String x4, Green String x4",Ch 5,,,None,
+15,New Fever Drug,Serawi,3000S,Ch 8,,,None,
+16,Heartmold Drug,Emelita,None,Ch 9,,,None,
+17,Waste Catalyst,Serawi,None,Ch 5,,,None,
+18,Raka Village,Yuela,"8000S, Neptune Stone x2",Ch 7,,,None,
+19,River Pollution,,"100S, Fish Skeleton, Ammonite Fossil",Ch 2,,,None,
+20,Illegal Dumping,Serawi,3000S,Ch 5,,,None,
+21,Kalenri's Floodgates,Serawi,"5000S, Venus Stone x2",Ch 6,,,None,
+22,Retake Floodgates,Serawi,"10000S, Minerva Stone x2",Ch 8,,,None,
+23,Create an Earthman,,None,Ch 1,,,None,
+24,Clean Aht,,None,Ch 4,"Wil Lv12, Aht Lv10","Ch5, Quest 25 Clear",None,
+25,Aht's Impurities,,None,Ch 5,"Wil Lv18, Aht Lv15",None,None,Required on Emi Route
+26,Aht's Worries,,"Firewood Log, Gorgon Gem",Ch 6,"Emelita Lv28, Aht Lv24","Ch7, Aht Lv26",Ch 9 Begins,
+27,Investigate Shisetika,,"200S, Branches x5, Ivy x5, Ripe Apple x5",Ch 1,,,Ch 4 Begins,
+28,Speak with Suina,,None,Ch 1,Wil Lv5,,Ch 4 Begins,
+29,Clean Lake Shisetika,,3000S,Ch 4,"Wil Lv14, Suina Lv11","Ch6, Quest 30 clear, Wil Lv27, Suina Lv17",Ch 8 Begins,Required on Serawi Route
+30,Lake Shisetika Project,,None,Ch 4,"Quest 29 Active, Wil Lv16, Suina Lv12",,Ch 7 Begins,
+31,Charcoal Catalyst,Serawi,5000S,Ch 4,,,None,
+32,Purifier Core,Serawi,10000S,Ch 7,,,None,
+33,New Purifier,Serawi,"20000S, Red Crystal x3, Blue Crystal x3,
+Golden Crystal x3, Purple Crystal x3",Ch 7,,,None,
+34,Investigate the Incident,,None,Ch 7,"Quest 29 Clear, Suina Lv22",,None,"If on Serawi route, Quest 33 Clear too"
+35,Confront Lacus Lenia,,None,Ch 7,Quest 34 Clear,,None,
+36,Investigate Mischief,,"200S, White Stone x5, White String x5",Ch 1,,,Ch 4 Begins,
+37,Investigate the Yuichuri,,None,Ch 1,Quest 36 Clear,,None,
+38,Crayl's Request,,Yuichiri Nectar,Ch 2,Wil Lv8,Wil Lv10,Ch 4 Begins,
+39,Forest of Souls,,Pegasus Gem,Ch 2,Quest 38 Clear,,None,
+40,Talk to Crayanne,,None,Ch 2,Quest 39 Clear,,Ch 7 Begins,
+41,Crayl's Supplement,,"Gallstones x10, White Grass x10, Ore x10",Ch 4,Crayl Lv12,"Ch6, Wil Lv23, Crayl Lv16",Ch 7 Begins,"Must synthesize item, then reach the clear requirements listed here"
+42,Rescue Crayanne,,"Yuichiri Honey, Flower Garden",Ch 6,Quest 41 Clear,,Ch 7 Begins,
+43,Twin's Supplement,,Vegetable Garden,Ch 6,Crayanne Lv28,,Ch 9 Begins,
+44,Twin's Supplement λ,,Beet Garden,Ch 7,"Quest 43 Clear, Crayl Lv24, Crayanne Lv30",,None (End of Ch 9),
+45,Twin's Supplement Ω,,"Autumn Garden, Yuichiri Honey, Yuichiri Nectar",Ch 7,Quest 44 Clear,,None (End of Ch 9),
+46,Demon Thief,,"500S, Evening Primrose x3, Aromatic Herbs x3",Ch 2,Wil Lv9,,Ch 5 Begins,Required on Emelita Route
+47,Beautiful Necklace,,Nyx Gem,Ch 3,Sharty Lv12,,Ch 7 Begins,"On first games, materials needed not available until chapter 6"
+48,Beautiful Ring,,Potted Corpse,Ch 7,Sharty Lv23,,Ch 9 Begins,
+49,Meet Sharty's Sister,,None,Ch 7,Quest 48 Clear,,Ch 9 Begins,
+50,Glass Sculpture,,"2000S, Sacred Charm",Ch 2,Wil Lv8,,Ch 4 Begins,
+51,Plant Stimulant,,Potted Fern,Ch 2,Quest 50 Clear,,Ch 4 Begins,
+52,Promise with the Angel,,"Iris Gem, Hawkeye Bracelet, Wing Bracelet",Ch 2,Quest 51 Clear,"Ch 8, Quest 53 Clear, Melodiana Lv35",None (end of Ch 9),
+53,Trial at the Cliff,,Peach Kimono,Ch 7,Melodiana Lv 25,,Ch 9 Begins,
+54,Flame Foxes,,"500S, Simple Carpet",Ch 2,Wil Lv7,,Ch 5 Begins,
+55,Misunderstanding,,Sacred Rope,Ch 2,Quest 54 Clear,"Ch5, Quest 59 Clear",Ch 7 Begins,
+56,A Good Drink,,None,Ch 2,Quest 54 Clear,,Ch 5 Begins,
+57,A Good Drink 2,,None,Ch 2,Quest 56 Clear,,Ch 5 Begins,
+58,A Good Drink 3,,None,Ch 2,Quest 57 Clear,Ch5,Ch 7 Begins,"Unlike the rest of the chain, can only be completed as early as Chapter 5."
+59,Clear the Saerav,,"1000S, Blue Stone x10, Red Stone x10",Ch 4,Quest 55 Clear,,Ch 6 Begins,
+60,Collect Shadowfire Gems,,Emperor Kimono,Ch 5,Quest 57 and 59 Clear,,Ch 7 Begins,
+61,Akuko,,Cerberus Gem,Ch 7,,,Ch 9 Begins,
+62,Shrine of Flame,,"Splendid Futon, Fluffy Futon",Ch 7,Quest 61 Clear,,Ch 9 Begins,
+63,Investigate Elkaren,,"1500S, Blue Stone x5, Pearl Stone x2",Ch 4,,,Ch 6 Begins,
+64,Investigate the Creature,,5000S,Ch 4,Quest 63 Clear,Quest 70 Clear,None,Can indirectly fail by Quest 70 becoming unavailable
+65,Substitute Shells,,None,Ch 4,Collect offerings for creature,,Ch 7 Begins,
+66,Prepare Substitutes,,None,Ch 5,"Quest 65 Clear, Wil Lv22",,Ch 9 Begins,
+67,Prepare Substitutes,,None,Ch 6,"Quest 66 Clear, Wil Lv24",,Ch 9 Begins,
+68,Collect Stone,,None,Ch 6,Quest 67 Clear,,Ch 9 Begins,
+69,Stone Working,,None,Ch 6,Quest 68 Clear,,Ch 9 Begins,
+70,Complete the Altar,,,Ch 6,Quest 69 Clear,"Ch7, Wil Lv35",None,
+71,Escort the Merchants,,8000S,Ch 5,,Wil Lv20,Ch 7 Begins,Required on Serawi Route
+72,Dragon Hunt,,10000S,Ch 6,"Quest 71 Clear, Wil Lv27",,Ch 8 Begins,Required on Serawi Route
+73,Search for Gantz,,"10000S, Bamboo Kimono, Pegasus Gem",Ch 6,Quest 72 Clear,"Ch7, Wil Lv30",Ch 9 Begins,"Required on Serawi Route
+Rich merchant's gets you a Ful's Mill and 2 x 30k treasure later."
+74,Saddle Making,,None,Ch 8,"Quest 73 Clear, Wil Lv37",,None,
+75,Misanshel's Trial,,None,Ch 5,Melodiana Lv15,"Wil Lv22, listed materials in inventory",Ch 7 Begins,Required on Yuela Route
+76,Anti-Angel Measures,,"10000S, Splendid Bed",Ch 6,"Quest 75 Clear, Wil Lv28",,Ch 8 Begins,Required on Yuela Route
+77,Misanshel and Yuidora,,None,Ch 7,"Quest 76 Clear, Wil Lv34",,Ch 9 Begins,Required on Yuela Route
+78,New Reaper,,10000S,Ch 6,Yuela Lv27,,Ch 8 Begins,
+79,The Reaper's Return,,30000S,Ch 6,"Quest 78 Clear, Yuela Lv30",,Ch 8 Begins,
+80,Reaper Hunt,,"Cardboard Box, Cardboard Boxes,
+Cardboard Stack",Ch 7,"Quest 79 Clear, Yuela Lv33",,Ch 9 Begins,
+81,Alert Powder,NG+,None,* Ch 3,"Runic Forest Ruins - Ancient Ruins
+Treasure obtained (NG+)",,None,
+82,Mercy Light Valley,NG+,None,* Ch 3,Quest 81 Clear,,None,
+83,Fiend Princess,NG+,None,,"Treasure in Chaotic Warground
+Free Map obtained (Ch 6)",None,None,
+84,Entering New Territory,NG+,None,Ch 1,,"Wil level 50, Recruit Aht, Suina, Crayl, Uya, and Melodiana",Becomes impossible to recruit any of the Characters,
+85,Exploration,NG+,None,Ch 3,Quest 84 Clear,,Unable to satisfy entrance conditions,
+86,Regroup and Reinforce,NG+,None,Ch 3,Quest 85 Clear,"Wil level 60, Recruit Crayanne, Kohakuren, Elizasleyn, Paraskevas,
+Gaptahl and Ragsmuena",Becomes impossible to recruit any of the Characters,
+87,Devil in the Ruins,NG+,None,Ch 8,Quest 86 Clear,,None,
+88,Ancient Knowledge,NG+,None,Ch 9,Quest 87 Clear,,None,"All synthed items must be in inventory, not equipped/placed"
+89,Asmodeus,NG+,None,,Quest 88 Clear,,None,Clear NG+ dungeons in mine to unlock more
+90,Speak with Asmodeus,NG+,None,,Quest 89 Clear,,None,
+91,Operation Skinship,NG+,None,,Quest 90 Clear,,None,
+92,Automatic Broom,NG+,"5000S, Sewing Stand",Ch 1,,"Automatic Broom in inventory, deliver to Eushully's House",None,Obtain EU card
+93,Pinkwing Vacuum,NG+,"5000S, Potted Pine",,Quest 92 Clear,"Pinking Vacuum in inventory, deliver to Eushully's House",None,
+94,Iron Kettle,NG+,"5000S, Mysterious Plant",,Quest 92 Clear,"Iron Kettle in inventory, deliver to Eushully's House",None,
+95,Iron Bucket,NG+,"5000S, Very Cute Flower",,Quest 92 Clear,"Iron Bucket in inventory, deliver to Eushully's House",None,
+96,Iron Fan,NG+,"5000S, Gorgeous Plant",,Quest 92 Clear,"Iron Fan in inventory, deliver to Eushully's House",None,
+97,Ultimate Cleaner,NG+,"20000S, Pink Pillow",,Eushully Lv55,"Ultimate Cleaner in inventory, deliver to Eushully's House",None,
+98,Eggplant Ramen,NG+,"20000S, Love Pillow",,Black Eushully Lv55,"Eggplant Ramen in inventory, deliver to Eushully's House",None,
+99,Warm Straw,NG+,"20000S, Blue Pillow",,Anastasia Lv55,"Warm Straw in inventory, deliver to Eushully's House",None,
+100,Blade Upkeep Kit,NG+,"20000S, Fiery Pillow",,Ms. Eukleia Lv55,"Blade Upkeep Kit in inventory, deliver to Eushully's House",None,
+101,Stia Vortex,NG+,"20000S, Round Table",,Quest 97 Clear,Synthesize Stia Vortex,None,
+102,Jiden Kettle,NG+,"30000S, Square Table",,Quest 98 Clear,Synthesize a Jiden Kettle,None,
+103,Balt Bucket,NG+,"30000S, Mah Jong Table",,Quest 99 Clear,Synthesize a Balt Bucket,None,
+104,Rail Fan,NG+,"30000S, Kotatsu",,Quest 100 Clear,Synthesize a Rail Fan,None,
+105,Demonfolk Rumors,NG+,None,Ch 2,,,Ch 9 Begins,Listen to all bar rumors in Ch2-5 to clear
+106,Spatial Rift,NG+,20000S,Ch 5,Quest 105 Clear,,Ch 9 Begins,
+107,Soulseal Staff,NG+,30000S,Ch 5,Quest 106 Clear,Install Hot Spring in Yard,Ch 9 Begins,
+108,Wailing Legion,NG+,50000S,Ch 5,Quest 107 Clear,,Ch 9 Begins,Unlocks Lyphia and Evelyn for new games.
+109,Shipwreck,NG+,15000S,Ch 3,,Go to Shipwreck Coast,Ch 9 Begins,Unlock Roka for new games.
+110,Crimson Aegis,NG+,30000S,Ch 6,Quest 109 Clear,Synthesize Crimson Aegis,Ch 9 Begins,Must write back to Roka
+111,Orange Jellies,NG+,"1000S, Small Potion x5, Stimulant x5, Ether x5",Ch 2,"Spend 5000 at Church,
+Melodiana/Hannah Events viewed","Orange Jelly x5 in inventory, deliver to Hannah",None,"Orange Putettos spawn after this quest starts in
+Wood of Mana/Southern Shore/Volcano Path"
+112,Church Escort,NG+,"5000S, Sacred Charm x5",,"Spend 10,000 at Church, Quest 111 Clear,
+Melodiana joined",Mountain Path map clear,None,
+113,Escort to Misanshel,NG+,"10000S, Minerva Stone x2, Neptune Stone x2,
+Venus Stone x2",,"Spend 80,000 at Church, Quest 112 Clear,
+Elizasleyn joined",Eternal Sanctuary map clear,None,
+114,Monster at the Lake,Append 2.0,Street Magician,Ch 3,Quest 118 Clear,Defeat lvl 90 Garuda at Western Shore,6 Days,
+115,Mana of the Mine,Append 2.0,Fortune Teller,Ch 3,Quest 114 Clear,Defeat lvl 90 Erdgeist in Sediment Corridor,3 Days,
+116,Giant in the Forest,Append 2.0,Psychic,Ch 3,Quest 115 Clear,Defeat lvl 90 Gigas at Peaceful Grounds,6 Days,
+117,Serpent at the Cliff,Append 2.0,Clothesline,Ch 3,Quest 116 Clear,Defeat lvl 90 Quetzalcoatl at Mountain in the Sky,6 Days,
+118,Bridge Repairs,Append 2.0,Bowling Ball,Ch 3,,"Wood x20, Good Wood x20 in inventory,
+Go to Forest of Souls and step on event square",10 Days,
+119,Spice Order,Append 2.0,Abstract Sculpture,Ch 7,,"Fruit Spice x50 in inventory, go to Bar",25 Days,
+120,Fruit Mix,Append 2.0,Autumn Bench,Ch 7,Quest 119 Clear,"50 Azure, Green and Yellow Fruit in inventory, go to Bar",30 Days,
+121,New Barrels,Append 2.0,Wonder Kitchen,Ch 7,Quest 120 Clear,"10 Barrels, Pair of Barrels and Barrel Piles in inventory, go to Bar",30 Days,NG+
+122,Tian's Invention,Append 2.0,Ojizou-Sama,Ch 7,Quest 121 Clear,"100,000 cash on hand",None,"Bugged quest. Enter dungeons 5 times to 'pass' time.
+Required cash must be on hand AFTER paying"
+123,Tian's Invention 2,Append 2.0,Bosatsu-sama,Ch 7,Quest 122 Clear,"500,000 cash on hand",None,"Bugged quest. Enter dungeons 5 times to 'pass' time.
+Required cash must be on hand AFTER paying"
+124,Tian's Invention 3,Append 2.0,Daibutsu-sama,Ch 7,Quest 123 Clear,"1,000,000 cash on hand",None,"Bugged quest. Enter dungeons 5 times to 'pass' time.
+Required cash must be on hand AFTER paying"
+125,Jewel Collection,Append 2.0,Rabbit Stump,Ch 8,,"Topaz x5, Sapphire x5, Emerald x5 in inventory",60 Days,Unlocks more items for sale in church
+126,Angel Study,Append 2.0,Hibernation Beds,Ch 8,Quest 125 Clear,"Angel Feathers x20, Angel Halos x20, Angel Essences x20 in inventory",60 Days,Unlocks more items for sale in church
+127,Hannah's Stock,Append 2.0,Angel Poster,Ch 8,Quest 126 Clear,Blue Liquid x20 in inventory,60 Days,Unlocks more items for sale in church
+128,Hannah's Stock 2,Append 2.0,Mirror,Ch 8,Quest 127 Clear,"Pearl Stones x10, Undine Tears x10, Chunks of Ice x10,
+Magic Sand x10 in inventory",60 Days,Unlocks more items for sale in church
+129,Intruders,Append 2.0,Songbird Cage,Ch 9,Clear Wil's Gauntlet in Arena,,10 Days or defeat (not game over),
+130,Weapon Making,Append 2.0,"Training Ring, Parrot Cage",Ch 9,Quest 129 Clear,,10 Days,"Items must be in inventory, not placed"
+131,Jane's Challenge,Append 2.0,"Wrestling Ring, Nightingale Cage",Ch 9,Quest 130 Clear,,Defeat (not game over),
+132,Jane's Challenge 2,Append 2.0,Alien Specimen,Ch 9,Quest 131 Clear,,Defeat (not game over),
+133,Present for a Girl,Append 2.0,Adult Poster,Ch 9,Quest 131 Clear,Rainbow Shell x5,30 Days,
+134,New Spears,Append 2.0,Demon Guard,Ch 7,Quest 147 Clear,"Partisan x10 in inventory, go to Wil's house",25 Days,
+135,New Shields,Append 2.0,Ultimate Guard,Ch 7,Quest 134 Clear,"Knight Shield x10 in inventory, go to Wil's house",25 Days,
+136,Magical Girl,Append 2.0,Puppeteer,Ch 8,Quest 128 Clear,Pumpkin Rod in inventory,10 Days,
+137,Witch Dream,Append 2.0,Puppet Troupe,Ch 8,Quest 136 Clear,Magic Broom in inventory,10 Days,Mutated Broom
+138,Ancient Dolls,Append 2.0,Manly Poster,Ch 8,Quest 137 Clear,"Mysterious Doll x3, Cactus Figure x3 in inventory",20 Days,
+139,Cat's Cradle,Append 2.0,"Himegari Poster, Battle Goddess Poster",Ch 8,Quest 137 Clear,Rainbow Thread x10 in inventory,30 Days,
+140,Colorful Cloth,Append 2.0,Beautiful Mirror,Ch 7,Quest 143 Clear,"Blue/Brown/Red/Green Cloth x10 in inventory, go to Wil's house",30 Days,
+141,Workshop Shelves,Append 2.0,Magic Mirror,Ch 7,Quest 140 Clear,Large Wardrobe in inventory,30 Days,Mutated Large Bookshelf
+142,Trapping,Append 2.0,"Frozen Hammer, Ice Crag",Ch 3,Quest 117 Clear,"Kill 100 Greyhounds, Invent a trap",None,"Required materials to finish are in level 90 dungeon.
+Unlocks other furniture for killing 30 of various monsters. Recipe 99 - 107"
+143,Present for a Wife,Append 2.0,"Herbal Path, Great Eagle Roost",Ch 7,Quest 49 Clear,Sanctified Necklace in inventory,10 Days,Mutated Angel Necklace
+144,Shell Charms,Append 2.0,"Serving Doll, Adding Machine",Ch 7,Quest 124 Clear,Ammonite Fossil x50 in inventory,15 Days,
+145,Temperature Issues,Append 2.0,"Megalith Guard, Industrial Lathe",Ch 7,Quest 144 Clear,Blizzard and Inferno Necklaces in inventory,20 Days,Mutated Ifrit and Undine Necklaces
+146,Noble's Order,Append 2.0,"Iron Guard, Solar Generator",Ch 7,Quest 145 Clear,"Elegant Screen x3, Exquisite Vase x3, Impressive Scroll x3 in inventory",20 Days,
+147,Forest Revival,Append 2.0,"Fruit Grove, Pumpkin Field",Ch 7,Quest 45 Clear,Plant Supplement Ω x10 in inventory,None,
+148,Training,Append 2.0,Ultimate Recipe,,"Become Lord and wait ??
+Leave city after Meister rank",Will reaches 500 kills,None,Unlocks ultimate weapon recipes and Wil's final class
+149,Mining Development,Append 2.0,"Red Crystal Cave, Blue Crystal Cave,
+Gold Crystal Cave, Dark Crystal Cave",,,,None,"5 Dungeon visits req after investing 500,000"
+150,Magic Mining,Append 2.0,"Magic Stone Mine, Purple Stone Mine,
+Blue Stone Mine, Green Stone Mine",,,,None,"5 Dungeon visits req after investing 800,000"
+151,Magic Mining 2,Append 2.0,"Black Stone Mine, Fire Stone Mine,
+Water Stone Mine",,,,None,"5 Dungeon visits req after investing 1,000,000"
+152,Liquid Collecting,Append 2.0,"Blue Pond, Yellow Pond, Purple Pond",,,,None,"5 Dungeon visits req after investing 1,500,000"
+153,Liquid Collecting 2,Append 2.0,"Green Pond, Red Pond, Acidic Pond",,,,None,"5 Dungeon visits req after investing 2,000,000"

@@ -1,0 +1,18 @@
+==Exploration<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Wil
+|-
+|Available
+|Chapter 3
+|-
+|Prerequisites
+|Clear Quest 84
+|-
+|Unlocks
+|Quest 86
+|-
+|Failure Condition
+|Unable to satisfy entrance conditions
+|}
+In Chapter 3 you get notified that a new area of the Yoidora Mine is unlocked. To complete this quest you have to get to the event marker at the Sin Gate map in the Yuidora Mine.

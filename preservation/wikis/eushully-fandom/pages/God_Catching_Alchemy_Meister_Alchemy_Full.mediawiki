@@ -1,0 +1,538 @@
+  {{Template:God Catching Alchemy Meister nav}}
+  ==Alchemy==
+===Alchemy basics===
+For successfully producing an item you must acquire a recipe and gather enough ingredients. To get recipe your workshop must meet level requirement if they are set ('''Workshop'''), you also must have enough skill in synthesis ('''Synth2'''). They may also be certain special requirements, like having a companion join you, or meeting a certain event ('''Special'''). After you get a recipe, you need to have enough ingredients (you may need 1 to 4 different types of them '''Ingr 1-4''') and have enough skill in synthesis ('''Synth1'''). '''LV''' is the level of item, you can't use higher level weapons, if you don't have enough mastery in weapon skill. '''Value '''shows how much money you can get if you sell this item in your shop without any price increases.
+
+===[[God Catching Alchemy Meister:Recipes (Consumables)|消費 (Consumables)]]===
+
+===[[God Catching Alchemy Meister:Recipes (Weapons)|武器 (Weapons)]]===
+
+===[[God Catching Alchemy Meister:Recipes (Accessories)|装飾 (Accessories)]]===
+
+===[[God Catching Alchemy Meister:Recipes (Clothes)|衣装 (Clothes)]]===
+
+===[[God Catching Alchemy Meister:Recipes (Furniture)|家具 (Furniture)]]===
+
+===素材 (Materials)===
+(NOTE: No Material can be sold at the shop - all Values are for selling at Hannah's.
+
+{| border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 1000px;"
+! scope="row"|
+素材
+! scope="col"|Name
+! scope="col"|Value
+! scope="col"|LV
+! scope="col"|Reag 1
+! scope="col"|Reag 2
+! scope="col"|Reag 3
+! scope="col"|Reag 4
+! scope="col"|Synth 1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth 2
+! scope="col"|Special
+|-
+! scope="row"|1
+|良石材
+|40
+|
+|石材
+|
+|
+|
+|
+|質の高い店舗増築用の石材
+|
+|
+|
+|-
+! scope="row"|2
+|高級石材
+|120
+|
+|良石材
+|
+|
+|
+|
+|高品質の店舗増築用の石材
+|
+|
+|
+|-
+! scope="row"|3
+|最高級石材
+|240
+|
+|高級石材
+|
+|
+|
+|
+|最高の店舗増築用の石材
+|
+|
+|
+|-
+! scope="row"|4
+|良粘土
+|40
+|
+|粘土
+|
+|
+|
+|
+|質の高い工房増築用の粘土
+|
+|
+|
+|-
+! scope="row"|5
+|高級粘土
+|120
+|
+|良粘土
+|
+|
+|
+|
+|高品質の工房増築用の粘土
+|
+|
+|
+|-
+! scope="row"|6
+|最高級粘土
+|240
+|
+|高級粘土
+|
+|
+|
+|
+|最高の工房増築用の粘土
+|
+|
+|
+|-
+! scope="row"|7
+|良木材
+|40
+|
+|木材
+|
+|
+|
+|
+|質の高い自宅増築用の木材
+|
+|
+|
+|-
+! scope="row"|8
+|高級木材
+|120
+|
+|良木材
+|
+|
+|
+|
+|高品質の自宅増築用の木材
+|
+|
+|
+|-
+! scope="row"|9
+|最高級木材
+|240
+|
+|高級木材
+|
+|
+|
+|
+|最高の自宅増築用の木材
+|
+|
+|
+|-
+! scope="row"|10
+|良土
+|40
+|
+|土
+|
+|
+|
+|
+|質の高い庭園開墾用の土
+|
+|
+|
+|-
+! scope="row"|11
+|高級土
+|120
+|
+|良土
+|
+|
+|
+|
+|高品質の庭園開墾用の土
+|
+|
+|
+|-
+! scope="row"|12
+|最高級土
+|240
+|
+|高級土
+|
+|
+|
+|
+|最高の庭園開墾用の土
+|
+|
+|
+|-
+! scope="row"|13
+|家具用木材
+|20
+|
+|木材
+|
+|
+|
+|
+|木材で作り上げた家具用の板
+|
+|
+|
+|-
+! scope="row"|14
+|家具用良木材
+|40
+|
+|良木材
+|
+|
+|
+|
+|木材で作り上げた家具用の板
+|
+|
+|
+|-
+! scope="row"|15
+|家具用高級木材
+|120
+|
+|高級木材
+|
+|
+|
+|
+|木材で作り上げた家具用の板
+|
+|
+|
+|-
+! scope="row"|16
+|家具用最高級木材
+|240
+|
+|最高級木材
+|
+|
+|
+|
+|木材で作り上げた家具用の板
+|
+|
+|
+|-
+! scope="row"|17
+|七色の糸
+|360
+|
+|茶の魔術糸
+|青い魔術糸
+|赤い魔術糸
+|緑の魔術糸
+|
+|七つの色をもつ珍しい糸
+|
+|
+|
+|-
+! scope="row"|18
+|万能魂片
+|400
+|
+|地精魂片
+|水精魂片
+|火精魂片
+|雷精魂片
+|
+|四属性の魂片を合成した万能魂の欠片
+|
+|
+|
+|}
+
+===重要 (Important)===
+
+{| border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 1000px;"
+! scope="row"|
+重要
+! scope="col"|Name
+! scope="col"|LV
+! scope="col"|Ingr 1
+! scope="col"|Ingr 2
+! scope="col"|Ingr 3
+! scope="col"|Ingr 4
+! scope="col"|Synth 1
+! scope="col"|Description
+! scope="col"|Workshop
+! scope="col"|Synth 2
+! scope="col"|Special
+|-
+! scope="row"|1
+|銅の魔鍵
+|
+|?
+|?
+|?
+|
+|
+|銅の扉を開閉することが可能
+|
+|
+|
+|-
+! scope="row"|2
+|白銀の魔鍵
+|
+|?
+|?
+|?
+|
+|
+|銀の扉を開閉することが可能
+|
+|
+|
+|-
+! scope="row"|3
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"|4
+|土精召喚石
+|
+|?
+|?
+|?
+|
+|
+|土精を召喚する為の喚石
+|
+|
+|
+|-
+! scope="row"|5
+|水質浄化促進装置
+|
+|?
+|?
+|?
+|?
+|
+|シセティカ湖の汚染を防ぐ為の装置
+|
+|
+|
+|-
+! scope="row"|6
+|霊木の夾雑物
+|
+|?
+|?
+|?
+|
+|
+|アトの不純物を取り除く
+|
+|
+|
+|-
+! scope="row"|7
+|豪華な首飾り
+|
+|?
+|?
+|?
+|?
+|
+|シャルティに頼まれた首飾り
+|
+|
+|
+|-
+! scope="row"|8
+|豪華な指輪
+|
+|?
+|?
+|?
+|?
+|
+|シャルティに頼まれた指輪
+|
+|
+|
+|-
+! scope="row"|9
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"|10
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"|11
+|浄水の触媒炭
+|
+|?
+|?
+|?
+|
+|
+|工房からの汚れた排水を浄化するための触媒
+|
+|
+|
+|-
+! scope="row"|12
+|浄化機構の心臓部
+|
+|?
+|?
+|?
+|
+|
+|新しく設置する浄化装置の心臓部となる機構
+|
+|
+|
+|-
+! scope="row"|13
+|新型浄化機構
+|
+|?
+|?
+|?
+|
+|
+|ユイドラの新型浄化装置の仕組み
+|
+|
+|
+|-
+! scope="row"|14
+|雷竜の鞍
+|
+|?
+|?
+|?
+|?
+|
+|雷竜ガプタールに付ける為の鞍
+|
+|
+|
+|-
+! scope="row"|15
+|真納の器
+|
+|?
+|?
+|?
+|
+|
+|神へ捧げる物品の器
+|
+|
+|
+|-
+! scope="row"|16
+|石材用の工具
+|
+|?
+|?
+|?
+|
+|
+|石材加工用の工具
+|
+|
+|
+|-
+! scope="row"|17
+|石の研磨剤
+|
+|?
+|?
+|
+|
+|
+|石材用の研磨剤
+|
+|
+|
+|-
+! scope="row"|18
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}

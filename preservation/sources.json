@@ -1,0 +1,176 @@
+{
+  "archived_at": "2026-12-27",
+  "sources": [
+    {
+      "id": "kamidori-spreadsheet-20130105",
+      "title": "Kamidori Alchemy Meister Spreadsheet (KamidoriInfo_20130105 / Kamidori_20130105.xls)",
+      "author": "Ross (Seiha Translations forums); thanks to worldendDominator for suggestions and data checking; based on Aroduc's English translation",
+      "date": "2013-01-05",
+      "urls": [
+        "http://www.mediafire.com/download/a8ajb6ubgfusrdm/KamidoriInfo_20130105.rar",
+        "https://www.mediafire.com/file/a8ajb6ubgfusrdm/KamidoriInfo_20130105.rar/file"
+      ],
+      "local": [
+        "guides/kamidori-spreadsheet-20130105/"
+      ],
+      "status": "archived",
+      "notes": "Original 26-sheet Excel workbook, original RAR archive, and full CSV conversion of every sheet. Final release; author states no further updates. Later re-uploaded to Scribd as document 573354959."
+    },
+    {
+      "id": "seiha-wiki",
+      "title": "Kamidori Wiki (Seiha Translations) — WikiTeam dump 2014-04-21",
+      "author": "Seiha Translations community wiki contributors",
+      "date": "2014-04-21",
+      "urls": [
+        "http://kamidori.seiha.org/",
+        "https://archive.org/details/wiki-kamidoriseihaorg",
+        "https://archive.org/download/wiki-kamidoriseihaorg/kamidoriseihaorg-20140421-wikidump.7z"
+      ],
+      "local": [
+        "wikis/seiha/"
+      ],
+      "status": "archived",
+      "notes": "Original WikiTeam 7z dump (2,078 pages, mostly spam-bot pages) preserved intact; the 8 genuine content pages (Main Page, FAQ, Gameplay, Locations, Materials, Monster, Quests, Clothes) extracted verbatim as MediaWiki wikitext. Site offline on 2026-12-27."
+    },
+    {
+      "id": "eushully-fandom",
+      "title": "Eushully Wiki (Fandom) — God Catching Alchemy Meister pages",
+      "author": "Eushully Wiki contributors",
+      "date": "live wiki, snapshot 2026-12-27",
+      "urls": [
+        "https://eushully.fandom.com/wiki/God_Catching_Alchemy_Meister",
+        "https://eushully.fandom.com/api.php"
+      ],
+      "local": [
+        "wikis/eushully-fandom/"
+      ],
+      "status": "archived",
+      "notes": "All 67 canonical Kamidori pages fetched as MediaWiki wikitext via the Fandom API, plus redirect map. Source of the Scribd document 397509661 (Kamidori Stages). Fandom content is CC-BY-SA unless otherwise noted."
+    },
+    {
+      "id": "atwiki",
+      "title": "神採りアルケミーマイスター wiki (atwiki.jp/kamidori)",
+      "author": "Japanese atwiki contributors",
+      "date": "Wayback snapshot 2024-11-16",
+      "urls": [
+        "https://w.atwiki.jp/kamidori/",
+        "https://web.archive.org/web/20241116164851/https://w.atwiki.jp/kamidori/"
+      ],
+      "local": [
+        "wikis/atwiki/"
+      ],
+      "status": "partially archived (58/127 linked pages)",
+      "notes": "Live site blocks automated access (Cloudflare 403). Linked pages were fetched from the Wayback Machine snapshot 20241116164851 (pages/*.md + raw HTML): 58 pages archived, 51 not captured by Wayback (HTTP 404), 18 rate-limited during fetch. See _index.json and _errors.json."
+    },
+    {
+      "id": "fuwanovel-thread",
+      "title": "Kamidori Alchemy Meister — Unformatted Walkthroughs (Fuwanovel Forums thread 3653)",
+      "author": "Tom, Okami, TridentScythe, Writer4Hire and other Fuwanovel posters",
+      "date": "2014-02-27 to 2014-03-27",
+      "urls": [
+        "https://forums.fuwanovel.net/topic/3653-kamidori-alchemy-meister/",
+        "https://forums.fuwanovel.net/topic/3653-kamidori-alchemy-meister/page/2/"
+      ],
+      "local": [
+        "guides/fuwanovel-walkthrough/"
+      ],
+      "status": "archived",
+      "notes": "All 32 posts across both pages as Markdown + JSON; guide-posts.md isolates the long guide posts."
+    },
+    {
+      "id": "pastebins",
+      "title": "Kamidori Alchemy Meister /kamg/ Pastebin FAQs",
+      "author": "Anonymous /kamg/ community (multiple revisions)",
+      "date": "2012-03 to 2014-03",
+      "urls": [
+        "https://pastebin.com/ftzVfFii",
+        "https://pastebin.com/JqX7SAWe",
+        "https://pastebin.com/wJYCQS3q",
+        "https://pastebin.com/ZwDkXPxS"
+      ],
+      "local": [
+        "guides/pastebins/"
+      ],
+      "status": "archived",
+      "notes": "Raw text of four revisions of the community download/install/troubleshooting/gameplay FAQ and useful-links list."
+    },
+    {
+      "id": "megaden-route-charts",
+      "title": "神採りアルケミーマイスター 攻略チャート1-4 (Megaden adult blog)",
+      "author": "Megaden blog",
+      "date": "circa 2011-2012",
+      "urls": [
+        "http://adult.megaden.net/archives/55461737.html",
+        "http://adult.megaden.net/archives/55464923.html",
+        "http://adult.megaden.net/archives/55468662.html",
+        "http://adult.megaden.net/archives/55470455.html"
+      ],
+      "local": [
+        "guides/route-charts-megaden/"
+      ],
+      "status": "archived",
+      "notes": "Four-page Japanese Emelita-route walkthrough, converted from EUC-JP to UTF-8 HTML and Markdown."
+    },
+    {
+      "id": "2dfdf-walkthrough",
+      "title": "神採りアルケミーマイスター图文攻略 (2DFan topic 5194)",
+      "author": "2DFan community",
+      "date": "unknown (site snapshot 2026-12-27)",
+      "urls": [
+        "https://2dfdf.de/topics/5194"
+      ],
+      "local": [
+        "guides/chinese-walkthrough-2dfdf/"
+      ],
+      "status": "archived",
+      "notes": "Chinese illustrated walkthrough; body archived as cleaned UTF-8 HTML + Markdown. Comment pages not mirrored."
+    },
+    {
+      "id": "openmaid",
+      "title": "Open Maid — Kamidori Alchemy Meister database and modding reference",
+      "author": "Open Maid project (OpenMaid/openmaid.org)",
+      "date": "snapshot 2026-12-27 (game data rev 0294c8eafacf, game v2.00.0019)",
+      "urls": [
+        "https://openmaid.org/kamidori/",
+        "https://openmaid.org/docs/",
+        "https://openmaid.org/docs/games/kamidori/",
+        "https://github.com/OpenMaid/openmaid.org"
+      ],
+      "local": [
+        "databases/openmaid/"
+      ],
+      "status": "partially archived",
+      "notes": "Snapshots of the Kamidori database landing pages and modding guide pages, plus upstream repo README. Uses Aroduc's English translation alongside Japanese game text. Live detailed record pages are not mirrored."
+    },
+    {
+      "id": "internet-archive-scans",
+      "title": "Kamidori Alchemy Meister 1200 DPI scans (original DVD release)",
+      "author": "Internet Archive uploader",
+      "date": "unknown",
+      "urls": [
+        "https://archive.org/details/kamidori-alchemy-meister"
+      ],
+      "local": [
+        "references/internet-archive.md",
+        "references/internet-archive/"
+      ],
+      "status": "reference-only",
+      "notes": "811 MB of 1200 DPI box/DVD scans on the Internet Archive; not mirrored in git due to size/copyright. Metadata archived locally."
+    },
+    {
+      "id": "scribd-reuploads",
+      "title": "Scribd re-uploads: 'Kamidori walk-through' (573354959) and 'Kamidori Stages' (397509661)",
+      "author": "Re-uploaded by Scribd users Jbt NpH and Muhammad Iqbal Purwana",
+      "date": "Scribd uploads (~2021 and ~2019)",
+      "urls": [
+        "https://www.scribd.com/document/573354959/Kamidori-walk-through",
+        "https://www.scribd.com/document/397509661/Kamidori-Stages"
+      ],
+      "local": [
+        "references/scribd-provenance.md"
+      ],
+      "status": "provenance-only",
+      "notes": "Neither is original Scribd content. 573354959 is a re-upload of Ross's 2013 spreadsheet/PDF; 397509661 is a Word/PDF re-upload of Fandom's 'God Catching Alchemy Meister:Stages Full'. Original sources archived above."
+    }
+  ]
+}

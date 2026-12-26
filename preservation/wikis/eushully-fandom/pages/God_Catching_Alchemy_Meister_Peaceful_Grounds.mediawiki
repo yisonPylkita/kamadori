@@ -1,0 +1,36 @@
+==Peaceful Grounds==
+[[File:G_PeacefulGrounds.jpg|thumb|Peaceful Grounds]]
+[[File:Peaceful_Grounds.jpg|thumb]]
+
+A tranquil collection area nestled in the south against the mountains. Since it is distant from the main area managed by the Guild, elves are permitted, but there are many creatures in the depths of the forest.
+
+==Gathering==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''H1 [6] | H2 [7] | H3 [6]'''===
+|-
+| style="width:120px;text-align:center;"|Wood
+| style="text-align:right;"|~'''1.9'''/day
+|-
+| style="width:120px;text-align:center;"|Aromatic Herbs
+| style="text-align:right;"|~'''0.47'''/day
+|-
+| style="width:120px;text-align:center;"|White Grass
+| style="text-align:right;"|~'''1.9'''/day
+|-
+| style="width:120px;text-align:center;"|Branches
+| style="text-align:right;"|~'''0.95'''/day
+|-
+| style="width:120px;text-align:center;"|Red Mushroom
+| style="text-align:right;"|~'''0.95'''/day
+|-
+| style="width:120px;text-align:center;"|Ripe Apple
+| style="text-align:right;"|~'''0.95'''/day
+|-
+| style="width:120px;text-align:center;"|White String
+| style="text-align:right;"|~'''1.9'''/day
+|-
+| style="width:120px;text-align:center;"|Elven Herbs
+| style="text-align:right;"|~'''0.47'''/day
+|}
+[[Category:God Catching Alchemy Meister guides]]

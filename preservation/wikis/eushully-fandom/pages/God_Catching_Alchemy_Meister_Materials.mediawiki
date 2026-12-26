@@ -1,0 +1,2444 @@
+{{Template:God Catching Alchemy Meister nav}}Items in "Other" tab include Divine Gems (grant stat boosts if inserted into main characters' armors), Treasures (have no practical use, but can be sold in the church for high price), and Alchemy Ingredients (used as materials in synthesis).
+
+==Divine Gems==
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Effect
+|-
+| style="white-space:nowrap;text-align:center;" |001
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-hp.png]]
+| style="white-space:nowrap;" |Zeus Gem
+| style="white-space:nowrap;" |HP +5
+|-
+| style="white-space:nowrap;text-align:center;" |002
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-sp.png]]
+| style="white-space:nowrap;" |Artemis Gem
+| style="white-space:nowrap;" |SP +5
+|-
+| style="white-space:nowrap;text-align:center;" |003
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-fs.png]]
+| style="white-space:nowrap;" |Apollo Gem
+| style="white-space:nowrap;" |FS +5
+|-
+| style="white-space:nowrap;text-align:center;" |004
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-str.png]]
+| style="white-space:nowrap;" |Ares Gem
+| style="white-space:nowrap;" |Str +2
+|-
+| style="white-space:nowrap;text-align:center;" |005
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-con.png]]
+| style="white-space:nowrap;" |Hephaestus Gem
+| style="white-space:nowrap;" |Con +2
+|-
+| style="white-space:nowrap;text-align:center;" |006
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-int.png]]
+| style="white-space:nowrap;" |Athena Gem
+| style="white-space:nowrap;" |Int +2
+|-
+| style="white-space:nowrap;text-align:center;" |007
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res.png]]
+| style="white-space:nowrap;" |Poseidon Gem
+| style="white-space:nowrap;" |Res +2
+|-
+| style="white-space:nowrap;text-align:center;" |008
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-spd.png]]
+| style="white-space:nowrap;" |Hermes Gem
+| style="white-space:nowrap;" |Spd +2
+|-
+| style="white-space:nowrap;text-align:center;" |009
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-luk.png]]
+| style="white-space:nowrap;" |Aphrodite Gem
+| style="white-space:nowrap;" |Luk +2
+|-
+| style="white-space:nowrap;text-align:center;" |010
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-exp.png]]
+| style="white-space:nowrap;" |Demeter Gem
+| style="white-space:nowrap;" |Exp +25%
+|-
+| style="white-space:nowrap;text-align:center;" |011
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-serv.png]]
+| style="white-space:nowrap;" |Plutus Gem
+| style="white-space:nowrap;" |Serv +10
+|-
+| style="white-space:nowrap;text-align:center;" |012
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-mov.png]]
+| style="white-space:nowrap;" |Pan Gem
+| style="white-space:nowrap;" |Mov +1
+|-
+| style="white-space:nowrap;text-align:center;" |013
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-skill1.png]]
+| style="white-space:nowrap;" |Clotho Gem
+| style="white-space:nowrap;" |Skill rate +2%
+|-
+| style="white-space:nowrap;text-align:center;" |014
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-skill2.png]]
+| style="white-space:nowrap;" |Lachesis Gem
+| style="white-space:nowrap;" |Skill rate +3%
+|-
+| style="white-space:nowrap;text-align:center;" |015
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-skill3.png]]
+| style="white-space:nowrap;" |Atropos Gem
+| style="white-space:nowrap;" |Skill rate +5%
+|-
+| style="white-space:nowrap;text-align:center;" |016
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-erth.png]]
+| style="white-space:nowrap;" |Gorgon Gem
+| style="white-space:nowrap;" |Erth +1
+|-
+| style="white-space:nowrap;text-align:center;" |017
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-ice.png]]
+| style="white-space:nowrap;" |Siren Gem
+| style="white-space:nowrap;" |Ice +1
+|-
+| style="white-space:nowrap;text-align:center;" |018
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-fire.png]]
+| style="white-space:nowrap;" |Cerberus Gem
+| style="white-space:nowrap;" |Fire +1
+|-
+| style="white-space:nowrap;text-align:center;" |019
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-wind.png]]
+| style="white-space:nowrap;" |Pegasus Gem
+| style="white-space:nowrap;" |Wind +1
+|-
+| style="white-space:nowrap;text-align:center;" |020
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-dark.png]]
+| style="white-space:nowrap;" |Nyx Gem
+| style="white-space:nowrap;" |Dark +1
+|-
+| style="white-space:nowrap;text-align:center;" |021
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-holy.png]]
+| style="white-space:nowrap;" |Iris Gem
+| style="white-space:nowrap;" |Holy +1
+|-
+| style="white-space:nowrap;text-align:center;" |022
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-gem-res-all.png]]
+| style="white-space:nowrap;" |Chronos Gem
+| style="white-space:nowrap;" |Phys/Erth/Ice/Fire/Wind +1
+|}
+
+==Treasures==
+{| border="1" cellpadding="0" cellspacing="0" class="article-table"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Price
+|-
+| style="white-space:nowrap;text-align:center;" |023
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-topaz.png]]
+| style="white-space:nowrap;" |Topaz
+| style="white-space:nowrap;" |Magaro<br />Magaworm<br />Worm<br />Razorwing
+| style="white-space:nowrap;text-align:center;" |4000
+|-
+| style="white-space:nowrap;text-align:center;" |024
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-ruby.png]]
+| style="white-space:nowrap;" |Ruby
+| style="white-space:nowrap;" |Labrador<br />Flame Kankuri<br />Skoll<br />Hati<br />Drakaina
+| style="white-space:nowrap;text-align:center;" |3500
+|-
+| style="white-space:nowrap;text-align:center;" |025
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-sapphire.png]]
+| style="white-space:nowrap;" |Sapphire
+| style="white-space:nowrap;" |Infected Undine<br />Frozen Kankuri<br />Devilfish<br />Thunder Wyrm
+| style="white-space:nowrap;text-align:center;" |5000
+|-
+| style="white-space:nowrap;text-align:center;" |026
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-alexandrite.png]]
+| style="white-space:nowrap;" |Alexandrite
+| style="white-space:nowrap;" |Werewolf<br />Wolf Fang Hunter<br />Fesp<br />Felura<br />Deva<br />Acidic Bekorito<br />Possessed Bekorito<br />Kankuri<br />Sand Kankuri<br />Spirit Kankuri<br />Ghost Princess<br />Skin Walker<br />Ascended One
+| style="white-space:nowrap;text-align:center;" |6000
+|-
+| style="white-space:nowrap;text-align:center;" |027
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-emerald.png]]
+| style="white-space:nowrap;" |Emerald
+| style="white-space:nowrap;" |Static Kankuri<br />Freki
+| style="white-space:nowrap;text-align:center;" |3000
+|-
+| style="white-space:nowrap;text-align:center;" |028
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-goldbar.png]]
+| style="white-space:nowrap;" |Gold Bar
+| style="white-space:nowrap;" |Spina Protol<br />Rocktoise<br />Genbu
+| style="white-space:nowrap;text-align:center;" |10000
+|-
+| style="white-space:nowrap;text-align:center;" |029
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-sand.png]]
+| style="white-space:nowrap;" |Gold Dust
+| style="white-space:nowrap;" |Earthman<br />Tainted Earthman<br />Corrosive Earthman<br />Oil Earthman<br />Earth Eater<br />Shambling Mound<br />Erdgeist
+| style="white-space:nowrap;text-align:center;" |1000
+|-
+| style="white-space:nowrap;text-align:center;" |030
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-egg.png]]
+| style="white-space:nowrap;" |Gold Egg
+| style="white-space:nowrap;" |Mesaichuei<br />Bird of Prey<br />Roc
+| style="white-space:nowrap;text-align:center;" |3500
+|-
+| style="white-space:nowrap;text-align:center;" |031
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-scale.png]]
+| style="white-space:nowrap;" |Gold Scale
+| style="white-space:nowrap;" |Guard of the Depths
+| style="white-space:nowrap;text-align:center;" |3000
+|-
+| style="white-space:nowrap;text-align:center;" |032
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-mask.png]]
+| style="white-space:nowrap;" |Suspicious Mask
+| style="white-space:nowrap;" |Goble Shaman
+| style="white-space:nowrap;text-align:center;" |3000
+|-
+| style="white-space:nowrap;text-align:center;" |033
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-feather.png]]
+| style="white-space:nowrap;" |Beautiful Feathers
+| style="white-space:nowrap;" |Glou Harpua<br />Songbird<br />Siren
+| style="white-space:nowrap;text-align:center;" |5000
+|-
+| style="white-space:nowrap;text-align:center;" |034
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-liver.png]]
+| style="white-space:nowrap;" |Monster Liver
+| style="white-space:nowrap;" |Segpent<br />Mitorunt<br />Undead Serpent
+| style="white-space:nowrap;text-align:center;" |2000
+|-
+| style="white-space:nowrap;text-align:center;" |035
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-honey.png]]
+| style="white-space:nowrap;" |Tempting Honey
+| style="white-space:nowrap;" |Innocent Mare<br />Sweetie<br />Rizalis<br />Lyriel<br />Succubus<br />Lilith
+| style="white-space:nowrap;text-align:center;" |1500
+|-
+| style="white-space:nowrap;text-align:center;" |036
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-shell.png]]
+| style="white-space:nowrap;" |Rainbow Shell
+| style="white-space:nowrap;" |Ankloshell<br />Grollshell<br />Avidoseras<br />Flame Whelk<br />Abyssal Terror
+| style="white-space:nowrap;text-align:center;" |3000
+|-
+| style="white-space:nowrap;text-align:center;" |037
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-bag-gold.png]]
+| style="white-space:nowrap;" |Bag of Gold
+| style="white-space:nowrap;" |Treasure Putetto<br />Deadbeatetto<br />Deadbeatine<br />Gigas
+| style="white-space:nowrap;text-align:center;" |2000
+|-
+| style="white-space:nowrap;text-align:center;" |038
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-bag-gems.png]]
+| style="white-space:nowrap;" |Bag of Gems
+| style="white-space:nowrap;" |Treasure Putetto<br />Deadbeatlin<br />Deadbetolf
+| style="white-space:nowrap;text-align:center;" |5000
+|-
+| style="white-space:nowrap;text-align:center;" |039
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-chest.png]]
+| style="white-space:nowrap;" |Treasure Chest
+| style="white-space:nowrap;" |Treasure Putetto<br />Orange Putetto<br />Deadbeatroll
+| style="white-space:nowrap;text-align:center;" |10000
+|-
+| style="white-space:nowrap;text-align:center;" |040
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-treasure-chest.png]]
+| style="white-space:nowrap;" |Gantz's Treasure
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;text-align:center;" |30000
+|}
+
+==Alchemy Materials==
+
+===041-060===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |041
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone.png]]
+| style="white-space:nowrap;" |Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Rosean Mountains<br />Kania Wastelands
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Good Stone
+|-
+| style="white-space:nowrap;text-align:center;" |042
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone.png]]
+| style="white-space:nowrap;" |Good Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Rosean Mountains<br />Kania Wastelands
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Refined Stone
+|-
+| style="white-space:nowrap;text-align:center;" |043
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone.png]]
+| style="white-space:nowrap;" |Refined Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Limestone Caverns<br />Gushimera Temple<br />Dijenel Borderland<br />Misanshel
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Grade A Stone
+|-
+| style="white-space:nowrap;text-align:center;" |044
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone.png]]
+| style="white-space:nowrap;" |Grade A Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Limestone Caverns<br />Gushimera Temple
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |045
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Clay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodlands<br />Forest of Souls
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Good Clay
+|-
+| style="white-space:nowrap;text-align:center;" |046
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Good Clay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuma Lake
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Refined Clay
+|-
+| style="white-space:nowrap;text-align:center;" |047
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Refined Clay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Yuma Lake<br />Dijenel Borderland
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Grade A Clay
+|-
+| style="white-space:nowrap;text-align:center;" |048
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Grade A Clay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Dijenel Borderland
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |049
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Wood
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Amurent Forestland<br />Yuma Lake<br />Kania Wastelands
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Good Wood<br />Particleboard
+|-
+| style="white-space:nowrap;text-align:center;" |050
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Good Wood
+| style="white-space:nowrap;" |Treant
+| style="white-space:nowrap;" |Yuma Lake<br />Kania Wastelands
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Refined Wood<br />Fiberboard
+|-
+| style="white-space:nowrap;text-align:center;" |051
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Refined Wood
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Amurent Forestland<br />Yuma Lake<br />Limestone Caverns
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Grade A Wood<br />Plywood
+|-
+| style="white-space:nowrap;text-align:center;" |052
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Grade A Wood
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Furniture Board
+|-
+| style="white-space:nowrap;text-align:center;" |053
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Soil
+| style="white-space:nowrap;" |Earthman<br />Earth Eater
+| style="white-space:nowrap;" |Yuidora Woodland<br />Amurent Forestland
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Good Soil
+|-
+| style="white-space:nowrap;text-align:center;" |054
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Good Soil
+| style="white-space:nowrap;" |Tainted Earthman
+| style="white-space:nowrap;" |Amurent Forestland
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Refined Soil
+|-
+| style="white-space:nowrap;text-align:center;" |055
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Refined Soil
+| style="white-space:nowrap;" |Corrosive Earthman
+| style="white-space:nowrap;" |Amurent Forestland
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Grade A Soil
+|-
+| style="white-space:nowrap;text-align:center;" |056
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-soil.png]]
+| style="white-space:nowrap;" |Grade A Soil
+| style="white-space:nowrap;" |Oil Earthman
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |057
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone.png]]
+| style="white-space:nowrap;" |Ore
+| style="white-space:nowrap;" |Magaro<br />Magaworm<br />Gargoyle<br />Ancient Gargoyle<br />Stone Slayer<br />Lindworm<br />Onyx Guardian
+| style="white-space:nowrap;" |Yuidora Mine<br />Forest of Souls<br />Shrine of Flame<br />Garden Ruins
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Stoneworking Tools<br />Pumpkin Ornament<br />Small Bookshelf<br />Large Bookshelf<br />Hard Bed<br />Weights<br />Barbell<br />Total Package<br />Wooden Shelves<br />Wooden Box<br />Wooden Boxes<br />More Wooden Boxes<br />A Fire Hazard<br />Iron Weapon Stand<br />Iron Counter<br />Box<br />Blacksmith Tools<br />Kiln<br />Lamp<br />Anvil<br />Hot Spring<br />Beginner's Hammer<br />Enchanted Knife<br />Sui Iuris<br />Rock Claws<br />Wooden Pipe<br />Iron Buckler<br />Soldier's Shield
+|-
+| style="white-space:nowrap;text-align:center;" |058
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-flame.png]]
+| style="white-space:nowrap;" |Flame Stone
+| style="white-space:nowrap;" |Heatworm
+| style="white-space:nowrap;" |Yuidora Woodland<br />Rosean Mountains<br />Shrine of Flame
+| style="white-space:nowrap;" |Yard: Fire Stone Mine
+| style="white-space:nowrap;" |Flare Hunter Armor<br />Warm Straw<br />Lamp<br />Anvil<br />Flametongue<br />Magma Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |059
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-azure.png]]
+| style="white-space:nowrap;" |Azure Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Lake Shisetika<br />Yusof Riverbed
+| style="white-space:nowrap;" |Yard: Water Stone Mine
+| style="white-space:nowrap;" |Blue Fang
+|-
+| style="white-space:nowrap;text-align:center;" |060
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-magic.png]]
+| style="white-space:nowrap;" |Magic Stone
+| style="white-space:nowrap;" |Goble Shaman<br />Kankuri
+| style="white-space:nowrap;" |Yuidora Woodland<br />Amurent Forestland<br />Mercy Light Valley<br />Cliffside Church<br />Gushimera Temple<br />Dijenel Borderland<br />Garden Ruins<br />Advent Bay
+| style="white-space:nowrap;" |Yard: Magic Stone Mine
+| style="white-space:nowrap;" |Bronze Key<br />Silver Key<br />Gold Key<br />Portal Stone<br />Door Stone<br />Gorgeous Bookshelf<br />Iron Shelves<br />Shield Showcase<br />Initiate's Hammer<br />Mithril Sword<br />Naqua Ninja Blade<br />Tiger Bell<br />Mithril Staff<br />Fossil Staff<br />Slicer Staff<br />Pumpkin Rod<br />Rymscale Staff<br />Mifuscale Staff<br />Priestess's Staff<br />Earth Crystal<br />Prism Crystal<br />Partisan<br />Earth Dragon Spear<br />Tower Necklace<br />Heaven Necklace<br />Gnome Necklace<br />Undine Necklace<br />Ifrit Necklace<br />Sprite Necklace<br />Angel Necklace<br />Demon Necklace<br />Knight's Shield
+|}
+
+===061-080===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |061
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-red.png]]
+| style="white-space:nowrap;" |Red Stone
+| style="white-space:nowrap;" |Labrador<br />Avidoseras<br />Flame Whelk<br />Flame Kankuri<br />Skoll<br />Hati<br />Abyssal Terror
+| style="white-space:nowrap;" |Rosean Mountains<br />Shrine of Flame
+| style="white-space:nowrap;" |Yard: Beet Garden
+| style="white-space:nowrap;" |Crimson Stone<br />Suzaku Sword<br />Flametail<br />Fire Crystal<br />Fire Partisan<br />Senko Pipe<br />Soldier Ring<br />Gladiator Ring<br />Magma Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |062
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-blue.png]]
+| style="white-space:nowrap;" |Blue Stone
+| style="white-space:nowrap;" |Ankloshell<br />Frozen Kankuri<br />Deadbeatine
+| style="white-space:nowrap;" |Lake Shisetika<br />Yuma Lake<br />Phema Sluicegate
+| style="white-space:nowrap;" |Yard: Blue Stone Mine
+| style="white-space:nowrap;" |Cobalt Stone<br />Blue Dragon<br />Swanwing Staff<br />Blue Crystal<br />Glistening Halberd<br />Valkyrie Halberd<br />Chilling Pipe<br />Fish Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |063
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-green.png]]
+| style="white-space:nowrap;" |Green Stone
+| style="white-space:nowrap;" |Static Kankuri<br />Deadbeatetto
+| style="white-space:nowrap;" |Amurent Forestland<br />Runic Forest Ruins<br />Cliffside Church
+| style="white-space:nowrap;" |Yard: Green Stone Mine
+| style="white-space:nowrap;" |Beryl Stone<br />Magnetic Crystal<br />Iron Wall Ring<br />Fortress Ring<br />Rubber Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |064
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-purple.png]]
+| style="white-space:nowrap;" |Purple Stone
+| style="white-space:nowrap;" |Grollshell<br />Spirit Kankuri<br />Deadbeatroll
+| style="white-space:nowrap;" |Forest of Souls
+| style="white-space:nowrap;" |Yard: Purple Stone Mine
+| style="white-space:nowrap;" |Violet Stone<br />Dark Partisan<br />Acrid Pipe<br />Shield Ring<br />Barrier Ring
+|-
+| style="white-space:nowrap;text-align:center;" |065
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-white.png]]
+| style="white-space:nowrap;" |White Stone
+| style="white-space:nowrap;" |Ghost Princess<br />Deadbeatolf
+| style="white-space:nowrap;" |Yuidora Woodland<br />Cliffside Church<br />Limestone Caverns<br />Misanshel
+| style="white-space:nowrap;" |Yard: Vegetable Garden
+| style="white-space:nowrap;" |Spirit Vessel<br />Northern Armor<br />Sui Iuris<br />Staff of Light<br />Halo Staff<br />Partisan of Light<br />Mining Bracelet<br />Mithril Shield
+|-
+| style="white-space:nowrap;text-align:center;" |066
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-black.png]]
+| style="white-space:nowrap;" |Black Stone
+| style="white-space:nowrap;" |Sand Kankuri<br />Deadbeatlin
+| style="white-space:nowrap;" |Runic Forest Ruins<br />Gushimera Temple<br />Valkyrie Falls<br />Advent Bay
+| style="white-space:nowrap;" |Yard: Black Stone Mine
+| style="white-space:nowrap;" |Dark Knight Armor<br />Ebony Stone<br />Cannon<br />Obsidian Crystal<br />Black Pipe<br />Mole Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |067
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-floating.png]]
+| style="white-space:nowrap;" |Floating Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Mercy Light Valley<br />Cliffside Church<br />Misanshel<br />Phema Mountains
+| style="white-space:nowrap;" |Yard: Floating Garden
+| style="white-space:nowrap;" |Beautiful Necklace<br />Egress Stone<br />Teleport Stone<br />Chamylfang Staff<br />Hawkeye Bracelet<br />Reyshia Shield
+|-
+| style="white-space:nowrap;text-align:center;" |068
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-pearl.png]]
+| style="white-space:nowrap;" |Pearl Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuma Lake<br />Limestone Caverns<br />Phema Sluicegate
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Water Purifier<br />Purifier Core<br />Brave Lord Armor<br />Blessed Robe<br />Extravagant Shelf<br />Gold Weapon Stand<br />Ornate Counter<br />Lovely Desk<br />Fake Knight<br />Hot Spring<br />Bell Staff<br />Elegant Pipe<br />Lucky Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |069
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-ramius.png]]
+| style="white-space:nowrap;" |Ramius Stone
+| style="white-space:nowrap;" |Melkaveil<br />Gun Hellion<br />Gun Knight<br />Wall<br />War Machine
+| style="white-space:nowrap;" |Yuidora Woodland<br />Shrine of Flame<br />Limestone Caverns<br />Garden Ruins<br />Valkyrie Falls
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beautiful Necklace<br />Pumpkin Robe<br />Weights<br />Master's Hammer<br />Chamyl Hammer<br />Reyshia Rod<br />Miracle Rod<br />Mage's Bell Staff<br />Soulseal Staff<br />Temple Staff<br />Alaina's Staff<br />Bewitching Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |070
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-rien.png]]
+| style="white-space:nowrap;" |Rien Stone
+| style="white-space:nowrap;" |Daitengu
+| style="white-space:nowrap;" |Yuidora Mine<br />Gushimera Temple<br />Dijenel Borderland<br />Garden Ruins<br />Phema Mountains<br />Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beautiful Ring<br />Frog Queen Robe<br />Barbell<br />Magic Cauldron<br />G. Master's Hammer<br />Reyshia Hammer<br />Mifu Hammer<br />Corrupt Axe<br />Carbonel's Hammer<br />Zaulura<br />Crescent Moon<br />Frozen Staff<br />Promise Staff<br />Zilterry Staff<br />One Tone Ball<br />Ten Ton Ball<br />Brass Knuckles<br />Soul Reaver<br />Gospel Scythe<br />Beautiful Jewels
+|-
+| style="white-space:nowrap;text-align:center;" |071
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-diamond.png]]
+| style="white-space:nowrap;" |Diamond
+| style="white-space:nowrap;" |Mercenary<br />Jormungand
+| style="white-space:nowrap;" |Gushimera Temple<br />Misanshel<br />Garden Ruins
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gold Key<br />Gothic Rocker Robe<br />Total Package<br />Meister Hammer<br />Hammer of Gods<br />Legendary Hammer<br />Haishel Sword<br />Cutting Moon<br />Queen's Staff<br />Folter Rod<br />Silver Crystal<br />Diamond Fist<br />Drill Gloves<br />Karmic Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |072
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-ice.png]]
+| style="white-space:nowrap;" |Ice Stone
+| style="white-space:nowrap;" |Lenia Virgo<br />Magna Lenia<br />Regina Lenia
+| style="white-space:nowrap;" |Lake Shisetika<br />Yusof Riverbed<br />Phema Sluicegate
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Frozen Staff<br />Princess Crystal<br />Ice Fangs<br />Azure Sky Pipe<br />Eushully Kettle<br />Ice Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |073
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel.png]]
+| style="white-space:nowrap;" |Corshino Steel
+| style="white-space:nowrap;" |Magaro<br />Rocktoise<br />Sealed Soldier<br />Genbu
+| style="white-space:nowrap;" |Yuidora Mine<br />Runic Forest Ruins
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Grinding Stone<br />Beast Master Armor<br />Iron Shelves<br />Iron Counter<br />Ornate Counter<br />Nice Desk<br />Weapon Showcase<br />Shield Showcase<br />Boxes<br />Anvil<br />Battle Axe<br />Crimson Seal<br />Suzaku Sword<br />Blue Dragon<br />Tiger Bell<br />One Ton Ball<br />Mystic Beast Claws<br />Electric Claws<br />Earth-Mover Fist<br />Crab Claw<br />Iron Pipe<br />Pinkwing Vacuum<br />Iron Kettle<br />Iron Bucket<br />Iron Fan<br />Soldier Ring<br />Iron Wall Ring<br />Tower Necklace<br />Shield Ring<br />Soldier's Shield
+|-
+| style="white-space:nowrap;text-align:center;" |074
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel.png]]
+| style="white-space:nowrap;" |Seton Steel
+| style="white-space:nowrap;" |Magaworm<br />Rocktoise<br />Sealed Soldier<br />Volt Io<br />Lindworm<br />Genbu
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Bronze Key<br />Water Purifier<br />New Purifier<br />Dark Knight Armor<br />More Boxes<br />Fire Well<br />Fountain<br />Initiate's Hammer<br />Beast Fang<br />Grazam<br />Gladiator Ring<br />Fortress Ring<br />Heaven Necklace<br />Barrier Ring<br />Knight's Shield
+|-
+| style="white-space:nowrap;text-align:center;" |075
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel.png]]
+| style="white-space:nowrap;" |Mithril
+| style="white-space:nowrap;" |Iron Worm<br />Sealed Soldier<br />Volt Io<br />L-Volt Io<br />Jormungand
+| style="white-space:nowrap;" |Runic Forest Ruins
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Undine Tunic<br />Elf Princess Tunic<br />Northern Armor<br />Extravagant Shelf<br />Lovely Desk<br />Replica Armor<br />The Mess<br />Automatic Sewer<br />Mithril Hammer<br />Earth Axe<br />Mithril Sword<br />Mithril Staff<br />Ten Ton Ball<br />Mithril Claws<br />Flame Fist<br />Thunder Fist<br />Mithril Fangs<br />Holy Fang<br />Mithril Shield
+|-
+| style="white-space:nowrap;text-align:center;" |076
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel.png]]
+| style="white-space:nowrap;" |Albunea Steel
+| style="white-space:nowrap;" |Volt Io<br />L-Volt Io<br />Daitengu
+| style="white-space:nowrap;" |Runic Forest Ruins<br />Dijenel Borderland
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Spirit Vessel<br />Brave Lord Armor<br />Sword Kit<br />Cannon<br />Trap<br />Spring Trap<br />Humane Trap<br />Master's Hammer<br />Blue Fang<br />Naqua Ninja Blade<br />Insect Claws<br />Shining Fist<br />Bagre Fangs<br />Partisan of Light
+|-
+| style="white-space:nowrap;text-align:center;" |077
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel-pearl.png]]
+| style="white-space:nowrap;" |Pearl Steel
+| style="white-space:nowrap;" |L-Volt Io<br />Stone Golem
+| style="white-space:nowrap;" |Yuidora Mine<br />Shrine of Flame<br />Yuma Lake
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Silver Key<br />Vestal Blade Armor<br />Fake Guard<br />Fake Soldier<br />Fake Knight<br />Loom<br />Operating Table<br />G. Master's Hammer<br />Flametongue<br />Rym Dragon Sword<br />Icy Claws<br />Dark Fist<br />Flamebeast Fangs<br />Yatagarasu Spear<br />Silver Pipe<br />Maid Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |078
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel-pearl.png]]
+| style="white-space:nowrap;" |Reyshia Steel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Shrine of Flame
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Crimson Aegis<br />Gothic Doll Armor<br />God Slayer Armor<br />Earth Cage<br />Lightning Cage<br />Water Cage<br />Fire Cage<br />Werewolf Cage<br />Dragon Cage<br />Reyshia Hammer<br />Fairy Hammer<br />Mifu Dragon Sword<br />Reyshia Sword<br />Reyshia Rod<br />Reyshia Bow<br />Reyshia Claws<br />Watcher Claws<br />Dragon Claws<br />Reyshia Fangs<br />Twin Edge Halberd<br />Reyshia Pipe<br />Reyshia Scythe<br />Eushully Bucket<br />Reyshia Shield
+|-
+| style="white-space:nowrap;text-align:center;" |079
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-steel-electric.png]]
+| style="white-space:nowrap;" |Electric Rock
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Phema Mountains
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Thunder Fist<br />Orange Spira<br />Reaper Bane
+|-
+| style="white-space:nowrap;text-align:center;" |080
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stone-philosopher.png]]
+| style="white-space:nowrap;" |Philosopher Stone
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Valkyrie Falls<br />Advent Bay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dark Fist<br />Earth Pipe<br />Piercing Bracelet
+|}
+
+===081-100===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |081
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-coin.png]]
+| style="white-space:nowrap;" |Bronze Coin
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Advent Bay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Toasty Gloves<br />Stun Gun Kettle<br />Animation Stone
+|-
+| style="white-space:nowrap;text-align:center;" |082
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-green.png]]
+| style="white-space:nowrap;" |Aromatic Herbs
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Garden Ruins<br />Phema Sluicegate
+| style="white-space:nowrap;" |Yard: Herbal Path
+| style="white-space:nowrap;" |Clarity Powder<br />Fruit Spice<br />Alluring Perfume<br />Honey Barrel<br />Dazzling Ball<br />Wasting Medicine<br />Portable Toilet<br />Carnivorous Plant<br />Venus Flytrap
+|-
+| style="white-space:nowrap;text-align:center;" |083
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-green.png]]
+| style="white-space:nowrap;" |Green Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Lake Shisetika<br />Shrine of Flame<br />Misanshel<br />Mirage Forest<br />Advent Bay
+| style="white-space:nowrap;" |Yard: Weedy Garden
+| style="white-space:nowrap;" |Alert Powder<br />Clarity Powder<br />Smelling Salts<br />Rousing Powder<br />Antidote<br />Bravery Powder<br />Mint Dye<br />Cypress Garden<br />Green Mulberry
+|-
+| style="white-space:nowrap;text-align:center;" |084
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-green.png]]
+| style="white-space:nowrap;" |Water Plant
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuma Lake<br />Phema Sluicegate
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Rousing Powder<br />Plant Supplement<br />Waste Catalyst
+|-
+| style="white-space:nowrap;text-align:center;" |085
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-white.png]]
+| style="white-space:nowrap;" |White Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Mercy Light Valley<br />Cliffside Church<br />Limestone Caverns<br />Misanshel<br />Garden Ruins<br />Valkyrie Falls
+| style="white-space:nowrap;" |Yard: Snow Garden
+| style="white-space:nowrap;" |Light Pink Dye<br />Blue Orchid Dye<br />Lilac Dye<br />Mint Dye<br />Wasting Medicine<br />White Mulberry
+|-
+| style="white-space:nowrap;text-align:center;" |086
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-withered.png]]
+| style="white-space:nowrap;" |Withered Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Forest of Souls<br />Chaotic Warground
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Antidote<br />Fruit Box<br />Fruit Boxes<br />Fruit Box Stack<br />Animal Pen<br />Brown Mulberry
+|-
+| style="white-space:nowrap;text-align:center;" |087
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-withered.png]]
+| style="white-space:nowrap;" |Dried Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Forest of Souls<br />Shrine of Flame<br />Chaotic Warground
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Warm Straw<br />Soft Bed<br />Heavenly Bed<br />Plain Screen<br />Designer Screen<br />Elegant Screen<br />Clerk's Bed<br />Cowshed
+|-
+| style="white-space:nowrap;text-align:center;" |088
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-ivy.png]]
+| style="white-space:nowrap;" |Ivy
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Lake Shisetika<br />Amurent Forestland<br />Runic Forest Ruins<br />Yusof Riverbed<br />Dijenel Borderland
+| style="white-space:nowrap;" |Yard: Soybean Garden
+| style="white-space:nowrap;" |Dragon Saddle<br />Plant Supplement<br />Book Shelf<br />Catalogued Shelf<br />Barrel<br />Pair of Barrels<br />Barrel Pile<br />Wing Bow<br />Reinforced Bow<br />Rapid Bow<br />Grazam
+|-
+| style="white-space:nowrap;text-align:center;" |089
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-ivy.png]]
+| style="white-space:nowrap;" |Sturdy Ivy
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Phema Mountains
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Brown Mulberry<br />Blue Mulberry<br />Red Mulberry<br />Green Mulberry<br />White Mulberry<br />Black Mulberry<br />Edel Swordbow
+|-
+| style="white-space:nowrap;text-align:center;" |090
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Branches
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Runic Forest Ruins<br />Yusof Riverbed<br />Dijenel Borderland
+| style="white-space:nowrap;" |Yard: Purple Garden<br />Yard: Wooden Swing
+| style="white-space:nowrap;" |Broom<br />Staff of Light<br />Tiger Bell<br />Mithril Staff<br />Swanwing Staff<br />Fossil Staff<br />Slicer Staff<br />Priestess Staff<br />Wing Bow<br />Reinforced Bow<br />Rapid Bow<br />Wooden Pipe<br />Iron Pipe<br />Black Pipe<br />Acrid Pipe<br />Chilling Pipe<br />Senko Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |091
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Particleboard
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Small Bookshelf<br />Large Bookshelf<br />Hard Bed<br />Soft Bed<br />Clerk's Bed<br />Wooden Shelves<br />Iron Shelves<br />Extravagant Shelf<br />Wooden Box<br />Weapon Stand<br />Wooden Counter<br />Simple Desk<br />Bargain Box<br />Cannon<br />Workbench<br />Box<br />Barrel<br />Hot Spring
+|-
+| style="white-space:nowrap;text-align:center;" |092
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Fiberboard
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Gorgeous Bookshelf<br />Heavenly Bed<br />Wooden Boxes<br />Chest<br />Book Shelf<br />Boxes<br />Pair of Barrels<br />Animal Pen<br />Cowshed<br />Cypress Garden<br />Carnivorous Plant<br />Venus Flytrap
+|-
+| style="white-space:nowrap;text-align:center;" |093
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Plywood
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |More Wooden Boxes<br />Treasure Chest<br />Catalogued Shelf<br />Portable Toilet<br />More Boxes<br />Barrel Pile<br />Automatic Sewer
+|-
+| style="white-space:nowrap;text-align:center;" |094
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Furniture Board
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |A Fire Hazard<br />The Mess<br />Loom<br />Ramen Stall
+|-
+| style="white-space:nowrap;text-align:center;" |095
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wood.png]]
+| style="white-space:nowrap;" |Quality Branch
+| style="white-space:nowrap;" |Treant
+| style="white-space:nowrap;" |Yuidora Woodland<br />Runic Forest Ruins<br />Yusof Riverbed<br />Dijenel Borderland<br />Phema Sluicegate<br />Valkyrie Falls
+| style="white-space:nowrap;" |Yard: Cypress Garden
+| style="white-space:nowrap;" |Gift Wine<br />Charcoal Catalyst<br />Dragon Saddle<br />Stoneworking Tools<br />Halo Staff<br />Pumpkin Rod<br />Flametail<br />Rymscale Staff<br />Reyshia Rod<br />Mifuscale Staff<br />Miracle Rod<br />Frozen Staff<br />Bell Staff<br />Mage's Bell Staff<br />Promise Staff<br />Queen's Staff<br />Soulsteal Staff<br />Temple Staff<br />Alaina's Staff<br />Swanwing Bow<br />Sacred Bow<br />Mare Bow<br />Grazam<br />Partisan<br />Glistening Halberd<br />Fire Partisan<br />Dark Partisan<br />Partisan of Light<br />Earth Dragon Spear<br />Yatagarasu Spear<br />Auela Spear<br />Valkyrie Halberd<br />Elegant Pipe<br />Silver Pipe<br />Reyshia Pipe<br />Bewitching Pipe<br />Lucky Pipe<br />Azure Sky Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |096
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-green.png]]
+| style="white-space:nowrap;" |Evening Primrose
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Cliffside Church<br />Misanshel
+| style="white-space:nowrap;" |Yard: Autumn Bench
+| style="white-space:nowrap;" |Sprite Tunic<br />Twin's Supplement<br />Plant Stimulant<br />Blue Mulberry
+|-
+| style="white-space:nowrap;text-align:center;" |097
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-rainbow.png]]
+| style="white-space:nowrap;" |Rainbow Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Forest of Souls<br />Limestone Caverns<br />Misanshel<br />Phema Mountains
+| style="white-space:nowrap;" |Yard: Sakura Tree
+| style="white-space:nowrap;" |Alert Powder<br />Brave Lord Armor<br />Bravery Powder<br />Supplement λ<br />Prism Crystal
+|-
+| style="white-space:nowrap;text-align:center;" |098
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-flower-ebony.png]]
+| style="white-space:nowrap;" |Ebony Flower
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Runic Forest Ruins<br />Limestone Caverns
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Twin's Supplement<br />Black Petal Fan
+|-
+| style="white-space:nowrap;text-align:center;" |099
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-flower-darklight.png]]
+| style="white-space:nowrap;" |Darklight Flower
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Amurent Forestland<br />Runic Forest Ruins<br />Garden Ruins<br />Advent Bay
+| style="white-space:nowrap;" |Yard: Autumn Garden
+| style="white-space:nowrap;" |Alert Powder<br />Portal Stone<br />Modesty Perfume<br />Black Mulberry<br />Obsidian Crystal
+|-
+| style="white-space:nowrap;text-align:center;" |100
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-flower-sunflower.png]]
+| style="white-space:nowrap;" |Sunflower
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Cliffside Church<br />Shrine of Flame<br />Kania Wastelands<br />Misanshel<br />Mirage Forest
+| style="white-space:nowrap;" |Yard: Flower Garden
+| style="white-space:nowrap;" |
+Beautiful Ring<br />Alert Powder<br />Ifrit Tunic<br />Door Stone<br />Detergent Ω
+|}
+
+===101-120===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |101
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-dark.png]]
+| style="white-space:nowrap;" |Dark Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Advent Bay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Carnivorous Plant<br />Venus Flytrap<br />Black Knuckle
+|-
+| style="white-space:nowrap;text-align:center;" |102
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-swan.png]]
+| style="white-space:nowrap;" |Swan Grass
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Phema Sluicegate
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Seraph Crystal<br />Chilly Gloves<br />Faithful Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |103
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-sacredroot.png]]
+| style="white-space:nowrap;" |Sacred Root
+| style="white-space:nowrap;" |Treant
+| style="white-space:nowrap;" |Yuidora Mine<br />Kania Wastelands<br />Advent Bay
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Smelling Salts<br />Plant Supplement<br />Heartmold Drug<br />Bright Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |104
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-branch-sacred.png]]
+| style="white-space:nowrap;" |Sacred Branch
+| style="white-space:nowrap;" |Treant
+| style="white-space:nowrap;" |Runic Forest Ruins<br />Kania Wastelands<br />Phema Mountains
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Impurity Cleanser<br />Dazzling Ball<br />Ice Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |105
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-branch-holy.png]]
+| style="white-space:nowrap;" |Holy Branch
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Valkyrie Falls
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Flame Fox Hammer<br />Chamylfang Staff
+|-
+| style="white-space:nowrap;text-align:center;" |106
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-ivy.png]]
+| style="white-space:nowrap;" |Suspicious Stem
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Chaotic Warground
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Supplement λ<br />Sparking Fan
+|-
+| style="white-space:nowrap;text-align:center;" |107
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mushroom-red.png]]
+| style="white-space:nowrap;" |Red Mushroom
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Rosean Mountains<br />Shrine of Flame
+| style="white-space:nowrap;" |Yard: Small Tent
+| style="white-space:nowrap;" |Light Pink Dye<br />Plant Stimulant<br />Energy Vitamin<br />Pick-Me-Up<br />Cheap Pot
+|-
+| style="white-space:nowrap;text-align:center;" |108
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mushroom-blue.png]]
+| style="white-space:nowrap;" |Blue Mushroom
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Lake Shisetika<br />Yuma Lake
+| style="white-space:nowrap;" |Yard: Camping Tent
+| style="white-space:nowrap;" |Blue Orchid Dye<br />Modesty Perfume<br />Fancy Vase
+|-
+| style="white-space:nowrap;text-align:center;" |109
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mushroom-purple.png]]
+| style="white-space:nowrap;" |Purple Mushroom
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Forest of Souls<br />Limestone Cavners
+| style="white-space:nowrap;" |Yard: Animal Pen
+| style="white-space:nowrap;" |Lilac Dye<br />Alluring Perfume<br />Fever Medicine<br />New Fever Drug<br />Exquisite Vase
+|-
+| style="white-space:nowrap;text-align:center;" |110
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mushroom-rainbow.png]]
+| style="white-space:nowrap;" |Rainbow Mushroom
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Amurent Forestland<br />Valkyrie Falls
+| style="white-space:nowrap;" |Yard: Cowshed
+| style="white-space:nowrap;" |Eggplant Ramen
+|-
+| style="white-space:nowrap;text-align:center;" |111
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-apple.png]]
+| style="white-space:nowrap;" |Ripe Apple
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland
+| style="white-space:nowrap;" |Yard: Fruit Grove
+| style="white-space:nowrap;" |Gift Wine<br />Supplement λ<br />Fruit Spice<br />Honey Barrel<br />Energy Vitamin
+|-
+| style="white-space:nowrap;text-align:center;" |112
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-pumpkin.png]]
+| style="white-space:nowrap;" |Pumpkin
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuma Lake
+| style="white-space:nowrap;" |Yard: Pumpkin Field
+| style="white-space:nowrap;" |Pumpkin Robe<br />Pumpkin Ornament<br />Pumpkin Rod
+|-
+| style="white-space:nowrap;text-align:center;" |113
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-red.png]]
+| style="white-space:nowrap;" |Red String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Rosean Mountains<br />Shrine of Flame
+| style="white-space:nowrap;" |Yard: Red Mulberry
+| style="white-space:nowrap;" |Ifrit Tunic<br />Red Cloth<br />Fancy Scroll<br />Simple Carpet<br />Rainbow Thread<br />Suzaku Sword<br />Flametongue<br />Volcano Mana Staff<br />Hot Blooded Gloves<br />Flamebeast Fangs<br />Red Mantle
+|-
+| style="white-space:nowrap;text-align:center;" |114
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-blue.png]]
+| style="white-space:nowrap;" |Blue String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Lake Shisetika
+| style="white-space:nowrap;" |Yard: Blue Mulberry
+| style="white-space:nowrap;" |Blue Cloth<br />Impressive Scroll<br />Simple Carpet<br />Rainbow Thread<br />Blue Dragon<br />Blue Fang<br />Ocean Mana Staff<br />Icy Fangs<br />Bagre Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |115
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-green.png]]
+| style="white-space:nowrap;" |Green String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Lake Shisetika<br />Amurent Forestland<br />Garden Ruins
+| style="white-space:nowrap;" |Yard: Green Mulberry
+| style="white-space:nowrap;" |Green Cloth<br />Hanging Scroll<br />Rainbow Thread
+|-
+| style="white-space:nowrap;text-align:center;" |116
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-brown.png]]
+| style="white-space:nowrap;" |Brown String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |Yard: Brown Mulberry
+| style="white-space:nowrap;" |Pumpkin Robe<br />Brown Cloth<br />Broom<br />Simple Carpet<br />Blacksmith Tools<br />Small Tent<br />Camping Tent<br />Rainbow Thread<br />Beast Fang<br />Priestess's Staff<br />Earth Mana Staff<br />Rym Bone Bow<br />Mifu Bone Bow<br />Ev-Yuichiri<br />Cat Gloves<br />Wolf Gloves<br />Fox Gloves<br />Cat Maid Gloves<br />Beast Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |117
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-white.png]]
+| style="white-space:nowrap;" |White String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Woodland<br />Mercy Light Valley
+| style="white-space:nowrap;" |Yard: White Mulberry
+| style="white-space:nowrap;" |Wedding Dress<br />Blessed Robe<br />Sprite Tunic<br />Crimson Seal<br />Staff of Light<br />Sacred Bow<br />Angel Bow<br />White Cat Gloves<br />Special Gloves<br />Mithril Fangs<br />Reyshia Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |118
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-black.png]]
+| style="white-space:nowrap;" |Black String
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Runic Forest Ruins<br />Chaotic Warground<br />Gushimera Temple<br />Garden Ruins
+| style="white-space:nowrap;" |Yard: Black Mulberry
+| style="white-space:nowrap;" |Gothic Doll Armor<br />Sage Robe<br />Gothic Rocker Robe<br />Gothic Maid Tunic<br />Fallen Angel Bow
+|-
+| style="white-space:nowrap;text-align:center;" |119
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-string-rainbow.png]]
+| style="white-space:nowrap;" |Rainbow Thread
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Mercy Light Valley<br />Gushimera Temple
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Beautiful Ring<br />Sage Robe<br />Harmonic Tunic<br />Reyshia Bow<br />Shiny Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |120
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones.png]]
+| style="white-space:nowrap;" |Animal Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Amurent Forestland<br />Chaotic Warground<br />Kania Wastelands<br />Dijenel Borderland<br />Valkyrie Falls
+| style="white-space:nowrap;" |Yard: Outdoor Grill<br />Yard: Wrestling Ring
+| style="white-space:nowrap;" |Cowshed<br />Fossil Staff<br />Ice Vacuum
+|}
+
+===121-140===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |121
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-skull.png]]
+| style="white-space:nowrap;" |Skull
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Chaotic Warground<br />Kania Wastelands
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Obsidian Crystal
+|-
+| style="white-space:nowrap;text-align:center;" |122
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-earth.png]]
+| style="white-space:nowrap;" |Earth Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Runic Forest Ruins<br />Kania Wastelands<br />Valkyrie Falls
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Purifier Core<br />Earth Cage<br />Rocky Gloves<br />Beast Talon<br />Sand Vacuum<br />Mining Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |123
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-water.png]]
+| style="white-space:nowrap;" |Water Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuma Lake<br />Phema Sluicegate
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |New Purifier<br />Grinding Stone<br />Frog Queen Robe<br />Water Cage<br />Frozen Staff
+|-
+| style="white-space:nowrap;text-align:center;" |124
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-fire.png]]
+| style="white-space:nowrap;" |Fire Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Rosean Mountains<br />Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Ifrit Tunic<br />Fire Cage<br />Edel Swordbow<br />Magma Knuckle
+|-
+| style="white-space:nowrap;text-align:center;" |125
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-electric.png]]
+| style="white-space:nowrap;" |Electric Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dijenel Borderland<br />Phema Mountains
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Water Purifier<br />Beautiful Necklace<br />Beautiful Ring<br />Lightning Cage<br />Master's Hammer<br />Bell Staff
+|-
+| style="white-space:nowrap;text-align:center;" |126
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-holy.png]]
+| style="white-space:nowrap;" |Holy Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Misanshel<br />Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Harmonic Tunic<br />Promise Staff<br />Temple Staff<br />Maid Vortex<br />Maid Kettle<br />Maid Bucket<br />Maid Fan
+|-
+| style="white-space:nowrap;text-align:center;" |127
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-dark.png]]
+| style="white-space:nowrap;" |Dark Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Shrine of Flame<br />Gushimera Temple
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Little Devil Robe<br />Magic Cultures<br />Mage's Bell Staff<br />Alaina's Staff<br />Black Petal Fan
+|-
+| style="white-space:nowrap;text-align:center;" |128
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-bones-holy.png]]
+| style="white-space:nowrap;" |Divine Bones
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |Yard: Tower of Babel
+| style="white-space:nowrap;" |God Slayer Armor<br />Gothic Maid Tunic<br />Carbonel's Hammer<br />Queen's Staff<br />Soulseal Staff<br />Folter Rod<br />Eushully Vortex<br />Eushully Kettle<br />Eushully Bucket<br />Eushully Fan
+|-
+| style="white-space:nowrap;text-align:center;" |129
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-gallstones.png]]
+| style="white-space:nowrap;" |Gallstones
+| style="white-space:nowrap;" |Magaro<br />Magaworm<br />Fang Bat<br />Dark Bat<br />Wraith<br />Wight<br />Banshee Soul<br />Fell Spectre<br />Lindworm<br />Anansi<br />Clawbeast<br />Lich<br />Nightshade<br />Devourer
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Great Eagle Roost
+| style="white-space:nowrap;" |Crimson Stone<br />Cobalt Stone<br />Violet Stone<br />Beryl Stone<br />Ebony Stone<br />Simple Desk<br />Nice Desk<br />Kiln<br />Rubber Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |130
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-gallstones-spirit.png]]
+| style="white-space:nowrap;" |Spirit Stones
+| style="white-space:nowrap;" |Wraith<br />Wight<br />Lich<br />Nightshade<br />Devourer
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beautiful Necklace<br />Shade Tunic<br />Seal Stone<br />Flame Fist<br />Charcoal Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |131
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-gallstones-charming.png]]
+| style="white-space:nowrap;" |Charming Stones
+| style="white-space:nowrap;" |Banshee Soul<br />Fell Spectre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fake Soldier<br />Seraph Crystal<br />Thunder Fist<br />Soul Reaver<br />Orange Spira
+|-
+| style="white-space:nowrap;text-align:center;" |132
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-icechunk.png]]
+| style="white-space:nowrap;" |Chunk of Ice
+| style="white-space:nowrap;" |Lenia Virgo<br />Magna Lenia<br />Regina Lenia
+| style="white-space:nowrap;" |Lake Shisetika
+| style="white-space:nowrap;" |Yard: Wishing Well<br />Yard: Ice Crag
+| style="white-space:nowrap;" |
+Princess Crystal<br />Undine Scythe<br />Maid Kettle<br />Ice Water Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |133
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mud.png]]
+| style="white-space:nowrap;" |Fresh Mud
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gnome Stone<br />Waste Catalyst<br />Magic Cauldron<br />Mysterious Seeds<br />Soybean Garden<br />Weedy Garden<br />Earth Kiln<br />Cypress Garden<br />Muddy Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |134
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-mud.png]]
+| style="white-space:nowrap;" |Packed Mud
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gnome Stone<br />Cheap Pot<br />Fancy Vase<br />Exquisite Vase<br />Fabric Miracle<br />Cauldron<br />Earth Kiln<br />Earth Crystal<br />Rock Claws<br />Reyshia Claws<br />Sand Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |135
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-sand.png]]
+| style="white-space:nowrap;" |Magic Sand
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yuidora Mine<br />Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gnome Stone<br />Water Purifier<br />Imp Tail<br />Seal Stone<br />Fountain<br />Mole Bracelet<br />Animation Stone
+|-
+| style="white-space:nowrap;text-align:center;" |136
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-sand.png]]
+| style="white-space:nowrap;" |Desert Sand
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Mirage Forest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Trap<br />Spring Trap<br />Humane Trap<br />Sand Vacuum<br />Bullseye Ring
+|-
+| style="white-space:nowrap;text-align:center;" |137
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-red.png]]
+| style="white-space:nowrap;" |Red Liquid
+| style="white-space:nowrap;" |Runaway Goble<br />Red Putetto
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Red Pond
+| style="white-space:nowrap;" |Pick-Me-Up<br />Fabric Enhancer<br />Fancy Scroll<br />Soldier Ring<br />Gladiator Ring
+|-
+| style="white-space:nowrap;text-align:center;" |138
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-blue.png]]
+| style="white-space:nowrap;" |Blue Liquid
+| style="white-space:nowrap;" |Undine<br />Rusalka
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Blue Pond
+| style="white-space:nowrap;" |Large Potion<br />Plain Screen<br />Fabric Toughener<br />Fire Buckets<br />Mysterious Seeds<br />Fountain
+|-
+| style="white-space:nowrap;text-align:center;" |139
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-gold.png]]
+| style="white-space:nowrap;" |Golden Liquid
+| style="white-space:nowrap;" |Berserk Naiad<br />Will o' Wisp<br />Fesp<br />Felura<br />Deva<br />Ascended One
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Yellow Pond
+| style="white-space:nowrap;" |Large Stimulant<br />Plant Stimulant<br />Heartmold Drug<br />Designer Screen<br />Fabric Fortifier<br />Soybean Garden<br />Earth Kiln<br />Tower Necklace<br />Heaven Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |140
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-green.png]]
+| style="white-space:nowrap;" |Green Liquid
+| style="white-space:nowrap;" |Green Putetto
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Green Pond
+| style="white-space:nowrap;" |Large Ether<br />Modesty Perfume<br />Fabric Bracer<br />Hanging Scroll<br />Weedy Garden<br />Iron Wall Ring<br />Fortress Ring
+|}
+
+===141-160===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |141
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-purple.png]]
+| style="white-space:nowrap;" |Purple Liquid
+| style="white-space:nowrap;" |Infected Undine<br />Black Putetto<br />Dark Putetto
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Purple Pond
+| style="white-space:nowrap;" |Alluring Perfume<br />Fever Medicine<br />New Fever Drug<br />Elegant Screen<br />Shield Ring<br />Barrier Ring
+|-
+| style="white-space:nowrap;text-align:center;" |142
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-liquid-acid.png]]
+| style="white-space:nowrap;" |Acid
+| style="white-space:nowrap;" |Acidic Bekorito<br />Razorwing
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Acidic Pond
+| style="white-space:nowrap;" |Eggplant Ramen<br />Detergent '''Ω'''<br />Impressive Scroll<br />Stun Gun Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |143
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-orangejelly.png]]
+| style="white-space:nowrap;" |Orange Jelly
+| style="white-space:nowrap;" |Orange Putetto
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+|-
+| style="white-space:nowrap;text-align:center;" |144
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-holysalt.png]]
+| style="white-space:nowrap;" |Purifying Salt
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Sold at church
+| style="white-space:nowrap;" |Fake Guard<br />Black Knuckle<br />
+|-
+| style="white-space:nowrap;text-align:center;" |145
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-holywater.png]]
+| style="white-space:nowrap;" |Holy Water
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Sold at church
+| style="white-space:nowrap;" |Portable Toilet<br />Crystal Ball
+|-
+| style="white-space:nowrap;text-align:center;" |146
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Worm Blood
+| style="white-space:nowrap;" |Worm<br />Iron Worm
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Earth Cage
+| style="white-space:nowrap;" |Fabric Toughener<br />Mining Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |147
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Serpent Blood
+| style="white-space:nowrap;" |Segpent<br />Mitorunt
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Water Cage
+| style="white-space:nowrap;" |Fabric Fortifier
+|-
+| style="white-space:nowrap;text-align:center;" |148
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Lava Blood
+| style="white-space:nowrap;" |Hellhound<br />Labrador<br />Heatworm<br />Skoll<br />Hati
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Fire Cage
+| style="white-space:nowrap;" |Fabric Enhancer
+|-
+| style="white-space:nowrap;text-align:center;" |149
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Harpy Blood
+| style="white-space:nowrap;" |Harpua<br />Luto Harpua<br />Siren<br />Alkonost
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Lightning Cage
+| style="white-space:nowrap;" |Detergent '''Ω'''<br />Fabric Bracer<br />Stun Gun Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |150
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Lizard Blood
+| style="white-space:nowrap;" |Greyhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Heartmold Drug
+|-
+| style="white-space:nowrap;text-align:center;" |151
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Werewolf Blood
+| style="white-space:nowrap;" |Werewolf<br />Wolf Fang Hunter<br />Skin-Walker
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Werewolf Cage
+| style="white-space:nowrap;" |Fabric Wonder<br />Earth Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |152
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Fox Blood
+| style="white-space:nowrap;" |Tainted Saerav<br />Akuko Uya<br />Barghest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Blueprint Frame
+|-
+| style="white-space:nowrap;text-align:center;" |153
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Snake Blood
+| style="white-space:nowrap;" |Takush<br />Vritra<br />Quetzalcoatl
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Designer Screen
+|-
+| style="white-space:nowrap;text-align:center;" |154
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Rym Blood
+| style="white-space:nowrap;" |Rym Dragon<br />Heriron Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Plain Screen
+|-
+| style="white-space:nowrap;text-align:center;" |155
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Chamyl Blood
+| style="white-space:nowrap;" |Chamyl Dragon<br />Furiro Dragon<br />Stiuri Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Dragon Cage
+| style="white-space:nowrap;" |Fabric Miracle
+|-
+| style="white-space:nowrap;text-align:center;" |156
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Dark Dragon Blood
+| style="white-space:nowrap;" |Undead Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Magical Blueprint
+|-
+| style="white-space:nowrap;text-align:center;" |157
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood.png]]
+| style="white-space:nowrap;" |Mifu Blood
+| style="white-space:nowrap;" |Mifu Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Elegant Screen
+|-
+| style="white-space:nowrap;text-align:center;" |158
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-blood-discolor.png]]
+| style="white-space:nowrap;" |Discolored Blood
+| style="white-space:nowrap;" |Deadwolf<br />Zombie Hychuei<br />Guard of the Depths<br />Undead Serpent<br />Garou
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Charcoal Catalyst<br />New Fever Drug<br />Magic Cauldron<br />Gloomy Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |159
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Lizard Skin
+| style="white-space:nowrap;" |Greyhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beast Master Armor<br />Fruit Box<br />Rocky Gloves<br />Beast Fangs<br />Leather Buckler
+|-
+| style="white-space:nowrap;text-align:center;" |160
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-blue.png]]
+| style="white-space:nowrap;" |Serpent Skin
+| style="white-space:nowrap;" |Segpent
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Rapid Bow<br />Chilly Gloves<br />Icy Fangs
+|}
+
+===161-180===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |161
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-red.png]]
+| style="white-space:nowrap;" |Flame Skin
+| style="white-space:nowrap;" |Hellhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Flametail<br />Hot Blooded Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |162
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Electric Skin
+| style="white-space:nowrap;" |Gutehound<br />Gutehound Pup<br />Freki
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Frog Queen Robe<br />Skin Shield
+|-
+| style="white-space:nowrap;text-align:center;" |163
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-white.png]]
+| style="white-space:nowrap;" |Waterfowl Skin
+| style="white-space:nowrap;" |Hychuei<br />Mesaichuei
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Swan Robe<br />Soft Bed<br />Automatic Broom<br />Reinforced Bow<br />Cygnus Claws
+|-
+| style="white-space:nowrap;text-align:center;" |164
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-scale.png]]
+| style="white-space:nowrap;" |Fish Scale
+| style="white-space:nowrap;" |Guard of the Depths<br />Mitorunt
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Undine Tunic<br />Ice Water Kettle<br />Fish Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |165
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-gray.png]]
+| style="white-space:nowrap;" |Werewolf Fur
+| style="white-space:nowrap;" |Werewolf<br />Wolf Fang Hunter<br />Skin-Walker
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fruit Boxes<br />Wolf Gloves<br />Mole Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |166
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Giant Skin
+| style="white-space:nowrap;" |Troll<br />Ogre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Hanging Scroll<br />Shocky Gloves<br />Industrial Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |167
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-red.png]]
+| style="white-space:nowrap;" |Red Giant Skin
+| style="white-space:nowrap;" |Cave Troll
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Automatic Broom<br />Fancy Scroll<br />Salamander Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |168
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-blue.png]]
+| style="white-space:nowrap;" |Blue Giant Skin
+| style="white-space:nowrap;" |Glou Troll<br />Troll Chief
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Impressive Scroll<br />Camping Tent<br />Electrode Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |169
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-brown.png]]
+| style="white-space:nowrap;" |Soft Fur
+| style="white-space:nowrap;" |Tribal Soldier<br />Tigress<br />Tribal Archer<br />Lioness<br />Harpua<br />Luto Harpua<br />Siren<br />Alkonost<br />War Maiden
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Stable<br />Yard: Trap
+| style="white-space:nowrap;" |Sage Robe<br />Sword Kit<br />Heavenly Bed<br />Clerk's Bed<br />Blueprint Frame<br />Magical Blueprint<br />Cat Gloves<br />White Cat Gloves<br />Shiny Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |170
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-brown.png]]
+| style="white-space:nowrap;" |Fox Fur
+| style="white-space:nowrap;" |Akuko Uya<br />Barghest
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Spring Trap
+| style="white-space:nowrap;" |Fox Gloves<br />Toasty Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |171
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Rym Skin
+| style="white-space:nowrap;" |Rym Dragon<br />Heriron Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fruit Box Stack<br />Rymscale Staff<br />Special Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |172
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Chamyl Skin
+| style="white-space:nowrap;" |Chamyl Dragon<br />Furiro Dragon<br />Stiuri Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dragon Saddle<br />Chamylfang Staff<br />Dragon Shield
+|-
+| style="white-space:nowrap;text-align:center;" |173
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-gray.png]]
+| style="white-space:nowrap;" |Rotted Skin
+| style="white-space:nowrap;" |Soulless Demon<br />Undead Dragon<br />Zombie Hychuei<br />Undead Serpent
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Impurity Cleanser<br />Gloomy Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |174
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-green.png]]
+| style="white-space:nowrap;" |Mifu Skin
+| style="white-space:nowrap;" |Mifu Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Harmonic Tunic<br />Elf Princess Tunic<br />Magical Projector<br />Mifuscale Staff<br />Cat Maid Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |175
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-purple.png]]
+| style="white-space:nowrap;" |Demon Skin
+| style="white-space:nowrap;" |Zaroul Demon<br />Baur Demon<br />Lord of Hell<br />Anubis<br />Demon Lord<br />Hell Demon<br />Archdemon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Study Desk<br />Darkflame Gloves<br />Sparking Fan
+|-
+| style="white-space:nowrap;text-align:center;" |176
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-skin-purple.png]]
+| style="white-space:nowrap;" |Rotted Fur
+| style="white-space:nowrap;" |Deadwolf<br />Garou
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Magical Projector<br />Dissection Desk
+|-
+| style="white-space:nowrap;text-align:center;" |177
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-feather.png]]
+| style="white-space:nowrap;" |Feathers
+| style="white-space:nowrap;" |Hychuei
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Swan Robe<br />Swanwing Staff<br />Wing Bow<br />Swanwing Bow<br />Mare Bow<br />Jellyfish Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |178
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-feather.png]]
+| style="white-space:nowrap;" |Mesai Feathers
+| style="white-space:nowrap;" |Mesaichuei
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Archer Retel<br />Bright Gloves<br />Ice Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |179
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-insect.png]]
+| style="white-space:nowrap;" |Insect Wing
+| style="white-space:nowrap;" |Magmole<br />Clawbeast
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Alsel Retel<br />Muddy Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |180
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-feather-angel.png]]
+| style="white-space:nowrap;" |Angel Feather
+| style="white-space:nowrap;" |Principatus<br />Voice of God<br />Angel<br />Hand of God<br />Archangel<br />Blade of God<br />Tainted Angel<br />Ophanim
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Blessed Robe<br />Automatic Broom<br />Cataloged Shelf<br />Angel Bow<br />Bright Gloves<br />Silver Pipe<br />Angelwing Shield
+|}
+
+===181-200===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |181
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-bat.png]]
+| style="white-space:nowrap;" |Bat Wing
+| style="white-space:nowrap;" |Fang Bat
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Small Tent<br />Salamander Gloves<br />Stun Gun Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |182
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-bat.png]]
+| style="white-space:nowrap;" |Black Bat Wing
+| style="white-space:nowrap;" |Dark Bat
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Zaulura<br />Jellyfish Gloves<br />Ice Water Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |183
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-bat.png]]
+| style="white-space:nowrap;" |Mare Wing
+| style="white-space:nowrap;" |Sweetie<br />Rizalis<br />Lyriel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Little Devil Robe<br />Shade Tunic<br />Darkflame Gloves<br />Erde Fan
+|-
+| style="white-space:nowrap;text-align:center;" |184
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-insect.png]]
+| style="white-space:nowrap;" |Bekorito Wing
+| style="white-space:nowrap;" |Bekorito<br />Acidic Bekorito<br />Possessed Bekorito
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Tortel Retel<br />Hot Water Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |185
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-insect.png]]
+| style="white-space:nowrap;" |Fairy Wing
+| style="white-space:nowrap;" |Phinilly
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Kinolas Retel<br />Maid Fan
+|-
+| style="white-space:nowrap;text-align:center;" |186
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-wing-bat.png]]
+| style="white-space:nowrap;" |Stone Wing
+| style="white-space:nowrap;" |Gargoyle<br />Ancient Gargoyle<br />Stone Slayer<br />Onyx Guardian
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Animal Pen<br />Mole Gloves<br />Stun Gun Bucket<br />Eushully Fan
+|-
+| style="white-space:nowrap;text-align:center;" |187
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-feather-angel.png]]
+| style="white-space:nowrap;" |Harpua Feather
+| style="white-space:nowrap;" |Harpua<br />Glou Harpua<br />Alkonost<br />Songbird
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Flare Hunter Armor<br />Sprite Tunic<br />Book Shelf<br />Blueprint Frame<br />Magical Blueprint<br />Electrode Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |188
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fin.png]]
+| style="white-space:nowrap;" |Animal Fin
+| style="white-space:nowrap;" |Hychuei
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Swan Robe<br />Archer Retel
+|-
+| style="white-space:nowrap;text-align:center;" |189
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fin.png]]
+| style="white-space:nowrap;" |Monster Fin
+| style="white-space:nowrap;" |Mitorunt
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Undine Tunic<br />Alsel Retel
+|-
+| style="white-space:nowrap;text-align:center;" |190
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fin.png]]
+| style="white-space:nowrap;" |Large Fish Fin
+| style="white-space:nowrap;" |Bagre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Tortel Retel<br />Sand Bucket<br />Cold Wing Fan
+|-
+| style="white-space:nowrap;text-align:center;" |191
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fin.png]]
+| style="white-space:nowrap;" |Huge Fish Fin
+| style="white-space:nowrap;" |Sawbagre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Kinolas Retel<br />Charcoal Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |192
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-shell.png]]
+| style="white-space:nowrap;" |Insect Shell
+| style="white-space:nowrap;" |Magaro<br />Magaworm<br />Lindworm
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Wood Shed
+| style="white-space:nowrap;" |Shade Tunic<br />Imp Tail<br />Shield Showcase<br />Carnivorous Plant<br />Insect Claws<br />Maid Vortex<br />Carapace Shield
+|-
+| style="white-space:nowrap;text-align:center;" |193
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-shell.png]]
+| style="white-space:nowrap;" |Giant Husk
+| style="white-space:nowrap;" |Alkeni<br />Magmole<br />Anansi<br />Clawbeast
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Iron Shed
+| style="white-space:nowrap;" |Venus Flytrap<br />Shining Fist<br />Eushully Vortex<br />Sand Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |194
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-shell.png]]
+| style="white-space:nowrap;" |Bekorito Shell
+| style="white-space:nowrap;" |Bekorito<br />Acidic Bekorito<br />Possessed Bekorito
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Rubbermaid Shed
+| style="white-space:nowrap;" |Magic Cultures<br />Ramen Stall<br />Sparking Fan
+|-
+| style="white-space:nowrap;text-align:center;" |195
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-brown.png]]
+| style="white-space:nowrap;" |Goble Claw
+| style="white-space:nowrap;" |Goble Shaman<br />Runaway Goble<br />Wild Goble
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Stoneworking Tools<br />Wooden Boxes<br />White Cat Gloves<br />Iron Pipe<br />Carapace Shield
+|-
+| style="white-space:nowrap;text-align:center;" |196
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw.png]]
+| style="white-space:nowrap;" |Werewolf Claw
+| style="white-space:nowrap;" |Werewolf<br />Wolf Fang Hunter<br />Skin-Walker
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |More Wooden Boxes<br />Werewolf Cage<br />Earth-mover Fist<br />Wolf Gloves<br />Acrid Pipe<br />Beast Talon
+|-
+| style="white-space:nowrap;text-align:center;" |197
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw.png]]
+| style="white-space:nowrap;" |Lizard Claw
+| style="white-space:nowrap;" |Greyhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dragon Saddle<br />Imp Tail<br />Wooden Box<br />Mystic Beast Claws<br />Cat Gloves<br />Wooden Pipe<br />Leather Buckler
+|-
+| style="white-space:nowrap;text-align:center;" |198
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-red.png]]
+| style="white-space:nowrap;" |Fire Claw
+| style="white-space:nowrap;" |Hellhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fabric Wonder<br />Hot Blooded Gloves<br />Senko Pipe<br />Magma Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |199
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-green.png]]
+| style="white-space:nowrap;" |Electric Claw
+| style="white-space:nowrap;" |Luto Harpua<br />Glou Harpua<br />Siren<br />Songbird
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Sui Iuris<br />Electric Claws<br />Skin Shield
+|-
+| style="white-space:nowrap;text-align:center;" |200
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-black.png]]
+| style="white-space:nowrap;" |Giant Insect Claw
+| style="white-space:nowrap;" |Alkeni<br />Magmole<br />Anansi<br />Clawbeast
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Automatic Sewer<br />Reyshia Claws<br />Cold Wing Fan
+|}
+
+===201-220===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |201
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-purple.png]]
+| style="white-space:nowrap;" |Demon Claw
+| style="white-space:nowrap;" |Lesser Demon<br />Lam Protohl<br />Prola<br />Protea
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+A Fire Hazard<br />Zaulura<br />Dark Fist<br />Yatagarasu Spear<br />Black Pipe<br />Reyshia Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |202
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-red.png]]
+| style="white-space:nowrap;" |Fox Claw
+| style="white-space:nowrap;" |Tainted Saerav
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fox Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |203
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-black.png]]
+| style="white-space:nowrap;" |Snake Claw
+| style="white-space:nowrap;" |Takush<br />Vritra
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Cygnus Claws<br />Special Gloves<br />Elegant Pipe<br />Reyshia Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |204
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-green.png]]
+| style="white-space:nowrap;" |Rym Claw
+| style="white-space:nowrap;" |Rym Dragon<br />Heriron Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Earth Axe<br />Rym Dragon Sword
+|-
+| style="white-space:nowrap;text-align:center;" |205
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw.png]]
+| style="white-space:nowrap;" |Chamyl Claw
+| style="white-space:nowrap;" |Chamyl Dragon<br />Furiro Dragon<br />Stiuri Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dragon Cage<br />Magma Knuckle<br />Earth Dragon Spear<br />Dragon Shield
+|-
+| style="white-space:nowrap;text-align:center;" |206
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-black.png]]
+| style="white-space:nowrap;" |Rotted Claw
+| style="white-space:nowrap;" |Zombie Goble<br />Soulless Demon<br />Undead Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Bewitching Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |207
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw.png]]
+| style="white-space:nowrap;" |Mifu Claw
+| style="white-space:nowrap;" |Mifu Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Mifu Dragon Sword<br />Dragon Claws<br />Lucky Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |208
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw.png]]
+| style="white-space:nowrap;" |Huge Talon
+| style="white-space:nowrap;" |Bird of Prey<br />Roc
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Trap<br />Reyshia Sword<br />Black Knuckle<br />Shining Fist<br />Cat Maid Gloves<br />Reyshia Pipe<br />Azure Sky Pipe<br />Hawkeye Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |209
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-claw-green.png]]
+| style="white-space:nowrap;" |Divine Claw
+| style="white-space:nowrap;" |Halphas<br />Enraged Halphas<br />Halphas Child<br />Storm Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Meister Hammer<br />Ev-Yuichiri<br />Auela Spear
+|-
+| style="white-space:nowrap;text-align:center;" |210
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beak.png]]
+| style="white-space:nowrap;" |Mesai Beak
+| style="white-space:nowrap;" |Mesaichuei
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Crab Claw<br />Sand Vacuum<br />Muddy Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |211
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-brown.png]]
+| style="white-space:nowrap;" |Goble Fang
+| style="white-space:nowrap;" |Goble<br />Goble Shaman<br />Runaway Goble<br />Wild Goble<br />Sei Goble
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Weapon Showcase<br />Mithril Claws<br />Holy Fang<br />Partisan<br />Mole Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |212
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang.png]]
+| style="white-space:nowrap;" |Lizard Fang
+| style="white-space:nowrap;" |Greyhound
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beast Master Armor<br />Blacksmith Tools<br />Battle Axe<br />Beast Fang<br />Slicer Staff<br />Archer Retel<br />Beast Fangs<br />
+|-
+| style="white-space:nowrap;text-align:center;" |213
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-red.png]]
+| style="white-space:nowrap;" |Fire Fang
+| style="white-space:nowrap;" |Hellhound<br />Labrador<br />Skoll<br />Hati
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dark Knight Armor<br />Flamebeast Fangs<br />Fire Partisan<br />Twin Edge Halberd
+|-
+| style="white-space:nowrap;text-align:center;" |214
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-green.png]]
+| style="white-space:nowrap;" |Electric Fang
+| style="white-space:nowrap;" |Deadwolf<br />Gutehound<br />Gutehound Pup<br />Garou
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Stun Gun Bucket<br />Rubber Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |215
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-blue.png]]
+| style="white-space:nowrap;" |Serpent Fang
+| style="white-space:nowrap;" |Serpent
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Replica Armor<br />Icy Claws<br />Icy Fangs<br />Glistening Halberd<br />Twin Edge Halberd<br />Chilling Pipe<br />Undine Scythe<br />Fish Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |216
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang.png]]
+| style="white-space:nowrap;" |Huge Fish Fang
+| style="white-space:nowrap;" |Bagre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |New Purifier<br />Flare Hunter Armor<br />Mithril Hammer<br />Mithril Fangs<br />Bagre Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |217
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang.png]]
+| style="white-space:nowrap;" |Massive Fish Fang
+| style="white-space:nowrap;" |Sawbagre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Kinolas Retel<br />Hot Water Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |218
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-purple.png]]
+| style="white-space:nowrap;" |Bat Fang
+| style="white-space:nowrap;" |Fang Bat
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Bargain Box<br />Beginner's Hammer<br />Enchanted Knife
+|-
+| style="white-space:nowrap;text-align:center;" |219
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-purple.png]]
+| style="white-space:nowrap;" |Black Bat Fang
+| style="white-space:nowrap;" |Dark Bat
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Chest<br />Dark Partisan<br />Earth Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |220
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-red.png]]
+| style="white-space:nowrap;" |Fox Fang
+| style="white-space:nowrap;" |Tainted Saerav
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Loom<br />Flame Fist<br />Flame Fangs<br />Cold Wing Fan
+|}
+
+===221-240===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |221
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-black.png]]
+| style="white-space:nowrap;" |Snake Fang
+| style="white-space:nowrap;" |Takush<br />Vritra<br />Quetzalcoatl
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Treasure Chest<br />Spring Trap<br />Reyshia Fangs<br />Soul Reaver
+|-
+| style="white-space:nowrap;text-align:center;" |222
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-green.png]]
+| style="white-space:nowrap;" |Rym Fang
+| style="white-space:nowrap;" |Rym Dragon<br />Heriron Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Bronze Key<br />Rym Bone Bow<br />Erde Fan
+|-
+| style="white-space:nowrap;text-align:center;" |223
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang.png]]
+| style="white-space:nowrap;" |Chamyl Fang
+| style="white-space:nowrap;" |Chamyl Dragon<br />Furiro Dragon<br />Stiuri Dragon<br />Fafnir
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Chamyl Hammer<br />Crescent Moon<br />Gospel Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |224
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang-black.png]]
+| style="white-space:nowrap;" |Rotten Fang
+| style="white-space:nowrap;" |Deadwolf<br />Zombie Goble<br />Undead Dragon<br />Guard of the Depths<br />Undead Serpent<br />Garou
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Weapon Showcase
+|-
+| style="white-space:nowrap;text-align:center;" |225
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fang.png]]
+| style="white-space:nowrap;" |Mifu Fang
+| style="white-space:nowrap;" |Mifu Dragon<br />Bahamut
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Mifu Hammer<br />Cutting Moon<br />Mifu Bone Bow<br />Earth Fangs<br />Saervav Fangs<br />Karmic Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |226
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-horn.png]]
+| style="white-space:nowrap;" |Narwhal Horn
+| style="white-space:nowrap;" |Mitorunt
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Operating Table<br />Cowshed<br />Humane Trap<br />G. Master´s Hammer<br />Industrial Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |227
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-horn-icicle.png]]
+| style="white-space:nowrap;" |Ice Queen Icicle
+| style="white-space:nowrap;" |Lacus Lenia<br />Lenia Virgo<br />Magna Lenia<br />Regina Lenia<br />Lenia Vea
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Valkyrie Halberd<br />Ice Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |228
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eyeball.png]]
+| style="white-space:nowrap;" |Giant Fish Eye
+| style="white-space:nowrap;" |Bagre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Study Desk<br />Chilly Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |229
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eyeball.png]]
+| style="white-space:nowrap;" |Enormous Fish Eye
+| style="white-space:nowrap;" |Sawbagre<br />Devilfish
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Magical Projector<br />Dissection Desk<br />Toasty Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |230
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stinger.png]]
+| style="white-space:nowrap;" |Venomous Stinger
+| style="white-space:nowrap;" |Alkeni<br />Magmole
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Alsel Retel<br />Dark Fist
+|-
+| style="white-space:nowrap;text-align:center;" |231
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-stinger.png]]
+| style="white-space:nowrap;" |Massive Stinger
+| style="white-space:nowrap;" |Alkeni<br />Magmole<br />Anansi<br />Clawbeast
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Insect Garden
+| style="white-space:nowrap;" |Tortel Retel<br />Shocky Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |232
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-tail.png]]
+| style="white-space:nowrap;" |Mare Tail
+| style="white-space:nowrap;" |Sweetie<br />Rizalis<br />Lyriel<br />Succubus<br />Lilith
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Little Devil Robe<br />Dazzling Ball<br />Pick-Me-Up<br />Mare Bow<br />Darkflame Gloves<br />Charcoal Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |233
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-hair.png]]
+| style="white-space:nowrap;" |Silver Hair
+| style="white-space:nowrap;" |Vali Elf<br />Rubin Elf<br />Neryil Soldier<br />Zel Lamia<br />Lamia Queen<br />Gorgon Queen<br />Naga Queen<br />Drakaina
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Wedding Dress<br />Vestal Blade Armor<br />Silver Crystal<br />Gloomy Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |234
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-hair-silver.png]]
+| style="white-space:nowrap;" |Bushy Hair
+| style="white-space:nowrap;" |Glou Harpua<br />Songbird
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Rabbit Stump
+| style="white-space:nowrap;" |Wedding Dress<br />Shiny Gloves<br />Red Mantle
+|-
+| style="white-space:nowrap;text-align:center;" |235
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-halo.png]]
+| style="white-space:nowrap;" |Angel Halo
+| style="white-space:nowrap;" |Principatus<br />Voice of God<br />Angel<br />Hand of God<br />Archangel<br />Blade of God<br />Tainted Angel<br />Cherubim
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gold Key<br />Crimson Aegis<br />Vestal Blade Armor<br />Halo Staff<br />Angel Bow<br />Fallen Angel Bow<br />Angelwing Shield
+|-
+| style="white-space:nowrap;text-align:center;" |236
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-gnome.png]]
+| style="white-space:nowrap;" |Gnome Essence
+| style="white-space:nowrap;" |Earthman<br />Tainted Earthman<br />Corrosive Earthman<br />Oil Earthman<br />Earth Eater<br />Shambling Mound<br />Erdgeist
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Beast Master Armor<br />Pumpkin Robe<br />Elemental Essence<br />Earth Mana Staff<br />Rym Bone Bow<br />Mifu Bone Bow<br />Mole Gloves<br />Gnome Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |237
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-undine.png]]
+| style="white-space:nowrap;" |Undine Essence
+| style="white-space:nowrap;" |Undine<br />Infected Undine<br />Berserk Naiad<br />Rusalka
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Purifier Core<br />Swan Robe<br />Undine Tunic<br />Elemental Essence<br />Ocean Mana Staff<br />Swanwing Bow<br />Jellyfish Gloves<br />Undine Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |238
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-ifrit.png]]
+| style="white-space:nowrap;" |Ifrit Essence
+| style="white-space:nowrap;" |Hellhound<br />Labrador<br />Baisehound<br />Heatworm<br />Skoll<br />Hati
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Flare Hunter Armor<br />Ifrit Tunic<br />Elemental Essence<br />Volcano Mana Staff<br />Salamander Gloves<br />Ifrit Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |239
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-sprite.png]]
+| style="white-space:nowrap;" |Sprite Essence
+| style="white-space:nowrap;" |Harpua<br />Luto Harpua<br />Glou Harpua<br />Gutehound<br />Gutehound Pup<br />Siren<br />Alkonost<br />Songbird<br />Siren<br />Thunder Wyrm
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Frog Queen Robe<br />Sprite Tunic<br />Elemental Essence<br />Bell staff<br />Archer Retel<br />Electrode Gloves<br />Sprite Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |240
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-ghost.png]]
+| style="white-space:nowrap;" |Soul Essence
+| style="white-space:nowrap;" |Wraith<br />Wight<br />Lich<br />Nightshade<br />Devourer<br />Pale Rider
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Egress Stone<br />Fake Guard<br />Fake Soldier<br />Fake Knight<br />Operating Table
+|}
+
+===241-260===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |241
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-ghost.png]]
+| style="white-space:nowrap;" |Ghost Essence
+| style="white-space:nowrap;" |Banshee Soul<br />Fell Spectre
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Teleport Stone<br />Reaper Bane<br />Faithful Necklace<br />Bullseye Ring<br />Piercing Bracelet<br />Desperation Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |242
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-angel.png]]
+| style="white-space:nowrap;" |Angel Essence
+| style="white-space:nowrap;" |Principatus<br />Voice of God<br />Angel<br />Hand of God<br />Archangel<br />Blade of God<br />Tainted Angel<br />Seraphim
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Silver Key<br />Vestal Blade Armor<br />God Slayer Armor<br />Blessed Robe<br />Promise Staff<br />Temple Staff<br />Alsel Retel<br />Silver Crystal<br />Bright Gloves<br />Twin Edge Halberd<br />Stia Vortex<br />Jiden Kettle<br />Rail Fan<br />Angel Necklace<br />Angelwing Shield
+|-
+| style="white-space:nowrap;text-align:center;" |243
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-demon.png]]
+| style="white-space:nowrap;" |Mare Essence
+| style="white-space:nowrap;" |Sweetie<br />Rizalis<br />Lyriel<br />Succubus<br />Lilith
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Little Devil Robe<br />Mage's Bell Staff<br />Gloomy Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |244
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-demon.png]]
+| style="white-space:nowrap;" |Demon Essence
+| style="white-space:nowrap;" |Goble<br />Goble Shaman<br />Sei Goble<br />Lesser Demon<br />Sweetie<br />Rizalis<br />Lyriel<br />Succubus<br />Lilith<br />Zaroul Demon<br />Soulless Demon<br />Baur Demon<br />Lam Protohl<br />Prola<br />Protea<br />Lord of Hell<br />Anubis<br />Demon Lord<br />Hell Demon<br />Archdemon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Dark Knight Armor<br />Shade Tunic<br />Alaina´s Staff<br />Fallen Angel Bow<br />Darkflame Gloves<br />Balt Bucket<br />Demon Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |245
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-essence-angel.png]]
+| style="white-space:nowrap;" |Elemental Essence
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Synthesized
+| style="white-space:nowrap;" |Brave Lord Armor<br />Gothic Doll Armor<br />Sage Robe<br />Gothic Rocker Robe<br />Harmonic Tunic<br />Gothic Maid Tunic<br />Reyshia Hammer<br />Meister Hammer<br />Reyshia Sword<br />Queen' Staff<br />Reyshia Bow<br />Tortel Retel<br />Kinolas Retel<br />Auela Spear<br />Red Mantle<br />Animation Stone<br />
+|-
+| style="white-space:nowrap;text-align:center;" |246
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-herbs-amazon.png]]
+| style="white-space:nowrap;" |Amazon's Herbs
+| style="white-space:nowrap;" |Tribal Soldier<br />Tribal Archer<br />Lioness<br />Valkyrie<br />Idisi<br />Norn
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |One Ton Ball<br />Ten Ton Ball<br />Shining Fist<br />Burial Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |247
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-herbs-elven.png]]
+| style="white-space:nowrap;" |Elven Herbs
+| style="white-space:nowrap;" |Vali Elf
+| style="white-space:nowrap;" |Yuidora Woodland
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fever Medicine<br />Earth Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |248
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-herbs-secret.png]]
+| style="white-space:nowrap;" |Secret Herbs
+| style="white-space:nowrap;" |Rubin Elf<br />Neryil Soldier
+| style="white-space:nowrap;" |Yuidora Woodland
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Elf Princess Tunic<br />New Fever Drug<br />Edel Swordbow<br />Sylph Parfaite
+|-
+| style="white-space:nowrap;text-align:center;" |249
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-yuichiri-honey.png]]
+| style="white-space:nowrap;" |Yuichiri Honey
+| style="white-space:nowrap;" |Crayanne
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Ev-Yuichiri<br />Brother's Love
+|-
+| style="white-space:nowrap;text-align:center;" |250
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-yuichiri-nectar.png]]
+| style="white-space:nowrap;" |Yuichiri Nectar
+| style="white-space:nowrap;" |Crayl
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Ev-Yuichiri<br />Sister's Love
+|-
+| style="white-space:nowrap;text-align:center;" |251
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-undinetear.png]]
+| style="white-space:nowrap;" |Undine Tear
+| style="white-space:nowrap;" |Undine<br />Rusalka
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Gift Wine<br />Waste Catalyst<br />Fire Well<br />Princess Crystal<br />Seraph Crystal
+|-
+| style="white-space:nowrap;text-align:center;" |252
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fragments.png]]
+| style="white-space:nowrap;" |Kankuri Fragments
+| style="white-space:nowrap;" |Kankuri
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Crimson Aegis<br />Earth Cage<br />Lightning Cage<br />Water Cage<br />Fire Cage<br />Werewolf Cage<br />Dragon Cage<br />Watcher Claws<br />Orange Spira
+|-
+| style="white-space:nowrap;text-align:center;" |253
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fragments-sand.png]]
+| style="white-space:nowrap;" |Sand Fragments
+| style="white-space:nowrap;" |Sand Kankuri
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Fire Buckets<br />Earth Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |254
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fragments-frozen.png]]
+| style="white-space:nowrap;" |Frozen Fragments
+| style="white-space:nowrap;" |Frozen Kankuri
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Fire Well<br />Dissection Desk<br />Ice Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |255
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fragments-flame.png]]
+| style="white-space:nowrap;" |Flame Fragments
+| style="white-space:nowrap;" |Flame Kankuri
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Ramen Stall<br />Hot Water Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |256
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-fragments-static.png]]
+| style="white-space:nowrap;" |Static Fragments
+| style="white-space:nowrap;" |Static Kankuri<br />Battery Kankuri
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Study Desk<br />Earde Fan
+|-
+| style="white-space:nowrap;text-align:center;" |257
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-crystal-red.png]]
+| style="white-space:nowrap;" |Red Crystal
+| style="white-space:nowrap;" |Heatworm<br />Avidoseras<br />Flame Whelk
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Red Crystal Cave
+| style="white-space:nowrap;" |Crimson Aegis<br />Flame Fox Hammer<br />Fire Crystal<br />Flame Fangs
+|-
+| style="white-space:nowrap;text-align:center;" |258
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-crystal-blue.png]]
+| style="white-space:nowrap;" |Blue Crystal
+| style="white-space:nowrap;" |Undine<br />Ankloshell<br />Rusalka
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Blue Crystal Cave
+| style="white-space:nowrap;" |Charcoal Catalyst<br />Fire Buckets<br />Magic Cultures<br />Blue Crystal
+|-
+| style="white-space:nowrap;text-align:center;" |259
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-crystal-gold.png]]
+| style="white-space:nowrap;" |Golden Crystal
+| style="white-space:nowrap;" |Berserk Naiad<br />Will o' Wisp<br />Fesp<br />Felura<br />Deva
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Gold Crystal Cave
+| style="white-space:nowrap;" |Magnetic Crystal<br />Industrial Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |260
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-crystal-purple.png]]
+| style="white-space:nowrap;" |Purple Crystal
+| style="white-space:nowrap;" |Infected Undine<br />Grollshell
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Yard: Dark Crystal Cave
+| style="white-space:nowrap;" |Impurity Cleanser<br />Spirit Vessel<br />Earth Scythe<br />Black Petal Fan
+|}
+
+===261-279===
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |No.
+! scope="col" style="white-space:nowrap;text-align:center;" |Icon
+! scope="col" style="white-space:nowrap;text-align:center;" |Name
+! scope="col" style="white-space:nowrap;text-align:center;" |Loot
+! scope="col" style="white-space:nowrap;text-align:center;" |Gathering
+! scope="col" style="white-space:nowrap;text-align:center;" |Other
+! scope="col" style="white-space:nowrap;text-align:center;" |Recipes
+|-
+| style="white-space:nowrap;text-align:center;" |261
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beads-fairy.png]]
+| style="white-space:nowrap;" |Fairy Beads
+| style="white-space:nowrap;" |Phinilly
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Gothic Rocker Robe<br />Fairy Hammer<br />Shell Battlehammer<br />Spirit Lance
+|-
+| style="white-space:nowrap;text-align:center;" |262
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beads-angel.png]]
+| style="white-space:nowrap;" |Angel Beads
+| style="white-space:nowrap;" |Elizasleyn<br />Principatus<br />Voice of God<br />Tainted Angel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+Gothic Doll Armor<br />Kitchen Knife<br />Miracle Rod<br />Soulseal Staff<br />Marsterria Spear<br />Gospel Scythe<br />Angelwing Shield<br />Saint's Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |263
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beads-fiend.png]]
+| style="white-space:nowrap;" |Fiend Beads
+| style="white-space:nowrap;" |Mylen Ploa
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Corrupt Axe<br />B.N.H Knife<br />Conflagration Pipe
+|-
+| style="white-space:nowrap;text-align:center;" |264
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beads-devil.png]]
+| style="white-space:nowrap;" |Devil Beads
+| style="white-space:nowrap;" |Giant Devil<br />Asmodeus
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+God Slayer Armor<br />Gothic Maid Tunic<br />Elf Princess Tunic<br />Carbonel's Hammer<br />The Annihilator<br />Haishel Sword<br />Age Rod<br />Devil's Blue Sky<br />Demon Lord Gloves
+|-
+| style="white-space:nowrap;text-align:center;" |265
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-beads-dragon.png]]
+| style="white-space:nowrap;" |Dragon Beads
+| style="white-space:nowrap;" |Ryumil Dragon
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Hammer of Gods<br />Gaptahl Fangs<br />Karmic Scythe
+|-
+| style="white-space:nowrap;text-align:center;" |266
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-charm-sacred.png]]
+| style="white-space:nowrap;" |Sacred Charm
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Sold at church
+| style="white-space:nowrap;" |Sacred Bow<br />Holy Fang<br />Saint's Necklace
+|-
+| style="white-space:nowrap;text-align:center;" |267
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-charm-angel.png]]
+| style="white-space:nowrap;" |Angel's Charm
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |Sold at church<br />(unlock after<br />Quest 126)
+| style="white-space:nowrap;" |Seraphic Staff<br />Shiny Gloves<br />Stasia Lance<br />Desperation Bracelet
+|-
+| style="white-space:nowrap;text-align:center;" |268
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-feather1.png]]
+| style="white-space:nowrap;" |Pink Maid Feather
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Pinkwing Vacuum
+|-
+| style="white-space:nowrap;text-align:center;" |269
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-feather2.png]]
+| style="white-space:nowrap;" |Dark Maid Feather
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Iron Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |270
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-feather3.png]]
+| style="white-space:nowrap;" |Purple Maid Wing
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Iron Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |271
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-feather4.png]]
+| style="white-space:nowrap;" |Gold Maid Feather
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Iron Fan
+|-
+| style="white-space:nowrap;text-align:center;" |272
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-misc1.png]]
+| style="white-space:nowrap;" |Silky Powder
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Detergent Ω
+|-
+| style="white-space:nowrap;text-align:center;" |273
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-misc2.png]]
+| style="white-space:nowrap;" |Dried Noodles
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Eggplant Ramen
+|-
+| style="white-space:nowrap;text-align:center;" |274
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-grass-dried.png]]
+| style="white-space:nowrap;" |Fluffy Straw
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Warm Straw
+|-
+| style="white-space:nowrap;text-align:center;" |275
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-misc4.png]]
+| style="white-space:nowrap;" |Golden Rod
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Sword Kit
+|-
+| style="white-space:nowrap;text-align:center;" |276
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-steel1.png]]
+| style="white-space:nowrap;" |Pink Steel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Stia Vortex<br />Infini Spira
+|-
+| style="white-space:nowrap;text-align:center;" |277
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-steel2.png]]
+| style="white-space:nowrap;" |Black Steel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Jiden Kettle<br />Infini Kettle
+|-
+| style="white-space:nowrap;text-align:center;" |278
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-steel3.png]]
+| style="white-space:nowrap;" |Purple Steel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Balt Bucket<br />Infini Bucket
+|-
+| style="white-space:nowrap;text-align:center;" |279
+| style="white-space:nowrap;text-align:center;" |[[File:Kamidori-item-ingredient-eushully-steel4.png]]
+| style="white-space:nowrap;" |Golden Steel
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |
+| style="white-space:nowrap;" |EU cards
+| style="white-space:nowrap;" |Rail Fan<br />Infini Fan
+|}
+
+==Eushully cards==
+Materials for the mascots' weapons and quests are acquired from Eushully cards that can be found during exploring maps. There are requirements for each set of cards:
+* First set of materials (feathers/wings) can be found after completing quest #92 "Automatic Broom" and acquiring key item "Lucky Card".
+* In the second set (miscellaneous materials), cards for each material can be found after starting the respective mascot's gift quest (quests from #97 to #100). Note that these quests do not start until the respective character reaches level 55.
+* Cards for each material of the third set (steels) can be found after starting the respective mascot's advanced weapon quest (quests from #101 to #104).
+
+{| border="1" cellpadding="0" cellspacing="0" class="article-table article-table-selected"
+! scope="col" style="white-space:nowrap;text-align:center;" |Material
+! scope="col" style="white-space:nowrap;text-align:center;" |Location
+! scope="col" style="white-space:nowrap;text-align:center;" |Notes
+|-
+| style="white-space:nowrap" rowspan="2" |Pink Maid Feather
+| style="white-space:nowrap" |Yuidora Mine - Guild Test Area
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Cliffside Church - Mountain in the Sky
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Dark Maid Feather
+| style="white-space:nowrap" |Lake Shisetika - Western Shore
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Rosean Mountains - Flame Fox's Den
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Purple Maid Wing
+| style="white-space:nowrap" |Yuidora Woodland - Peaceful Grounds
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Yuma Lake - Lake Passage
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Gold Maid Feather
+| style="white-space:nowrap" |Forest of Souls - Spiritual Woods
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Amurent Forestland - Jungle Tribeland
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="10" |Random feather
+| style="white-space:nowrap" |Yuidora Mine - Bat Tunnel
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Rosean Mountains - Hidden Volcano Path
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Runic Forest Ruins - Ancient Ruins
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Runic Forest Ruins - Scorched Battleground
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Chaotic Warground - Wartorn Ruins
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Mercy Light Valley - Zihito Pass
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Misanshel - Eternal Sanctuary
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Phema Sluicegate - Parallel Rivers
+| style="white-space:nowrap" |Two cards
+|-
+| style="white-space:nowrap" |Valkyrie Falls - Land of Regrets
+| style="white-space:nowrap" |Two cards
+|-
+| style="white-space:nowrap" |Advent Bay - Pagan Seal
+| style="white-space:nowrap" |Two cards
+|-
+| style="white-space:nowrap" rowspan="2" |Silky Powder
+| style="white-space:nowrap" |Yuidora Mine - Training Ground
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Misanshel - Illusive Cliff
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" rowspan="2" |Dried Noodles
+| style="white-space:nowrap" |Cliffside Church - Trail to the Church
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Dijenel Borderlands - Monster Nest
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Fluffy Straw
+| style="white-space:nowrap" |Rosean Mountains - Giants' Mine
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Kania Wastelands - Blockaded Area
+| style="white-space:nowrap" |Inside sealed area
+|-
+| style="white-space:nowrap" rowspan="2" |Golden Rod
+| style="white-space:nowrap" |Yuma Lake - Underground Lake
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Yusof Riverbed - Riverside Ruins
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Random material
+| style="white-space:nowrap" |Limestone Caverns - Stream Cave
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Chaotic Warground - Serpent Road
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Pink Steel
+| style="white-space:nowrap" |Yuidora Mine - Bottomless Pit
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Yuma Lake - Forgotten Caverns
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Black Steel
+| style="white-space:nowrap" |Forest of Souls - Mare Sisters Lair
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Shrine of Flame - Fox Shrine
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Purple Steel
+| style="white-space:nowrap" |Runic Forest Ruins - Ancient Village
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Dijenel Borderlands - Troll's Lair
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="2" |Golden Steel
+| style="white-space:nowrap" |Forest of Souls - Polluted Upstream
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" |Yuma Lake - Lake of Souls
+| style="white-space:nowrap" |
+|-
+| style="white-space:nowrap" rowspan="3" |Random steel
+| style="white-space:nowrap" |Yuidora Mine - Alchemist Test Grounds
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Yuidora Woodland - Sunlit Clearing
+| style="white-space:nowrap" |Requires revisit
+|-
+| style="white-space:nowrap" |Cliffside Church - Mountain Path
+| style="white-space:nowrap" |Requires revisit
+|}
+[[Category:God Catching Alchemy Meister|Materials]]
+
+[[uk:Складники Майстра алхімії]]

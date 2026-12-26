@@ -1,0 +1,22 @@
+==Soulseal Staff<nowiki/>==
+{| border="1" cellpadding="1" cellspacing="1" style="width: 600px;"
+|Given by
+|Lyphia
+|-
+|Available
+|Chapter 5
+|-
+|Prerequisites
+|Clear Quest 106
+|-
+|Unlocks
+|Quest 108
+|-
+|Failure Condition
+|Chapter 8 begins
+|}
+To complete this Quest you simply have to craft the Soulseal Staff and have the Hot Spring in your yard. The ingredients are:
+
+Ramius Stone, Divine Bones, Angel Beads & Quality Branch.
+
+If you have the Hot Spring installed in your yard you also get an H-Scene when completing the quest.

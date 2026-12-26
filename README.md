@@ -63,6 +63,7 @@ The archive is only ever read: `wine-local/extract-game.sh` checks its SHA-256 b
 | `crossover/` | CrossOver bottle setup and launch scripts (recommended performance path); see [`crossover/README.md`](crossover/README.md) |
 | `wine-local/` | Local Wine 12/core helper scripts and bundled UmeFont; see [`wine-local/README.md`](wine-local/README.md) |
 | `investigation/` | Research findings, performance benchmarks, RE tooling, E2E harness, ARM64 investigation, and detailed build notes; see [`investigation/README.md`](investigation/README.md) |
+| `preservation/` | Archived Kamidori knowledge base: Ross's 2013 spreadsheet (XLS + CSV), Seiha wiki dump, Eushully/Fandom and atwiki wikitext snapshots, Fuwanovel walkthrough, Pastebin FAQs, route charts, Open Maid database snapshots, provenance/reference notes; see [`preservation/README.md`](preservation/README.md) |
 
 ## Troubleshooting
 

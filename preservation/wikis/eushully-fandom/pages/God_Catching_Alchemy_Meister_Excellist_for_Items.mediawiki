@@ -1,0 +1,9 @@
+I compilled an excel list for the items in Kamidori since i find the ingame options for looking a certain item up rather annoying. Currently the list only features the items found under the "Other" Tab ingame. I did not include the Gems, meaning the list starts with Topaz (Nr. 23).
+
+The motivation for this was to simply be able to type in the item i am searching for and can see every location where the item can be gathered or from which monster they are dropped aswell as the location the monster can be found in.
+
+Please leave suggestions for me. If i feel like it i will add more items to the list however i usually don't have the motivation to wade through these amounts of data. This wiki has been a very great help however with completing my list since i don't have a complete list in my save file at this time.
+
+To download the excel table click on this link: 
+
+https://www.dropbox.com/s/q0ls73q2wk4halu/Items%20Kamidori.xlsx?dl=0

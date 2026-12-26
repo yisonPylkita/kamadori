@@ -1,0 +1,35 @@
+{{God Catching Alchemy Meister nav}}
+==Training Ground==
+[[File:G_TrainingGround.jpg|thumb|Training Ground]]
+
+A nearby tunnel with mud springs and a bat nest. High quality soil and monsters make it a good place for alchemists to improve their skills.
+
+==Gathering==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''E1 [7] | E2 [4]'''===
+|-
+| style="width:120px;text-align:center;"|Stone
+| style="text-align:right;"|'''~2.75/day'''
+|-
+| style="width:120px;text-align:center;"|Fresh Mud
+| style="text-align:right;"|'''~2.75/day'''
+|-
+| style="width:120px;text-align:center;"|Packed Mud
+| style="text-align:right;"|'''~2.75/day'''
+|-
+| style="width:120px;text-align:center;"|Magic Sand
+| style="text-align:right;"|'''~2.75/day'''
+|}
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+|-
+! colspan="2" scope="col" style="height:50px;"|
+==='''H1 [6] | H2 [5]'''===
+|-
+| style="width:120px;"|Green Grass
+| style="text-align:right;"|'''~4.4/day'''
+|-
+| style="width:120px;"|Brown String
+| style="text-align:right;"|'''~6.6/day'''
+|}
+[[Category:God Catching Alchemy Meister guides]]

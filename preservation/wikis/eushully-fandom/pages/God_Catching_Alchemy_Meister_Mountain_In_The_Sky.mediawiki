@@ -1,0 +1,36 @@
+==Mountain In The Sky==
+[[File:G_MountainInTheSky.jpg|thumb|Mountain In The Sky]]
+
+The northern part of the Yuwel mountains have become the de-facto border between Yuidora and Disnafrody. Demihumans have set up camp in this buffer area.
+
+==Gathering==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''E1 [7]'''===
+|-
+| style="width:120px;text-align:center;"|Mysterious Doll
+| style="text-align:right;"|~'''0.035'''/day
+|-
+| style="width:120px;text-align:center;"|Magic Stone
+| style="text-align:right;"|~'''1.05'''/day
+|-
+| style="width:120px;text-align:center;"|Green Stone
+| style="text-align:right;"|~'''1.05'''/day
+|-
+| style="width:120px;text-align:center;"|White Stone
+| style="text-align:right;"|~'''0.7'''/day
+|-
+| style="width:120px;text-align:center;"|Floating Stone
+| style="text-align:right;"|~'''0.7'''/day
+|}
+{| border="0" cellpadding="1" cellspacing="1" class="article-table article-table-selected" style="width: 250px;"
+! colspan="2" style="height:50px;"|
+==='''H1 [5] | H2 [5]'''===
+|-
+| style="width:120px;text-align:center;"|White Grass
+| style="text-align:right;"|~'''3.5'''/day
+|-
+| style="width:120px;text-align:center;"|Evening Primrose
+| style="text-align:right;"|~'''1.5'''/day
+|}
+[[Category:God Catching Alchemy Meister guides]]

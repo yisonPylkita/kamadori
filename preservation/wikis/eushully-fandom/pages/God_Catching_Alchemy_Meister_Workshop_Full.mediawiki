@@ -1,0 +1,471 @@
+{{God Catching Alchemy Meister nav}}
+
+=='''Workshop'''==
+==='''Overview'''===
+There are four basic areas in your Home, and each one has stats which can be modified by placing furniture in them. Some furniture can go in any non-Yard area and can trigger various character events.
+
+: Room :
+
+:: Knowledge - Unlocks recipes for synthesis
+
+:: Clerk - Maximum number of clerks in the store
+
+: Store
+
+:: Stock - Maximum number of any given item that can be sold
+
+:: Sales - Affects how many items customers will buy
+
+:: Attract - The chance a customer will visit Wil's store
+
+:: Prices - Modifier to the cost of items sold
+
+: Workshop
+
+:: Tools - Amount of materials needed for synthesis
+
+::: Formula: Final material cost = Original material cost x [1 - (Tools / 100)], rounded up (e.g., a Tools value of 24 affecting an original material cost of 4 produces a final material cost of 3.04, rounded up to 4)
+::: Exceptions: For every 33 P, recipes that require 3 of an ingredient will need 1 less of that ingredient (e.g., 2 Stone for Good Stone instead of 3). Minimal cost is 1 for each material.
+
+:: Skill - Synthesis experience gained
+
+:: Mutate - Chance that something unexpected will occur
+
+: Yard
+
+:: Sense - Unlocks recipes for synthesis
+
+:: Furniture placed in the yard will also generate items for harvest over time and may lead to character events
+
+==='''Room'''===
+{| border="1" class="article-table" style="border-collapse: collapse;"
+! scope="row"|Level
+! scope="col"|Furniture
+! scope="col"|Upkeep
+! scope="col"|Knowledge
+! scope="col"|Clerk
+! scope="col"|Cost
+! scope="col"|Reagent 1
+! scope="col"|Reagent 2
+|-
+! scope="row"|LV1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV2
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|200
+| style="white-space: nowrap;"|Wood x1
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV3
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|830
+| style="white-space: nowrap;"|Wood x1
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV4
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|2200
+| style="white-space: nowrap;"|Wood x1
+| style="white-space: nowrap;"|Good Wood x1
+|-
+! scope="row"|LV5
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|12
+| style="white-space: nowrap;"|40
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|4640
+| style="white-space: nowrap;"|Wood x1
+| style="white-space: nowrap;"|Good Wood x1
+|-
+! scope="row"|LV6
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|16
+| style="white-space: nowrap;"|50
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|9600
+| style="white-space: nowrap;"|Good Wood x1
+| style="white-space: nowrap;"|Refined Wood x1
+|-
+! scope="row"|LV7
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|60
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|17600
+| style="white-space: nowrap;"|Good Wood x1
+| style="white-space: nowrap;"|Refined Wood x1
+|-
+! scope="row"|LV8
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|70
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|28000
+| style="white-space: nowrap;"|Refined Wood x2
+| style="white-space: nowrap;"|Grade A Wood x1
+|-
+! scope="row"|LV9
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|40
+| style="white-space: nowrap;"|100
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|40000
+| style="white-space: nowrap;"|Refined Wood x5
+| style="white-space: nowrap;"|Grade A Wood x3
+|-
+! scope="row"|LV10
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|60
+| style="white-space: nowrap;"|150
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|80000
+| style="white-space: nowrap;"|Refined Wood x6
+| style="white-space: nowrap;"|Grade A Wood x8
+|}
+
+==='''Store'''===
+{| border="1" class="article-table" style="border-collapse: collapse;"
+! scope="col" style="white-space: nowrap;"|Level
+! scope="col" style="white-space: nowrap;"|Furniture
+! scope="col" style="white-space: nowrap;"|Upkeep
+! scope="col" style="white-space: nowrap;"|Stock
+! scope="col" style="white-space: nowrap;"|Sales
+! scope="col" style="white-space: nowrap;"|Attract
+! scope="col" style="white-space: nowrap;"|Prices
+! scope="col" style="white-space: nowrap;"|Upgrade
+! scope="col" style="white-space: nowrap;"|Reagent 1
+! scope="col" style="white-space: nowrap;"|Reagent 2
+|-
+! scope="row"|LV1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|60%
+| style="white-space: nowrap;"|60%
+| style="white-space: nowrap;"|100%
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV2
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|70%
+| style="white-space: nowrap;"|70%
+| style="white-space: nowrap;"|105%
+| style="white-space: nowrap;"|250
+| style="white-space: nowrap;"|Stone x1
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV3
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|80%
+| style="white-space: nowrap;"|80%
+| style="white-space: nowrap;"|110%
+| style="white-space: nowrap;"|1000
+| style="white-space: nowrap;"|Stone x1
+| style="white-space: nowrap;"|
+|-
+! scope="row"|LV4
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|12
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|90%
+| style="white-space: nowrap;"|90%
+| style="white-space: nowrap;"|115%
+| style="white-space: nowrap;"|2400
+| style="white-space: nowrap;"|Stone x1
+| style="white-space: nowrap;"|Good Stone x1
+|-
+! scope="row"|LV5
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|18
+| style="white-space: nowrap;"|12
+| style="white-space: nowrap;"|100%
+| style="white-space: nowrap;"|100%
+| style="white-space: nowrap;"|120%
+| style="white-space: nowrap;"|4800
+| style="white-space: nowrap;"|Stone x1
+| style="white-space: nowrap;"|Good Stone x1
+|-
+! scope="row"|LV6
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|120%
+| style="white-space: nowrap;"|120%
+| style="white-space: nowrap;"|125%
+| style="white-space: nowrap;"|11200
+| style="white-space: nowrap;"|Good Stone x1
+| style="white-space: nowrap;"|Refined Stone x1
+|-
+! scope="row"|LV7
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|45
+| style="white-space: nowrap;"|18
+| style="white-space: nowrap;"|140%
+| style="white-space: nowrap;"|140%
+| style="white-space: nowrap;"|130%
+| style="white-space: nowrap;"|19200
+| style="white-space: nowrap;"|Good Stone x1
+| style="white-space: nowrap;"|Refined Stone x1
+|-
+! scope="row"|LV8
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|65
+| style="white-space: nowrap;"|22
+| style="white-space: nowrap;"|170%
+| style="white-space: nowrap;"|170%
+| style="white-space: nowrap;"|140%
+| style="white-space: nowrap;"|28000
+| style="white-space: nowrap;"|Refined Stone x2
+| style="white-space: nowrap;"|Grade A Stone x2
+|-
+! scope="row"|LV9
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|80
+| style="white-space: nowrap;"|26
+| style="white-space: nowrap;"|200%
+| style="white-space: nowrap;"|200%
+| style="white-space: nowrap;"|150%
+| style="white-space: nowrap;"|40000
+| style="white-space: nowrap;"|Refined Stone x3
+| style="white-space: nowrap;"|Grade A Stone x4
+|-
+! scope="row"|LV10
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|100
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|250%
+| style="white-space: nowrap;"|250%
+| style="white-space: nowrap;"|200%
+| style="white-space: nowrap;"|80000
+| style="white-space: nowrap;"|Refined Stone x8
+| style="white-space: nowrap;"|Grade A Stone x9
+|}
+To assign your characters as shop keepers, go to your home and enter the Party Menu. Select the character and click the "Manage Shop" button below the character select portion. The character will no longer be allowed to enter a dungeon so long as they are managing the shop. A character's ability to sell items in the shop is dependent on the "Serv" stat. Yuela has the lowest with a value of 4; however, equiping her with her strongest weapon (Kitchen Knife) and strongest Character specific accessory (Eastern Pin) gives her +30 to Service. If you don't put anyone in, the default shop keeper will act as your salesperson.
+
+==='''Workshop'''===
+{| border="1" class="article-table" style="border-collapse: collapse;"
+! scope="row" style="white-space: nowrap;"|Level
+! scope="col" style="white-space: nowrap;"|Furniture
+! scope="col" style="white-space: nowrap;"|Upkeep
+! scope="col" style="white-space: nowrap;"|Tools
+! scope="col" style="white-space: nowrap;"|Skill
+! scope="col" style="white-space: nowrap;"|Mutate
+! scope="col" style="white-space: nowrap;"|Upgrade
+! scope="col" style="white-space: nowrap;"|Reagent 1
+! scope="col" style="white-space: nowrap;"|Reagent 2
+|-
+! scope="row" style="white-space: nowrap;"|LV1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"|100%
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV2
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|104%
+| style="white-space: nowrap;"|220
+| style="white-space: nowrap;"|Clay x1
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV3
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|108%
+| style="white-space: nowrap;"|950
+| style="white-space: nowrap;"|Clay x1
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV4
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|112%
+| style="white-space: nowrap;"|2000
+| style="white-space: nowrap;"|Clay x1
+| style="white-space: nowrap;"|Good Clay x1
+|-
+! scope="row" style="white-space: nowrap;"|LV5
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|40
+| style="white-space: nowrap;"|116%
+| style="white-space: nowrap;"|4400
+| style="white-space: nowrap;"|Clay x1
+| style="white-space: nowrap;"|Good Clay x1
+|-
+! scope="row" style="white-space: nowrap;"|LV6
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|50
+| style="white-space: nowrap;"|120%
+| style="white-space: nowrap;"|9600
+| style="white-space: nowrap;"|Good Clay x1
+| style="white-space: nowrap;"|Refined Clay x1
+|-
+! scope="row" style="white-space: nowrap;"|LV7
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|60
+| style="white-space: nowrap;"|124%
+| style="white-space: nowrap;"|16000
+| style="white-space: nowrap;"|Good Clay x1
+| style="white-space: nowrap;"|Refined Clay x1
+|-
+! scope="row" style="white-space: nowrap;"|LV8
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|40
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|70
+| style="white-space: nowrap;"|128%
+| style="white-space: nowrap;"|26000
+| style="white-space: nowrap;"|Refined Clay x2
+| style="white-space: nowrap;"|Grade A Clay x1
+|-
+! scope="row" style="white-space: nowrap;"|LV9
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|60
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|100
+| style="white-space: nowrap;"|150%
+| style="white-space: nowrap;"|35000
+| style="white-space: nowrap;"|Refined Clay x5
+| style="white-space: nowrap;"|Grade A Clay x4
+|-
+! scope="row" style="white-space: nowrap;"|LV10
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|80
+| style="white-space: nowrap;"|15
+| style="white-space: nowrap;"|150
+| style="white-space: nowrap;"|200%
+| style="white-space: nowrap;"|70000
+| style="white-space: nowrap;"|Refined Clay x7
+| style="white-space: nowrap;"|Grade A Clay x10
+|}
+
+==='''Yard'''===
+{| border="1" class="article-table" style="border-collapse: collapse;"
+! scope="row" style="white-space: nowrap;"|Level
+! scope="col" style="white-space: nowrap;"|Furniture
+! scope="col" style="white-space: nowrap;"|Upkeep
+! scope="col" style="white-space: nowrap;"|Sense
+! scope="col" style="white-space: nowrap;"|Upgrade
+! scope="col" style="white-space: nowrap;"|Reagent 1
+! scope="col" style="white-space: nowrap;"|Reagent 2
+|-
+! scope="row" style="white-space: nowrap;"|LV1
+| style="white-space: nowrap;"|1
+| style="white-space: nowrap;"|2
+| style="white-space: nowrap;"|0
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV2
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|3
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|170
+| style="white-space: nowrap;"|Soil x1
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV3
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|4
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|600
+| style="white-space: nowrap;"|Soil x1
+| style="white-space: nowrap;"|
+|-
+! scope="row" style="white-space: nowrap;"|LV4
+| style="white-space: nowrap;"|5
+| style="white-space: nowrap;"|6
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|1500
+| style="white-space: nowrap;"|Soil x1
+| style="white-space: nowrap;"|Good Soil x1
+|-
+! scope="row" style="white-space: nowrap;"|LV5
+| style="white-space: nowrap;"|7
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|40
+| style="white-space: nowrap;"|3360
+| style="white-space: nowrap;"|Soil x1
+| style="white-space: nowrap;"|Good Soil x1
+|-
+! scope="row" style="white-space: nowrap;"|LV6
+| style="white-space: nowrap;"|8
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|50
+| style="white-space: nowrap;"|8000
+| style="white-space: nowrap;"|Good Soil x1
+| style="white-space: nowrap;"|Refined Soil x1
+|-
+! scope="row" style="white-space: nowrap;"|LV7
+| style="white-space: nowrap;"|9
+| style="white-space: nowrap;"|12
+| style="white-space: nowrap;"|60
+| style="white-space: nowrap;"|14400
+| style="white-space: nowrap;"|Good Soil x1
+| style="white-space: nowrap;"|Refined Soil x1
+|-
+! scope="row" style="white-space: nowrap;"|LV8
+| style="white-space: nowrap;"|10
+| style="white-space: nowrap;"|16
+| style="white-space: nowrap;"|70
+| style="white-space: nowrap;"|22400
+| style="white-space: nowrap;"|Refined Soil x1
+| style="white-space: nowrap;"|Grade A Soil x1
+|-
+! scope="row" style="white-space: nowrap;"|LV9
+| style="white-space: nowrap;"|11
+| style="white-space: nowrap;"|20
+| style="white-space: nowrap;"|100
+| style="white-space: nowrap;"|32000
+| style="white-space: nowrap;"|Refined Soil x4
+| style="white-space: nowrap;"|Grade A Soil x2
+|-
+! scope="row" style="white-space: nowrap;"|LV10
+| style="white-space: nowrap;"|11
+| style="white-space: nowrap;"|30
+| style="white-space: nowrap;"|150
+| style="white-space: nowrap;"|41600
+| style="white-space: nowrap;"|Refined Soil x5
+| style="white-space: nowrap;"|Grade A Soil x7
+|}
+[[Category:God Catching Alchemy Meister|Workshop]]
+[[uk:Дім Майстра алхімії]]
