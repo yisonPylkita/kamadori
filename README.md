@@ -1,4 +1,6 @@
-# Kamidori Alchemy Meister — macOS Playbook
+# Kamidori Alchemy Meister
+
+Everything about Kamidori Alchemy Meister (神採りアルケミーマイスター / God Catching Alchemy Meister): playing it, researching it, and preserving it.
 
 > **Game:** Kamidori Alchemy Meister (神採りアルケミーマイスター)
 > **Publisher:** Eushully (2011)
