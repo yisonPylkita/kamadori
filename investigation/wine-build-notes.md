@@ -3,7 +3,10 @@
 Historical detailed build/verification notes (originally `wine-local/README.md`).
 Current end-goal scripts are documented in `../wine-local/README.md`. Wine is
 cloned and built from source inside this repo and installed under
-`.local/wine-12/`; the game prefix lives in `.wine-kamadori/`.
+`.local/wine-12/`; the game prefix lives in `.wine-kamadori/`. Note: later fixes
+replaced the old 1280x800 virtual desktop / IPAex setup described below with
+native fullscreen (`VirtualFullScreen=1`, stretch, software scaling) and UmeFont
+plus the patched `wow64cpu.dll` (see `../wine-local/README.md`).
 
 Status: **verified locally (2026-12-26)** - `wine-12.0-rc3` builds and installs,
 32-bit x86 PE code executes through WoW64 under Rosetta 2, `cmd /c ver` reports

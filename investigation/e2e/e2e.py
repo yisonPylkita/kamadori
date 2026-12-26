@@ -522,6 +522,23 @@ def install_profile_fonts(profile_name, events=None):
     return {"ok": ok, "profile": profile_name, "fonts": results}
 
 
+def clear_e2e_game_display_config(events=None):
+    users = os.path.join(PREFIX, "drive_c", "users")
+    removed = []
+    if os.path.isdir(users):
+        for name in os.listdir(users):
+            path = os.path.join(users, name, "AppData", "Local", "Eushully", EUSHULLY_DIR_NAME, "SYS4REG.INI")
+            if os.path.isfile(path):
+                try:
+                    os.remove(path)
+                    removed.append(path)
+                except OSError:
+                    pass
+    if removed:
+        emit(events, "remove_e2e_game_config", "INFO", removed=removed)
+    return removed
+
+
 def install_patched_wow64cpu(events=None):
     dst = os.path.join(PREFIX, "drive_c", "windows", "system32", "wow64cpu.dll")
     os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -609,6 +626,7 @@ def ensure_prefix(run=None, events=None, prefix_update=False, profile_name=None)
     else:
         emit(ev, "registry_patch_skipped_prefix_running", "WARN", processes=running)
     install_patched_wow64cpu(ev)
+    clear_e2e_game_display_config(ev)
     return {"created": created, "prefix": PREFIX, "configured": True, "font_profile": prof_name, "profile_fonts": font_install}
 
 
@@ -923,6 +941,7 @@ def start_game(run, args, winedebug="default", winedebug_custom=None, max_log_mb
     patch_e2e_registry(ev, prof_name)
     install_profile_fonts(prof_name, ev)
     install_patched_wow64cpu(ev)
+    clear_e2e_game_display_config(ev)
     clean_marker(ev)
     for name in os.listdir(run.capture):
         try:

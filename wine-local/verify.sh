@@ -81,9 +81,21 @@ echo "== cmd /c ver =="
 echo "== prefix registry checks =="
 grep -E '^"(ACP|OEMCP|MACCP)"="(932|10001)"' "$WINEPREFIX/system.reg" | sort -u
 grep -E '^"Locale"="00000411"' "$WINEPREFIX/user.reg" | head -1
-grep -E '^"Kamadori"="1280x800"' "$WINEPREFIX/user.reg" | head -1
 grep -E '^"MS Gothic"="Ume Gothic"' "$WINEPREFIX/user.reg" | head -1
 grep -E '^"MS Mincho"="Ume Mincho"' "$WINEPREFIX/user.reg" | head -1
+if grep -qE '^\[Software\\\\Wine\\\\(AppDefaults\\\\age\.exe\\\\Explorer|Explorer\\\\Desktops)\]( [0-9]+)?$' "$WINEPREFIX/user.reg"; then
+	echo "Unexpected virtual desktop configuration still present" >&2
+	exit 1
+fi
+GAME_CONFIG="$(find "$WINEPREFIX/drive_c/users" -path '*/Eushully/*/SYS4REG.INI' -print -quit 2>/dev/null || true)"
+if [ -z "$GAME_CONFIG" ] || [ ! -f "$GAME_CONFIG" ]; then
+	echo "Game display config SYS4REG.INI not found" >&2
+	exit 1
+fi
+grep -qE '^VirtualFullScreen=1[[:space:]]*$' "$GAME_CONFIG"
+grep -qE '^AspectMode=1[[:space:]]*$' "$GAME_CONFIG"
+grep -qE '^VirtualFullScreenType=2[[:space:]]*$' "$GAME_CONFIG"
+echo "Fullscreen virtual display config OK"
 
 echo "== UmeFont and patched wow64cpu checks =="
 for f in ume-tgo4.ttf ume-pgo4.ttf ume-ugo4.ttf ume-tmo3.ttf ume-pmo3.ttf; do

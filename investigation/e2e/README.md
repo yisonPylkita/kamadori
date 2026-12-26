@@ -540,6 +540,12 @@ mastered the art of excavating ancient ruins.").
   CLI converts where needed.
 - **Game directory** `game/Kamadori` is never modified; saves/config live only in the
   isolated prefix.
+- **E2E display layout:** the end-goal prefix uses native fullscreen without a Wine virtual
+  desktop, while this harness keeps its isolated prefix on the 1280x800 `Kamadori` virtual
+  desktop (game window 1280x720) for stable click coordinates and Present-hook captures.
+  To keep that layout, the harness removes the game's `SYS4REG.INI` from the isolated
+  prefix before launching; the end-goal `patch_prefix.py` writes fullscreen display
+  settings there instead.
 
 ---
 
