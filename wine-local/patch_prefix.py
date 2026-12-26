@@ -26,7 +26,6 @@ USER_SECTIONS = {
     r"[Software\\Wine\\AppDefaults\\age.exe\\DllOverrides]": {
         "d3d9": "builtin",
         "d3dx9_43": "builtin",
-        "wow64cpu": "native",
     },
 }
 
@@ -192,6 +191,7 @@ def patch_file(path, sections, replacements=None, remove_headers=None):
     if replacements is not None:
         escaped = {wine_reg_escape(k): v for k, v in replacements.items()}
         text = replace_section(text, r"[Software\\Wine\\Fonts\\Replacements]", escaped)
+    text = re.sub(r'^"wow64cpu"=.*\n', "", text, flags=re.MULTILINE)
     with open(path, "w", encoding="utf-8", errors="surrogateescape") as f:
         f.write(text)
 

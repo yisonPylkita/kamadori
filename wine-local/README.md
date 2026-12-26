@@ -1,6 +1,6 @@
 # Local Wine 12 core scripts
 
-These are the end-goal runtime scripts used by `../setup.sh` and `../start.sh`. Detailed build notes, verification logs, and research live under `../investigation/`.
+These are the local Wine 12 runtime scripts used by `../setup.sh --runtime wine` and `../start.sh --runtime wine` (and shared font/registry tooling used by `../crossover/`). CrossOver 26 is the recommended default for performance; see `../crossover/README.md`. Detailed build notes, verification logs, and research live under `../investigation/`.
 
 ## Scripts
 
@@ -18,6 +18,7 @@ These are the end-goal runtime scripts used by `../setup.sh` and `../start.sh`. 
 ## Notes
 
 - `build-wine.sh` needs `git make clang bison flex mingw-w64 pkgconf curl tar` and Rosetta 2 on Apple Silicon. Only x86_64 Wine is built: native arm64 Wine 12 cannot run this 32-bit i386 game (see `../investigation/arm64/ARM64.md`).
+- Performance: local Wine 12 measures ~1.54 CPU cores at 60 fps in world-map gameplay; CrossOver 26.3 measures ~0.87 cores and is preferred on this Mac (`../investigation/research/performance.md`). `patch_prefix.py` is shared by both runtimes; the patched `wow64cpu.dll` is selected via `WINEDLLOVERRIDES=...;wow64cpu=n` in `run-game.sh`/`verify.sh` rather than a registry override.
 - Launch environment is required: `LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8` makes Wine report ACP/OEMCP 932; without it Wine falls back to en-US/1252/437 even though the prefix registry has 932.
 - Fonts: the English patch requests full-width `ＭＳ ゴシック`; IPAex was removed from the mapping because it is proportional and caused overflow and a `Begin Game` crash. See `../investigation/e2e/README.md` and `../investigation/research/font-and-newgame-community.md`.
 - Fullscreen: no Wine virtual desktop is configured. `patch_prefix.py` writes the game's `SYS4REG.INI` with `ScreenMode=0`, `VirtualFullScreen=1`, `AspectMode=1` (stretch to display), and `VirtualFullScreenType=2` (software scaling). Tested at 1440x900: game fills the display and clicks/keys align. Under Wine, `Resolution` fullscreen does not switch modes (falls back to a 1024x640 borderless window), while fixed-aspect or hardware scaling crops/zooms the image, so keep virtual/stretch/software settings. The game's `Settings` dialog (`age.exe /setting`) edits these values; `configure-prefix.sh` re-applies the working values without touching saves.
