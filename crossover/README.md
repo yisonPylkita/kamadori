@@ -6,7 +6,8 @@ CrossOver 26.3.0 (Homebrew cask, Wine 11-based with win32on64/MSync) is the fast
 
 | Script | Purpose |
 |---|---|
-| `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), apply fullscreen display settings, and sync saves from `.wine-kamadori` without overwriting originals. |
+| `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), apply fullscreen display settings, sync saves from `.wine-kamadori` without overwriting originals, and create/sync the **Kamidori Alchemy Meister** shortcut via `mklnk.exe` + `cxmenu --sync` so it appears in CrossOver Home for double-click launching. |
+| `mklnk.exe` / `mklnk.c` | Tiny 32-bit Windows helper run under CrossOver to create the Start Menu and Desktop `.lnk` shortcuts (`IShellLinkW`); source included. |
 | `run-game.sh` | Launch `age.exe` from `game/Kamadori/` with `LC_ALL=ja_JP.UTF-8` via the `Kamadori` bottle. Supports `--timeout SECONDS`, `--game-dir DIR`, `--cleanup`. |
 
 Use them through the root entry points:
@@ -16,6 +17,8 @@ Use them through the root entry points:
 ./start.sh --runtime crossover
 ./start.sh --runtime crossover --cleanup
 ```
+
+Once `setup-bottle.sh` has run, open CrossOver: the `Kamidori Alchemy Meister` icon appears on the Home screen (under the `Kamadori` bottle) and can be double-clicked to play. The shortcut targets `Z:\...\kamadori\game\Kamadori\age.exe` with the game folder as working directory.
 
 ## Configuration
 

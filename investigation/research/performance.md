@@ -15,6 +15,7 @@ Goal: understand high CPU / frame drop on Apple Silicon and find the lowest-risk
 |---|---:|---:|---|
 | **CrossOver 26.3.0** (Homebrew cask, licensed) default wined3d/OpenGL | **60–61** | **0.85–0.87** | Best valid result; 44% less CPU than local Wine 12 |
 | CrossOver 26.3 + `CX_GRAPHICS_BACKEND=d3dmetal` | 60 | 0.87 | Same as default |
+| CrossOver 26.3 + MSync (`WINEMSYNC=1`) | 60–61 | 0.86 | Same as default within noise; left at CrossOver default |
 | CrossOver 26.3 + `CX_GRAPHICS_BACKEND=dxvk` | 59–60 | 0.58 | **Invalid**: DXVK rendered black frames (confirmed with macOS `screencapture`); rejected |
 | Local Wine 12.0-rc3 x86_64 + WoW64 (our build) | 59–60 | 1.54 | `PresentInterval=0`/`1` identical; `VirtualFullScreenType=0`/`2` identical |
 | Gcenx prebuilt Wine Stable 11.0_1 (`wine-stable-11.0_1-macos-x64.tar.xz`) | 58–61 | 1.51 | Crashed with `0xc0000005` until `wow64cpu` patched; then same CPU as Wine 12 |

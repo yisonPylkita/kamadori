@@ -52,10 +52,18 @@ if [ -n "$SRC_SAVE" ] && [ -d "$SRC_SAVE" ]; then
 fi
 
 export LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8 LC_MESSAGES=ja_JP.UTF-8
+WIN_REPO="Z:${REPO_ROOT//\//\\}"
+WIN_GAME="$WIN_REPO\\game\\Kamadori"
+WIN_EXE="$WIN_GAME\\age.exe"
+for lnk in 'C:\users\crossover\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Kamidori Alchemy Meister.lnk' 'C:\users\crossover\Desktop\Kamidori Alchemy Meister.lnk'; do
+	"$CXWINE" --bottle "$BOTTLE_NAME" "$WIN_REPO\\crossover\\mklnk.exe" "$WIN_EXE" "$WIN_GAME" "$lnk" "Kamidori Alchemy Meister" >/dev/null 2>&1 || true
+done
+"$CO/bin/cxmenu" --bottle "$BOTTLE_NAME" --sync >/dev/null 2>&1 || true
 "$CXWINE" --bottle "$BOTTLE_NAME" cmd /c ver >/dev/null 2>&1
 WINEPREFIX="$BOTTLE_DIR" "$CXWINESERVER" -k >/dev/null 2>&1 || true
 
 echo "CrossOver bottle configured: $BOTTLE_DIR"
 echo "  Display: native fullscreen via VirtualFullScreen=1, AspectMode=1, VirtualFullScreenType=2"
 echo "  Fonts: UmeFont 670 with 15 English/full-width/Meiryo replacements"
-echo "  Launch with: ./start.sh --runtime crossover"
+echo "  CrossOver Home: 'Kamidori Alchemy Meister' shortcut created (double-click to launch)"
+echo "  Launch from CLI with: ./start.sh --runtime crossover"
