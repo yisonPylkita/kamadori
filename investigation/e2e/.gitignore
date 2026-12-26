@@ -1,0 +1,4 @@
+bin/
+.state/
+artifacts/
+__pycache__/

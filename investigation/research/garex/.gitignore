@@ -1,0 +1,8 @@
+GarEx/
+.venv/
+tmp/
+dotnet/
+wineprefix/
+bridge-build/
+samples/
+bin/
