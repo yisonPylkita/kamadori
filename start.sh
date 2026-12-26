@@ -1,57 +1,22 @@
 #!/usr/bin/env bash
-#
-# start.sh — Launch Kamidori Alchemy Meister
-# ==============================================================================
-# Usage:
-#   ./start.sh              # launch game (background)
-#   ./start.sh --foreground # launch game (foreground, blocks terminal)
-#   ./start.sh --cleanup    # kill all game/wine processes
-# ==============================================================================
-
 set -euo pipefail
 
-CROSSOVER_BIN="/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin"
-WINE="$CROSSOVER_BIN/wine"
-WINESERVER="$CROSSOVER_BIN/wineserver"
-BOTTLE_NAME="Kamadori"
-BOTTLE_DIR="$HOME/Library/Application Support/CrossOver/Bottles/$BOTTLE_NAME"
-GAME_DIR="$BOTTLE_DIR/drive_c/Games/Kamadori"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-case "${1:-}" in
---cleanup | -k)
-	echo "Cleaning up..."
-	"$WINESERVER" -k 2>/dev/null || true
-	for p in age wineserver wine winedevice wineboot explorer; do
-		killall -q "$p" 2>/dev/null || true
-	done
-	sleep 1
-	echo "Done."
+if [ "${1:-}" = "-h" ] || [ "${1:-}" = "--help" ]; then
+	echo "Usage: $0 [--timeout SECONDS] [--cleanup]"
+	echo ""
+	echo "Launches Kamidori Alchemy Meister with the local Wine 12 build."
+	echo "Run ./setup.sh first if Wine, the prefix, or the game is missing."
+	echo ""
+	echo "  --timeout SECONDS  Stop the game and prefix after SECONDS"
+	echo "  --cleanup          Stop all Wine processes in the Kamadori prefix and exit"
 	exit 0
-	;;
---foreground | -f)
-	FG=1
-	;;
---help | -h)
-	echo "Usage: $(basename "$0") [--foreground|--cleanup|--help]"
-	exit 0
-	;;
-esac
+fi
 
-# Verify game exists
-if [[ ! -f "$GAME_DIR/age.exe" ]]; then
-	echo "Error: Game not found. Run ./setup.sh --force first."
+if [ ! -x "$REPO_ROOT/.local/wine-12/bin/wine" ] || [ ! -f "$REPO_ROOT/.wine-kamadori/system.reg" ] || [ ! -f "$REPO_ROOT/game/Kamadori/age.exe" ]; then
+	echo "Setup is not complete. Run ./setup.sh first." >&2
 	exit 1
 fi
 
-# Launch from the game's directory (required by the engine)
-cd "$GAME_DIR"
-
-if [[ -n "${FG:-}" ]]; then
-	LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8 LC_MESSAGES=ja_JP.UTF-8 \
-		"$WINE" --bottle "$BOTTLE_NAME" --no-wait age.exe
-else
-	LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8 LC_MESSAGES=ja_JP.UTF-8 \
-		"$WINE" --bottle "$BOTTLE_NAME" --no-wait age.exe >/dev/null 2>&1 &
-	echo "Game launched in background. PID: $!"
-	echo "Use './start.sh --cleanup' to kill it."
-fi
+exec "$REPO_ROOT/wine-local/run-game.sh" "$@"

@@ -2,274 +2,52 @@
 
 > **Game:** Kamidori Alchemy Meister (神採りアルケミーマイスター)
 > **Publisher:** Eushully (2011)
-> **Engine:** System4.x (age.exe)
-> **Platform:** Windows → macOS (Apple Silicon) via CrossOver
+> **Engine:** System4.x / AGE (`age.exe`, `agerc.dll`)
+> **Platform:** Windows → Apple Silicon macOS via locally built Wine 12 (x86_64 WoW64 under Rosetta 2)
 
----
+## Quick start
 
-## 📦 Repository Contents
+Requirements: Apple Silicon Mac with Rosetta 2, Xcode Command Line Tools, Homebrew tools (`bison flex mingw-w64 pkgconf unar`), ~20 GB free disk, and the game archive at `~/Downloads/Games/kamadori.rar` (or pass `--archive PATH`). First-time Wine compilation takes about 20 minutes.
+
+```bash
+brew install bison flex mingw-w64 pkgconf unar
+./setup.sh        # build Wine 12, extract game, configure prefix, verify
+./start.sh        # launch the game
+```
+
+Useful commands:
+
+```bash
+./setup.sh --archive /path/to/kamadori.rar   # custom archive location
+./setup.sh --force-extract                  # re-extract game files
+./setup.sh --skip-extract                   # only build/configure/verify
+./start.sh --cleanup                        # stop game/Wine processes in the prefix
+./wine-local/verify.sh                      # re-run smoke tests
+./investigation/e2e/run.sh                  # full automated E2E test (title -> New Game -> prologue)
+```
+
+The archive is only ever read: `wine-local/extract-game.sh` checks its SHA-256 before and after extraction. Everything generated (`.local/`, `build/`, `third_party/wine/`, `.wine-kamadori/`, `.wine-kamadori-e2e/`, `game/`, `input/`) is ignored by git.
+
+## What the setup fixes
+
+- **Local Wine 12.0-rc3** built from source (`wine-local/build-wine.sh`) for x86_64 + WoW64 under Rosetta 2.
+- **Game extraction** from the RAR with the English `patch/` overlay applied (`wine-local/extract-game.sh`).
+- **Japanese fonts and text layout**: bundled UmeFont 670 (metric-compatible with MS Gothic/Mincho) with English, full-width Japanese, and Meiryo replacements. This fixes both the `Begin Game` font lookup crash and overflowing dialogue text.
+- **Japanese locale/codepages**: `ja_JP.UTF-8`, ACP/OEMCP 932, LCID 0411, with a 1280x800 virtual desktop matching the game's 1280x720 window.
+- **Rosetta/WoW64 reliability**: patched per-prefix `wow64cpu.dll` (WineHQ bug 60494 workaround) built and installed by `configure-prefix.sh`.
+
+## Repository layout
 
 | Path | Description |
 |---|---|
-| `setup.sh` | **All-in-one setup script** — creates the bottle, copies files, configures locale & settings |
-| `jp_locale.reg` | Registry file for Japanese system locale (required for text rendering) |
-| `game_config.reg` | Registry file for game-specific settings (virtual desktop, D3D overrides) |
-| `game.rar` | Original game archive (Win32 RAR, ~2.9 GB) |
-| `Kamadori/` | Extracted game + Fuwanovel English patch |
-| `Kamadori/Backup/` | Original Japanese file backups (`.bak`) |
-| `Kamadori/patch/` | English patch files |
-| `Kamadori/age.exe` | Eushully System4.x engine (2.1 MB — patched) |
-| `Kamadori/agerc.dll` | Eushully engine runtime (418 KB — patched) |
-| `README.md` | This file |
-
-## 💻 Requirements
-
-- **macOS** on Apple Silicon (M1/M2/M3/M4)
-- **CrossOver 26+** (installed at `/Applications/CrossOver.app`)
-- ~10 GB free disk space
-
----
-
-## 🚀 One-command Setup
-
-```bash
-chmod +x setup.sh && ./setup.sh
-```
-
-The script will automatically:
-
-| Step | What it does |
-|---|---|
-| 1. **Prerequisites** | Verifies Apple Silicon, CrossOver, game files, and disk space |
-| 2. **Create bottle** | Creates a `Kamadori` CrossOver bottle (Windows 7 64-bit) using `cxbottle` |
-| 3. **Copy game files** | Copies `Kamadori/` into the bottle's `C:\Games\Kamadori` |
-| 4. **Japanese locale** | Imports `jp_locale.reg` — sets Japanese system locale for Shift-JIS text support |
-| 5. **Codepages** | Patches `system.reg` with `ACP=932`, `OEMCP=932`, `MACCP=10001` |
-| 6. **Game config** | Imports `game_config.reg` — enables 640×480 virtual desktop, D3D overrides |
-| 7. **Verification** | Checks all settings and reports the result |
-
-### Manual steps (if not using the script)
-
-<details>
-<summary>Click to expand manual instructions</summary>
-
-### 1. Create the bottle in CrossOver
-
-- Open **CrossOver**
-- Click **"+" → New Bottle**
-- Select: **"Windows 7 64-bit"** (template `win7_64`)
-- Name: **`Kamadori`**
-
-### 2. Copy game files
-
-```bash
-cp -R Kamadori/ ~/Library/Application\ Support/CrossOver/Bottles/Kamadori/drive_c/Games/Kamadori/
-```
-
-Make sure `age.exe` and `agerc.dll` are in the **same** directory.
-
-### 3. Set Windows version to 7
-
-**Via CrossOver GUI:**
-- Select the `Kamadori` bottle
-- Right-click → **Settings**
-- Change "Windows Version" to **Windows 7**
-
-**Via registry:**
-```bash
-cp jp_locale.reg ~/Library/Application\ Support/CrossOver/Bottles/Kamadori/drive_c/
-/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wine \
-  --bottle Kamadori regedit "C:\jp_locale.reg"
-```
-
-### 4. Set Japanese system locale (CRITICAL)
-
-The game requires Japanese **System Locale** (non-Unicode program language).
-In Windows: *Region → Administrative → Change system locale → Japanese (Japan)*.
-
-In Wine/CrossOver this is set via registry. Create `jp_locale.reg`:
-
-```registry
-REGEDIT4
-
-[HKEY_CURRENT_USER\Control Panel\International]
-"Locale"="00000411"
-"LocaleName"="ja-JP"
-"ACP"="932"
-"OEMCP"="932"
-"Country"="81"
-"sLanguage"="JPN"
-
-[HKEY_CURRENT_USER\Software\Wine\AppDefaults\age.exe\Locales]
-"LC_ALL"="ja_JP.UTF-8"
-"LC_CTYPE"="ja_JP.UTF-8"
-"LANG"="ja_JP.UTF-8"
-
-[HKEY_CURRENT_USER\Software\Wine\AppDefaults\age.exe\International]
-"Locale"="00000411"
-"ACP"="932"
-"OEMCP"="932"
-```
-
-Copy to the bottle and import:
-```bash
-cp jp_locale.reg ~/Library/Application\ Support/CrossOver/Bottles/Kamadori/drive_c/
-/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wine \
-  --bottle Kamadori regedit "C:\jp_locale.reg"
-```
-
-Additionally, edit the bottle's `system.reg` — add in the `[System\CurrentControlSet\Control\Nls\Codepage]` section:
-```registry
-"ACP"="932"
-"OEMCP"="932"
-"MACCP"="10001"
-```
-
-### 5. Virtual Desktop (recommended)
-
-In the bottle's `user.reg` add:
-```registry
-[HKEY_CURRENT_USER\Software\Wine\AppDefaults\age.exe\X11 Driver]
-"Managed"="Y"
-"VirtualDesktop"="640x480"
-"WindowDecorated"="Y"
-
-[HKEY_CURRENT_USER\Software\Wine\AppDefaults\age.exe\DllOverrides]
-"d3d9"="builtin"
-"d3dx9_43"="builtin"
-```
-
-### 6. Verification
-
-Your `cxbottle.conf` should contain:
-```
-"Template" = "win7_64"
-```
-
-Check in `system.reg` that `CurrentVersion` is `"6.1"` (Windows 7) and in `[Control Panel\International]` that `Locale` is `"00000411"` (Japanese).
-
-</details>
-
----
-
-## 🎮 Launching
-
-### Via CrossOver GUI:
-1. Select the **Kamadori** bottle
-2. Click **Run Command...**
-3. Choose: `C:\Games\Kamadori\age.exe`
-4. Click **Run**
-
-### Via Terminal:
-
-```bash
-cd "$HOME/Library/Application Support/CrossOver/Bottles/Kamadori/drive_c/Games/Kamadori"
-LC_ALL=ja_JP.UTF-8 LANG=ja_JP.UTF-8 LC_MESSAGES=ja_JP.UTF-8 \
-  /Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wine \
-  --bottle Kamadori \
-  --no-wait \
-  age.exe
-```
-
-> **Important:** The game must be launched from its own directory.
-> The `LC_ALL=ja_JP.UTF-8` is required because Wine on macOS cannot change
-> the locale internally. Without it, system dialogs show garbled Shift-JIS text.
-
----
-
-## 🐛 Known Issues & Fixes
-
-### ❌ "Exception c0000005" (ACCESS_VIOLATION)
-
-**Cause:** Bottle set to Windows XP (template `winxp_64`).
-**Fix:** Switch to Windows 7 (see Step 3 above).
-
-### ❌ Empty squares instead of text / missing fonts
-
-**Cause:** Missing Japanese locale.
-**Fix:** Add the Locales entries in `user.reg` (see Step 4 above).
-
-### ❌ Game runs but no audio
-
-**Cause:** WineGStreamer / CoreAudio issues.
-**Fixes:**
-- In CrossOver → Settings → Audio → select "CoreAudio"
-- Launch via terminal with `WINEDLLOVERRIDES="winmm=native"`
-
-### ❌ Black screen / no rendering
-
-**Cause:** D3D9 → wined3d → Metal/VKD3D issues.
-**Fixes:**
-- In CrossOver → Settings → disable "Use DXVK" if enabled
-- Try adding override: `d3d9=b`, `wined3d=b` in DllOverrides
-- In `user.reg`:
-
-```registry
-[Software\\Wine\\AppDefaults\\age.exe\\DllOverrides] 1781395365
-#time=1dcfb913c2a0308
-"d3d9"="builtin"
-```
-
----
-
-## 📁 Game Technical Structure
-
-### age.exe — Eushully System4.x Engine
-
-- 32-bit PE (i386)
-- Uses custom runtime `agerc.dll`
-- Rendering via Direct3D 9
-- Assets in `.ALF` archives (encrypted)
-- Scenario scripts in `.BIN` files
-- Graphics in `.AGF` files (proprietary Eushully format)
-- Music in `.OGG`
-
-### agerc.dll — Eushully Runtime
-
-- Custom runtime library
-- Handles: memory management, file I/O, text encoding (Shift-JIS)
-- Loaded as a dependency of `age.exe`
-- In the English patch — modified for ASCII/UTF-8 support
-
-### Data Files
-
-| Extension | Contents |
-|---|---|
-| `.ALF` | Asset archives (graphics, data) |
-| `.BIN` | Compiled scripts (scenario, maps, AI) |
-| `.AGF` | Graphics + character/item data |
-| `.OGG` | Music and sound effects |
-
----
-
-## 🔄 Backup & Restore
-
-Backups of original Japanese files are in `Backup/`:
-
-| Original File | Backup |
-|---|---|
-| `age.exe` (2.1 MB, EN) | `Backup/age.exe.bak` (1.1 MB, JP) |
-| `agerc.dll` (418 KB, EN) | `Backup/agerc.dll.bak` (347 KB, JP) |
-| `$1$CIMES.bin` | `Backup/$1$CIMES.bin.bak` |
-| ... | ... |
-
-To restore the Japanese version, copy files from `Backup/` to the game directory.
-
----
-
-## 🧠 Technical Notes
-
-- **CrossOver 26.2.0** is based on **Wine 11.0**
-- Apple Silicon → Wine in WOW64 mode (64-bit host, 32-bit guest)
-- Rendering: Direct3D 9 → WineD3D → Metal (via Apple Game Porting Toolkit)
-- `agerc.dll` requires base address `0x7e960000` — verified to load correctly
-- Encoding: original Shift-JIS, English patch ASCII/UTF-8
-
----
-
-## 📚 Sources
-
-- [Fuwanovel — Kamidori Alchemy Meister English Patch](https://fuwanovel.net/)
-- [Eushully — Official Website](https://www.eushully.com/)
-- [CrossOver — CodeWeavers](https://www.codeweavers.com/crossover/)
-- [WineHQ — Kamidori Alchemy Meister](https://appdb.winehq.org/)
+| `setup.sh` | End-goal one-command setup (Wine build, extraction, prefix config, verify) |
+| `start.sh` | End-goal game launcher |
+| `wine-local/` | Core scripts and bundled fonts used by `setup.sh`/`start.sh`; see [`wine-local/README.md`](wine-local/README.md) |
+| `investigation/` | Research findings, RE tooling, E2E harness, ARM64 investigation, and detailed build notes; see [`investigation/README.md`](investigation/README.md) |
+
+## Troubleshooting
+
+- **"Setup is not complete"**: run `./setup.sh`.
+- **"Previous run did not exit normally" dialog** after a forced kill: choose No to start normally, or delete `.wine-kamadori/drive_c/users/w/AppData/Local/Eushully/神採りアルケミーマイスター/$$AGE.TMP`.
+- **Fonts/text overflow**: make sure `./wine-local/configure-prefix.sh` was run (it installs UmeFont and the 15 font mappings) and check `./wine-local/verify.sh`.
+- **Debugging**: logs from `./start.sh` go to the terminal; `WINEDEBUG=+nls,+file,+msgbox ./start.sh` enables extra Wine logging. The E2E harness collects structured logs/debug bundles; see [`investigation/e2e/README.md`](investigation/e2e/README.md).
