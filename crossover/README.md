@@ -9,20 +9,30 @@ CrossOver 26.3.0 (Homebrew cask, Wine 11-based with win32on64/MSync) is the fast
 | `setup-bottle.sh` | Ensure CrossOver is installed (`brew install --cask crossover`), create the `Kamadori` bottle (`win10_64`) if missing, install UmeFont 670, patch registry (`wine-local/patch_prefix.py`), set the bottle locale environment (`patch-bottle-env.py`), apply fullscreen display settings, sync saves from `.wine-kamadori` without overwriting originals, and create/sync the **Kamidori Alchemy Meister** shortcut via `mklnk.exe` + `cxmenu --sync` so it appears in CrossOver Home for double-click launching. |
 | `patch-bottle-env.py` | Adds `LC_ALL`, `LANG`, `LC_MESSAGES`, `LC_CTYPE` = `ja_JP.UTF-8` to `[EnvironmentVariables]` in `cxbottle.conf`. CrossOver Home launches do not inherit `run-game.sh`'s shell exports; without this, Wine falls back to CP1252, creates a mojibake settings folder instead of `神採りアルケミーマイスター`, and the game misses its config/saves. |
 | `mklnk.exe` / `mklnk.c` | Tiny 32-bit Windows helper run under CrossOver to create the Start Menu and Desktop `.lnk` shortcuts (`IShellLinkW`); source included. |
-| `launch_hud.exe`, `kamihud.dll` / `hud/` | Launcher + injected HUD hook. The shortcut launches GUI-subsystem `launch_hud.exe` (no console window), which starts `age.exe` and injects `kamihud.dll`. The DLL hooks D3D9 `Present` for stats/hotkeys and renders the HUD in a separate native-resolution, topmost, click-through window owned by the game window (stays above the game when clicked). Source in `hud/kamihud.c` and `hud/launch_hud.c`; rebuild with `hud/build.sh`. |
+| `launch_hud.exe`, `kamihud.dll` / `hud/` | Launcher + injected HUD hook. The shortcut launches GUI-subsystem `launch_hud.exe` (no console window), which starts `age.exe` and injects `kamihud.dll`. `hud/kamihud.c` hooks D3D9 `Present` for timing/stats/hotkeys; `hud/overlay.c` renders the HUD in a separate native-resolution, topmost, click-through window owned by the game window (stays above the game when clicked). Shared state is in `hud/hud.h`. Rebuild with `hud/build.sh`. |
 | `run-game.sh` | Launch the game (through `launch_hud.exe` when present) from `game/Kamadori/` with `LC_ALL=ja_JP.UTF-8` via the `Kamadori` bottle. Supports `--timeout SECONDS`, `--game-dir DIR`, `--cleanup`. |
 
 ## Performance HUD (on-screen overlay)
 
-The CrossOver shortcut launches the game with the HUD enabled:
+The CrossOver shortcut launches the game with the redesigned HUD enabled (survey and rationale in [`../investigation/research/hud-design.md`](../investigation/research/hud-design.md)):
 
-- **Toggle:** `F10` or `Ctrl+Shift+H` (both verified under CrossOver)
-- **Shows:** FPS, frame time (ms), 1% low, 0.1% low, game process CPU as combined cores + percent (`Game 0.86c (86%)`), system-wide combined CPU across all cores (`System 23% (1.84/8c)`), per-core utilization bars with labels (`C0 99%`, `C1 15%`, ...; green ≤50%, yellow ≤85%, red above), RAM MB, and a 100-frame frame-time graph (green ≤18 ms, yellow ≤25 ms, red above)
-- **Native resolution:** the overlay is a separate topmost, click-through, no-activate layered window rendered with GDI at screen DPI (504×173 logical px on a 1440×900 desktop, auto-sized to text and core rows). It does not scale with the game's 800×600 backbuffer, so text stays crisp and never clips. CPU overhead is within noise (measured identical with HUD on/off).
-- **HUD log:** `%TEMP%\kamihud.log` inside the bottle (`drive_c/users/crossover/AppData/Local/Temp/kamihud.log`), records attach/Present/overlay window/toggle events
-- **Overhead:** negligible (window repainted at most 5×/sec; click-through `WS_EX_TRANSPARENT` + `HTTRANSPARENT` so it never takes focus or input)
-
-Comparison with macOS-native options: Apple's Metal Performance HUD (`MTL_HUD_ENABLED=1`, toggle `Shift+F9`) does **not** attach to this game's wined3d/OpenGL path (verified: no overlay), and DXVK's `DXVK_HUD` requires DXVK which renders black for this game. The custom HUD works on CrossOver's default path.
+- **Hotkeys:**
+  - `F10` or `Ctrl+Shift+H`: show/hide HUD
+  - `F9` or `Ctrl+Shift+M`: cycle detail preset **Full → Compact → Minimal**
+- **Full preset (default):**
+  - Header: `KAMIDORI HUD`, accent bar, `D3D9 · 1440×900 · 60 Hz`
+  - Hero row: large color-coded FPS (rolling **1 s** average, updated 5×/s) + `FRAME TIME` (latest frame, ms), `1% LOW`, `0.1% LOW` (computed from frame times over a 10 s rolling window; 1% low = average FPS of the slowest 1% of frames)
+  - CPU: `Game 0.84c (84%)` (process combined cores + %), `System 18% (1.44/8c)` (all cores combined), `Peak C6 45%` (busiest core, gold label in the grid)
+  - Memory: `Game 270 MB` (process working set), `System 10.0 / 16.0 GB (62%)`
+  - Per-core grid: `C0 25% … C7 4%` with utilization bars (green ≤50%, yellow ≤85%, red >85%)
+  - Frametime graph: last 180 frames as a filled area chart, dashed target line (`16.7 ms` at 60 Hz), scale 2× target; green ≤1.08× target, yellow ≤1.5× target, red above
+  - Footer: `FPS 1 s avg · lows 10 s window` and `F10 toggle · F9 detail`
+- **Compact preset:** header + FPS hero/stat row + frametime graph (no CPU/RAM/grid).
+- **Minimal preset:** 252×64 pill with large FPS and frame time only.
+- **Styling / native resolution:** separate owned (`GWLP_HWNDPARENT`), topmost, click-through, no-activate layered window with rounded corners and 238/255 opacity, rendered with GDI at screen DPI using Bitstream Vera Sans. It does not scale with the game's 800×600 backbuffer, stays above the game on clicks, and never takes focus/input. Sizes: 560×283 (Full), 560×205 (Compact), 252×64 (Minimal) logical px at 96 DPI.
+- **HUD log:** `%TEMP%\kamihud.log` inside the bottle (`drive_c/users/crossover/AppData/Local/Temp/kamihud.log`), records attach/Present/overlay window/toggle/preset events.
+- **Overhead:** negligible (repainted at most 5×/sec; measured game CPU ~81% with HUD Full on vs ~79–80% hidden, within noise).
+- **Metrics limits:** GPU utilization/VRAM/temperature/power/Reflex latency are not exposed by Wine's wined3d/OpenGL path, so only frame timing, CPU, memory, and display mode are shown. Apple's Metal Performance HUD (`MTL_HUD_ENABLED=1`, `Shift+F9`) does **not** attach to this game's wined3d/OpenGL path, and DXVK's `DXVK_HUD` requires DXVK which renders black for this game.
 
 Use them through the root entry points:
 
