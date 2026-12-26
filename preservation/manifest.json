@@ -1,8 +1,8 @@
 {
   "archived_at": "2026-12-27",
-  "generated_at": "2026-12-26T23:44:03Z",
-  "total_files": 291,
-  "total_bytes": 20958268,
+  "generated_at": "2026-12-26T23:44:33Z",
+  "total_files": 292,
+  "total_bytes": 20950910,
   "sources": [
     {
       "id": "kamidori-spreadsheet-20130105",
@@ -178,9 +178,19 @@
   ],
   "files": [
     {
+      "path": ".gitignore",
+      "bytes": 29,
+      "sha256": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672"
+    },
+    {
       "path": "README.md",
       "bytes": 6128,
       "sha256": "4f1d48766e2317332eb528b9dea12b8a6ae0eff67ab7953a864971d5ca71969e"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 6601,
+      "sha256": "bf141997d5ef6466b0bd76a86a030d0977c6be861cd1fca58214943aaa7d7b5e"
     },
     {
       "path": "sources.json",
@@ -589,8 +599,8 @@
     },
     {
       "path": "scripts/build_manifest.py",
-      "bytes": 2730,
-      "sha256": "404bcf327e69ad34c65250b6cc22a591eac91fa55c50d8b99423fcaf6e8c5d14"
+      "bytes": 2816,
+      "sha256": "38d06ba4b2a7a5213a23dd09f2bc643878241359e8edc385ddf549865136993f"
     },
     {
       "path": "scripts/convert_spreadsheet.py",
@@ -621,11 +631,6 @@
       "path": "scripts/verify_manifest.py",
       "bytes": 1011,
       "sha256": "50338877c02f52361eee2906ccea8243cde9955ddb60872e474f476a165471e7"
-    },
-    {
-      "path": "scripts/__pycache__/fetch_atwiki_wayback.cpython-315.pyc",
-      "bytes": 14074,
-      "sha256": "05acfa1cefd31ffbaaddc69feb8a61104c47d407cece9dd2ae845933b1e53a5c"
     },
     {
       "path": "wikis/atwiki/README.md",

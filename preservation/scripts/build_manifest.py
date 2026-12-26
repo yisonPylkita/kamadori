@@ -21,9 +21,9 @@ def main():
         meta = json.load(handle)
     files = []
     for current, dirnames, filenames in os.walk(root):
-        dirnames.sort()
+        dirnames[:] = sorted(name for name in dirnames if name != "__pycache__")
         for filename in sorted(filenames):
-            if filename in ("manifest.json", ".DS_Store"):
+            if filename in ("manifest.json", ".DS_Store") or filename.endswith(".pyc"):
                 continue
             path = os.path.join(current, filename)
             rel = os.path.relpath(path, root).replace(os.sep, "/")
