@@ -21,7 +21,7 @@ brew install unar
 ./start.sh        # launches fullscreen in 60 fps using CrossOver
 ```
 
-`setup.sh` auto-selects CrossOver when `/Applications/CrossOver.app` is installed. It creates the `Kamadori` bottle (`win10_64`), installs UmeFont 670 with the 15 font mappings, sets the bottle's Japanese UTF-8 locale environment (so CrossOver Home launches resolve the Japanese settings/save folder correctly), applies the fullscreen display configuration, synchronizes saves from an existing local Wine prefix without touching the originals, and creates the **Kamidori Alchemy Meister** shortcut in CrossOver (Home screen icon + bottle Start Menu/Desktop). After setup, open CrossOver and double-click the game icon, or run `./start.sh`.
+`setup.sh` auto-selects CrossOver when `/Applications/CrossOver.app` is installed. It creates the `Kamadori` bottle (`win10_64`), installs UmeFont 670 with the 15 font mappings, sets the bottle's Japanese UTF-8 locale environment (so CrossOver Home launches resolve the Japanese settings/save folder correctly), applies the fullscreen display configuration, synchronizes saves from the repository `saves/` folder (falling back to an existing local Wine prefix) without touching other copies, and creates the **Kamidori Alchemy Meister** shortcut in CrossOver (Home screen icon + bottle Start Menu/Desktop). After setup, open CrossOver and double-click the game icon, or run `./start.sh`. After playing, run `./saves/sync.sh backup` to update `saves/` from the active CrossOver bottle.
 
 **In-game HUD:** the CrossOver shortcut and `./start.sh` launch the game with a native-resolution performance overlay showing FPS, frame time, 1% low, 0.1% low, game CPU and system-wide combined CPU, peak core, per-core utilization bars, process/system RAM, display mode, and a frame-time graph. The overlay is a separate topmost click-through window rendered at screen resolution, independent of the game's internal resolution. Press **F10** or **Ctrl+Shift+H** to show/hide it, and **F9** or **Ctrl+Shift+M** to cycle **Full / Compact / Minimal** detail. See [`crossover/README.md`](crossover/README.md) and the design survey in [`investigation/research/hud-design.md`](investigation/research/hud-design.md).
 
@@ -66,6 +66,7 @@ The archive is only ever read: `wine-local/extract-game.sh` checks its SHA-256 b
 | `wine-local/` | Local Wine 12/core helper scripts and bundled UmeFont; see [`wine-local/README.md`](wine-local/README.md) |
 | `investigation/` | Research findings, performance benchmarks, RE tooling, E2E harness, ARM64 investigation, and detailed build notes; see [`investigation/README.md`](investigation/README.md) |
 | `preservation/` | Archived Kamidori knowledge base: Ross's 2013 spreadsheet (XLS + CSV), Seiha wiki dump, Eushully/Fandom and atwiki wikitext snapshots, Fuwanovel walkthrough, Pastebin FAQs, route charts, Open Maid database snapshots, provenance/reference notes; see [`preservation/README.md`](preservation/README.md) |
+| `saves/` | Canonical copy of the game's save data (18 files, including slots `SAVE00`–`SAVE04`, `SAVE200`, `SAVE201`, and `SAVE`/`RT` data) plus `sync.sh` to back up/restore against the active CrossOver bottle; see [`saves/README.md`](saves/README.md) |
 
 ## Troubleshooting
 

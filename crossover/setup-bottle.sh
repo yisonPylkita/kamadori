@@ -44,12 +44,18 @@ done
 python3 "$REPO_ROOT/wine-local/patch_prefix.py" "$BOTTLE_DIR"
 python3 "$REPO_ROOT/crossover/patch-bottle-env.py" "$BOTTLE_DIR/cxbottle.conf"
 
-SRC_SAVE="$(find "$REPO_ROOT/.wine-kamadori/drive_c/users" -type d -path "*/Eushully/$GAME_DIR_NAME/SAVE" 2>/dev/null | head -1 || true)"
+REPO_SAVE="$REPO_ROOT/saves"
+SRC_SAVE=""
+if [ -d "$REPO_SAVE" ] && [ -n "$(find "$REPO_SAVE" -maxdepth 1 -type f ! -name 'README.md' ! -name 'sync.sh' 2>/dev/null | head -1)" ]; then
+	SRC_SAVE="$REPO_SAVE"
+else
+	SRC_SAVE="$(find "$REPO_ROOT/.wine-kamadori/drive_c/users" -type d -path "*/Eushully/$GAME_DIR_NAME/SAVE" 2>/dev/null | head -1 || true)"
+fi
 TARGET_SAVE="$BOTTLE_DIR/drive_c/users/crossover/AppData/Local/Eushully/$GAME_DIR_NAME/SAVE"
 if [ -n "$SRC_SAVE" ] && [ -d "$SRC_SAVE" ]; then
 	mkdir -p "$TARGET_SAVE"
-	rsync -au "$SRC_SAVE/" "$TARGET_SAVE/"
-	echo "Synchronized saves from local Wine 12 prefix (original saves left untouched)"
+	rsync -au --exclude 'README.md' --exclude 'sync.sh' "$SRC_SAVE/" "$TARGET_SAVE/"
+	echo "Synchronized saves from $SRC_SAVE (other save copies left untouched)"
 fi
 
 if [ ! -f "$REPO_ROOT/crossover/launch_hud.exe" ] || [ ! -f "$REPO_ROOT/crossover/kamihud.dll" ] || [ ! -f "$REPO_ROOT/crossover/mklnk.exe" ]; then
